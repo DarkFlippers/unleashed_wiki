@@ -84,6 +84,11 @@ Spiel und die Karte ist langsam, kann das Senden vor dem Ende der Datei abbreche
 
 Um dieses Vorgehen bitten die Unleashed-Entwickler, wenn Proben eines unbekannten Signals zur Analyse und Aufnahme in die Liste unterstützter Protokolle gesammelt werden:
 
+::: warning Kein BinRAW verwenden
+Verwende normales **Read RAW** (`RSSI Threshold: -----`), **nicht** `Bin RAW`. Die Unleashed-Entwickler brauchen alle
+Rohdaten inklusive Rauschen, um das Signal zu analysieren und das Protokoll sauber zu implementieren.
+:::
+
 1. Finde die Frequenz mit dem Analyzer. Probiere in Read `AM650`, `FM238`, `FM476`, `FM12K` — wenn nichts
    dekodiert wird, mach weiter.
 2. Setze in Read RAW diese Frequenz und **`RSSI Threshold: -----`**.

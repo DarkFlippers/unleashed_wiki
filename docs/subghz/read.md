@@ -68,7 +68,7 @@ Press <kbd>←</kbd> **Config** on the Read screen:
 | `Frequency` | list from [Frequencies](/subghz/frequencies) | Fixed receive frequency. Shows ` -----` while hopping is on |
 | `Modulation` | `AM270`, `AM650`, `FM238`, `FM476`, `FM12K` + custom presets | Demodulation preset. `AM650` fits most remotes |
 | `Hopping` / `Hopping RSSI` | `OFF`, `-90dBm` … `-40dBm` | Cycles through the hopper list (315, 390, 430.5, 433.92, 434.42, 868.35 MHz). The value is the RSSI level that stops hopping on a frequency |
-| `Bin RAW` | `OFF` / `ON` | Also collect unknown static signals as **BinRAW** (repeating pattern with restored bit rate). Hold the remote button a bit longer so enough data accumulates |
+| `Bin RAW` | `OFF` / `ON` | Works like regular RAW, but tries to strip unnecessary delays and noise and extract only the transmitted bytes directly (not parsed or decrypted — includes headers, end bytes, etc.). Can pick up **any** signal, even noise, not just static remotes. Useful for saving a cleaner capture of unsupported **static** remotes; hold the button a bit longer so enough data accumulates. **Do not** use BinRAW for captures sent to Unleashed developers — use [Read RAW](/subghz/read-raw) instead |
 | `Ignore ReversRB2` | `OFF` / `ON` | Hide Revers RB-2(M) signals |
 | `Ignore Alarms` | `OFF` / `ON` | Hide bike/motorbike alarm protocols (Hollarm, GangQi) |
 | `Ignore Sensors` | `OFF` / `ON` | Hide sensors and similar chatter: Magellan, Honeywell, Honeywell WDB and Legrand doorbells, Doorbell32, KeyFinder/KeyFinder2, Feron |
@@ -143,8 +143,8 @@ key, and re-pairing often needs dealer tools. Use the Flipper only with your own
 
 - **Nothing appears** — wrong frequency or modulation. Use the Frequency Analyzer and try different modulations (`AM650`/`FM238`/`FM476`/`FM12K`).
   Check that an `Ignore …` filter isn't hiding the protocol.
-- **Signal received but not decoded** — the protocol is unknown: turn `Bin RAW` on (static remotes) or record with
-  [Read RAW](/subghz/read-raw). Also try the [Remote Analyzer](/subghz/remote-analyzer) app.
+- **Signal received but not decoded** — the protocol is unknown: use `Bin RAW: ON` for a cleaner capture of an unsupported **static** remote, or record with
+  [Read RAW](/subghz/read-raw) (always use regular Read RAW, never BinRAW, when sending captures to Unleashed developers). Also try the [Remote Analyzer](/subghz/remote-analyzer) app.
 - **KeeLoq shows `Unknown` manufacturer** — the manufacturer key isn't in the database, or the remote needs a Seed
   (BFT, Erreka, FAAC SLH). See [KeeLoq](/subghz/keeloq) and [Seed Capturer](/subghz/seed-capturer).
 - **No `Send` button** — the protocol is decode-only (e.g. iDo), or a Nice O-Code frame without installer code

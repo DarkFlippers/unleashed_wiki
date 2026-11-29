@@ -143,10 +143,19 @@ eine langsame Karte womöglich nicht mit und das Senden bricht vor dem Ende ab.
 
 ### BinRAW-Dateien
 
-`Bin RAW` in `Read → Config` erzeugt **BinRAW**-Dateien. Anders als RAW speichern sie nur die nützliche, sich
-wiederholende Sequenz, mit rekonstruierter Bitrate und ohne das Rauschen, und können so fast jedes **statische**
-Protokoll wiedergeben, bekannt oder nicht. Halte die Taste der Fernbedienung beim Lesen etwas länger, damit genug
-Daten zusammenkommen.
+`Bin RAW` in `Read → Config` erzeugt **BinRAW**-Dateien. Wie normales RAW parst oder entschlüsselt es keine Protokolle:
+Es versucht, unnötige Pausen und Rauschen zu entfernen und nur die tatsächlich gesendeten Bytes zu extrahieren. Der
+angezeigte „Schlüssel" ist einfach der direkt demodulierte Wert und enthält alle Teile des Signals (Header, Nutzdaten,
+End-Bytes usw., je nach Fernbedienungstyp). Es kann **jedes** Signal aufnehmen — in manchen Fällen sogar Rauschen —
+nicht nur statische Signale. Bei nicht unterstützten **statischen** Fernbedienungen liefert das Speichern als BinRAW
+eine sauberere Aufnahme als eine vollständige RAW-Aufzeichnung. Halte die Taste der Fernbedienung beim Lesen etwas
+länger, damit genug Daten zusammenkommen.
+
+::: warning Kein BinRAW für Protokollanfragen verwenden
+Wenn du eine RAW-Aufnahme für die Unleashed-Entwickler erstellst, **verwende kein BinRAW** — nimm stattdessen mit
+normalem [Read RAW](/de/subghz/read-raw) (`RSSI Threshold: -----`) auf. Die Entwickler brauchen alle Rohdaten
+inklusive Rauschen, um das Protokoll sauber zu implementieren.
+:::
 
 | Feld | Beschreibung |
 |---|---|

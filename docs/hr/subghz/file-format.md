@@ -135,7 +135,12 @@ Dugi korisni tereti čitaju se sa SD kartice tijekom odašiljanja. Uz vrlo kratk
 
 ### BinRAW datoteke
 
-`Bin RAW` u `Read → Config` stvara **BinRAW** datoteke. Za razliku od RAW-a, one pohranjuju samo koristan ponavljajući slijed, s obnovljenom brzinom prijenosa i bez šuma, pa mogu ponovno reproducirati gotovo svaki **statični** protokol, poznat ili nepoznat. Pri čitanju držite tipku daljinskog upravljača malo dulje kako bi se prikupilo dovoljno podataka.
+`Bin RAW` u `Read → Config` stvara **BinRAW** datoteke. Poput običnog RAW-a, ne raščlanjuje niti dešifrira protokole: pokušava ukloniti nepotrebna kašnjenja i šum te izdvojiti samo stvarno poslane bajtove. Prikazani "ključ" jednostavno je izravno demodulirana vrijednost koja sadrži sve dijelove signala (zaglavlje, koristan teret, završne bajtove itd., ovisno o vrsti daljinskog upravljača). Može uhvatiti **bilo koji** signal — u nekim slučajevima čak i šum — a ne samo statične signale. Za nepodržane daljinske upravljače sa **statičnim kodom**, spremanje kao BinRAW daje čišću snimku od potpune RAW snimke. Pri čitanju držite tipku daljinskog upravljača malo dulje kako bi se prikupilo dovoljno podataka.
+
+::: warning Nemojte koristiti BinRAW za zahtjeve za podršku protokola
+Kada snimate RAW zapis za slanje razvojnim programerima Unleasheda, **nemojte koristiti BinRAW** — snimajte običnim alatom
+[Read RAW](/hr/subghz/read-raw) (`RSSI Threshold: -----`). Programerima su potrebni svi sirovi podaci, uključujući šum, kako bi ispravno implementirali protokol.
+:::
 
 | Polje | Opis |
 |---|---|

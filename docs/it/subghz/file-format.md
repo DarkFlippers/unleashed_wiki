@@ -143,9 +143,19 @@ I payload lunghi vengono letti dalla scheda SD durante la trasmissione. Con temp
 
 ### File BinRAW
 
-`Bin RAW` in `Read → Config` produce file **BinRAW**. A differenza dei RAW, memorizzano solo la sequenza ripetuta utile,
-con il bit rate ricostruito e senza rumore, così possono riprodurre quasi qualsiasi protocollo **statico**, noto o
-meno. Durante la lettura tieni premuto il tasto del telecomando un po' più a lungo, così si accumulano dati sufficienti.
+`Bin RAW` in `Read → Config` produce file **BinRAW**. Come il RAW normale, non analizza né decifra i protocolli: cerca
+di rimuovere ritardi inutili e rumore ed estrarre solo i byte effettivamente trasmessi. La "chiave" mostrata è
+semplicemente il valore demodulato direttamente, che contiene tutte le parti del segnale (header, payload, byte finali,
+ecc., a seconda del tipo di telecomando). Può captare **qualsiasi** segnale — perfino rumore in alcuni casi — non solo
+segnali statici. Per i telecomandi a **codice statico** non supportati, salvare come BinRAW produce un'acquisizione più
+pulita rispetto a una registrazione RAW completa. Durante la lettura tieni premuto il tasto del telecomando un po' più a
+lungo, così si accumulano dati sufficienti.
+
+::: warning Non usare BinRAW per le richieste di protocolli
+Quando effettui una registrazione RAW da inviare agli sviluppatori di Unleashed, **non usare BinRAW** — registra con il
+normale [Read RAW](/it/subghz/read-raw) (`RSSI Threshold: -----`). Gli sviluppatori hanno bisogno di tutti i dati
+grezzi, rumore incluso, per implementare correttamente il protocollo.
+:::
 
 | Campo | Descrizione |
 |---|---|

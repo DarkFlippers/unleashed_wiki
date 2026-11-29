@@ -130,9 +130,12 @@ KeeLoq e la possibilità di **inviare** i protocolli a codice rolling, con
 
 - **RAW** (`Protocol: RAW`) — temporizzazioni grezze registrate con [Read RAW](/it/subghz/read-raw); riproduce
   qualsiasi cosa, non decodifica nulla.
-- **BinRAW** (`Protocol: BinRAW`) — con `Read → Config → Bin RAW: ON`, un segnale statico sconosciuto ma ripetuto viene
-  salvato come sequenza di bit ripulita con Te ricostruito. Può emulare quasi qualsiasi protocollo statico che il
-  Flipper non conosce.
+- **BinRAW** (`Protocol: BinRAW`) — attivato tramite `Read → Config → Bin RAW: ON`. Funziona come il RAW normale, ma
+  cerca di rimuovere ritardi inutili e rumore ed estrarre solo i byte effettivamente trasmessi. La "chiave" mostrata
+  corrisponde ai dati demodulati direttamente — non analizzati e non decifrati — quindi include ogni parte del segnale
+  (header, byte finali, ecc., a seconda del telecomando). Può captare **qualsiasi** segnale, perfino rumore in alcuni
+  casi, non solo quelli statici. Per i telecomandi a **codice statico** non supportati, salvare come BinRAW produce
+  un'acquisizione più pulita rispetto a una registrazione RAW completa.
 
 ## Produttori KeeLoq
 
@@ -211,8 +214,11 @@ Tomahawk Z,X 3-5, Zero Normal, Zero Simple, ZX-730-750-1055.
 1. Trova la frequenza con il [Frequency Analyzer](/it/subghz/frequency-analyzer), poi prova
    [Read](/it/subghz/read) con tutte le modulazioni (`AM650`, `FM238`, `FM476`, `FM12K`), tenendo premuto il tasto
    per ≥ 2 s.
-2. Prova `Bin RAW: ON` per i telecomandi statici.
-3. Ancora nulla? Registra file con [Read RAW](/it/subghz/read-raw) (soglia RSSI `-----`, uno per modulazione; premi un
+2. Per un telecomando a **codice statico** non supportato, prova `Bin RAW: ON` per salvare un'acquisizione più pulita
+   rispetto al RAW completo.
+3. Ancora nulla, oppure stai richiedendo un nuovo protocollo? Registra normali file [Read RAW](/it/subghz/read-raw) —
+   **non usare BinRAW** quando registri per gli sviluppatori di Unleashed, perché hanno bisogno di tutti i dati grezzi,
+   rumore incluso, per implementare correttamente il protocollo (soglia RSSI `-----`, uno per modulazione; premi un
    tasto 5 volte tenendolo 1–2 s, poi 5 volte tenendolo 5 s), fotografa il telecomando (anche aperto) e apri una issue
    nel repository di Unleashed allegando i file.
 

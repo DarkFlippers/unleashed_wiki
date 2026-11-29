@@ -139,9 +139,18 @@ keep up and transmission stops before the end.
 
 ### BinRAW files
 
-`Bin RAW` in `Read → Config` produces **BinRAW** files. Unlike RAW, they store only the useful repeating sequence,
-with the bit rate restored and without the noise, so they can replay nearly any **static** protocol, known or not.
-Hold the remote button a bit longer when reading so enough data accumulates.
+`Bin RAW` in `Read → Config` produces **BinRAW** files. Like regular RAW, it does not parse or decrypt protocols: it
+tries to strip unnecessary delays and noise and extract only the actual transmitted bytes. The "key" shown is simply
+the directly demodulated value, containing all parts of the signal (header, payload, end bytes, etc., depending on the
+remote type). It can pick up **any** signal — even noise in some cases — not only static signals. For unsupported
+**static-code** remotes, saving as BinRAW produces a cleaner capture than a full RAW recording. Hold the remote button
+a bit longer when reading so enough data accumulates.
+
+::: warning Do not use BinRAW for protocol requests
+When making a RAW recording to send to Unleashed developers, **do not use BinRAW** — record with regular
+[Read RAW](/subghz/read-raw) (`RSSI Threshold: -----`). Developers need all raw data, noise included, to implement
+the protocol properly.
+:::
 
 | Field | Description |
 |---|---|

@@ -70,7 +70,7 @@ Pulsa <kbd>←</kbd> **Config** en la pantalla de Read:
 | `Frequency` | lista de [Frecuencias](/es/subghz/frequencies) | Frecuencia fija de recepción. Muestra ` -----` mientras el salto está activado |
 | `Modulation` | `AM270`, `AM650`, `FM238`, `FM476`, `FM12K` + presets personalizados | Preset de demodulación. `AM650` encaja con la mayoría de los mandos |
 | `Hopping` / `Hopping RSSI` | `OFF`, `-90dBm` … `-40dBm` | Recorre la lista del hopper (315, 390, 430.5, 433.92, 434.42, 868.35 MHz). El valor es el nivel de RSSI que detiene el salto en una frecuencia |
-| `Bin RAW` | `OFF` / `ON` | Recoge también las señales estáticas desconocidas como **BinRAW** (patrón repetitivo con la tasa de bits restaurada). Mantén el botón del mando algo más de tiempo para acumular datos suficientes |
+| `Bin RAW` | `OFF` / `ON` | Funciona como RAW normal, pero intenta eliminar pausas innecesarias y ruido para extraer directamente solo los bytes transmitidos (sin analizar ni descifrar: incluye cabeceras, bytes finales, etc.). Puede captar **cualquier** señal, incluso ruido, no solo mandos estáticos. Útil para guardar una captura más limpia de mandos **estáticos** no compatibles; mantén el botón algo más de tiempo para acumular datos suficientes. **No** uses BinRAW para capturas destinadas a los desarrolladores de Unleashed: usa [Read RAW](/es/subghz/read-raw) en su lugar |
 | `Ignore ReversRB2` | `OFF` / `ON` | Oculta las señales Revers RB-2(M) |
 | `Ignore Alarms` | `OFF` / `ON` | Oculta los protocolos de alarmas de bicicleta y moto (Hollarm, GangQi) |
 | `Ignore Sensors` | `OFF` / `ON` | Oculta sensores y parloteo similar: Magellan, Honeywell, Honeywell WDB y los timbres Legrand, Doorbell32, KeyFinder/KeyFinder2, Feron |
@@ -149,8 +149,9 @@ dejarlo en lista negra, y volver a emparejarlo suele requerir herramientas de co
 
 - **No aparece nada**: frecuencia o modulación equivocadas. Usa el analizador y prueba distintas modulaciones
   (`AM650`/`FM238`/`FM476`/`FM12K`). Comprueba que ningún filtro `Ignore …` esté ocultando el protocolo.
-- **La señal se recibe pero no se decodifica**: el protocolo es desconocido; activa `Bin RAW` (mandos estáticos) o
-  grábala con [Read RAW](/es/subghz/read-raw). Prueba también la aplicación
+- **La señal se recibe pero no se decodifica**: el protocolo es desconocido; usa `Bin RAW: ON` para obtener una captura
+  más limpia de un mando **estático** no compatible, o grábala con [Read RAW](/es/subghz/read-raw) (usa siempre
+  Read RAW normal, nunca BinRAW, al enviar capturas a los desarrolladores de Unleashed). Prueba también la aplicación
   [Remote Analyzer](/es/subghz/remote-analyzer).
 - **KeeLoq muestra el fabricante `Unknown`**: la clave de fabricante no está en la base de datos, o el mando
   necesita una semilla (BFT, Erreka, FAAC SLH). Véase [KeeLoq](/es/subghz/keeloq) y

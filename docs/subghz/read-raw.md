@@ -81,6 +81,11 @@ card is slow, transmission can stop before the end of the file — use a good ca
 
 Unleashed developers ask for this procedure when collecting samples of an unknown signal to decode it and add it to the supported protocols list:
 
+::: warning Do not use BinRAW
+Use regular **Read RAW** (`RSSI Threshold: -----`), **not** `Bin RAW`. Unleashed developers need all raw data, noise
+included, to analyse the signal and implement the protocol properly.
+:::
+
 1. Find the frequency with the analyzer. In Read try `AM650`, `FM238`, `FM476`, `FM12K` — if nothing decodes,
    continue.
 2. In Read RAW set that frequency and **`RSSI Threshold: -----`**.

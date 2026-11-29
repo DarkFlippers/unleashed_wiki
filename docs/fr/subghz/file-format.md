@@ -145,10 +145,20 @@ Les charges utiles longues sont lues depuis la carte SD pendant l'émission. Ave
 
 ### Fichiers BinRAW
 
-`Bin RAW` dans `Read → Config` produit des fichiers **BinRAW**. Contrairement au RAW, ils ne stockent que la séquence
-répétitive utile, avec le débit binaire reconstitué et sans le bruit : ils peuvent donc rejouer presque n'importe
-quel protocole **statique**, connu ou non. Maintenez le bouton de la télécommande un peu plus longtemps lors de la
-lecture, afin d'accumuler suffisamment de données.
+`Bin RAW` dans `Read → Config` produit des fichiers **BinRAW**. Comme le RAW classique, il n'analyse ni ne déchiffre
+les protocoles : il tente de supprimer les délais inutiles et le bruit pour n'extraire que les octets réellement
+transmis. La « clé » affichée est simplement la valeur directement démodulée, contenant toutes les parties du signal
+(en-tête, charge utile, octets de fin, etc., selon le type de télécommande). Il peut capter **n'importe quel** signal —
+même du bruit dans certains cas — pas uniquement les signaux statiques. Pour les télécommandes à **code fixe** non
+prises en charge, l'enregistrement en BinRAW produit une capture plus propre qu'un enregistrement RAW complet.
+Maintenez le bouton de la télécommande un peu plus longtemps lors de la lecture, afin d'accumuler suffisamment de
+données.
+
+::: warning N'utilisez pas BinRAW pour les demandes de protocole
+Lorsque vous faites un enregistrement RAW pour l'envoyer aux développeurs d'Unleashed, **n'utilisez pas BinRAW** —
+enregistrez avec [Read RAW](/fr/subghz/read-raw) classique (`RSSI Threshold: -----`). Les développeurs ont besoin de
+toutes les données brutes, bruit compris, pour implémenter correctement le protocole.
+:::
 
 | Champ | Description |
 |---|---|

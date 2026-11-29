@@ -72,7 +72,7 @@ Appuyez sur <kbd>←</kbd> **Config** depuis l'écran Read :
 | `Frequency` | liste issue de [Fréquences](/fr/subghz/frequencies) | Fréquence de réception fixe. Affiche ` -----` quand le hopping est activé |
 | `Modulation` | `AM270`, `AM650`, `FM238`, `FM476`, `FM12K` + presets personnalisés | Preset de démodulation. `AM650` convient à la plupart des télécommandes |
 | `Hopping` / `Hopping RSSI` | `OFF`, `-90dBm` … `-40dBm` | Parcourt la liste de hopping (315, 390, 430.5, 433.92, 434.42, 868.35 MHz). La valeur est le niveau RSSI qui arrête le balayage sur une fréquence |
-| `Bin RAW` | `OFF` / `ON` | Collecter aussi les signaux fixes inconnus en **BinRAW** (motif répétitif avec débit binaire reconstitué). Maintenez le bouton de la télécommande un peu plus longtemps pour accumuler assez de données |
+| `Bin RAW` | `OFF` / `ON` | Fonctionne comme le RAW classique, mais tente de supprimer les délais inutiles et le bruit pour extraire uniquement les octets transmis directement (sans analyse ni déchiffrement — inclut en-têtes, octets de fin, etc.). Peut capter **n'importe quel** signal, même du bruit, pas uniquement les télécommandes statiques. Utile pour enregistrer une capture plus propre des télécommandes **statiques** non prises en charge ; maintenez le bouton un peu plus longtemps pour accumuler assez de données. **N'utilisez pas** BinRAW pour les captures envoyées aux développeurs d'Unleashed — utilisez plutôt [Read RAW](/fr/subghz/read-raw) |
 | `Ignore ReversRB2` | `OFF` / `ON` | Masquer les signaux Revers RB-2(M) |
 | `Ignore Alarms` | `OFF` / `ON` | Masquer les protocoles d'alarmes de vélo et de moto (Hollarm, GangQi) |
 | `Ignore Sensors` | `OFF` / `ON` | Masquer les capteurs et le bavardage similaire : Magellan, Honeywell, sonnettes Honeywell WDB et Legrand, Doorbell32, KeyFinder/KeyFinder2, Feron |
@@ -150,8 +150,7 @@ concessionnaire. N'utilisez le Flipper qu'avec votre propre matériel et pour de
 
 - **Rien n'apparaît** — mauvaise fréquence ou mauvaise modulation. Utilisez l'analyseur et essayez différentes
   modulations (`AM650`/`FM238`/`FM476`/`FM12K`). Vérifiez qu'un filtre `Ignore …` ne masque pas le protocole.
-- **Signal reçu mais non décodé** — le protocole est inconnu : activez `Bin RAW` (télécommandes à code fixe) ou
-  enregistrez avec [Read RAW](/fr/subghz/read-raw). Essayez aussi l'application
+- **Signal reçu mais non décodé** — le protocole est inconnu : activez `Bin RAW: ON` pour obtenir une capture plus propre d'une télécommande **statique** non prise en charge, ou enregistrez avec [Read RAW](/fr/subghz/read-raw) (utilisez toujours Read RAW classique, jamais BinRAW, lorsque vous envoyez des captures aux développeurs d'Unleashed). Essayez aussi l'application
   [Remote Analyzer](/fr/subghz/remote-analyzer).
 - **KeeLoq affiche un constructeur `Unknown`** — la clé constructeur n'est pas dans la base, ou la télécommande a
   besoin d'un seed (BFT, Erreka, FAAC SLH). Voir [KeeLoq](/fr/subghz/keeloq) et

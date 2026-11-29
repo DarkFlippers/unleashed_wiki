@@ -85,6 +85,11 @@ scheda di buona qualità.
 
 È la procedura richiesta dagli sviluppatori di Unleashed quando serve raccogliere campioni di un segnale sconosciuto per decodificarlo e aggiungerlo ai protocolli supportati:
 
+::: warning Non usare BinRAW
+Usa il normale **Read RAW** (`RSSI Threshold: -----`), **non** `Bin RAW`. Gli sviluppatori di Unleashed hanno bisogno di
+tutti i dati grezzi, rumore incluso, per analizzare il segnale e implementare correttamente il protocollo.
+:::
+
 1. Trova la frequenza con l'analizzatore. In Read prova `AM650`, `FM238`, `FM476`, `FM12K` — se nulla viene
    decodificato, continua.
 2. In Read RAW imposta quella frequenza e **`RSSI Threshold: -----`**.

@@ -81,6 +81,10 @@ kartica je spora, prijenos se može zaustaviti prije kraja datoteke — koristit
 
 Ovaj postupak traže razvojni programeri firmvera Unleashed kada je potrebno prikupiti uzorke nepoznatog signala radi dekodiranja i dodavanja na popis podržanih protokola:
 
+::: warning Nemojte koristiti BinRAW
+Koristite običan **Read RAW** (`RSSI Threshold: -----`), a **ne** `Bin RAW`. Razvojnim programerima Unleasheda potrebni su svi sirovi podaci, uključujući šum, za analizu signala i ispravnu implementaciju protokola.
+:::
+
 1. Pronađite frekvenciju pomoću analizatora. U načinu Read isprobajte `AM650`, `FM238`, `FM476`, `FM12K` — ako se ništa ne dekodira,
    nastavite.
 2. U Read RAW postavite tu frekvenciju i **`RSSI Threshold: -----`**.

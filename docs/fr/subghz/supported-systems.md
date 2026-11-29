@@ -132,9 +132,12 @@ KeeLoq, et la capacité d'**émettre** les protocoles à code tournant, avec des
 
 - **RAW** (`Protocol: RAW`) — timings bruts enregistrés avec [Read RAW](/fr/subghz/read-raw) ; rejoue n'importe quoi,
   ne décode rien.
-- **BinRAW** (`Protocol: BinRAW`) — avec `Read → Config → Bin RAW: ON`, un signal statique inconnu mais répétitif est
-  enregistré sous forme de séquence de bits nettoyée, avec un Te reconstitué. Peut émuler presque tous les protocoles
-  statiques que le Flipper ne connaît pas.
+- **BinRAW** (`Protocol: BinRAW`) — activé via `Read → Config → Bin RAW: ON`. Fonctionne comme le RAW classique, sauf
+  qu'il tente de supprimer les délais inutiles et le bruit pour n'extraire que les octets réellement transmis. La « clé »
+  affichée correspond aux données directement démodulées — ni analysées ni déchiffrées — et inclut donc chaque partie
+  du signal (en-têtes, octets de fin, etc., selon la télécommande). Il peut capter **n'importe quel** signal, même du
+  bruit dans certains cas, pas uniquement les signaux statiques. Pour les télécommandes à **code fixe** non prises en
+  charge, l'enregistrement en BinRAW donne une capture plus propre qu'un enregistrement RAW complet.
 
 ## Constructeurs KeeLoq
 
@@ -213,10 +216,12 @@ TZ-9030, Tomahawk Z,X 3-5, Zero Normal, Zero Simple, ZX-730-750-1055.
 1. Trouvez la fréquence avec le [Frequency Analyzer](/fr/subghz/frequency-analyzer), puis essayez
    [Read](/fr/subghz/read) avec toutes les modulations (`AM650`, `FM238`, `FM476`, `FM12K`), en maintenant le bouton
    ≥ 2 s.
-2. Essayez `Bin RAW: ON` pour les télécommandes statiques.
-3. Toujours rien ? Enregistrez des fichiers [Read RAW](/fr/subghz/read-raw) (seuil RSSI `-----`, un par modulation ;
-   appuyez sur un bouton 5× en le maintenant 1–2 s, puis 5× en le maintenant 5 s), photographiez la télécommande
-   (également ouverte), et ouvrez une issue dans le dépôt Unleashed avec les fichiers.
+2. Pour une télécommande à **code fixe** non prise en charge, essayez `Bin RAW: ON` afin d'enregistrer une capture plus propre qu'un RAW complet.
+3. Toujours rien, ou vous demandez l'ajout d'un nouveau protocole ? Enregistrez des fichiers
+   [Read RAW](/fr/subghz/read-raw) classiques — **n'utilisez pas BinRAW** lorsque vous enregistrez pour les développeurs
+   d'Unleashed, car ils ont besoin de toutes les données brutes, bruit compris, pour implémenter correctement le protocole
+   (seuil RSSI `-----`, un par modulation ; appuyez sur un bouton 5× en le maintenant 1–2 s, puis 5× en le maintenant 5 s),
+   photographiez la télécommande (également ouverte), et ouvrez une issue dans le dépôt Unleashed avec les fichiers.
 
 ## Voir aussi
 

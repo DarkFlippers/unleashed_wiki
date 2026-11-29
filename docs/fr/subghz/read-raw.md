@@ -86,6 +86,11 @@ une bonne carte.
 Voici la procédure demandée par les développeurs d'Unleashed pour collecter des échantillons d'un signal inconnu en
 vue de le décoder et de l'ajouter à la liste des protocoles pris en charge :
 
+::: warning N'utilisez pas BinRAW
+Utilisez **Read RAW** classique (`RSSI Threshold: -----`), **pas** `Bin RAW`. Les développeurs d'Unleashed ont besoin de
+toutes les données brutes, bruit compris, pour analyser le signal et implémenter correctement le protocole.
+:::
+
 1. Trouvez la fréquence avec l'analyseur. Dans Read, essayez `AM650`, `FM238`, `FM476`, `FM12K` — si rien ne se
    décode, continuez.
 2. Dans Read RAW, réglez cette fréquence et **`RSSI Threshold: -----`**.

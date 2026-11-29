@@ -70,7 +70,7 @@ Premi <kbd>←</kbd> **Config** nella schermata Read:
 | `Frequency` | elenco da [Frequenze e portata](/it/subghz/frequencies) | Frequenza di ricezione fissa. Mostra ` -----` quando l'hopping è attivo |
 | `Modulation` | `AM270`, `AM650`, `FM238`, `FM476`, `FM12K` + preset personalizzati | Preset di demodulazione. `AM650` va bene per la maggior parte dei telecomandi |
 | `Hopping` / `Hopping RSSI` | `OFF`, `-90dBm` … `-40dBm` | Cicla sull'elenco dell'hopper (315, 390, 430.5, 433.92, 434.42, 868.35 MHz). Il valore è il livello RSSI che ferma l'hopping su una frequenza |
-| `Bin RAW` | `OFF` / `ON` | Raccoglie anche i segnali statici sconosciuti come **BinRAW** (pattern ripetuto con bit rate ricostruito). Tieni premuto il tasto del telecomando un po' più a lungo, così si accumulano dati sufficienti |
+| `Bin RAW` | `OFF` / `ON` | Funziona come il RAW normale, ma cerca di rimuovere ritardi inutili e rumore ed estrarre direttamente solo i byte trasmessi (non analizzati né decifrati — include header, byte finali, ecc.). Può captare **qualsiasi** segnale, perfino rumore, non solo telecomandi statici. Utile per salvare un'acquisizione più pulita di telecomandi **statici** non supportati; tieni premuto il tasto un po' più a lungo, così si accumulano dati sufficienti. **Non** usare BinRAW per acquisizioni da inviare agli sviluppatori di Unleashed — usa invece [Read RAW](/it/subghz/read-raw) |
 | `Ignore ReversRB2` | `OFF` / `ON` | Nasconde i segnali Revers RB-2(M) |
 | `Ignore Alarms` | `OFF` / `ON` | Nasconde i protocolli degli antifurti per bici/moto (Hollarm, GangQi) |
 | `Ignore Sensors` | `OFF` / `ON` | Nasconde sensori e chiacchiericcio simile: Magellan, Honeywell, Honeywell WDB e campanelli Legrand, Doorbell32, KeyFinder/KeyFinder2, Feron |
@@ -147,8 +147,8 @@ con apparecchiature di tua proprietà e per ricerca lecita.
 
 - **Non compare nulla** — frequenza o modulazione sbagliate. Usa l'analizzatore e prova diverse modulazioni
   (`AM650`/`FM238`/`FM476`/`FM12K`). Verifica che un filtro `Ignore …` non stia nascondendo il protocollo.
-- **Segnale ricevuto ma non decodificato** — il protocollo è sconosciuto: attiva `Bin RAW` (telecomandi statici) o
-  registra con [Read RAW](/it/subghz/read-raw). Prova anche l'app [Remote Analyzer](/it/subghz/remote-analyzer).
+- **Segnale ricevuto ma non decodificato** — il protocollo è sconosciuto: usa `Bin RAW: ON` per un'acquisizione più pulita di un telecomando **statico** non supportato, oppure registra con
+  [Read RAW](/it/subghz/read-raw) (usa sempre il Read RAW normale, mai BinRAW, quando invii acquisizioni agli sviluppatori di Unleashed). Prova anche l'app [Remote Analyzer](/it/subghz/remote-analyzer).
 - **KeeLoq mostra produttore `Unknown`** — la chiave del produttore non è nel database, oppure il telecomando richiede
   un Seed (BFT, Erreka, FAAC SLH). Vedi [KeeLoq](/it/subghz/keeloq) e [Seed Capturer](/it/subghz/seed-capturer).
 - **Nessun pulsante `Send`** — il protocollo è di sola decodifica (per esempio iDo), oppure è un pacchetto Nice O-Code senza

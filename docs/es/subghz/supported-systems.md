@@ -131,9 +131,12 @@ KeeLoq y la capacidad de **enviar** protocolos de código rodante, con
 
 - **RAW** (`Protocol: RAW`): temporizaciones en bruto grabadas con [Read RAW](/es/subghz/read-raw); reproduce
   cualquier cosa, no decodifica nada.
-- **BinRAW** (`Protocol: BinRAW`): con `Read → Config → Bin RAW: ON`, una señal estática desconocida pero
-  repetitiva se guarda como una secuencia de bits depurada con el Te recuperado. Puede emular casi cualquier
-  protocolo estático que el Flipper no conozca.
+- **BinRAW** (`Protocol: BinRAW`): se activa en `Read → Config → Bin RAW: ON`. Funciona como RAW normal, salvo que
+  intenta eliminar pausas innecesarias y ruido para extraer solo los bytes realmente transmitidos. La «clave» mostrada
+  es el dato demodulado directamente —sin analizar ni descifrar—, por lo que incluye todas las partes de la señal
+  (cabeceras, bytes finales, etc., según el mando). Puede captar **cualquier** señal, incluso ruido en algunos casos,
+  no solo señales estáticas. Para mandos de **código estático** no compatibles, guardar en BinRAW ofrece una captura
+  más limpia que una grabación RAW completa.
 
 ## Fabricantes KeeLoq
 
@@ -212,10 +215,13 @@ Tomahawk Z,X 3-5, Zero Normal, Zero Simple, ZX-730-750-1055.
 1. Localiza la frecuencia con el [Frequency Analyzer](/es/subghz/frequency-analyzer) y después prueba
    [Read](/es/subghz/read) con todas las modulaciones (`AM650`, `FM238`, `FM476`, `FM12K`), manteniendo el botón
    ≥ 2 s.
-2. Prueba `Bin RAW: ON` con los mandos estáticos.
-3. ¿Todavía nada? Graba ficheros con [Read RAW](/es/subghz/read-raw) (umbral de RSSI `-----`, uno por modulación;
-   pulsa un botón 5 veces manteniéndolo 1–2 s y después 5 veces manteniéndolo 5 s), fotografía el mando (también
-   abierto) y abre una issue en el repositorio de Unleashed con los ficheros.
+2. Para un mando de **código estático** no compatible, prueba `Bin RAW: ON` para guardar una captura más limpia que un
+   RAW completo.
+3. ¿Todavía nada, o quieres solicitar un protocolo nuevo? Graba ficheros normales con [Read RAW](/es/subghz/read-raw)
+   —**no uses BinRAW** al grabar para los desarrolladores de Unleashed, ya que necesitan todos los datos en bruto,
+   incluido el ruido, para implementar el protocolo correctamente (umbral de RSSI `-----`, uno por modulación; pulsa un
+   botón 5 veces manteniéndolo 1–2 s y después 5 veces manteniéndolo 5 s)—, fotografía el mando (también abierto) y abre
+   una issue en el repositorio de Unleashed con los ficheros.
 
 ## Relacionado
 

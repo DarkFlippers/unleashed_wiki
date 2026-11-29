@@ -128,9 +128,11 @@ to **send** rolling-code protocols, with [custom buttons](/subghz/rolling-codes#
 
 - **RAW** (`Protocol: RAW`) — raw timings recorded with [Read RAW](/subghz/read-raw); replays anything, decodes
   nothing.
-- **BinRAW** (`Protocol: BinRAW`) — with `Read → Config → Bin RAW: ON`, an unknown but repeating static signal is
-  saved as a cleaned-up bit sequence with a recovered Te. Can emulate almost any static protocol the Flipper
-  doesn't know.
+- **BinRAW** (`Protocol: BinRAW`) — enabled via `Read → Config → Bin RAW: ON`. Works like regular RAW, except it tries
+  to strip unnecessary delays and noise and extract only the actual transmitted bytes. The "key" shown is the directly
+  demodulated data — not parsed and not decrypted — so it includes every part of the signal (headers, end bytes, etc.,
+  depending on the remote). It can pick up **any** signal, even noise in some cases, not only static ones. For
+  unsupported **static-code** remotes, saving as BinRAW gives a cleaner capture than a full RAW recording.
 
 ## KeeLoq manufacturers
 
@@ -207,10 +209,11 @@ Tomahawk Z,X 3-5, Zero Normal, Zero Simple, ZX-730-750-1055.
 
 1. Find the frequency with the [Frequency Analyzer](/subghz/frequency-analyzer), then try [Read](/subghz/read)
    with every modulation (`AM650`, `FM238`, `FM476`, `FM12K`), holding the button ≥ 2 s.
-2. Try `Bin RAW: ON` for static remotes.
-3. Still nothing? Record [Read RAW](/subghz/read-raw) files (RSSI threshold `-----`, one per modulation; press one
-   button 5× holding 1–2 s, then 5× holding 5 s), photograph the remote (also opened), and open an issue in the
-   Unleashed repository with the files.
+2. For an unsupported **static-code** remote, try `Bin RAW: ON` to save a cleaner capture than full RAW.
+3. Still nothing, or requesting a new protocol? Record regular [Read RAW](/subghz/read-raw) files — **do not use BinRAW**
+   when recording for Unleashed developers, since they need all raw data, noise included, to implement the protocol
+   properly (RSSI threshold `-----`, one per modulation; press one button 5× holding 1–2 s, then 5× holding 5 s),
+   photograph the remote (also opened), and open an issue in the Unleashed repository with the files.
 
 ## Related
 

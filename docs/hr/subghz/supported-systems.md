@@ -119,7 +119,7 @@ Unleashed je fork, pa dekodira sve što i službeni firmver: 38 od 64 dekodera p
 ## Nisu protokol: RAW i BinRAW
 
 - **RAW** (`Protocol: RAW`) — sirova vremena trajanja impulsa snimljena pomoću [Read RAW](/hr/subghz/read-raw); ponovno šalje sve, ne dekodira ništa.
-- **BinRAW** (`Protocol: BinRAW`) — uz `Read → Config → Bin RAW: ON`, nepoznati ali ponavljajući statični signal sprema se kao pročišćeni niz bitova s izračunatim Te. Može emulirati gotovo svaki statični protokol koji Flipper ne poznaje.
+- **BinRAW** (`Protocol: BinRAW`) — uključuje se putem `Read → Config → Bin RAW: ON`. Radi kao običan RAW, osim što pokušava ukloniti nepotrebna kašnjenja i šum te izdvojiti samo stvarno poslane bajtove. Prikazani "ključ" jesu izravno demodulirani podaci — nisu raščlanjeni niti dešifrirani — pa uključuju svaki dio signala (zaglavlja, završne bajtove itd., ovisno o daljinskom upravljaču). Može uhvatiti **bilo koji** signal, u nekim slučajevima čak i šum, a ne samo statične signale. Za nepodržane daljinske upravljače sa **statičnim kodom**, spremanje kao BinRAW daje čišću snimku od potpune RAW snimke.
 
 ## Proizvođači KeeLoqa
 
@@ -189,8 +189,8 @@ Alligator, Alligator S-275, APS-1100/APS-2550, Cenmax, Cenmax St-5, Cenmax St-7,
 ## Moj daljinski upravljač nije na popisu
 
 1. Pronađite frekvenciju pomoću alata [Frequency Analyzer](/hr/subghz/frequency-analyzer), zatim isprobajte [Read](/hr/subghz/read) sa svakom modulacijom (`AM650`, `FM238`, `FM476`, `FM12K`), držeći tipku ≥ 2 s.
-2. Isprobajte `Bin RAW: ON` za statične daljinske upravljače.
-3. I dalje ništa? Snimite [Read RAW](/hr/subghz/read-raw) datoteke (prag RSSI `-----`, po jednu za svaku modulaciju; pritisnite jednu tipku 5× držeći 1–2 s, zatim 5× držeći 5 s), fotografirajte daljinski upravljač (i otvorenog) te otvorite issue u repozitoriju Unleasheda s tim datotekama.
+2. Za nepodržani daljinski upravljač sa **statičnim kodom**, isprobajte `Bin RAW: ON` kako biste spremili čišću snimku nego punim RAW-om.
+3. I dalje ništa, ili tražite podršku za novi protokol? Snimite obične [Read RAW](/hr/subghz/read-raw) datoteke — **nemojte koristiti BinRAW** kada snimate za razvojne programere Unleasheda, jer su im potrebni svi sirovi podaci, uključujući šum, kako bi ispravno implementirali protokol (prag RSSI `-----`, po jednu snimku za svaku modulaciju; pritisnite jednu tipku 5× držeći 1–2 s, zatim 5× držeći 5 s), fotografirajte daljinski upravljač (i otvorenog) te otvorite issue u repozitoriju Unleasheda s tim datotekama.
 
 ## Povezano
 

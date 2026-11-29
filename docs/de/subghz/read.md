@@ -70,7 +70,7 @@ Drücke im Read-Bildschirm <kbd>←</kbd> **Config**:
 | `Frequency` | Liste aus [Frequenzen](/de/subghz/frequencies) | Feste Empfangsfrequenz. Zeigt ` -----`, solange Hopping aktiv ist |
 | `Modulation` | `AM270`, `AM650`, `FM238`, `FM476`, `FM12K` + eigene Presets | Demodulations-Preset. `AM650` passt zu den meisten Fernbedienungen |
 | `Hopping` / `Hopping RSSI` | `OFF`, `-90dBm` … `-40dBm` | Durchläuft die Hopper-Liste (315, 390, 430.5, 433.92, 434.42, 868.35 MHz). Der Wert ist der RSSI-Pegel, bei dem das Hopping auf einer Frequenz stehen bleibt |
-| `Bin RAW` | `OFF` / `ON` | Sammelt unbekannte statische Signale zusätzlich als **BinRAW** (sich wiederholendes Muster mit rekonstruierter Bitrate). Halte die Taste der Fernbedienung etwas länger, damit genug Daten zusammenkommen |
+| `Bin RAW` | `OFF` / `ON` | Funktioniert wie normales RAW, versucht aber unnötige Pausen und Rauschen zu entfernen und nur die tatsächlich gesendeten Bytes direkt zu extrahieren (nicht geparst oder entschlüsselt — inklusive Headern, End-Bytes usw.). Kann **jedes** Signal aufnehmen, sogar Rauschen, nicht nur statische Fernbedienungen. Praktisch, um eine sauberere Aufnahme nicht unterstützter **statischer** Fernbedienungen zu speichern; halte die Taste etwas länger, damit genug Daten zusammenkommen. Verwende BinRAW **nicht** für Aufnahmen an Unleashed-Entwickler — nutze dafür [Read RAW](/de/subghz/read-raw) |
 | `Ignore ReversRB2` | `OFF` / `ON` | Signale von Revers RB-2(M) ausblenden |
 | `Ignore Alarms` | `OFF` / `ON` | Protokolle von Fahrrad- und Motorradalarmen ausblenden (Hollarm, GangQi) |
 | `Ignore Sensors` | `OFF` / `ON` | Sensoren und ähnliches Geplapper ausblenden: Magellan, Honeywell, Honeywell WDB und Legrand Türklingeln, Doorbell32, KeyFinder/KeyFinder2, Feron |
@@ -148,9 +148,8 @@ den Flipper nur mit deiner eigenen Technik und für legale Forschung.
 
 - **Es erscheint nichts** — falsche Frequenz oder Modulation. Nutze den Analyzer und probiere verschiedene Modulationen
   (`AM650`/`FM238`/`FM476`/`FM12K`). Prüfe, ob ein `Ignore …`-Filter das Protokoll ausblendet.
-- **Signal empfangen, aber nicht dekodiert** — das Protokoll ist unbekannt: schalte `Bin RAW` ein (statische
-  Fernbedienungen) oder nimm es mit [Read RAW](/de/subghz/read-raw) auf. Probiere auch die App
-  [Remote Analyzer](/de/subghz/remote-analyzer).
+- **Signal empfangen, aber nicht dekodiert** — das Protokoll ist unbekannt: schalte `Bin RAW: ON` ein, um eine sauberere Aufnahme einer nicht unterstützten **statischen** Fernbedienung zu speichern, oder nimm es mit
+  [Read RAW](/de/subghz/read-raw) auf (verwende für Aufnahmen an Unleashed-Entwickler immer normales Read RAW, niemals BinRAW). Probiere auch die App [Remote Analyzer](/de/subghz/remote-analyzer).
 - **KeeLoq zeigt Hersteller `Unknown`** — der Herstellerschlüssel steht nicht in der Datenbank, oder die
   Fernbedienung braucht einen Seed (BFT, Erreka, FAAC SLH). Siehe [KeeLoq](/de/subghz/keeloq) und
   [Seed Capturer](/de/subghz/seed-capturer).

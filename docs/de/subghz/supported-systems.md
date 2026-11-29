@@ -129,9 +129,12 @@ KeeLoq-Hersteller und die Fähigkeit, Rolling-Code-Protokolle zu **senden**, mit
 
 - **RAW** (`Protocol: RAW`) — rohe Zeiten, aufgenommen mit [Read RAW](/de/subghz/read-raw); gibt alles wieder,
   dekodiert nichts.
-- **BinRAW** (`Protocol: BinRAW`) — mit `Read → Config → Bin RAW: ON` wird ein unbekanntes, aber sich
-  wiederholendes statisches Signal als bereinigte Bitfolge mit rekonstruiertem Te gespeichert. Kann fast jedes
-  statische Protokoll emulieren, das der Flipper nicht kennt.
+- **BinRAW** (`Protocol: BinRAW`) — aktiviert über `Read → Config → Bin RAW: ON`. Funktioniert wie normales RAW,
+  versucht aber unnötige Pausen und Rauschen zu entfernen und nur die tatsächlich gesendeten Bytes zu extrahieren.
+  Der angezeigte „Schlüssel" sind lediglich die direkt demodulierten Daten — weder geparst noch entschlüsselt — und
+  enthält daher jeden Teil des Signals (Header, End-Bytes usw., je nach Fernbedienung). Es kann **jedes** Signal
+  aufnehmen, in manchen Fällen sogar Rauschen, nicht nur statische Signale. Bei nicht unterstützten **statischen**
+  Fernbedienungen liefert das Speichern als BinRAW eine sauberere Aufnahme als eine vollständige RAW-Aufzeichnung.
 
 ## KeeLoq-Hersteller
 
@@ -210,10 +213,13 @@ Tomahawk TZ-9030, Tomahawk Z,X 3-5, Zero Normal, Zero Simple, ZX-730-750-1055.
 1. Finde die Frequenz mit dem [Frequency Analyzer](/de/subghz/frequency-analyzer), probiere dann
    [Read](/de/subghz/read) mit jeder Modulation (`AM650`, `FM238`, `FM476`, `FM12K`) und halte die Taste
    mindestens 2 s.
-2. Probiere `Bin RAW: ON` bei statischen Fernbedienungen.
-3. Immer noch nichts? Nimm [Read RAW](/de/subghz/read-raw)-Dateien auf (RSSI-Schwelle `-----`, eine pro
-   Modulation; eine Taste 5× für 1–2 s gehalten drücken, dann 5× für 5 s gehalten), fotografiere die
-   Fernbedienung (auch geöffnet) und eröffne mit den Dateien ein Issue im Unleashed-Repository.
+2. Probiere bei einer nicht unterstützten **statischen** Fernbedienung `Bin RAW: ON`, um eine sauberere Aufnahme als
+   mit vollem RAW zu speichern.
+3. Immer noch nichts, oder möchtest du ein neues Protokoll anfragen? Nimm reguläre [Read RAW](/de/subghz/read-raw)-Dateien
+   auf — **verwende kein BinRAW**, wenn du für Unleashed-Entwickler aufnimmst, da sie alle Rohdaten inklusive
+   Rauschen brauchen, um das Protokoll sauber zu implementieren (RSSI-Schwelle `-----`, eine pro Modulation; eine
+   Taste 5× für 1–2 s gehalten drücken, dann 5× für 5 s gehalten), fotografiere die Fernbedienung (auch geöffnet) und
+   eröffne mit den Dateien ein Issue im Unleashed-Repository.
 
 ## Verwandte Seiten
 

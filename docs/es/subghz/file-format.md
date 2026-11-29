@@ -144,10 +144,18 @@ debajo de 10 µs) una tarjeta lenta puede no dar abasto y la transmisión se det
 
 ### Ficheros BinRAW
 
-`Bin RAW` en `Read → Config` produce ficheros **BinRAW**. A diferencia de RAW, almacenan solo la secuencia
-repetitiva útil, con la tasa de bits restaurada y sin el ruido, de modo que pueden reproducir casi cualquier
-protocolo **estático**, conocido o no. Mantén el botón del mando algo más de tiempo al leer para acumular datos
-suficientes.
+`Bin RAW` en `Read → Config` produce ficheros **BinRAW**. Al igual que RAW normal, no analiza ni descifra protocolos:
+intenta eliminar pausas innecesarias y ruido para extraer solo los bytes realmente transmitidos. La «clave» mostrada es
+simplemente el valor demodulado directamente y contiene todas las partes de la señal (cabecera, carga útil, bytes
+finales, etc., según el tipo de mando). Puede captar **cualquier** señal —incluso ruido en algunos casos—, no solo
+señales estáticas. Para mandos de **código estático** no compatibles, guardar en BinRAW produce una captura más limpia
+que una grabación RAW completa. Mantén el botón del mando algo más de tiempo al leer para acumular datos suficientes.
+
+::: warning No uses BinRAW para solicitudes de protocolo
+Cuando hagas una grabación RAW para enviarla a los desarrolladores de Unleashed, **no uses BinRAW**: graba con
+[Read RAW](/es/subghz/read-raw) normal (`RSSI Threshold: -----`). Los desarrolladores necesitan todos los datos en
+bruto, incluido el ruido, para implementar el protocolo correctamente.
+:::
 
 | Campo | Descripción |
 |---|---|

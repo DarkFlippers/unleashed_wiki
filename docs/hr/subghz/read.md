@@ -68,7 +68,7 @@ Pritisnite <kbd>←</kbd> **Config** na zaslonu Read:
 | `Frequency` | popis iz [Frekvencija](/hr/subghz/frequencies) | Fiksna frekvencija prijama. Prikazuje ` -----` dok je skakanje uključeno |
 | `Modulation` | `AM270`, `AM650`, `FM238`, `FM476`, `FM12K` + prilagođeni predlošci | Predložak demodulacije. `AM650` odgovara većini daljinskih upravljača |
 | `Hopping` / `Hopping RSSI` | `OFF`, `-90dBm` … `-40dBm` | Kruži kroz popis skakanja (315, 390, 430.5, 433.92, 434.42, 868.35 MHz). Vrijednost je razina RSSI-ja koja zaustavlja skakanje na frekvenciji |
-| `Bin RAW` | `OFF` / `ON` | Također prikuplja nepoznate statične signale kao **BinRAW** (ponavljajući uzorak s obnovljenom brzinom prijenosa bitova). Držite tipku daljinskog upravljača malo dulje kako bi se prikupilo dovoljno podataka |
+| `Bin RAW` | `OFF` / `ON` | Radi kao običan RAW, ali pokušava ukloniti nepotrebna kašnjenja i šum te izravno izdvojiti samo poslane bajtove (ne raščlanjuje ih niti ih dešifrira — uključuje zaglavlja, završne bajtove itd.). Može uhvatiti **bilo koji** signal, čak i šum, a ne samo statične daljinske upravljače. Korisno za spremanje čišće snimke nepodržanih **statičnih** daljinskih upravljača; držite tipku malo dulje kako bi se prikupilo dovoljno podataka. **Nemojte** koristiti BinRAW za snimke koje šaljete razvojnim programerima Unleasheda — umjesto toga upotrijebite [Read RAW](/hr/subghz/read-raw) |
 | `Ignore ReversRB2` | `OFF` / `ON` | Sakrij signale Revers RB-2(M) |
 | `Ignore Alarms` | `OFF` / `ON` | Sakrij protokole alarma za bicikle/motocikle (Hollarm, GangQi) |
 | `Ignore Sensors` | `OFF` / `ON` | Sakrij senzore i sličan promet: Magellan, Honeywell, Honeywell WDB i Legrand zvonca, Doorbell32, KeyFinder/KeyFinder2, Feron |
@@ -143,8 +143,8 @@ ključ, a ponovno uparivanje često zahtijeva servisne alate. Koristite Flipper 
 
 - **Ništa se ne pojavljuje** — pogrešna frekvencija ili modulacija. Upotrijebite analizator i isprobajte različite modulacije (`AM650`/`FM238`/`FM476`/`FM12K`).
   Provjerite ne skriva li protokol neki od filtara `Ignore …`.
-- **Signal je primljen, ali nije dekodiran** — protokol je nepoznat: uključite `Bin RAW` (statični daljinski upravljači) ili snimite pomoću
-  [Read RAW](/hr/subghz/read-raw). Isprobajte i aplikaciju [Remote Analyzer](/hr/subghz/remote-analyzer).
+- **Signal je primljen, ali nije dekodiran** — protokol je nepoznat: upotrijebite `Bin RAW: ON` za čišću snimku nepodržanog **statičnog** daljinskog upravljača ili snimite pomoću
+  [Read RAW](/hr/subghz/read-raw) (uvijek koristite običan Read RAW, nikada BinRAW, kada šaljete snimke razvojnim programerima Unleasheda). Isprobajte i aplikaciju [Remote Analyzer](/hr/subghz/remote-analyzer).
 - **KeeLoq prikazuje proizvođača `Unknown`** — ključ proizvođača nije u bazi podataka ili daljinski upravljač treba Seed
   (BFT, Erreka, FAAC SLH). Pogledajte [KeeLoq](/hr/subghz/keeloq) i [Seed Capturer](/hr/subghz/seed-capturer).
 - **Nema tipke `Send`** — protokol podržava samo dekodiranje (npr. iDo) ili je riječ o okviru signala Nice O-Code bez instalaterskog koda
