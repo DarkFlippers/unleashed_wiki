@@ -56,7 +56,7 @@ On many receivers, holding the programming button **too long** erases every remo
 A procedure ending in **Done!** has been confirmed working. **Done?** means it comes from the manufacturer's manual but nobody has reported back yet. It should work. If it does not, tell the Unleashed team in the GitHub issues.
 :::
 
-**Add Manually [Advanced]** is the menu entry right under `Add Manually`. Use it when you need to type values by hand instead of getting a random serial. After the system and band it asks, all in hex, for `Enter SERIAL in hex`, `Enter BUTTON in hex`, `Enter COUNTER in hex` and, on protocols that use one, `Enter SEED in hex`. Nice O-Code asks for `IC` (and `CERT`) instead. FAAC FIX, Monarch, Phantom/Hiland and DEA Mio ask for `DISC.` (discriminator) instead of SEED.
+**Add Manually [Advanced]** is the menu entry right under `Add Manually`. Use it when you need to type values by hand instead of getting a random serial. After the system and band it asks, all in hex, for `Enter SERIAL in hex`, `Enter BUTTON in hex`, `Enter COUNTER in hex` and, on protocols that use one, `Enter SEED in hex`. Nice O-Code asks for `IC` (and `CERT`) instead. FAAC FIX, Monarch, Phantom/Hiland, DEA Mio and Stilmatic ask for `DISC.` (discriminator) instead of SEED.
 
 ## Find your system
 

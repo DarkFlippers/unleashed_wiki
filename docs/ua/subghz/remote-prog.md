@@ -56,7 +56,7 @@ sources: [unleashed-docs, unleashed-src]
 Процедура, що завершується на **Done!**, підтверджена як робоча. **Done?** означає, що вона взята з інструкції виробника, але ніхто ще не повідомив про результат. Вона має працювати. Якщо ні — напишіть команді Unleashed у GitHub issues.
 :::
 
-**Add Manually [Advanced]** — це пункт меню просто під `Add Manually`. Користуйтеся ним, коли потрібно ввести значення вручну, а не отримати випадковий серійний номер. Після системи та діапазону він запитує, усе в hex: `Enter SERIAL in hex`, `Enter BUTTON in hex`, `Enter COUNTER in hex`, а на протоколах, які його використовують, — `Enter SEED in hex`. Nice O-Code натомість запитує `IC` (і `CERT`). FAAC FIX, Monarch, Phantom/Hiland та DEA Mio замість SEED запитують `DISC.` (дискримінатор).
+**Add Manually [Advanced]** — це пункт меню просто під `Add Manually`. Користуйтеся ним, коли потрібно ввести значення вручну, а не отримати випадковий серійний номер. Після системи та діапазону він запитує, усе в hex: `Enter SERIAL in hex`, `Enter BUTTON in hex`, `Enter COUNTER in hex`, а на протоколах, які його використовують, — `Enter SEED in hex`. Nice O-Code натомість запитує `IC` (і `CERT`). FAAC FIX, Monarch, Phantom/Hiland, DEA Mio та Stilmatic замість SEED запитують `DISC.` (дискримінатор).
 
 ## Знайдіть свою систему {#find-your-system}
 

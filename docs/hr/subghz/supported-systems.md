@@ -70,8 +70,8 @@ Unleashed je fork, pa dekodira sve što i službeni firmver: 38 od 64 dekodera p
 | Proteco MOVER (TX3) | 433.92 | AM650 | 24, statični | `Proteco` | `Proteco` | |
 | Revers RB2 (Реверс РБ-2(М)) | 433.92 | AM650 | 64, statični | `Revers_RB2` | `Revers RB2` | |
 | Roger | 433.92 | AM650 | 28, statični | `Roger` | `Roger` | |
-| Security+ 1.0 | 315, 433.92, 390 | AM650 | 42, dinamični | `Security+ 1.0` | `Security+1.0` | |
-| Security+ 2.0 | 310, 315, 390, 868 | AM650 | 62, dinamični | `Security+ 2.0` | `Security+2.0` | |
+| Security+ 1.0 | 315, 433.92, 390 | AM650 | 42, dinamični | `Security+ 1.0` | `Security+1.0` | jednoprotokolni i LiftMaster višeprotokolni daljinski upravljači |
+| Security+ 2.0 | 310, 315, 390, 868 | AM650 | 62, dinamični | `Security+ 2.0` | `Security+2.0` | jednoprotokolni i LiftMaster višeprotokolni / lead-in burst daljinski upravljači |
 | Security+ 2.0 Keypad | 315, 390, 868 | AM650 | 86, dinamični | `Security+ 2.0` | | PIN: [Security+ PIN](/hr/subghz/secplus-pin) |
 | Somfy Keytis (KeyGo 4 RTS, Keytis NS 2RTS) | 433.42, 868 | AM650 | 80, dinamični | `Somfy Keytis` | `Somfy Keytis` | |
 | Superrollo GW60 | 433.92 | AM650 | 67, dinamični (KeeLoq HCS361, CRC) | `KeeLoq` | `KL: Superrollo` | tipke `0x3(0xA)` Up / `0x5(0xC)` Down / `0x7(0xE)` Stop |
@@ -176,7 +176,7 @@ Svi se dekodiraju kao `Protocol: KeeLoq` s poljem `Manufacture:`; prikazuje se k
 | Sommer (TX03-868-4, Pearl, SOMloq) | 434.42, 868.80, FM12K ili FM476 | normal |
 | Stagnoli | | posebno |
 | Steelmate | 433.92, AM650 | normal, 12-bitni |
-| Stilmatic (R-Tech) | 433.92, AM650 | normal, 12-bitni |
+| Stilmatic (R-Tech, Grow Swing…) | 433.92, AM650 | normal, zadano 12-bitni; 12-bitni diskriminator čuva se u `Seed` pa se 8/10/12-bitne inačice šalju nepromijenjene; Advanced pita za `DISC.` |
 | Telcoma | | učenje pomoću tablice |
 | Verex | | normal |
 | Wisniowski | 433.92, AM650 | normal, 12-bitni |

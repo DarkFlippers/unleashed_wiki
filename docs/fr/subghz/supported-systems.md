@@ -82,8 +82,8 @@ KeeLoq, et la capacité d'**émettre** les protocoles à code tournant, avec des
 | Proteco MOVER (TX3) | 433.92 | AM650 | 24, statique | `Proteco` | `Proteco` | |
 | Revers RB2 (Реверс РБ-2(М)) | 433.92 | AM650 | 64, statique | `Revers_RB2` | `Revers RB2` | |
 | Roger | 433.92 | AM650 | 28, statique | `Roger` | `Roger` | |
-| Security+ 1.0 | 315, 433.92, 390 | AM650 | 42, dynamique | `Security+ 1.0` | `Security+1.0` | |
-| Security+ 2.0 | 310, 315, 390, 868 | AM650 | 62, dynamique | `Security+ 2.0` | `Security+2.0` | |
+| Security+ 1.0 | 315, 433.92, 390 | AM650 | 42, dynamique | `Security+ 1.0` | `Security+1.0` | télécommandes mono-protocole et multiprotocole LiftMaster |
+| Security+ 2.0 | 310, 315, 390, 868 | AM650 | 62, dynamique | `Security+ 2.0` | `Security+2.0` | télécommandes mono-protocole et multiprotocole / salve d'amorce LiftMaster |
 | Security+ 2.0 Keypad | 315, 390, 868 | AM650 | 86, dynamique | `Security+ 2.0` | | PIN : [Security+ PIN](/fr/subghz/secplus-pin) |
 | Somfy Keytis (KeyGo 4 RTS, Keytis NS 2RTS) | 433.42, 868 | AM650 | 80, dynamique | `Somfy Keytis` | `Somfy Keytis` | |
 | Superrollo GW60 | 433.92 | AM650 | 67, dynamique (KeeLoq HCS361, CRC) | `KeeLoq` | `KL: Superrollo` | boutons `0x3(0xA)` Up / `0x5(0xC)` Down / `0x7(0xE)` Stop |
@@ -193,7 +193,7 @@ plus sur KeeLoq : [KeeLoq](/fr/subghz/keeloq).
 | Sommer (TX03-868-4, Pearl, SOMloq) | 434.42, 868.80, FM12K ou FM476 | normal |
 | Stagnoli | | spécial |
 | Steelmate | 433.92, AM650 | normal, 12 bits |
-| Stilmatic (R-Tech) | 433.92, AM650 | normal, 12 bits |
+| Stilmatic (R-Tech, Grow Swing…) | 433.92, AM650 | normal, 12 bits par défaut ; discriminateur de 12 bits conservé dans `Seed` pour que les clones 8/10/12 bits rejouent sans modification ; Advanced demande `DISC.` |
 | Telcoma | | apprentissage piloté par table |
 | Verex | | normal |
 | Wisniowski | 433.92, AM650 | normal, 12 bits |

@@ -84,7 +84,7 @@ Les écrans proposés dépendent de la famille de protocole :
 | Protocoles statiques (Princeton, CAME, Nice Flo, …) | `Enter KEY in hex` ; les protocoles qui stockent un timing demandent aussi `Enter TE in us` (et `Enter GT in TE`) |
 | KeeLoq (entrées `KL:`, AN-Motors AT4) | `SERIAL` → `BUTTON` → `COUNTER` |
 | KeeLoq avec seed (BFT Mitto, Erreka) | `SERIAL` → `BUTTON` → `COUNTER` → `SEED` |
-| `KL: FAAC FIX`, `KL: Monarch`, `KL:Phantom(Hiland)`, `KL: DEA Mio` | `SERIAL` → `BUTTON` → `COUNTER` → `DISC.` (discriminateur du hop, stocké dans le champ `Seed`) |
+| `KL: FAAC FIX`, `KL: Monarch`, `KL:Phantom(Hiland)`, `KL: DEA Mio`, `KL: Stilmatic` | `SERIAL` → `BUTTON` → `COUNTER` → `DISC.` (discriminateur du hop, stocké dans le champ `Seed`) |
 | FAAC SLH, Genius | `SERIAL` → `BUTTON` → `COUNTER` (32 bits) → `SEED` |
 | CAME Atomo, V2 Phoenix | `SERIAL` → `COUNTER` |
 | Alutech AT4N / AT4L, Somfy Telis/Keytis, KingGates, Beninca ARC, Jarolift, Ditec GOL4, Prastel, BelKorn, Security+2.0 | `SERIAL` → `BUTTON` → `COUNTER` |
@@ -193,7 +193,7 @@ Ordre et étiquettes exactement comme dans le menu du firmware. « Par défaut �
 | `Somfy Keytis` | **433.42 AM650** | | Dynamique |
 | `Somfy Telis` | **433.42 AM650** | | Dynamique (Somfy RTS) |
 | `KL: Sommer` | **434.42 FM12K** | 868.80 FM12K, 434.42 FM476, 868.80 FM476 | KeeLoq |
-| `KL: Stilmatic` | 433.92 AM650 | | KeeLoq |
+| `KL: Stilmatic` | 433.92 AM650 | | KeeLoq + discriminateur |
 | `KL: Superrollo` | 433.92 AM650 | | KeeLoq (HCS361) |
 | `Telcoma EDGE` | 433.92 AM650 | | Statique |
 | `V2 Phoenix` | 433.92 AM650 | | Dynamique |

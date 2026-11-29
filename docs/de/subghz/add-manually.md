@@ -83,7 +83,7 @@ Welche Bildschirme du bekommst, hängt von der Protokollfamilie ab:
 | Statische Protokolle (Princeton, CAME, Nice Flo, …) | `Enter KEY in hex`; Protokolle, die eine Zeitdauer speichern, fragen außerdem `Enter TE in us` (und `Enter GT in TE`) |
 | KeeLoq (`KL:`-Einträge, AN-Motors AT4) | `SERIAL` → `BUTTON` → `COUNTER` |
 | KeeLoq mit Seed (BFT Mitto, Erreka) | `SERIAL` → `BUTTON` → `COUNTER` → `SEED` |
-| `KL: FAAC FIX`, `KL: Monarch`, `KL:Phantom(Hiland)`, `KL: DEA Mio` | `SERIAL` → `BUTTON` → `COUNTER` → `DISC.` (Hop-Diskriminator, im Feld `Seed` gespeichert) |
+| `KL: FAAC FIX`, `KL: Monarch`, `KL:Phantom(Hiland)`, `KL: DEA Mio`, `KL: Stilmatic` | `SERIAL` → `BUTTON` → `COUNTER` → `DISC.` (Hop-Diskriminator, im Feld `Seed` gespeichert) |
 | FAAC SLH, Genius | `SERIAL` → `BUTTON` → `COUNTER` (32 Bit) → `SEED` |
 | CAME Atomo, V2 Phoenix | `SERIAL` → `COUNTER` |
 | Alutech AT4N / AT4L, Somfy Telis/Keytis, KingGates, Beninca ARC, Jarolift, Ditec GOL4, Prastel, BelKorn, Security+2.0 | `SERIAL` → `BUTTON` → `COUNTER` |
@@ -191,7 +191,7 @@ sind die alternativen Bänder des Systems, die direkt danach aufgeführt werden.
 | `Somfy Keytis` | **433.42 AM650** | | Dynamisch |
 | `Somfy Telis` | **433.42 AM650** | | Dynamisch (Somfy RTS) |
 | `KL: Sommer` | **434.42 FM12K** | 868.80 FM12K, 434.42 FM476, 868.80 FM476 | KeeLoq |
-| `KL: Stilmatic` | 433.92 AM650 | | KeeLoq |
+| `KL: Stilmatic` | 433.92 AM650 | | KeeLoq + Diskriminator |
 | `KL: Superrollo` | 433.92 AM650 | | KeeLoq (HCS361) |
 | `Telcoma EDGE` | 433.92 AM650 | | Statisch |
 | `V2 Phoenix` | 433.92 AM650 | | Dynamisch |

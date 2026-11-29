@@ -56,7 +56,7 @@ Na mnogim prijamnicima **predugo** držanje gumba za programiranje briše sve da
 Postupak koji završava s **Done!** potvrđeno radi. **Done?** znači da potječe iz priručnika proizvođača, ali još nitko nije javio povratnu informaciju. Trebao bi raditi. Ako ne radi, javite timu Unleashed putem GitHub Issues.
 :::
 
-**Add Manually [Advanced]** je stavka izbornika odmah ispod `Add Manually`. Koristite je kada trebate ručno upisati vrijednosti umjesto dobivanja nasumičnog serijskog broja. Nakon sustava i pojasa pita, sve u heksadekadskom zapisu, za `Enter SERIAL in hex`, `Enter BUTTON in hex`, `Enter COUNTER in hex` i, kod protokola koji ga koriste, `Enter SEED in hex`. Nice O-Code umjesto toga pita za `IC` (i `CERT`). FAAC FIX, Monarch, Phantom/Hiland i DEA Mio umjesto SEED-a pitaju za `DISC.` (diskriminator).
+**Add Manually [Advanced]** je stavka izbornika odmah ispod `Add Manually`. Koristite je kada trebate ručno upisati vrijednosti umjesto dobivanja nasumičnog serijskog broja. Nakon sustava i pojasa pita, sve u heksadekadskom zapisu, za `Enter SERIAL in hex`, `Enter BUTTON in hex`, `Enter COUNTER in hex` i, kod protokola koji ga koriste, `Enter SEED in hex`. Nice O-Code umjesto toga pita za `IC` (i `CERT`). FAAC FIX, Monarch, Phantom/Hiland, DEA Mio i Stilmatic umjesto SEED-a pitaju za `DISC.` (diskriminator).
 
 ## Pronađite svoj sustav
 

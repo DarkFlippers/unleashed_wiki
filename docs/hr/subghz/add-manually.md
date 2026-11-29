@@ -78,7 +78,7 @@ dobiti ovisi o obitelji protokola:
 | Statički protokoli (Princeton, CAME, Nice Flo, …) | `Enter KEY in hex`; protokoli koji pohranjuju trajanje također pitaju `Enter TE in us` (i `Enter GT in TE`) |
 | KeeLoq (`KL:` stavke, AN-Motors AT4) | `SERIAL` → `BUTTON` → `COUNTER` |
 | KeeLoq sa seedom (BFT Mitto, Erreka) | `SERIAL` → `BUTTON` → `COUNTER` → `SEED` |
-| `KL: FAAC FIX`, `KL: Monarch`, `KL:Phantom(Hiland)`, `KL: DEA Mio` | `SERIAL` → `BUTTON` → `COUNTER` → `DISC.` (hop diskriminator, sprema se u polje `Seed`) |
+| `KL: FAAC FIX`, `KL: Monarch`, `KL:Phantom(Hiland)`, `KL: DEA Mio`, `KL: Stilmatic` | `SERIAL` → `BUTTON` → `COUNTER` → `DISC.` (hop diskriminator, sprema se u polje `Seed`) |
 | FAAC SLH, Genius | `SERIAL` → `BUTTON` → `COUNTER` (32 bit) → `SEED` |
 | CAME Atomo, V2 Phoenix | `SERIAL` → `COUNTER` |
 | Alutech AT4N / AT4L, Somfy Telis/Keytis, KingGates, Beninca ARC, Jarolift, Ditec GOL4, Prastel, BelKorn, Security+2.0 | `SERIAL` → `BUTTON` → `COUNTER` |
@@ -186,7 +186,7 @@ alternativni pojasevi sustava navedeni odmah nakon njega.
 | `Somfy Keytis` | **433.42 AM650** | | Dinamički |
 | `Somfy Telis` | **433.42 AM650** | | Dinamički (Somfy RTS) |
 | `KL: Sommer` | **434.42 FM12K** | 868.80 FM12K, 434.42 FM476, 868.80 FM476 | KeeLoq |
-| `KL: Stilmatic` | 433.92 AM650 | | KeeLoq |
+| `KL: Stilmatic` | 433.92 AM650 | | KeeLoq + diskriminator |
 | `KL: Superrollo` | 433.92 AM650 | | KeeLoq (HCS361) |
 | `Telcoma EDGE` | 433.92 AM650 | | Statički |
 | `V2 Phoenix` | 433.92 AM650 | | Dinamički |

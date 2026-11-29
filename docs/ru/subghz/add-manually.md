@@ -78,7 +78,7 @@ Somfy, Security+ 2.0 и др.), для каждой можно выбрать л
 | Статические (Princeton, CAME, Nice Flo, …) | `Enter KEY in hex`; протоколы, хранящие тайминг, также спрашивают `Enter TE in us` (и `Enter GT in TE`) |
 | KeeLoq (пункты `KL:`, AN-Motors AT4) | `SERIAL` → `BUTTON` → `COUNTER` |
 | KeeLoq с seed (BFT Mitto, Erreka) | `SERIAL` → `BUTTON` → `COUNTER` → `SEED` |
-| `KL: FAAC FIX`, `KL: Monarch`, `KL:Phantom(Hiland)`, `KL: DEA Mio` | `SERIAL` → `BUTTON` → `COUNTER` → `DISC.` (дискриминатор hop, хранится в поле `Seed`) |
+| `KL: FAAC FIX`, `KL: Monarch`, `KL:Phantom(Hiland)`, `KL: DEA Mio`, `KL: Stilmatic` | `SERIAL` → `BUTTON` → `COUNTER` → `DISC.` (дискриминатор hop, хранится в поле `Seed`) |
 | FAAC SLH, Genius | `SERIAL` → `BUTTON` → `COUNTER` (32 бита) → `SEED` |
 | CAME Atomo, V2 Phoenix | `SERIAL` → `COUNTER` |
 | Alutech AT4N / AT4L, Somfy Telis/Keytis, KingGates, Beninca ARC, Jarolift, Ditec GOL4, Prastel, BelKorn, Security+2.0 | `SERIAL` → `BUTTON` → `COUNTER` |
@@ -186,7 +186,7 @@ Somfy, Security+ 2.0 и др.), для каждой можно выбрать л
 | `Somfy Keytis` | **433.42 AM650** | | Динамический |
 | `Somfy Telis` | **433.42 AM650** | | Динамический (Somfy RTS) |
 | `KL: Sommer` | **434.42 FM12K** | 868.80 FM12K, 434.42 FM476, 868.80 FM476 | KeeLoq |
-| `KL: Stilmatic` | 433.92 AM650 | | KeeLoq |
+| `KL: Stilmatic` | 433.92 AM650 | | KeeLoq + дискриминатор |
 | `KL: Superrollo` | 433.92 AM650 | | KeeLoq (HCS361) |
 | `Telcoma EDGE` | 433.92 AM650 | | Статический |
 | `V2 Phoenix` | 433.92 AM650 | | Динамический |

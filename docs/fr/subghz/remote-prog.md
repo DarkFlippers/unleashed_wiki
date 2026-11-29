@@ -56,7 +56,7 @@ Sur de nombreux récepteurs, maintenir le bouton de programmation **trop longtem
 Une procédure se terminant par **Done!** a été confirmée comme fonctionnelle. **Done?** signifie qu'elle provient du manuel du fabricant mais que personne n'a encore confirmé. Elle devrait fonctionner. Si ce n'est pas le cas, signalez-le à l'équipe Unleashed dans les issues GitHub.
 :::
 
-**Add Manually [Advanced]** est l'entrée de menu juste en dessous de `Add Manually`. Utilisez-la lorsque vous devez saisir des valeurs à la main au lieu d'obtenir un numéro de série aléatoire. Après le système et la bande, elle demande, en hexadécimal, `Enter SERIAL in hex`, `Enter BUTTON in hex`, `Enter COUNTER in hex` et, sur les protocoles qui en utilisent un, `Enter SEED in hex`. Nice O-Code demande `IC` (et `CERT`) à la place. FAAC FIX, Monarch, Phantom/Hiland et DEA Mio demandent `DISC.` (discriminateur) au lieu de SEED.
+**Add Manually [Advanced]** est l'entrée de menu juste en dessous de `Add Manually`. Utilisez-la lorsque vous devez saisir des valeurs à la main au lieu d'obtenir un numéro de série aléatoire. Après le système et la bande, elle demande, en hexadécimal, `Enter SERIAL in hex`, `Enter BUTTON in hex`, `Enter COUNTER in hex` et, sur les protocoles qui en utilisent un, `Enter SEED in hex`. Nice O-Code demande `IC` (et `CERT`) à la place. FAAC FIX, Monarch, Phantom/Hiland, DEA Mio et Stilmatic demandent `DISC.` (discriminateur) au lieu de SEED.
 
 ## Trouvez votre système {#find-your-system}
 

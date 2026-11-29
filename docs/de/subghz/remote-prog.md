@@ -56,7 +56,7 @@ An vielen Empfängern löscht das **zu lange** Halten der Programmiertaste jede 
 Ein Vorgehen, das mit **Done!** endet, ist bestätigt funktionierend. **Done?** bedeutet, dass es aus der Herstelleranleitung stammt, aber noch niemand Rückmeldung gegeben hat. Es sollte funktionieren. Falls nicht, sag es dem Unleashed-Team in den GitHub-Issues.
 :::
 
-**Add Manually [Advanced]** ist der Menüeintrag direkt unter `Add Manually`. Nimm ihn, wenn du Werte von Hand eingeben willst statt eine zufällige Seriennummer zu bekommen. Nach System und Band fragt er, alles in Hex, nach `Enter SERIAL in hex`, `Enter BUTTON in hex`, `Enter COUNTER in hex` und, bei Protokollen, die einen nutzen, nach `Enter SEED in hex`. Nice O-Code fragt stattdessen nach `IC` (und `CERT`). FAAC FIX, Monarch, Phantom/Hiland und DEA Mio fragen nach `DISC.` (Diskriminator) statt nach SEED.
+**Add Manually [Advanced]** ist der Menüeintrag direkt unter `Add Manually`. Nimm ihn, wenn du Werte von Hand eingeben willst statt eine zufällige Seriennummer zu bekommen. Nach System und Band fragt er, alles in Hex, nach `Enter SERIAL in hex`, `Enter BUTTON in hex`, `Enter COUNTER in hex` und, bei Protokollen, die einen nutzen, nach `Enter SEED in hex`. Nice O-Code fragt stattdessen nach `IC` (und `CERT`). FAAC FIX, Monarch, Phantom/Hiland, DEA Mio und Stilmatic fragen nach `DISC.` (Diskriminator) statt nach SEED.
 
 ## Finde dein System {#find-your-system}
 

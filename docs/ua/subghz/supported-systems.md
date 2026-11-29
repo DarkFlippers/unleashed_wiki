@@ -79,8 +79,8 @@ Jarolift, Nice O-Code, Telcoma EDGE, Treadmill37, Freezer та інші, 100+ в
 | Proteco MOVER (TX3) | 433.92 | AM650 | 24, статичний | `Proteco` | `Proteco` | |
 | Revers RB2 (Реверс РБ-2(М)) | 433.92 | AM650 | 64, статичний | `Revers_RB2` | `Revers RB2` | |
 | Roger | 433.92 | AM650 | 28, статичний | `Roger` | `Roger` | |
-| Security+ 1.0 | 315, 433.92, 390 | AM650 | 42, динамічний | `Security+ 1.0` | `Security+1.0` | |
-| Security+ 2.0 | 310, 315, 390, 868 | AM650 | 62, динамічний | `Security+ 2.0` | `Security+2.0` | |
+| Security+ 1.0 | 315, 433.92, 390 | AM650 | 42, динамічний | `Security+ 1.0` | `Security+1.0` | однопротокольні та мультипротокольні пульти LiftMaster |
+| Security+ 2.0 | 310, 315, 390, 868 | AM650 | 62, динамічний | `Security+ 2.0` | `Security+2.0` | однопротокольні та мультипротокольні пульти LiftMaster (включно зі стартовою пачкою) |
 | Security+ 2.0 Keypad | 315, 390, 868 | AM650 | 86, динамічний | `Security+ 2.0` | | PIN: [Security+ PIN](/ua/subghz/secplus-pin) |
 | Somfy Keytis (KeyGo 4 RTS, Keytis NS 2RTS) | 433.42, 868 | AM650 | 80, динамічний | `Somfy Keytis` | `Somfy Keytis` | |
 | Superrollo GW60 | 433.92 | AM650 | 67, динамічний (KeeLoq HCS361, CRC) | `KeeLoq` | `KL: Superrollo` | кнопки `0x3(0xA)` Up / `0x5(0xC)` Down / `0x7(0xE)` Stop |
@@ -190,7 +190,7 @@ Jarolift, Nice O-Code, Telcoma EDGE, Treadmill37, Freezer та інші, 100+ в
 | Sommer (TX03-868-4, Pearl, SOMloq) | 434.42, 868.80, FM12K або FM476 | normal |
 | Stagnoli | | особливе |
 | Steelmate | 433.92, AM650 | normal, 12 бітів |
-| Stilmatic (R-Tech) | 433.92, AM650 | normal, 12 бітів |
+| Stilmatic (R-Tech, Grow Swing…) | 433.92, AM650 | normal, типово 12 бітів; 12-бітний дискримінатор зберігається в `Seed`, щоб 8/10/12-бітні ребренди відтворювалися без змін; в Advanced запитується `DISC.` |
 | Telcoma | | табличне навчання |
 | Verex | | normal |
 | Wisniowski | 433.92, AM650 | normal, 12 бітів |
