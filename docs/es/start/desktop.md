@@ -80,6 +80,8 @@ Pulsa <kbd>↑</kbd> en el escritorio para abrir el panel de **Quick Settings** 
 sustituye al antiguo Lock Menu de dos páginas). Usa las flechas para moverte entre los dos deslizadores verticales de la
 izquierda y la cuadrícula de 2×3 interruptores de la derecha:
 
+![Quick Settings: deslizadores de brillo y volumen a la izquierda; interruptores BT, Dummy, Vibro, Mute, Right y Stealth a la derecha](/screens/desktop/quick_settings.png)
+
 - **Deslizadores de brillo y volumen** (**Brightness** y **Volume**): mientras un deslizador está enfocado, pulsa
   <kbd>↑</kbd>/<kbd>↓</kbd> para ajustarlo directamente en pasos del 5 % (el volumen emite un pitido corto con el nivel
   nuevo).

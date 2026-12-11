@@ -73,7 +73,7 @@ Pogledajte [Instalacija Unleasheda](/hr/start/install#which-file-to-download) za
 
 **Korištenje uređaja**
 - [Kontrole](/hr/start/controls): tipke, način za ljevake, prečaci
-- [Radna površina](/hr/start/desktop): statusna traka, prečaci, Lock Menu, Quick Settings, Dummy Mode, Archive
+- [Radna površina](/hr/start/desktop): statusna traka, prečaci, Quick Settings, Dummy Mode, Archive
 - [Ljubimac dupin](/hr/start/dolphin): raspoloženje, razine i XP
 - [Napajanje i baterija](/hr/start/power): punjenje, gašenje, Auto PowerOff, Limit Charge
 - [microSD kartica](/hr/start/sd-card): odabir, formatiranje, struktura mapa

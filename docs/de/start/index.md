@@ -76,7 +76,7 @@ Community-Apps). Details unter [Unleashed installieren](/de/start/install#which-
 
 **Mit dem Gerät arbeiten**
 - [Steuerung](/de/start/controls) — Tasten, Linkshänder-Modus, Tastenkürzel
-- [Desktop](/de/start/desktop) — Statusleiste, Schnellzugriffe, Lock Menu, Quick Settings, Dummy Mode, Archive
+- [Desktop](/de/start/desktop) — Statusleiste, Schnellzugriffe, Quick Settings, Dummy Mode, Archive
 - [Delfin](/de/start/dolphin) — Laune, Level und XP
 - [Stromversorgung und Akku](/de/start/power) — Laden, Ausschalten, Auto PowerOff, Limit Charge
 - [microSD-Karte](/de/start/sd-card) — Auswahl, Formatieren, Ordnerstruktur

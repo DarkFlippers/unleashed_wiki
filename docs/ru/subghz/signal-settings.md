@@ -27,7 +27,7 @@ sources: [unleashed-src]
 
 ## Пять пунктов {#items}
 
-![Signal Settings: Counter Mode, Edit Counter и Edit Button](/screens/subghz/signal_settings.png)
+![Signal Settings: Counter Mode, Edit Counter, Edit Button и Edit Frequency](/screens/subghz/signal_settings.png)
 
 | Пункт | Что делает |
 |---|---|

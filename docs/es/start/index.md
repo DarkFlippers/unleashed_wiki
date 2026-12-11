@@ -78,7 +78,7 @@ aplicaciones de la comunidad). Los detalles están en
 
 **Usar el dispositivo**
 - [Controles](/es/start/controls): botones, modo para zurdos, atajos
-- [Escritorio](/es/start/desktop): barra de estado, accesos directos, Lock Menu, Quick Settings, Dummy Mode, Archive
+- [Escritorio](/es/start/desktop): barra de estado, accesos directos, Quick Settings, Dummy Mode, Archive
 - [El delfín mascota](/es/start/dolphin): humor, niveles y XP
 - [Energía y batería](/es/start/power): carga, apagado, Auto PowerOff, Limit Charge
 - [Tarjeta microSD](/es/start/sd-card): elección, formateo, estructura de carpetas

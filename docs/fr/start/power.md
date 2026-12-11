@@ -82,7 +82,7 @@ La veille exige **Debug** = `OFF` (**Settings → System**) et **Listen UART** =
 ## Conseils pour prolonger l'autonomie
 
 - Gardez le firmware à jour.
-- Désactivez le Bluetooth quand vous n'en avez pas besoin (`Lock Menu` → **Turn Bluetooth Off**).
+- Désactivez le Bluetooth quand vous n'en avez pas besoin (Quick Settings → **BT**).
 - Réduisez **LCD Backlight** et **Backlight Time** dans **LCD and Notifications**.
 - Utilisez une bonne carte microSD de marque.
 - Réglez **Auto PowerOff**.

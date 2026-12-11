@@ -45,7 +45,7 @@ sources: [flipper-docs, unleashed-src]
 | Кнопка | Короткое нажатие | Долгое нажатие |
 |---|---|---|
 | <kbd>OK</kbd> | Main Menu | Избранное приложение (Ok Long) |
-| <kbd>↑</kbd> | Lock Menu | **Заблокировать Флиппер** (с PIN, если задан) |
+| <kbd>↑</kbd> | Quick Settings | **Заблокировать Флиппер** (с PIN, если задан) |
 | <kbd>↓</kbd> | Archive | Информация об устройстве / отладочный экран |
 | <kbd>←</kbd> | Избранное (Left Short), по умолчанию меню Apps | Избранное (Left Long) |
 | <kbd>→</kbd> | Passport (или назначенное приложение) | Избранное (Right Long) |
@@ -58,9 +58,9 @@ sources: [flipper-docs, unleashed-src]
 блокировка делается через Lock Menu.
 :::
 
-Короткое нажатие <kbd>↑</kbd> открывает Lock Menu:
+Короткое нажатие <kbd>↑</kbd> открывает Quick Settings:
 
-![Lock Menu: выбран пункт Turn Bluetooth On, ниже Mute и Dummy Mode](/screens/desktop/lock_menu.png)
+![Quick Settings: ползунки Brightness и Volume слева, переключатели BT, Dummy, Vibro, Mute, Right и Stealth справа](/screens/desktop/quick_settings.png)
 
 Если задан PIN, Флиппер спросит его перед разблокировкой. Код набирается стрелками, <kbd>BACK</kbd> стирает его,
 <kbd>OK</kbd> подтверждает:

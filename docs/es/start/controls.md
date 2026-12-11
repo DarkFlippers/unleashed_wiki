@@ -46,7 +46,7 @@ Todas las combinaciones de reinicio y de DFU, y cuándo falla cada una, están e
 | Botón | Pulsación corta | Pulsación larga |
 |---|---|---|
 | <kbd>OK</kbd> | Main Menu | Aplicación favorita (OK Long) |
-| <kbd>↑</kbd> | Lock Menu | **Bloquear el Flipper** (con PIN si hay uno configurado) |
+| <kbd>↑</kbd> | Quick Settings | **Bloquear el Flipper** (con PIN si hay uno configurado) |
 | <kbd>↓</kbd> | Archive | Pantalla de información y depuración del dispositivo |
 | <kbd>←</kbd> | Aplicación favorita (Left Short), por defecto el menú Apps | Aplicación favorita (Left Long) |
 | <kbd>→</kbd> | Passport (o la aplicación asignada) | Aplicación favorita (Right Long) |
@@ -60,9 +60,9 @@ Mantener <kbd>↑</kbd> en el escritorio bloquea el dispositivo al instante (con
 firmware de serie, el bloqueo se hace desde el Lock Menu.
 :::
 
-Una pulsación corta de <kbd>↑</kbd> abre el Lock Menu:
+Una pulsación corta de <kbd>↑</kbd> abre Quick Settings:
 
-![Lock Menu: Turn Bluetooth On seleccionado, con Mute y Dummy Mode debajo](/screens/desktop/lock_menu.png)
+![Quick Settings: deslizadores de brillo y volumen a la izquierda; interruptores BT, Dummy, Vibro, Mute, Right y Stealth a la derecha](/screens/desktop/quick_settings.png)
 
 Si hay un PIN configurado, el Flipper lo pide antes de desbloquearse. Las flechas escriben el código, <kbd>BACK</kbd>
 lo borra y <kbd>OK</kbd> confirma:

@@ -28,7 +28,7 @@ C'est une entrée du menu d'un signal enregistré, pas une entrée du menu princ
 
 ## Les cinq entrées {#items}
 
-![Signal Settings : Counter Mode, Edit Counter et Edit Button](/screens/subghz/signal_settings.png)
+![Signal Settings : Counter Mode, Edit Counter, Edit Button et Edit Frequency](/screens/subghz/signal_settings.png)
 
 | Entrée | Rôle |
 |---|---|

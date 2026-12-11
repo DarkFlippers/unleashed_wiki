@@ -73,7 +73,7 @@ See [Installing Unleashed](/start/install#which-file-to-download) for details.
 
 **Using the device**
 - [Controls](/start/controls): buttons, left-handed mode, hotkeys
-- [Desktop](/start/desktop): status bar, shortcuts, Lock Menu, Quick Settings, Dummy Mode, Archive
+- [Desktop](/start/desktop): status bar, shortcuts, Quick Settings, Dummy Mode, Archive
 - [Pet dolphin](/start/dolphin): mood, levels and XP
 - [Power and battery](/start/power): charging, power off, Auto PowerOff, Limit Charge
 - [microSD card](/start/sd-card): choosing, formatting, folder layout

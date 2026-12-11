@@ -116,7 +116,7 @@ Setz es auf `None`, wenn du solche Module nicht nutzt. Das spart Energie und erl
 | **. Start** | `17:00` … `23:30` | Beginn des Nachtzeitraums (gesperrt, solange Night Shift `OFF` ist) |
 | **. End** | `05:00` … `11:30` | Ende des Nachtzeitraums |
 | **LED Brightness** | `0%` … `100%` | Helligkeit der Status-LED |
-| **Volume** | `0%` … `100%` | Lautstärke des Lautsprechers (`Stealth`, wenn über das Lock Menu stummgeschaltet) |
+| **Volume** | `0%` … `100%` | Lautstärke des Lautsprechers (`Stealth`, wenn in den Quick Settings aktiviert) |
 | **Vibro** | `OFF` / `ON` | Vibration (`Stealth`, wenn stummgeschaltet) |
 | **LCD Inversion** | `OFF` / `ON` | Invertiert die Displayfarben |
 | **RGB Mod Settings** | → Untermenü | Nur für Flipper mit dem **Hardware-Mod** für RGB-Beleuchtung |

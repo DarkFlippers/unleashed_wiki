@@ -28,7 +28,7 @@ Debug non è attivo; i controlli di contatore e tasto funzionano sui protocolli 
 
 ## Le cinque voci {#items}
 
-![Signal Settings: Counter Mode, Edit Counter e Edit Button](/screens/subghz/signal_settings.png)
+![Signal Settings: Counter Mode, Edit Counter, Edit Button e Edit Frequency](/screens/subghz/signal_settings.png)
 
 | Voce | Cosa fa |
 |---|---|

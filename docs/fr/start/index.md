@@ -84,7 +84,7 @@ base) et `C` (sans applications communautaires). Les détails figurent dans
 
 **Utiliser l'appareil**
 - [Commandes](/fr/start/controls) : boutons, mode gaucher, raccourcis
-- [Bureau](/fr/start/desktop) : barre d'état, raccourcis, Lock Menu, Quick Settings, Dummy Mode, Archive
+- [Bureau](/fr/start/desktop) : barre d'état, raccourcis, Quick Settings, Dummy Mode, Archive
 - [Le dauphin](/fr/start/dolphin) : humeur, niveaux et expérience
 - [Alimentation et batterie](/fr/start/power) : recharge, extinction, Auto PowerOff, Limit Charge
 - [Carte microSD](/fr/start/sd-card) : choix, formatage, structure des dossiers

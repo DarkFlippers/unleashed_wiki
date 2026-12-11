@@ -78,7 +78,7 @@ SCREEN(mainmenu_subghz,
  * desktop_i.h leaves room for) ------------------------------------------ */
 #include <furi_hal_rtc.h>
 #include <desktop/views/desktop_view_debug.h>
-#include <desktop/views/desktop_view_lock_menu.h>
+#include <desktop/views/desktop_view_quick_settings.h>
 #include <desktop/views/desktop_view_pin_input.h>
 
 /* desktop_view_debug.c, not declared in its header */
@@ -100,20 +100,17 @@ SCREEN(desktop_info_screen,
     screen_host_tick = 0;
 }
 
-SCREEN(desktop_lock_menu,
-       .file = "desktop/lock_menu",
+SCREEN(desktop_quick_settings,
+       .file = "desktop/quick_settings",
        .section = "desktop",
-       .title = "Lock menu",
+       .title = "Quick Settings",
        .menu_path = "Desktop → ↑",
-       .scene = "applications/services/desktop/scenes/desktop_scene_lock_menu.c") {
-    DesktopLockMenuView* lock_menu = desktop_lock_menu_alloc();
-    /* desktop_scene_lock_menu_on_enter(): Bluetooth off (as in the status bar
-     * of every rendered screen), stealth and dummy mode off, first item */
-    desktop_lock_menu_set_bt_mode_state(lock_menu, false);
-    desktop_lock_menu_set_stealth_mode_state(lock_menu, false);
-    desktop_lock_menu_set_dummy_mode_state(lock_menu, false);
-    desktop_lock_menu_set_idx(lock_menu, 0);
-    screen_draw_desktop_view(canvas, desktop_lock_menu_get_view(lock_menu));
+       .scene = "applications/services/desktop/scenes/desktop_scene_quick_settings.c") {
+    DesktopQuickSettingsView* quick = desktop_quick_settings_alloc();
+    /* Default state: 100% brightness, 100% volume, vibro on, dummy/BT/left/stealth off,
+     * cursor on BT (same as desktop_scene_quick_settings_on_enter()). */
+    desktop_quick_settings_reset(quick, 1.0f, 1.0f, true, false, false, false, false, 20);
+    screen_draw_desktop_view(canvas, desktop_quick_settings_get_view(quick));
 }
 
 SCREEN(desktop_pin_input,

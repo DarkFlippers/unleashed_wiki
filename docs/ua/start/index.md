@@ -75,7 +75,7 @@ Flipper Zero — кишеньковий мультитул для дослідж
 
 **Робота з пристроєм**
 - [Керування](/ua/start/controls) — кнопки, режим для лівші, гарячі клавіші
-- [Робочий стіл](/ua/start/desktop) — рядок стану, ярлики, Lock Menu, Quick Settings, Dummy Mode, Archive
+- [Робочий стіл](/ua/start/desktop) — рядок стану, ярлики, Quick Settings, Dummy Mode, Archive
 - [Дельфін](/ua/start/dolphin) — настрій, рівні та досвід
 - [Живлення та акумулятор](/ua/start/power) — заряджання, вимкнення, Auto PowerOff, Limit Charge
 - [Картка microSD](/ua/start/sd-card) — вибір, форматування, структура папок

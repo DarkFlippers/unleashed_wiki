@@ -81,6 +81,8 @@ Appuyez sur <kbd>↑</kbd> depuis le bureau pour ouvrir le panneau **Quick Setti
 remplace l'ancien Lock Menu en deux pages). Utilisez les flèches pour vous déplacer entre les deux curseurs verticaux à
 gauche et la grille d'interrupteurs 2×3 à droite :
 
+![Quick Settings : curseurs Brightness et Volume à gauche, interrupteurs BT, Dummy, Vibro, Mute, Right et Stealth à droite](/screens/desktop/quick_settings.png)
+
 - **Curseurs Luminosité et Volume** — lorsqu'un curseur est sélectionné, appuyez sur <kbd>↑</kbd>/<kbd>↓</kbd> pour
   ajuster directement par pas de 5 % (le volume émet un bref bip au nouveau niveau).
 - **Grille d'interrupteurs** (appuyez sur <kbd>OK</kbd> pour basculer) :

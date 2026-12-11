@@ -115,8 +115,8 @@ Change Flipper Name, Battery View, Show Clock и 9 слотов Dummy Mode — �
 | **. Start** | `17:00` … `23:30` | Начало ночного периода (заблокировано, пока Night Shift = `OFF`) |
 | **. End** | `05:00` … `11:30` | Конец ночного периода |
 | **LED Brightness** | `0%` … `100%` | Яркость светодиода |
-| **Volume** | `0%` … `100%` | Громкость (`Stealth`, если звук выключен через Lock Menu) |
-| **Vibro** | `OFF` / `ON` | Вибрация (`Stealth`, если выключена через Lock Menu) |
+| **Volume** | `0%` … `100%` | Громкость (`Stealth`, если включён в Quick Settings) |
+| **Vibro** | `OFF` / `ON` | Вибрация (`Stealth`, если звук отключён) |
 | **LCD Inversion** | `OFF` / `ON` | Инверсия цветов экрана |
 | **RGB Mod Settings** | → подменю | Только для Флипперов с **аппаратным** RGB-модом подсветки |
 

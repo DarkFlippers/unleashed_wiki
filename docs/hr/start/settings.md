@@ -113,7 +113,7 @@ Postavite na `None` ako ne koristite takve module. Time štedite energiju i omog
 | **. Start** | `17:00` … `23:30` | Početak noćnog prozora (zaključano dok je Night Shift `OFF`) |
 | **. End** | `05:00` … `11:30` | Kraj noćnog prozora |
 | **LED Brightness** | `0%` … `100%` | Svjetlina statusne LED diode |
-| **Volume** | `0%` … `100%` | Glasnoća zvučnika (`Stealth` kada je utišan iz Lock Menua) |
+| **Volume** | `0%` … `100%` | Glasnoća zvučnika (`Stealth` kada je uključen u Quick Settings) |
 | **Vibro** | `OFF` / `ON` | Vibracija (`Stealth` kada je utišana) |
 | **LCD Inversion** | `OFF` / `ON` | Invertira boje zaslona |
 | **RGB Mod Settings** | → podizbornik | Samo za Flippere s **hardverskom preinakom** RGB pozadinskog osvjetljenja |

@@ -28,7 +28,7 @@ Es un elemento del menú de una señal guardada, no una entrada del menú princi
 
 ## Los cinco elementos {#items}
 
-![Signal Settings: Counter Mode, Edit Counter y Edit Button](/screens/subghz/signal_settings.png)
+![Signal Settings: Counter Mode, Edit Counter, Edit Button y Edit Frequency](/screens/subghz/signal_settings.png)
 
 | Elemento | Qué hace |
 |---|---|

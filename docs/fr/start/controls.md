@@ -46,7 +46,7 @@ Toutes les combinaisons de réinitialisation et de DFU, et les cas où chacune �
 | Bouton | Appui court | Appui long |
 |---|---|---|
 | <kbd>OK</kbd> | Main Menu | Application favorite (OK Long) |
-| <kbd>↑</kbd> | Lock Menu | **Verrouiller le Flipper** (avec le code PIN s'il y en a un) |
+| <kbd>↑</kbd> | Quick Settings | **Verrouiller le Flipper** (avec le code PIN s'il y en a un) |
 | <kbd>↓</kbd> | Archive | Infos sur l'appareil / écran de debug |
 | <kbd>←</kbd> | Application favorite (Left Short), menu Apps par défaut | Application favorite (Left Long) |
 | <kbd>→</kbd> | Passport (ou l'application assignée) | Application favorite (Right Long) |
@@ -60,9 +60,9 @@ Maintenir <kbd>↑</kbd> sur le bureau verrouille immédiatement l'appareil (ave
 firmware d'origine, le verrouillage passe par le `Lock Menu`.
 :::
 
-Un appui court sur <kbd>↑</kbd> ouvre le Lock Menu :
+Un appui court sur <kbd>↑</kbd> ouvre Quick Settings :
 
-![Lock Menu : Turn Bluetooth On sélectionné, avec Mute et Dummy Mode en dessous](/screens/desktop/lock_menu.png)
+![Quick Settings : curseurs Brightness et Volume à gauche, interrupteurs BT, Dummy, Vibro, Mute, Right et Stealth à droite](/screens/desktop/quick_settings.png)
 
 Si un code PIN est défini, le Flipper le demande avant de se déverrouiller. Les flèches saisissent le code,
 <kbd>BACK</kbd> l'efface et <kbd>OK</kbd> le valide :

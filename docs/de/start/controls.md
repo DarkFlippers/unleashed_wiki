@@ -46,7 +46,7 @@ Alle Kombinationen für Reset und DFU — und die Fälle, in denen sie nicht gre
 | Taste | Kurz drücken | Lang drücken |
 |---|---|---|
 | <kbd>OK</kbd> | Main Menu | Favoriten-App (Ok Long) |
-| <kbd>↑</kbd> | Lock Menu | **Flipper sperren** (mit PIN, falls gesetzt) |
+| <kbd>↑</kbd> | Quick Settings | **Flipper sperren** (mit PIN, falls gesetzt) |
 | <kbd>↓</kbd> | Archive | Geräteinfo / Debug-Bildschirm |
 | <kbd>←</kbd> | Favoriten-App (Left Short), standardmäßig das Menü Apps | Favoriten-App (Left Long) |
 | <kbd>→</kbd> | Passport (oder die zugewiesene App) | Favoriten-App (Right Long) |
@@ -60,9 +60,9 @@ Hältst du <kbd>↑</kbd> auf dem Desktop, wird das Gerät sofort gesperrt (mit 
 Stock-Firmware sperrst du über das Lock Menu.
 :::
 
-Kurzes <kbd>↑</kbd> öffnet das Lock Menu:
+Kurzes <kbd>↑</kbd> öffnet die Quick Settings:
 
-![Lock Menu: Turn Bluetooth On ist markiert, darunter Mute und Dummy Mode](/screens/desktop/lock_menu.png)
+![Quick Settings: Regler für Brightness und Volume links, Schalter für BT, Dummy, Vibro, Mute, Right und Stealth rechts](/screens/desktop/quick_settings.png)
 
 Ist ein PIN gesetzt, fragt der Flipper vor dem Entsperren danach. Mit den Pfeiltasten gibst du den Code ein,
 <kbd>BACK</kbd> löscht ihn und <kbd>OK</kbd> bestätigt:

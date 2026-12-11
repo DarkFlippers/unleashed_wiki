@@ -275,7 +275,8 @@ SCREEN(subghz_transmitter,
 
 /* The scene itself reads the saved file through Storage and decodes it, so the
  * variable_item_list is built here the way subghz_scene_signal_settings_on_enter()
- * does for a KeeLoq signal: 11 counter modes, a 16 bit counter and a button. */
+ * does for a KeeLoq signal: 11 counter modes, a 16 bit counter, a button, frequency
+ * and modulation. */
 SCREEN(subghz_signal_settings,
        .file = "subghz/signal_settings",
        .section = "subghz",
@@ -286,5 +287,7 @@ SCREEN(subghz_signal_settings,
     spec_var_item(list, "Counter Mode", 11, 0, "System"); /* counter_mode_text[0] */
     spec_var_item(list, "Edit Counter", 1, 0, "4C1A"); /* current_cnt, "%X" */
     spec_var_item(list, "Edit Button", 1, 0, "2"); /* current_btn, "%X" */
+    spec_var_item(list, "Edit Frequency", 1, 0, "433.920");
+    spec_var_item(list, "Modulation", 5, 1, "AM650");
     screen_draw_view(canvas, variable_item_list_get_view(list));
 }

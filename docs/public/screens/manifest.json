@@ -1,7 +1,7 @@
 [
   {"file": "/screens/desktop/idle.png", "section": "desktop", "title": "Desktop (idle animation)", "menuPath": "Desktop", "scene": "applications/services/desktop/animations/views/bubble_animation_view.c"},
   {"file": "/screens/desktop/debug.png", "section": "desktop", "title": "Device info / debug screen", "menuPath": "Desktop → hold ↓", "scene": "applications/services/desktop/views/desktop_view_debug.c"},
-  {"file": "/screens/desktop/lock_menu.png", "section": "desktop", "title": "Lock menu", "menuPath": "Desktop → ↑", "scene": "applications/services/desktop/scenes/desktop_scene_lock_menu.c"},
+  {"file": "/screens/desktop/quick_settings.png", "section": "desktop", "title": "Quick Settings", "menuPath": "Desktop → ↑", "scene": "applications/services/desktop/scenes/desktop_scene_quick_settings.c"},
   {"file": "/screens/desktop/pin_input.png", "section": "desktop", "title": "PIN entry", "menuPath": "Desktop → hold ↑ (with a PIN set) → any arrow", "scene": "applications/services/desktop/scenes/desktop_scene_pin_input.c"},
   {"file": "/screens/mainmenu/main.png", "section": "mainmenu", "title": "Main menu", "menuPath": "Desktop → OK", "scene": "applications/services/loader/loader_menu.c"},
   {"file": "/screens/mainmenu/subghz.png", "section": "mainmenu", "title": "Main menu: Sub-GHz selected", "menuPath": "Desktop → OK → Sub-GHz", "scene": "applications/services/loader/loader_menu.c"},

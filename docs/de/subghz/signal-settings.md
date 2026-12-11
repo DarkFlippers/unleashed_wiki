@@ -29,7 +29,7 @@ der Punkt.
 
 ## Die fünf Punkte {#items}
 
-![Signal Settings: Counter Mode, Edit Counter und Edit Button](/screens/subghz/signal_settings.png)
+![Signal Settings: Counter Mode, Edit Counter, Edit Button und Edit Frequency](/screens/subghz/signal_settings.png)
 
 | Punkt | Funktion |
 |---|---|

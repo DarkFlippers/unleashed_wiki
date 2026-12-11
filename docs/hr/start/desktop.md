@@ -75,6 +75,8 @@ odmah skače na **Settings**.
 
 Pritisnite <kbd>↑</kbd> na radnoj površini za otvaranje Unleashedove ploče **Quick Settings** na jednom zaslonu (zamjenjuje stari Lock Menu na dvije stranice). Strelicama se krećite između dvaju okomitih klizača s lijeve strane i mreže prekidača 2×3 s desne strane:
 
+![Quick Settings: klizači Brightness i Volume s lijeve strane, prekidači BT, Dummy, Vibro, Mute, Right i Stealth s desne strane](/screens/desktop/quick_settings.png)
+
 - Klizači **Brightness** i **Volume** — dok je klizač u fokusu, pritišćite <kbd>↑</kbd>/<kbd>↓</kbd> za izravno podešavanje u koracima od 5 % (glasnoća reproducira kratki zvučni signal na novoj razini).
 - **Mreža prekidača** (pritisnite <kbd>OK</kbd> za uključivanje/isključivanje):
 

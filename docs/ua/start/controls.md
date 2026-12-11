@@ -46,7 +46,7 @@ sources: [flipper-docs, unleashed-src]
 | Кнопка | Коротке натискання | Довге натискання |
 |---|---|---|
 | <kbd>OK</kbd> | Main Menu | Улюблений застосунок (OK Long) |
-| <kbd>↑</kbd> | Lock Menu | **Блокування Фліппера** (з PIN-кодом, якщо він заданий) |
+| <kbd>↑</kbd> | Quick Settings | **Блокування Фліппера** (з PIN-кодом, якщо він заданий) |
 | <kbd>↓</kbd> | Archive | Інформація про пристрій / службовий екран |
 | <kbd>←</kbd> | Улюблений застосунок (Left Short), типово — меню Apps | Улюблений застосунок (Left Long) |
 | <kbd>→</kbd> | Passport (або призначений застосунок) | Улюблений застосунок (Right Long) |
@@ -60,9 +60,9 @@ sources: [flipper-docs, unleashed-src]
 прошивці заблокувати Фліппер можна лише через `Lock Menu`.
 :::
 
-Коротке натискання <kbd>↑</kbd> відкриває Lock Menu:
+Коротке натискання <kbd>↑</kbd> відкриває Quick Settings:
 
-![Lock Menu: вибрано Turn Bluetooth On, нижче Mute і Dummy Mode](/screens/desktop/lock_menu.png)
+![Quick Settings: повзунки Brightness і Volume ліворуч, перемикачі BT, Dummy, Vibro, Mute, Right і Stealth праворуч](/screens/desktop/quick_settings.png)
 
 Якщо задано PIN-код, Фліппер запитає його перед розблокуванням. Стрілки вводять код, <kbd>BACK</kbd> стирає
 введене, а <kbd>OK</kbd> підтверджує:

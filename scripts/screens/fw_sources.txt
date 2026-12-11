@@ -12,7 +12,7 @@ applications/main/lfrfid/views/lfrfid_view_read.c
 applications/main/gpio/views/gpio_usb_uart.c
 applications/main/bad_usb/views/bad_usb_view.c
 applications/services/desktop/views/desktop_view_debug.c
-applications/services/desktop/views/desktop_view_lock_menu.c
+applications/services/desktop/views/desktop_view_quick_settings.c
 applications/services/desktop/views/desktop_view_locked.c
 applications/services/desktop/views/desktop_view_pin_input.c
 applications/services/dolphin/helpers/dolphin_state.c

@@ -44,7 +44,7 @@ All reset and DFU combinations, and when each one fails, are in [Key combos](/st
 | Button | Short press | Long press |
 |---|---|---|
 | <kbd>OK</kbd> | Main Menu | Favorite app (OK Long) |
-| <kbd>↑</kbd> | Lock Menu | **Lock the Flipper** (with PIN if one is set) |
+| <kbd>↑</kbd> | Quick Settings | **Lock the Flipper** (with PIN if one is set) |
 | <kbd>↓</kbd> | Archive | Device info / debug screen |
 | <kbd>←</kbd> | Favorite app (Left Short), Apps menu by default | Favorite app (Left Long) |
 | <kbd>→</kbd> | Passport (or the assigned app) | Favorite app (Right Long) |
@@ -57,9 +57,9 @@ Holding <kbd>↑</kbd> on the desktop locks the device right away (with the PIN 
 lock from the Lock Menu.
 :::
 
-A short <kbd>↑</kbd> opens the Lock Menu:
+A short <kbd>↑</kbd> opens Quick Settings:
 
-![Lock Menu: Turn Bluetooth On selected, with Mute and Dummy Mode below it](/screens/desktop/lock_menu.png)
+![Quick Settings: Brightness and Volume sliders on the left, BT, Dummy, Vibro, Mute, Right and Stealth toggles on the right](/screens/desktop/quick_settings.png)
 
 If a PIN is set, the Flipper asks for it before it unlocks. The arrows type the code, <kbd>BACK</kbd> clears it and
 <kbd>OK</kbd> confirms:

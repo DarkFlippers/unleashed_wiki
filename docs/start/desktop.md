@@ -77,6 +77,8 @@ on **Apps** jumps straight to **Settings**.
 Press <kbd>↑</kbd> on the desktop to open Unleashed's single-screen **Quick Settings** panel (replacing the old two-page
 Lock Menu). Use the arrows to move between the two vertical sliders on the left and the 2×3 toggle grid on the right:
 
+![Quick Settings: Brightness and Volume sliders on the left, BT, Dummy, Vibro, Mute, Right and Stealth toggles on the right](/screens/desktop/quick_settings.png)
+
 - **Brightness** & **Volume** sliders — while a slider is focused, press <kbd>↑</kbd>/<kbd>↓</kbd> to adjust directly
   in 5 % steps (volume plays a short beep at the new level).
 - **Toggle grid** (press <kbd>OK</kbd> to toggle):

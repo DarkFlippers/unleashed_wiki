@@ -113,7 +113,7 @@ Set it to `None` if you don't use such modules. That saves power and lets the Fl
 | **. Start** | `17:00` … `23:30` | Night window start (locked while Night Shift is `OFF`) |
 | **. End** | `05:00` … `11:30` | Night window end |
 | **LED Brightness** | `0%` … `100%` | Status LED brightness |
-| **Volume** | `0%` … `100%` | Speaker volume (`Stealth` when muted from the Lock Menu) |
+| **Volume** | `0%` … `100%` | Speaker volume (`Stealth` when enabled in Quick Settings) |
 | **Vibro** | `OFF` / `ON` | Vibration (`Stealth` when muted) |
 | **LCD Inversion** | `OFF` / `ON` | Inverts the display colours |
 | **RGB Mod Settings** | → submenu | Only for Flippers with the RGB backlight **hardware mod** |

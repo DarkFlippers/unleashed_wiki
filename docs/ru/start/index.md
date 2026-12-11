@@ -74,7 +74,7 @@ Flipper Zero — карманный мультитул для изучения �
 
 **Работа с устройством**
 - [Управление](/ru/start/controls) — кнопки, режим для левши, горячие клавиши
-- [Рабочий стол](/ru/start/desktop) — строка состояния, ярлыки, Lock Menu, Quick Settings, Dummy Mode, Archive
+- [Рабочий стол](/ru/start/desktop) — строка состояния, ярлыки, Quick Settings, Dummy Mode, Archive
 - [Дельфин](/ru/start/dolphin) — настроение, уровни, опыт
 - [Питание и аккумулятор](/ru/start/power) — зарядка, выключение, Auto PowerOff, Limit Charge
 - [microSD-карта](/ru/start/sd-card) — выбор, форматирование, структура папок

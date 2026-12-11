@@ -72,7 +72,7 @@ Za spavanje moraju biti postavljeni **Debug** = `OFF` (**Settings → System**) 
 ## Savjeti za dulje trajanje baterije
 
 - Redovito ažurirajte firmver.
-- Isključite Bluetooth kada ga ne trebate (Lock Menu → **Turn Bluetooth Off**).
+- Isključite Bluetooth kada ga ne trebate (Quick Settings → **BT**).
 - Smanjite **LCD Backlight** i **Backlight Time** u **LCD and Notifications**.
 - Koristite kvalitetnu microSD karticu poznate marke.
 - Postavite **Auto PowerOff**.

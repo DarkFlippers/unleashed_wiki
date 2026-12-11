@@ -27,7 +27,7 @@ It is an item in the menu of a saved signal, not an entry in the Sub-GHz main me
 
 ## The five items {#items}
 
-![Signal Settings: Counter Mode, Edit Counter and Edit Button](/screens/subghz/signal_settings.png)
+![Signal Settings: Counter Mode, Edit Counter, Edit Button and Edit Frequency](/screens/subghz/signal_settings.png)
 
 | Item | What it does |
 |---|---|

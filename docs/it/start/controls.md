@@ -46,7 +46,7 @@ Tutte le combinazioni di reset e DFU, e i casi in cui ciascuna non funziona, son
 | Pulsante | Pressione breve | Pressione lunga |
 |---|---|---|
 | <kbd>OK</kbd> | Main Menu | App preferita (OK Long) |
-| <kbd>↑</kbd> | Lock Menu | **Blocca il Flipper** (con PIN se ne è impostato uno) |
+| <kbd>↑</kbd> | Quick Settings | **Blocca il Flipper** (con PIN se ne è impostato uno) |
 | <kbd>↓</kbd> | Archive | Informazioni sul dispositivo / schermata di debug |
 | <kbd>←</kbd> | App preferita (Left Short), per impostazione predefinita il menu Apps | App preferita (Left Long) |
 | <kbd>→</kbd> | Passport (o l'app assegnata) | App preferita (Right Long) |
@@ -60,9 +60,9 @@ Tenendo premuto <kbd>↑</kbd> sul desktop il dispositivo si blocca immediatamen
 Nel firmware stock il blocco si attiva dal Lock Menu.
 :::
 
-Una pressione breve di <kbd>↑</kbd> apre il Lock Menu:
+Una pressione breve di <kbd>↑</kbd> apre le Quick Settings:
 
-![Lock Menu: Turn Bluetooth On selezionato, con Mute e Dummy Mode sotto](/screens/desktop/lock_menu.png)
+![Quick Settings: cursori Brightness e Volume a sinistra, selettori BT, Dummy, Vibro, Mute, Right e Stealth a destra](/screens/desktop/quick_settings.png)
 
 Se è impostato un PIN, il Flipper lo chiede prima di sbloccarsi. Le frecce digitano il codice, <kbd>BACK</kbd> lo
 cancella e <kbd>OK</kbd> conferma:

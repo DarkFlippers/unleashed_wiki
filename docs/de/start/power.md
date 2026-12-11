@@ -82,7 +82,7 @@ Für den Schlafmodus müssen **Debug** = `OFF` (**Settings → System**) und **L
 ## Tipps für längere Akkulaufzeit
 
 - Halte die Firmware aktuell.
-- Schalte Bluetooth aus, wenn du es nicht brauchst (Lock Menu → **Turn Bluetooth Off**).
+- Schalte Bluetooth aus, wenn du es nicht brauchst (Quick Settings → **BT**).
 - Reduziere **LCD Backlight** und **Backlight Time** unter **LCD and Notifications**.
 - Verwende eine gute microSD-Karte eines Markenherstellers.
 - Setze **Auto PowerOff**.

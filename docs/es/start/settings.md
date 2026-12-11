@@ -118,7 +118,7 @@ Ponlo en `None` si no usas módulos de ese tipo. Así se ahorra energía y el Fl
 | **. Start** | `17:00` … `23:30` | Inicio de la franja nocturna (bloqueado mientras Night Shift esté en `OFF`) |
 | **. End** | `05:00` … `11:30` | Fin de la franja nocturna |
 | **LED Brightness** | `0%` … `100%` | Brillo del LED de estado |
-| **Volume** | `0%` … `100%` | Volumen del altavoz (`Stealth` cuando está silenciado desde el Lock Menu) |
+| **Volume** | `0%` … `100%` | Volumen del altavoz (`Stealth` cuando está activado en Quick Settings) |
 | **Vibro** | `OFF` / `ON` | Vibración (`Stealth` cuando está silenciada) |
 | **LCD Inversion** | `OFF` / `ON` | Invierte los colores de la pantalla |
 | **RGB Mod Settings** | → submenú | Solo para los Flipper con el **mod de hardware** de retroiluminación RGB |

@@ -80,7 +80,7 @@ Sleep needs **Debug** = `OFF` (**Settings → System**) and **Listen UART** = `N
 ## Tips for longer battery life
 
 - Keep the firmware up to date.
-- Turn Bluetooth off when you don't need it (Lock Menu → **Turn Bluetooth Off**).
+- Turn Bluetooth off when you don't need it (Quick Settings → **BT**).
 - Lower **LCD Backlight** and **Backlight Time** in **LCD and Notifications**.
 - Use a good branded microSD card.
 - Set **Auto PowerOff**.

@@ -23,7 +23,7 @@ To je stavka u izborniku spremljenog signala, a ne stavka u glavnom izborniku Su
 
 ## Pet stavki {#items}
 
-![Signal Settings: Counter Mode, Edit Counter i Edit Button](/screens/subghz/signal_settings.png)
+![Signal Settings: Counter Mode, Edit Counter, Edit Button i Edit Frequency](/screens/subghz/signal_settings.png)
 
 | Stavka | Što radi |
 |---|---|

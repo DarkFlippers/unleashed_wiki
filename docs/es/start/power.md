@@ -82,7 +82,7 @@ La suspensión requiere **Debug** = `OFF` (**Settings → System**) y **Listen U
 ## Consejos para que la batería dure más
 
 - Mantén el firmware actualizado.
-- Desactiva el Bluetooth cuando no lo necesites (Lock Menu → **Turn Bluetooth Off**).
+- Desactiva el Bluetooth cuando no lo necesites (Quick Settings → **BT**).
 - Baja **LCD Backlight** y **Backlight Time** en **LCD and Notifications**.
 - Usa una tarjeta microSD de marca y de buena calidad.
 - Configura **Auto PowerOff**.

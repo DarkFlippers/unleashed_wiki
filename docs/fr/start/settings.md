@@ -118,7 +118,7 @@ mettre en veille.
 | **. Start** | `17:00` … `23:30` | Début de la plage nocturne (verrouillé quand Night Shift est sur `OFF`) |
 | **. End** | `05:00` … `11:30` | Fin de la plage nocturne |
 | **LED Brightness** | `0%` … `100%` | Luminosité de la LED d'état |
-| **Volume** | `0%` … `100%` | Volume du haut-parleur (`Stealth` quand le son est coupé depuis le Lock Menu) |
+| **Volume** | `0%` … `100%` | Volume du haut-parleur (`Stealth` quand le mode furtif est activé dans Quick Settings) |
 | **Vibro** | `OFF` / `ON` | Vibration (`Stealth` quand elle est coupée) |
 | **LCD Inversion** | `OFF` / `ON` | Inverse les couleurs de l'écran |
 | **RGB Mod Settings** | → sous-menu | Uniquement pour les Flipper équipés du **mod matériel** de rétroéclairage RGB |

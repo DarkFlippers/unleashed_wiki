@@ -83,7 +83,7 @@ scarica più in fretta.
 ## Consigli per una maggiore autonomia
 
 - Tieni il firmware aggiornato.
-- Disattiva il Bluetooth quando non ti serve (Lock Menu → **Turn Bluetooth Off**).
+- Disattiva il Bluetooth quando non ti serve (Quick Settings → **BT**).
 - Abbassa **LCD Backlight** e **Backlight Time** in **LCD and Notifications**.
 - Usa una scheda microSD di marca e di buona qualità.
 - Imposta **Auto PowerOff**.

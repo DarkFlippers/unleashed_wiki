@@ -82,7 +82,7 @@ Limit Charge корисний, якщо Фліппер майже весь де�
 ## Як продовжити час роботи
 
 - Тримайте прошивку актуальною.
-- Вимикайте Bluetooth, коли він не потрібен (Lock Menu → **Turn Bluetooth Off**).
+- Вимикайте Bluetooth, коли він не потрібен (Quick Settings → **BT**).
 - Зменште **LCD Backlight** і **Backlight Time** у розділі **LCD and Notifications**.
 - Користуйтеся якісною брендованою карткою microSD.
 - Налаштуйте **Auto PowerOff**.

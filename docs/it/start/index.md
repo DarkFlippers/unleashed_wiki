@@ -74,7 +74,7 @@ community). I dettagli sono in [Installare Unleashed](/it/start/install#which-fi
 
 **Usare il dispositivo**
 - [Comandi](/it/start/controls): pulsanti, modalità per mancini, scorciatoie
-- [Desktop](/it/start/desktop): barra di stato, scorciatoie, Lock Menu, Quick Settings, Dummy Mode, Archive
+- [Desktop](/it/start/desktop): barra di stato, scorciatoie, Quick Settings, Dummy Mode, Archive
 - [Il delfino](/it/start/dolphin): umore, livelli e XP
 - [Alimentazione e batteria](/it/start/power): ricarica, spegnimento, Auto PowerOff, Limit Charge
 - [Scheda microSD](/it/start/sd-card): scelta, formattazione, struttura delle cartelle

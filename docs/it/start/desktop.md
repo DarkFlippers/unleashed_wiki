@@ -80,6 +80,8 @@ Premi <kbd>↑</kbd> sul desktop per aprire il pannello **Quick Settings** a sch
 sostituisce il vecchio Lock Menu a due pagine). Usa le frecce per spostarti tra i due cursori verticali a sinistra e
 la griglia di selettori 2×3 a destra:
 
+![Quick Settings: cursori Brightness e Volume a sinistra, selettori BT, Dummy, Vibro, Mute, Right e Stealth a destra](/screens/desktop/quick_settings.png)
+
 - Cursori **Brightness** e **Volume** — quando un cursore è selezionato, premi <kbd>↑</kbd>/<kbd>↓</kbd> per
   regolare direttamente a passi del 5 % (il volume riproduce un breve beep al nuovo livello).
 - **Griglia di selettori** (premi <kbd>OK</kbd> per attivare/disattivare):

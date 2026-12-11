@@ -44,7 +44,7 @@ Sve kombinacije za resetiranje i DFU, kao i slučajevi kada pojedina ne radi, na
 | Gumb | Kratki pritisak | Dugi pritisak |
 |---|---|---|
 | <kbd>OK</kbd> | Main Menu | Omiljena aplikacija (OK Long) |
-| <kbd>↑</kbd> | Lock Menu | **Zaključavanje Flippera** (s PIN-om ako je postavljen) |
+| <kbd>↑</kbd> | Quick Settings | **Zaključavanje Flippera** (s PIN-om ako je postavljen) |
 | <kbd>↓</kbd> | Archive | Zaslon s informacijama o uređaju / debug zaslon |
 | <kbd>←</kbd> | Omiljena aplikacija (Left Short), zadano izbornik Apps | Omiljena aplikacija (Left Long) |
 | <kbd>→</kbd> | Passport (ili dodijeljena aplikacija) | Omiljena aplikacija (Right Long) |
@@ -57,9 +57,9 @@ Držanje <kbd>↑</kbd> na radnoj površini odmah zaključava uređaj (s PIN-om 
 zaključavate iz izbornika Lock Menu.
 :::
 
-Kratki <kbd>↑</kbd> otvara Lock Menu:
+Kratki <kbd>↑</kbd> otvara Quick Settings:
 
-![Lock Menu: odabrano Turn Bluetooth On, ispod toga Mute i Dummy Mode](/screens/desktop/lock_menu.png)
+![Quick Settings: klizači Brightness i Volume s lijeve strane, prekidači BT, Dummy, Vibro, Mute, Right i Stealth s desne strane](/screens/desktop/quick_settings.png)
 
 Ako je postavljen PIN, Flipper ga traži prije otključavanja. Strelice unose kôd, <kbd>BACK</kbd> ga briše, a
 <kbd>OK</kbd> potvrđuje:

@@ -80,6 +80,8 @@ Drücke <kbd>↑</kbd> auf dem Desktop, um das einseitige **Quick-Settings**-Pan
 das alte zweiseitige Lock Menu). Mit den Pfeiltasten bewegst du dich zwischen den beiden vertikalen Reglern links und
 dem 2×3-Schalterraster rechts:
 
+![Quick Settings: Regler für Brightness und Volume links, Schalter für BT, Dummy, Vibro, Mute, Right und Stealth rechts](/screens/desktop/quick_settings.png)
+
 - Regler **Brightness** & **Volume** — ist ein Regler fokussiert, stellst du ihn mit <kbd>↑</kbd>/<kbd>↓</kbd> direkt
   in 5-%-Schritten ein (bei Volume ertönt ein kurzer Piepton in der neuen Lautstärke).
 - **Schalterraster** (mit <kbd>OK</kbd> umschalten):
