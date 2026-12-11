@@ -7,7 +7,7 @@ sources: [flipper-docs, unleashed-src, unleashed-readme]
 # Bureau
 
 Le bureau est l'écran d'accueil. Votre [dauphin](/fr/start/dolphin) y habite, et une barre d'état court en haut de
-l'écran. Depuis le bureau, un simple appui sur une touche ouvre le menu principal, l'Archive, le Lock Menu et vos
+l'écran. Depuis le bureau, un simple appui sur une touche ouvre le menu principal, l'Archive, Quick Settings et vos
 applications favorites.
 
 ## Barre d'état
@@ -20,7 +20,7 @@ La ligne du haut affiche de petites icônes :
 | Carte SD | microSD montée. Une icône barrée signifie que la carte n'a pas pu être montée : voir [Carte microSD](/fr/start/sd-card) |
 | Bluetooth | Le BLE est activé. Une icône différente signale qu'un appareil est connecté |
 | Cadenas | Le Flipper est verrouillé |
-| Haut-parleur barré | Mode furtif : son et vibration désactivés (voir [Lock Menu](#lock-menu)) |
+| Haut-parleur barré | Mode furtif : son et vibration désactivés (voir [Quick Settings](#lock-menu)) |
 | PC | Connecté à qFlipper / Flipper Lab en USB |
 | Manette | Le Dummy Mode est activé |
 | Module | Un module d'extension est connecté |
@@ -39,7 +39,7 @@ La ligne du haut affiche de petites icônes :
 | Bouton | Appui court | Appui long |
 |---|---|---|
 | <kbd>OK</kbd> | **Main Menu** | Favorite App - Ok Long |
-| <kbd>↑</kbd> | **Lock Menu** | **Verrouillage** (avec le PIN s'il est défini) |
+| <kbd>↑</kbd> | **Quick Settings** | **Verrouillage** (avec le PIN s'il est défini) |
 | <kbd>↓</kbd> | **Archive** | Écran d'informations / de débogage de l'appareil |
 | <kbd>←</kbd> | Favorite App - Left Short (menu **Apps** par défaut) | Favorite App - Left Long |
 | <kbd>→</kbd> | **Passport** par défaut (Favorite App - Right Short) | Favorite App - Right Long |
@@ -75,26 +75,27 @@ regroupées par catégorie), suivi de **Sub-GHz**, **125 kHz RFID**, **NFC**, **
 `/ext/apps_data/loader/plugins/` (fichiers commençant par `menu_style_`). `Default` correspond à la liste intégrée.
 :::
 
-## Lock Menu {#lock-menu}
+## Quick Settings {#lock-menu}
 
-Appuyez sur <kbd>↑</kbd> depuis le bureau. Déplacez-vous avec <kbd>↑</kbd>/<kbd>↓</kbd> et appuyez sur <kbd>OK</kbd> :
+Appuyez sur <kbd>↑</kbd> depuis le bureau pour ouvrir le panneau **Quick Settings** sur un seul écran d'Unleashed (qui
+remplace l'ancien Lock Menu en deux pages). Utilisez les flèches pour vous déplacer entre les deux curseurs verticaux à
+gauche et la grille d'interrupteurs 2×3 à droite :
 
-| Entrée | Effet |
+- **Curseurs Luminosité et Volume** — lorsqu'un curseur est sélectionné, appuyez sur <kbd>↑</kbd>/<kbd>↓</kbd> pour
+  ajuster directement par pas de 5 % (le volume émet un bref bip au nouveau niveau).
+- **Grille d'interrupteurs** (appuyez sur <kbd>OK</kbd> pour basculer) :
+
+| Interrupteur | Rôle |
 |---|---|
-| **Turn Bluetooth On / Off** | Active ou désactive le BLE sans passer par les réglages |
-| **Mute / Unmute** | Mode furtif : plus de son ni de vibration. Les réglages **Volume** et **Vibro** affichent `Stealth` tant qu'il est actif |
-| **Dummy Mode / Default Mode** | Entrer dans le [Dummy Mode](#dummy-mode) ou en sortir |
+| **`BT`** | Active ou désactive le Bluetooth (BLE) sans passer par les réglages |
+| **`Dummy`** | Active ou quitte le [Dummy Mode](#dummy-mode) |
+| **`Vibro`** | Active ou désactive la vibration |
+| **`Mute`** | Coupe le volume à 0 % ou restaure le niveau précédent |
+| **`Left` / `Right`** | Bascule l'orientation de la main (gaucher / droitier) |
+| **`Stealth`** | Mode furtif : désactive simultanément le son et la vibration |
 
-Appuyez sur <kbd>←</kbd> ou <kbd>→</kbd> dans le Lock Menu pour ouvrir la seconde page, **Quick Settings** :
-
-| Entrée | Commande |
-|---|---|
-| Luminosité | <kbd>OK</kbd> pour éditer, puis <kbd>←</kbd>/<kbd>→</kbd> (ou <kbd>↑</kbd>/<kbd>↓</kbd>), par pas de 5 % |
-| Volume | Idem. Un bref bip est joué pour que vous entendiez le nouveau niveau |
-| Vibro | <kbd>OK</kbd> l'active ou le désactive immédiatement |
-
-<kbd>BACK</kbd> quitte l'entrée en cours d'édition, et un second <kbd>BACK</kbd> quitte la page. Les modifications
-vont dans les mêmes réglages que **LCD and Notifications**.
+Appuyez sur <kbd>BACK</kbd> pour fermer le panneau. Les modifications sont enregistrées dans les mêmes réglages système
+que **LCD and Notifications**.
 
 ::: tip Unleashed
 Dans Unleashed, le **verrouillage lui-même** s'obtient par un appui long sur <kbd>↑</kbd> depuis le bureau : avec le
@@ -120,13 +121,13 @@ conservés.
 
 ## Dummy Mode {#dummy-mode}
 
-Le Dummy Mode transforme le Flipper en jouet. La plupart des fonctions sont masquées et les boutons lancent les applications de votre choix, par exemple des jeux. Activez-le dans **Lock Menu → Dummy Mode**, et désactivez-le avec **Lock Menu → Default Mode**.
+Le Dummy Mode transforme le Flipper en jouet. La plupart des fonctions sont masquées et les boutons lancent les applications de votre choix, par exemple des jeux. Activez-le et désactivez-le avec **`Dummy`** dans [Quick Settings](#lock-menu) (<kbd>↑</kbd> depuis le bureau).
 
 En Dummy Mode, chaque bouton peut lancer sa propre application. Configurez-les dans **Settings → Desktop** :
 
 `DummyMode - Left`, `- Left Long`, `- Right`, `- Right Long`, `- Up Long`, `- Down`, `- Down Long`, `- Ok`, `- Ok Long`.
 
-Un bouton non affecté ouvre le Passport. Un appui court sur <kbd>↑</kbd> ouvre toujours le Lock Menu. Si
+Un bouton non affecté ouvre le Passport. Un appui court sur <kbd>↑</kbd> ouvre toujours Quick Settings. Si
 `DummyMode - Up Long` est réglé sur `None`, un appui long sur <kbd>↑</kbd> verrouille l'appareil.
 
 ::: tip Unleashed

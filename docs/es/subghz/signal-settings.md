@@ -6,9 +6,10 @@ sources: [unleashed-src]
 ---
 # Signal Settings
 
-**Signal Settings** edita una señal que ya has guardado: su modo de contador, su contador rodante actual y su código
-de botón. Es una pantalla pequeña para usuarios avanzados, oculta mientras Debug esté desactivado, y casi todo lo que
-hace funciona solo con los pocos protocolos que admiten [modos de contador](/es/subghz/counter-mode).
+**Signal Settings** edita una señal que ya has guardado: su modo de contador, su contador rodante actual, su código
+de botón y su frecuencia y modulación. Es una pantalla pequeña para usuarios avanzados, oculta mientras Debug esté
+desactivado; los controles de contador y botón funcionan en los protocolos compatibles, mientras que `Edit Frequency` y
+`Modulation` funcionan en cualquier señal guardada.
 
 ## Dónde está {#where}
 
@@ -25,7 +26,7 @@ Es un elemento del menú de una señal guardada, no una entrada del menú princi
   ([Escritorio → Pantalla de información del dispositivo](/es/start/desktop#info-screen)).
 - O bien `Settings → System → Debug` = `ON` ([Ajustes](/es/start/settings)).
 
-## Los tres elementos {#items}
+## Los cinco elementos {#items}
 
 ![Signal Settings: Counter Mode, Edit Counter y Edit Button](/screens/subghz/signal_settings.png)
 
@@ -34,6 +35,8 @@ Es un elemento del menú de una señal guardada, no una entrada del menú princi
 | `Counter Mode` | con <kbd>←</kbd>/<kbd>→</kbd> eliges `System` (modo 0) o `Mode 1` … hasta el límite del protocolo. La elección se escribe de inmediato en el fichero `.sub` como una línea `CounterMode:` y el fichero se recarga; no se transmite nada |
 | `Edit Counter` | <kbd>OK</kbd> abre una entrada hexadecimal del contador actual, encabezada `Enter <N>-bits counter in HEX` con la longitud de contador del protocolo: 4 dígitos hexadecimales (2 bytes) hasta 16 bits, 8 dígitos (4 bytes) por encima |
 | `Edit Button` | <kbd>OK</kbd> abre una entrada hexadecimal del código de botón, encabezada `Enter <N>-bits button in HEX`: siempre un byte, 2 dígitos hexadecimales |
+| `Edit Frequency` | <kbd>OK</kbd> abre un selector numérico de rueda (`MHz`, pasos de 1 kHz) para cambiar directamente el campo `Frequency:` guardado sin transmitir. Respeta el rango de frecuencias permitido por defecto o el ampliado |
+| `Modulation` | <kbd>←</kbd>/<kbd>→</kbd> selecciona un preset integrado (`AM270`, `AM650`, `FM238`, `FM476`, `FM12K`) o personalizado de `setting_user` y lo escribe en el fichero `.sub` al salir de la pantalla; no se transmite nada |
 
 El valor que tiene cada elemento en ese momento se muestra en su fila, en hexadecimal. Lo que los modos de contador
 le hacen al contador, y cómo fijar uno editando el fichero en un PC en su lugar, está en

@@ -49,6 +49,7 @@ El menú de configuración de RAW es más corto que el de Read:
 | Elemento | Valores | Significado |
 |---|---|---|
 | `Frequency` | lista de frecuencias | Frecuencia de recepción |
+| `Manual Freq` *(Debug)* | entrada con rueda (`MHz`, pasos de 1 kHz) | Solo se muestra con **Debug** activado. Permite introducir directamente una frecuencia no listada (experimental) |
 | `Modulation` | `AM270`, `AM650`, `FM238`, `FM476`, `FM12K` + personalizados | Preset de demodulación |
 | `Sound` | `OFF` / `ON` | Reproduce la señal recibida por el altavoz |
 | `RSSI Threshold:` | `-----`, `-85.0` … `-40.0` | Graba solo mientras la señal esté por encima de este nivel. `-----` = grabar todo |

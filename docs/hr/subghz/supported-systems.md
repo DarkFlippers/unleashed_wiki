@@ -65,6 +65,7 @@ Unleashed je fork, pa dekodira sve što i službeni firmver: 38 od 64 dekodera p
 | Nice One | 433.92 | AM650 | 72, dinamični | `Nice FloR-S` | `Nice One` | |
 | Nice O-Code | 433.92 | AM650 | 52/72/112, dinamični | `Nice FloR-S` | `Nice O-Code`, `Nice O-Code One`, `Nice O-Code+Crt` | koristi 16-bitni instalaterski kod, pogledajte [aplikaciju Nice O-Code](/hr/subghz/nice-o-code) |
 | Nord ICE | 433.92 | AM650 | 33, statični | `Nord ICE` | `Nord ICE` | |
+| PPA | 433.92 | AM650 | 28, statični / 56, dinamični | `PPA` | `PPA`, `PPA Static` | prilagođene tipke |
 | Prastel | 433.92, 868 | AM650 | 25, statični | | | |
 | Prastel | 433.92, 868 | AM650 | 42, dinamični | `Prastel` | `Prastel` | CAME linijsko kodiranje, ispremiješan serijski broj + brojač |
 | Proteco MOVER (TX3) | 433.92 | AM650 | 24, statični | `Proteco` | `Proteco` | |

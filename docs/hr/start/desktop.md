@@ -7,7 +7,7 @@ sources: [flipper-docs, unleashed-src, unleashed-readme]
 # Radna površina
 
 Radna površina (Desktop) je početni zaslon. Ovdje živi vaš [dupin](/hr/start/dolphin), a duž vrha proteže se statusna traka.
-S radne površine pojedinačni pritisci tipki otvaraju glavni izbornik, Archive, Lock Menu i vaše omiljene aplikacije.
+S radne površine pojedinačni pritisci tipki otvaraju glavni izbornik, Archive, Quick Settings i vaše omiljene aplikacije.
 
 ## Statusna traka
 
@@ -19,7 +19,7 @@ Gornji redak prikazuje male ikone:
 | SD kartica | microSD kartica je montirana. Prekrižena ikona znači da se kartica nije uspjela montirati: pogledajte [microSD kartica](/hr/start/sd-card) |
 | Bluetooth | BLE je uključen. Drugačija ikona znači da je uređaj povezan |
 | Lokot | Flipper je zaključan |
-| Utišani zvučnik | Nečujni način (Stealth): zvuk i vibracija su isključeni (pogledajte [Lock Menu](#lock-menu)) |
+| Utišani zvučnik | Nečujni način (Stealth): zvuk i vibracija su isključeni (pogledajte [Quick Settings](#lock-menu)) |
 | Računalo | Povezan s qFlipperom / Flipper Labom putem USB-a |
 | Gamepad | Dummy Mode je uključen |
 | Modul | Povezan je modul za proširenje |
@@ -37,7 +37,7 @@ Gornji redak prikazuje male ikone:
 | Tipka | Kratki pritisak | Dugi pritisak |
 |---|---|---|
 | <kbd>OK</kbd> | **Main Menu** | Favorite App - Ok Long |
-| <kbd>↑</kbd> | **Lock Menu** | **Lock** (uz PIN ako je postavljen) |
+| <kbd>↑</kbd> | **Quick Settings** | **Lock** (uz PIN ako je postavljen) |
 | <kbd>↓</kbd> | **Archive** | Zaslon s informacijama o uređaju / debugiranjem |
 | <kbd>←</kbd> | Favorite App - Left Short (zadano izbornik **Apps**) | Favorite App - Left Long |
 | <kbd>→</kbd> | Zadano **Passport** (Favorite App - Right Short) | Favorite App - Right Long |
@@ -71,26 +71,23 @@ odmah skače na **Settings**.
 `/ext/apps_data/loader/plugins/` (datoteke koje počinju s `menu_style_`). `Default` je ugrađeni popis.
 :::
 
-## Lock Menu {#lock-menu}
+## Quick Settings {#lock-menu}
 
-Pritisnite <kbd>↑</kbd> na radnoj površini. Pomičite se pomoću <kbd>↑</kbd>/<kbd>↓</kbd> i pritisnite <kbd>OK</kbd>:
+Pritisnite <kbd>↑</kbd> na radnoj površini za otvaranje Unleashedove ploče **Quick Settings** na jednom zaslonu (zamjenjuje stari Lock Menu na dvije stranice). Strelicama se krećite između dvaju okomitih klizača s lijeve strane i mreže prekidača 2×3 s desne strane:
 
-| Stavka | Što radi |
+- Klizači **Brightness** i **Volume** — dok je klizač u fokusu, pritišćite <kbd>↑</kbd>/<kbd>↓</kbd> za izravno podešavanje u koracima od 5 % (glasnoća reproducira kratki zvučni signal na novoj razini).
+- **Mreža prekidača** (pritisnite <kbd>OK</kbd> za uključivanje/isključivanje):
+
+| Prekidač | Što radi |
 |---|---|
-| **Turn Bluetooth On / Off** | Uključuje ili isključuje BLE bez ulaska u Settings |
-| **Mute / Unmute** | Nečujni način (Stealth): bez zvuka i bez vibracije. Postavke **Volume** i **Vibro** prikazuju `Stealth` dok je uključen |
-| **Dummy Mode / Default Mode** | Ulazak ili izlazak iz načina [Dummy Mode](#dummy-mode) |
+| **`BT`** | Uključuje ili isključuje Bluetooth (BLE) bez ulaska u Settings |
+| **`Dummy`** | Ulazi ili izlazi iz načina [Dummy Mode](#dummy-mode) |
+| **`Vibro`** | Uključuje ili isključuje vibraciju |
+| **`Mute`** | Utišava glasnoću na 0 % ili vraća prethodnu razinu |
+| **`Left` / `Right`** | Prebacuje orijentaciju ruke (lijevom rukom / desnom rukom) |
+| **`Stealth`** | Nečujni način (Stealth): istodobno isključuje zvuk i vibraciju |
 
-Pritisnite <kbd>←</kbd> ili <kbd>→</kbd> u izborniku Lock Menu za otvaranje druge stranice, **Quick Settings**:
-
-| Stavka | Upravljanje |
-|---|---|
-| Brightness | <kbd>OK</kbd> za uređivanje, zatim <kbd>←</kbd>/<kbd>→</kbd> (ili <kbd>↑</kbd>/<kbd>↓</kbd>), u koracima od 5 % |
-| Volume | Isto. Čuje se kratki zvučni signal kako biste čuli novu razinu |
-| Vibro | <kbd>OK</kbd> odmah uključuje ili isključuje |
-
-<kbd>BACK</kbd> napušta stavku koja se uređuje, a drugi <kbd>BACK</kbd> zatvara stranicu. Promjene se spremaju u iste
-postavke kao **LCD and Notifications**.
+Pritisnite <kbd>BACK</kbd> za zatvaranje ploče. Promjene se spremaju u iste postavke sustava kao **LCD and Notifications**.
 
 ::: tip Unleashed
 U firmveru Unleashed, **samo zaključavanje** izvodi se dugim pritiskom tipke <kbd>↑</kbd> na radnoj površini: s PIN-om ako je postavljen, ili kao obično zaključavanje inače.
@@ -112,13 +109,13 @@ Datoteke na microSD kartici ostaju sačuvane.
 
 ## Dummy Mode {#dummy-mode}
 
-Dummy Mode pretvara Flipper u igračku. Većina funkcija je skrivena, a tipke pokreću aplikacije koje sami odaberete, poput igara. Uključite ga u **Lock Menu → Dummy Mode**, a isključite putem **Lock Menu → Default Mode**.
+Dummy Mode pretvara Flipper u igračku. Većina funkcija je skrivena, a tipke pokreću aplikacije koje sami odaberete, poput igara. Uključujte ga i isključujte pomoću **`Dummy`** u [Quick Settings](#lock-menu) (<kbd>↑</kbd> na radnoj površini).
 
 U načinu Dummy Mode svaka tipka može pokrenuti vlastitu aplikaciju. Postavite ih u **Settings → Desktop**:
 
 `DummyMode - Left`, `- Left Long`, `- Right`, `- Right Long`, `- Up Long`, `- Down`, `- Down Long`, `- Ok`, `- Ok Long`.
 
-Nedodijeljena tipka otvara Passport. Kratki pritisak <kbd>↑</kbd> i dalje otvara Lock Menu. Ako je `DummyMode - Up Long` postavljen
+Nedodijeljena tipka otvara Passport. Kratki pritisak <kbd>↑</kbd> i dalje otvara Quick Settings. Ako je `DummyMode - Up Long` postavljen
 na `None`, dugi pritisak <kbd>↑</kbd> zaključava uređaj.
 
 ::: tip Unleashed

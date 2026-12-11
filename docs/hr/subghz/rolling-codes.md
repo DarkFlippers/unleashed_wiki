@@ -88,7 +88,7 @@ Protokoli s prilagođenim gumbima u trenutačnom firmveru (broj = koliko dodatni
 | Proteco | 3 | GangQi | 3 |
 | Hollarm | 3 | Beninca ARC | 2 |
 | Hay21 | 2 | FAAC SLH / Genius | 1 (programiranje) |
-| Somfy Keytis | 1 (`Prog`) | | |
+| Somfy Keytis | 1 (`Prog`) | PPA | 3 |
 
 ## Povećanje brojača {#counter-increment}
 

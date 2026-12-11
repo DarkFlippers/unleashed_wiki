@@ -29,11 +29,14 @@ stock firmware does still works. Below are the changes and additions compared to
   Multi-system protocols show the decoded system name (CAME, Nice FloR-S, FAAC SLH, KeeLoq): [Read](/subghz/read).
 - **Protocol names in file names**: `Radio Settings → Protocol Names = ON` names saved files with a timestamp plus the
   protocol.
-- **Custom buttons** for KeeLoq, Alutech AT4N, Nice Flor S, Somfy Telis, Security+ 2.0, CAME Atomo, BelKorn and others.
+- **Custom buttons** for KeeLoq, Alutech AT4N, Nice Flor S, Somfy Telis, Security+ 2.0, CAME Atomo, BelKorn, PPA and others.
   Use the D-pad arrow buttons to send another button code: [Using as a remote](/subghz/remote).
 - **Extended `Add manually`**: one entry per system, band picker, advanced mode with TE, guard time and other fields.
-  Create FAAC SLH, BFT Mitto, Somfy Telis, Nice Flor S, CAME Atomo and other remotes and pair them with a receiver:
+  Create FAAC SLH, BFT Mitto, Somfy Telis, Nice Flor S, CAME Atomo, PPA and other remotes and pair them with a receiver:
   [Add manually](/subghz/add-manually), [Programming a new remote](/subghz/remote-prog).
+- **Manual frequency entry & Signal Settings**: with Debug on, `Read → Config → Manual Freq` enters any non-listed
+  frequency directly, and [Signal Settings](/subghz/signal-settings) edits a saved signal's counter mode, counter,
+  button, frequency and modulation.
 - **Read RAW → More → Edit** opens a RAW file straight in Sub-GHz RAW Edit: [RAW editor](/subghz/raw-editor).
 - **Ignore filters** for noisy protocols (alarms, sensors, doorbells, key finders, Feron lights…) and debug options
   (counter increment step, debug pin output): [Sub-GHz settings](/subghz/settings).
@@ -60,6 +63,7 @@ stock firmware does still works. Below are the changes and additions compared to
 - **Many extra card parsers** (transport and city cards: Troika, Umarsh, Zolotaya Korona, Kazan, Metromoney, Moscow
   Social Card and more): [Supported cards](/nfc/supported-cards).
 - **NFC Magic 2.0** for magic cards, including Ultralight: [NFC Magic](/nfc/nfc-magic).
+- **NFC emulation traces**: with Debug on, `NFC → Debug → Emu Trace` (`OFF`/`ON`/`+Parity`) saves emulation sessions as Proxmark3 `.trace` files.
 - **T5577 app**: read, edit and write blocks, wipe or clear the password, password sniffer (`Sniff Password`): [T5577 app](/rfid/t5577-app).
 - **EM4100 DEZ 8** display format: [Reading RFID](/rfid/read).
 - **RFID and iButton fuzzers**: [RFID Fuzzer](/rfid/fuzzer), [iButton Fuzzer](/ibutton/fuzzer).
@@ -82,6 +86,7 @@ stock firmware does still works. Below are the changes and additions compared to
 - **Custom Flipper name** in **Settings → Desktop → Change Flipper Name**: [Custom name](/start/custom-name).
 - **Clock on the desktop** (`Settings → Desktop → Show Clock`) and **battery styles** (`Battery View`: Bar, %, Inv. %,
   Retro 3, Retro 5, Bar %): [Desktop](/start/desktop).
+- **Quick Settings panel (<kbd>↑</kbd> on the desktop)**: single screen with direct Brightness & Volume sliders plus `BT`, `Dummy`, `Vibro`, `Mute`, `Left`/`Right` hand and `Stealth` toggles: [Desktop](/start/desktop#lock-menu).
 - **Lock by holding <kbd>↑</kbd>** on the desktop: with the PIN if one is set, a regular lock otherwise.
 - **More games in Dummy Mode**: each arrow (short and long press) and <kbd>OK</kbd> can launch its own app.
 - **[RGB backlight mod](https://github.com/quen0n/flipperzero-firmware-rgb#readme)** support in **LCD and Notifications → RGB Mod Settings** (only for hardware-modded Flippers).

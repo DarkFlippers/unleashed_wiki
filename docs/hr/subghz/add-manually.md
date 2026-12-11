@@ -81,7 +81,7 @@ dobiti ovisi o obitelji protokola:
 | `KL: FAAC FIX`, `KL: Monarch`, `KL:Phantom(Hiland)`, `KL: DEA Mio`, `KL: Stilmatic` | `SERIAL` → `BUTTON` → `COUNTER` → `DISC.` (hop diskriminator, sprema se u polje `Seed`) |
 | FAAC SLH, Genius | `SERIAL` → `BUTTON` → `COUNTER` (32 bit) → `SEED` |
 | CAME Atomo, V2 Phoenix | `SERIAL` → `COUNTER` |
-| Alutech AT4N / AT4L, Somfy Telis/Keytis, KingGates, Beninca ARC, Jarolift, Ditec GOL4, Prastel, BelKorn, Security+2.0 | `SERIAL` → `BUTTON` → `COUNTER` |
+| Alutech AT4N / AT4L, Somfy Telis/Keytis, KingGates, Beninca ARC, Jarolift, Ditec GOL4, PPA, Prastel, BelKorn, Security+2.0 | `SERIAL` → `BUTTON` → `COUNTER` |
 | Nice FloR-S, Nice One | `SERIAL` → `BUTTON` → `COUNTER` |
 | Nice O-Code, Nice O-Code One | `SERIAL` → `BUTTON` → `COUNTER` → `IC` (instalaterski kôd) |
 | Nice O-Code+Crt | `SERIAL` → `BUTTON` → `COUNTER` → `IC` → `CERT` (traži se i iz običnog Add Manually) |
@@ -172,6 +172,8 @@ alternativni pojasevi sustava navedeni odmah nakon njega.
 | `Nord ICE` | 433.92 AM650 | | Statički |
 | `KL: Normstahl` | 433.92 AM650 | | KeeLoq |
 | `KL: Novoferm` | 433.92 AM650 | | KeeLoq |
+| `PPA` | 433.92 AM650 | | Dinamički (56 bitova) |
+| `PPA Static` | 433.92 AM650 | | Statički (28 bitova) |
 | `KL:Phantom(Hiland)` | 433.92 AM650 | | KeeLoq + diskriminator |
 | `Prastel` | 433.92 AM650 | | Dinamički (42 bita) |
 | `Princeton` | 433.92 AM650 | 315.00 AM650 | Statički (24 bita) |

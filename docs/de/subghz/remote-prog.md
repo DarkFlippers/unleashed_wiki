@@ -868,7 +868,7 @@ Das sind die Tasten einer Fernbedienung, wie `Add Manually` sie anlegt. Änderst
 
 Jeder Eintrag, der nicht in dieser Tabelle steht und oben keinen Abschnitt hat, wird auf dem einfachen Weg angelernt: **versetze den Empfänger mit seiner eigenen Taste in den Anlernmodus und drücke dann am Flipper `Send` innerhalb des Zeitfensters, das dein Hersteller angibt.**
 
-Das deckt die meisten KeeLoq-Systeme ab (Comunello, Allmatic, Motorline, Centurion, Phantom/Hiland, KEY, Jolly Motors, IronLogic, DTM Neo, Gibidi, GSN, HomeGate, Elmes, Normstahl, JCM Tech, Pujol, ET Blue, ATA PTX4, Seav, Wisniowski, Fadini, Mc Garcia, Clemsa Mutancode, Doormatic, Elvox, Verex, CAME Space, Beninca KeeLoq, Superrollo, HCS101) sowie jedes statische Protokoll, etwa CAME, Nice Flo, Marantec, Princeton, Prastel, Roger, Telcoma EDGE, Gate TX, BETT, Nord ICE, Revers RB2, Linear, Nero und [ZKTeco](/de/subghz/zkteco-cmp200).
+Das deckt die meisten KeeLoq-Systeme ab (Comunello, Allmatic, Motorline, Centurion, Phantom/Hiland, KEY, Jolly Motors, IronLogic, DTM Neo, Gibidi, GSN, HomeGate, Elmes, Normstahl, JCM Tech, Pujol, ET Blue, ATA PTX4, Seav, Wisniowski, Fadini, Mc Garcia, Clemsa Mutancode, Doormatic, Elvox, Verex, CAME Space, Beninca KeeLoq, Superrollo, HCS101) sowie jedes statische Protokoll, etwa CAME, Nice Flo, Marantec, Princeton, PPA, Prastel, Roger, Telcoma EDGE, Gate TX, BETT, Nord ICE, Revers RB2, Linear, Nero und [ZKTeco](/de/subghz/zkteco-cmp200).
 
 ## Wenn es nicht funktioniert {#troubleshooting}
 

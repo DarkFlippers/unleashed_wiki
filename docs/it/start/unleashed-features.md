@@ -35,13 +35,16 @@ con i link alle pagine della wiki che trattano ogni funzione in dettaglio.
   FAAC SLH, KeeLoq): [Read](/it/subghz/read).
 - **Nomi dei protocolli nei nomi dei file**: con `Radio Settings → Protocol Names = ON` i file salvati prendono il
   nome da un timestamp più il protocollo.
-- **Pulsanti personalizzati** per KeeLoq, Alutech AT4N, Nice Flor S, Somfy Telis, Security+ 2.0, CAME Atomo, BelKorn
+- **Pulsanti personalizzati** per KeeLoq, Alutech AT4N, Nice Flor S, Somfy Telis, Security+ 2.0, CAME Atomo, BelKorn, PPA
   e altri. Usa i tasti freccia del pad direzionale per inviare il codice di un altro pulsante:
   [Usare il Flipper come telecomando](/it/subghz/remote).
 - **`Add manually` esteso**: una voce per ogni sistema, selettore di banda, modalità avanzata con TE, guard time e
-  altri campi. Crea telecomandi FAAC SLH, BFT Mitto, Somfy Telis, Nice Flor S, CAME Atomo e altri e accoppiali con un
+  altri campi. Crea telecomandi FAAC SLH, BFT Mitto, Somfy Telis, Nice Flor S, CAME Atomo, PPA e altri e accoppiali con un
   ricevitore: [Add manually](/it/subghz/add-manually),
   [Programmare un telecomando nuovo](/it/subghz/remote-prog).
+- **Inserimento manuale della frequenza e Signal Settings**: con Debug attivo, `Read → Config → Manual Freq` inserisce
+  direttamente qualsiasi frequenza non in elenco, e [Signal Settings](/it/subghz/signal-settings) modifica modalità
+  contatore, contatore, tasto, frequenza e modulazione di un segnale salvato.
 - **Read RAW → More → Edit** apre un file RAW direttamente in Sub-GHz RAW Edit:
   [Editor RAW](/it/subghz/raw-editor).
 - **Filtri Ignore** per i protocolli rumorosi (allarmi, sensori, campanelli, cercachiavi, luci Feron…) e opzioni di
@@ -70,6 +73,7 @@ con i link alle pagine della wiki che trattano ogni funzione in dettaglio.
 - **Molti parser di card aggiuntivi** (card per i trasporti e card cittadine: Troika, Umarsh, Zolotaya Korona, Kazan,
   Metromoney, Moscow Social Card e altre): [Card supportate](/it/nfc/supported-cards).
 - **NFC Magic 2.0** per le card magic, Ultralight comprese: [NFC Magic](/it/nfc/nfc-magic).
+- **Tracce di emulazione NFC**: con Debug attivo, `NFC → Debug → Emu Trace` (`OFF`/`ON`/`+Parity`) salva le sessioni di emulazione come file `.trace` di Proxmark3.
 - **App T5577**: legge, modifica e scrive i blocchi, cancella o azzera la password, sniffer di password (`Sniff Password`):
   [App T5577](/it/rfid/t5577-app).
 - Formato di visualizzazione **EM4100 DEZ 8**: [Leggere RFID](/it/rfid/read).
@@ -97,6 +101,7 @@ con i link alle pagine della wiki che trattano ogni funzione in dettaglio.
   [Nome personalizzato](/it/start/custom-name).
 - **Orologio sul desktop** (`Settings → Desktop → Show Clock`) e **stili della batteria** (`Battery View`: Bar, %,
   Inv. %, Retro 3, Retro 5, Bar %): [Desktop](/it/start/desktop).
+- **Pannello Quick Settings (<kbd>↑</kbd> sul desktop)**: schermata singola con cursori diretti di Brightness e Volume più i selettori `BT`, `Dummy`, `Vibro`, `Mute`, mano `Left`/`Right` e `Stealth`: [Desktop](/it/start/desktop#lock-menu).
 - **Blocco tenendo premuto <kbd>↑</kbd>** sul desktop: con il PIN se ne è impostato uno, altrimenti blocco normale.
 - **Più giochi in Dummy Mode**: ogni freccia (pressione breve e lunga) e <kbd>OK</kbd> possono avviare la propria app.
 - Supporto per la **[mod di retroilluminazione RGB](https://github.com/quen0n/flipperzero-firmware-rgb#readme)** in **LCD and Notifications → RGB Mod Settings** (solo per i Flipper

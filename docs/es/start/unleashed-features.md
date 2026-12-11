@@ -35,12 +35,15 @@ con enlaces a las páginas de la wiki que cubren cada función en detalle.
   [Read](/es/subghz/read).
 - **Nombres de protocolo en los nombres de archivo**: con `Radio Settings → Protocol Names = ON`, los archivos
   guardados llevan una marca de tiempo más el protocolo.
-- **Botones personalizados** para KeeLoq, Alutech AT4N, Nice Flor S, Somfy Telis, Security+ 2.0, CAME Atomo, BelKorn
-  y otros. Usa las flechas de la cruceta para enviar el código de otro botón: [Usarlo como mando](/es/subghz/remote).
+- **Botones personalizados** para KeeLoq, Alutech AT4N, Nice Flor S, Somfy Telis, Security+ 2.0, CAME Atomo, BelKorn,
+  PPA y otros. Usa las flechas de la cruceta para enviar el código de otro botón: [Usarlo como mando](/es/subghz/remote).
 - **`Add manually` ampliado**: una entrada por sistema, selector de banda, modo avanzado con TE, tiempo de guarda y
-  otros campos. Crea mandos FAAC SLH, BFT Mitto, Somfy Telis, Nice Flor S, CAME Atomo y otros, y emparéjalos con un
+  otros campos. Crea mandos FAAC SLH, BFT Mitto, Somfy Telis, Nice Flor S, CAME Atomo, PPA y otros, y emparéjalos con un
   receptor: [Add manually](/es/subghz/add-manually),
   [Programar un mando nuevo](/es/subghz/remote-prog).
+- **Entrada manual de frecuencia y Signal Settings**: con Debug activado, `Read → Config → Manual Freq` introduce
+  directamente cualquier frecuencia que no esté en la lista, y [Signal Settings](/es/subghz/signal-settings) edita el
+  modo de contador, el contador, el botón, la frecuencia y la modulación de una señal guardada.
 - **Read RAW → More → Edit** abre un archivo RAW directamente en Sub-GHz RAW Edit:
   [Editor RAW](/es/subghz/raw-editor).
 - **Filtros de ignorado** para los protocolos ruidosos (alarmas, sensores, timbres, buscadores de llaves, luces
@@ -71,6 +74,8 @@ con enlaces a las páginas de la wiki que cubren cada función en detalle.
 - **Muchos parsers de tarjetas adicionales** (tarjetas de transporte y de ciudad: Troika, Umarsh, Zolotaya Korona,
   Kazan, Metromoney, tarjeta social de Moscú y más): [Tarjetas compatibles](/es/nfc/supported-cards).
 - **NFC Magic 2.0** para las tarjetas magic, incluidas las Ultralight: [NFC Magic](/es/nfc/nfc-magic).
+- **Trazas de emulación NFC**: con Debug activado, `NFC → Debug → Emu Trace` (`OFF`/`ON`/`+Parity`) guarda las sesiones
+  de emulación como archivos `.trace` de Proxmark3.
 - **Aplicación T5577**: leer, editar y escribir bloques, borrar o limpiar la contraseña y sniffer de contraseñas (`Sniff Password`): [Aplicación T5577](/es/rfid/t5577-app).
 - Formato de visualización **EM4100 DEZ 8**: [Leer RFID](/es/rfid/read).
 - **Fuzzers de RFID e iButton**: [RFID Fuzzer](/es/rfid/fuzzer), [iButton Fuzzer](/es/ibutton/fuzzer).
@@ -98,6 +103,9 @@ con enlaces a las páginas de la wiki que cubren cada función en detalle.
   [Nombre personalizado](/es/start/custom-name).
 - **Reloj en el escritorio** (`Settings → Desktop → Show Clock`) y **estilos de batería** (`Battery View`: Bar, %,
   Inv. %, Retro 3, Retro 5, Bar %): [Escritorio](/es/start/desktop).
+- **Panel Quick Settings (<kbd>↑</kbd> en el escritorio)**: pantalla única con deslizadores directos de brillo y
+  volumen además de los interruptores `BT`, `Dummy`, `Vibro`, `Mute`, mano `Left`/`Right` y `Stealth`:
+  [Escritorio](/es/start/desktop#lock-menu).
 - **Bloqueo manteniendo <kbd>↑</kbd>** en el escritorio: con el PIN si hay uno configurado, o un bloqueo normal si
   no.
 - **Más juegos en el Dummy Mode**: cada flecha (pulsación corta y larga) y <kbd>OK</kbd> pueden lanzar su propia

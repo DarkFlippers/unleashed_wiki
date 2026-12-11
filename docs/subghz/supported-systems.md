@@ -73,6 +73,7 @@ to **send** rolling-code protocols, with [custom buttons](/subghz/rolling-codes#
 | Nice One | 433.92 | AM650 | 72, dynamic | `Nice FloR-S` | `Nice One` | |
 | Nice O-Code | 433.92 | AM650 | 52/72/112, dynamic | `Nice FloR-S` | `Nice O-Code`, `Nice O-Code One`, `Nice O-Code+Crt` | keyed by 16-bit installer code, see [Nice O-Code app](/subghz/nice-o-code) |
 | Nord ICE | 433.92 | AM650 | 33, static | `Nord ICE` | `Nord ICE` | |
+| PPA | 433.92 | AM650 | 28, static / 56, dynamic | `PPA` | `PPA`, `PPA Static` | custom buttons |
 | Prastel | 433.92, 868 | AM650 | 25, static | | | |
 | Prastel | 433.92, 868 | AM650 | 42, dynamic | `Prastel` | `Prastel` | CAME line coding, scrambled serial + counter |
 | Proteco MOVER (TX3) | 433.92 | AM650 | 24, static | `Proteco` | `Proteco` | |

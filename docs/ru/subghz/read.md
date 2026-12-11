@@ -66,6 +66,7 @@ sources: [unleashed-src, unleashed-readme, unleashed-docs, flipper-docs]
 | Пункт | Значения | Что делает |
 |---|---|---|
 | `Frequency` | список из [Частот](/ru/subghz/frequencies) | Фиксированная частота приёма. При включённом хоппинге показывает ` -----` |
+| `Manual Freq` *(Debug)* | ввод колесом (`МГц`, шаг 1 кГц) | Показывается только при включённом **Debug**. Позволяет вручную задать частоту не из списка (экспериментально) |
 | `Modulation` | `AM270`, `AM650`, `FM238`, `FM476`, `FM12K` + свои пресеты | Пресет демодуляции. Большинству пультов подходит `AM650` |
 | `Hopping` / `Hopping RSSI` | `OFF`, `-90dBm` … `-40dBm` | Перебор частот хоппинга (315, 390, 430.5, 433.92, 434.42, 868.35 МГц). Значение — уровень RSSI, при котором перебор останавливается на частоте |
 | `Bin RAW` | `OFF` / `ON` | Работает как обычный RAW, но старается отсечь лишние паузы и шум и напрямую извлечь только переданные байты (без разбора и расшифровки — включая заголовки, конечные байты и т. п.). Может ловить **любой** сигнал, даже шум, а не только статические пульты. Полезно для более чистой записи неподдерживаемых **статических** пультов; держите кнопку чуть дольше, чтобы накопилось достаточно данных. **Не** используйте BinRAW для записей, отправляемых разработчикам Unleashed — для этого нужен [Read RAW](/ru/subghz/read-raw) |
@@ -105,7 +106,7 @@ sources: [unleashed-src, unleashed-readme, unleashed-docs, flipper-docs]
 ::: tip Unleashed
 Для многих протоколов стрелки отправляют **тот же пульт с другим кодом кнопки** — один сохранённый файл работает как
 весь пульт. Поддерживаются, в частности: KeeLoq, Alutech AT-4N, Nice Flor-S, Somfy Telis/Keytis, Security+ 2.0,
-CAME Atomo, FAAC SLH, BelKorn, Beninca ARC, Ditec GOL4, Jarolift, KingGates Stylo 4k, V2 Phoenix, Prastel, Roger,
+CAME Atomo, FAAC SLH, BelKorn, Beninca ARC, Ditec GOL4, Jarolift, KingGates Stylo 4k, V2 Phoenix, PPA, Prastel, Roger,
 Nord ICE, Princeton, Proteco, Dooya, Hay21, GangQi, Hollarm. Пока стрелка удерживается, справа на экране виден
 отправляемый код кнопки. Какая стрелка какой кнопке соответствует — зависит от протокола, см.
 [Динамические коды](/ru/subghz/rolling-codes) и [Привязка нового пульта](/ru/subghz/remote-prog).

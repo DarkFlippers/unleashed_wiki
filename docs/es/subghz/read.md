@@ -68,6 +68,7 @@ Pulsa <kbd>←</kbd> **Config** en la pantalla de Read:
 | Elemento | Valores | Qué hace |
 |---|---|---|
 | `Frequency` | lista de [Frecuencias](/es/subghz/frequencies) | Frecuencia fija de recepción. Muestra ` -----` mientras el salto está activado |
+| `Manual Freq` *(Debug)* | entrada con rueda (`MHz`, pasos de 1 kHz) | Solo se muestra con **Debug** activado. Permite introducir directamente una frecuencia no listada (experimental) |
 | `Modulation` | `AM270`, `AM650`, `FM238`, `FM476`, `FM12K` + presets personalizados | Preset de demodulación. `AM650` encaja con la mayoría de los mandos |
 | `Hopping` / `Hopping RSSI` | `OFF`, `-90dBm` … `-40dBm` | Recorre la lista del hopper (315, 390, 430.5, 433.92, 434.42, 868.35 MHz). El valor es el nivel de RSSI que detiene el salto en una frecuencia |
 | `Bin RAW` | `OFF` / `ON` | Funciona como RAW normal, pero intenta eliminar pausas innecesarias y ruido para extraer directamente solo los bytes transmitidos (sin analizar ni descifrar: incluye cabeceras, bytes finales, etc.). Puede captar **cualquier** señal, incluso ruido, no solo mandos estáticos. Útil para guardar una captura más limpia de mandos **estáticos** no compatibles; mantén el botón algo más de tiempo para acumular datos suficientes. **No** uses BinRAW para capturas destinadas a los desarrolladores de Unleashed: usa [Read RAW](/es/subghz/read-raw) en su lugar |
@@ -108,7 +109,7 @@ datos de la clave, la frecuencia, la modulación y `R: Int` / `R: Ext` (qué rad
 En muchos protocolos las teclas de flecha envían el **mismo mando con otro código de botón**, así que un único
 fichero guardado se comporta como el mando completo. Entre los protocolos compatibles están: KeeLoq, Alutech AT-4N,
 Nice Flor-S, Somfy Telis/Keytis, Security+ 2.0, CAME Atomo, FAAC SLH, BelKorn, Beninca ARC, Ditec GOL4, Jarolift,
-KingGates Stylo 4k, V2 Phoenix, Prastel, Roger, Nord ICE, Princeton, Proteco, Dooya, Hay21, GangQi, Hollarm.
+KingGates Stylo 4k, V2 Phoenix, PPA, Prastel, Roger, Nord ICE, Princeton, Proteco, Dooya, Hay21, GangQi, Hollarm.
 Mientras se mantiene una flecha, el código de botón enviado se muestra en el borde derecho de la pantalla. Qué
 flecha corresponde a qué botón depende del protocolo; véase
 [Códigos rodantes](/es/subghz/rolling-codes) y [Programar un mando nuevo](/es/subghz/remote-prog).

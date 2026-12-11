@@ -7,7 +7,7 @@ sources: [flipper-docs, unleashed-src, unleashed-readme]
 # Desktop
 
 The desktop is the home screen. Your [dolphin](/start/dolphin) lives here, and a status bar runs along the top.
-From the desktop, single button presses open the main menu, the Archive, the Lock Menu and your favourite apps.
+From the desktop, single button presses open the main menu, the Archive, Quick Settings and your favourite apps.
 
 ## Status bar
 
@@ -19,7 +19,7 @@ The top line shows small icons:
 | SD card | microSD mounted. A crossed icon means the card failed to mount: see [microSD card](/start/sd-card) |
 | Bluetooth | BLE is on. A different icon means a device is connected |
 | Lock | The Flipper is locked |
-| Muted speaker | Stealth mode: sound and vibro off (see [Lock Menu](#lock-menu)) |
+| Muted speaker | Stealth mode: sound and vibro off (see [Quick Settings](#lock-menu)) |
 | PC | Connected to qFlipper / Flipper Lab over USB |
 | Gamepad | Dummy Mode is on |
 | Module | An expansion module is connected |
@@ -37,7 +37,7 @@ The top line shows small icons:
 | Button | Short press | Long press |
 |---|---|---|
 | <kbd>OK</kbd> | **Main Menu** | Favorite App - Ok Long |
-| <kbd>↑</kbd> | **Lock Menu** | **Lock** (with PIN if set) |
+| <kbd>↑</kbd> | **Quick Settings** | **Lock** (with PIN if set) |
 | <kbd>↓</kbd> | **Archive** | Device info / debug screen |
 | <kbd>←</kbd> | Favorite App - Left Short (**Apps** menu by default) | Favorite App - Left Long |
 | <kbd>→</kbd> | **Passport** by default (Favorite App - Right Short) | Favorite App - Right Long |
@@ -72,26 +72,25 @@ on **Apps** jumps straight to **Settings**.
 `/ext/apps_data/loader/plugins/` (files starting with `menu_style_`). `Default` is the built-in list.
 :::
 
-## Lock Menu {#lock-menu}
+## Quick Settings {#lock-menu}
 
-Press <kbd>↑</kbd> on the desktop. Move with <kbd>↑</kbd>/<kbd>↓</kbd> and press <kbd>OK</kbd>:
+Press <kbd>↑</kbd> on the desktop to open Unleashed's single-screen **Quick Settings** panel (replacing the old two-page
+Lock Menu). Use the arrows to move between the two vertical sliders on the left and the 2×3 toggle grid on the right:
 
-| Item | What it does |
+- **Brightness** & **Volume** sliders — while a slider is focused, press <kbd>↑</kbd>/<kbd>↓</kbd> to adjust directly
+  in 5 % steps (volume plays a short beep at the new level).
+- **Toggle grid** (press <kbd>OK</kbd> to toggle):
+
+| Toggle | What it does |
 |---|---|
-| **Turn Bluetooth On / Off** | Switches BLE without going into Settings |
-| **Mute / Unmute** | Stealth mode: no sound and no vibration. The **Volume** and **Vibro** settings show `Stealth` while it is on |
-| **Dummy Mode / Default Mode** | Enter or leave [Dummy Mode](#dummy-mode) |
+| **`BT`** | Turns Bluetooth (BLE) on or off without going into Settings |
+| **`Dummy`** | Enters or leaves [Dummy Mode](#dummy-mode) |
+| **`Vibro`** | Toggles vibration on or off |
+| **`Mute`** | Mutes volume to 0 % or restores the previous level |
+| **`Left` / `Right`** | Switches hand orientation (left-handed / right-handed) |
+| **`Stealth`** | Stealth mode: disables sound and vibration together |
 
-Press <kbd>←</kbd> or <kbd>→</kbd> in the Lock Menu to open the second page, **Quick Settings**:
-
-| Item | Control |
-|---|---|
-| Brightness | <kbd>OK</kbd> to edit, then <kbd>←</kbd>/<kbd>→</kbd> (or <kbd>↑</kbd>/<kbd>↓</kbd>), in 5 % steps |
-| Volume | Same. A short beep plays so you can hear the new level |
-| Vibro | <kbd>OK</kbd> toggles it on the spot |
-
-<kbd>BACK</kbd> leaves the item being edited, and a second <kbd>BACK</kbd> leaves the page. Changes go into the same
-settings as **LCD and Notifications**.
+Press <kbd>BACK</kbd> to close the panel. Changes are saved to the same system settings as **LCD and Notifications**.
 
 ::: tip Unleashed
 In Unleashed, **locking itself** is a long press of <kbd>↑</kbd> on the desktop: with the PIN if one is set, or a
@@ -114,13 +113,13 @@ Files on the microSD card are kept.
 
 ## Dummy Mode {#dummy-mode}
 
-Dummy Mode turns the Flipper into a toy. Most functions are hidden, and the buttons launch apps you choose, such as games. Turn it on in **Lock Menu → Dummy Mode**, and off with **Lock Menu → Default Mode**.
+Dummy Mode turns the Flipper into a toy. Most functions are hidden, and the buttons launch apps you choose, such as games. Turn it on and off with **`Dummy`** in [Quick Settings](#lock-menu) (<kbd>↑</kbd> on the desktop).
 
 In Dummy Mode, each button can start its own app. Set them in **Settings → Desktop**:
 
 `DummyMode - Left`, `- Left Long`, `- Right`, `- Right Long`, `- Up Long`, `- Down`, `- Down Long`, `- Ok`, `- Ok Long`.
 
-An unassigned button opens the Passport. A short <kbd>↑</kbd> still opens the Lock Menu. If `DummyMode - Up Long` is set
+An unassigned button opens the Passport. A short <kbd>↑</kbd> still opens Quick Settings. If `DummyMode - Up Long` is set
 to `None`, a long <kbd>↑</kbd> locks the device.
 
 ::: tip Unleashed

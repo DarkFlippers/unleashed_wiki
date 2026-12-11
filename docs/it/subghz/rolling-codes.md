@@ -97,7 +97,7 @@ frecce):
 | Proteco | 3 | GangQi | 3 |
 | Hollarm | 3 | Beninca ARC | 2 |
 | Hay21 | 2 | FAAC SLH / Genius | 1 (programmazione) |
-| Somfy Keytis | 1 (`Prog`) | | |
+| Somfy Keytis | 1 (`Prog`) | PPA | 3 |
 
 ## Incremento del contatore {#counter-increment}
 

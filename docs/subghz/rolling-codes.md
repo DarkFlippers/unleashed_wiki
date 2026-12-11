@@ -89,7 +89,7 @@ Protocols with custom buttons in the current firmware (number = how many extra c
 | Proteco | 3 | GangQi | 3 |
 | Hollarm | 3 | Beninca ARC | 2 |
 | Hay21 | 2 | FAAC SLH / Genius | 1 (programming) |
-| Somfy Keytis | 1 (`Prog`) | | |
+| Somfy Keytis | 1 (`Prog`) | PPA | 3 |
 
 ## Counter increment
 

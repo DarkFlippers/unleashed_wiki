@@ -868,7 +868,7 @@ Ovo su tipke na daljinskom upravljaču kakav stvara `Add Manually`. Ako ručno p
 
 Svaka stavka koja nije u ovoj tablici i nema gornji odjeljak registrira se na uobičajen način: **prebacite prijamnik u način učenja njegovim vlastitim gumbom, zatim pritisnite `Send` na Flipperu unutar vremenskog prozora koji navodi vaš proizvođač.**
 
-To obuhvaća većinu KeeLoq sustava (Comunello, Allmatic, Motorline, Centurion, Phantom/Hiland, KEY, Jolly Motors, IronLogic, DTM Neo, Gibidi, GSN, HomeGate, Elmes, Normstahl, JCM Tech, Pujol, ET Blue, ATA PTX4, Seav, Wisniowski, Fadini, Mc Garcia, Clemsa Mutancode, Doormatic, Elvox, Verex, CAME Space, Beninca KeeLoq, Superrollo, HCS101) i svaki statički protokol, kao što su CAME, Nice Flo, Marantec, Princeton, Prastel, Roger, Telcoma EDGE, Gate TX, BETT, Nord ICE, Revers RB2, Linear, Nero i [ZKTeco](/hr/subghz/zkteco-cmp200).
+To obuhvaća većinu KeeLoq sustava (Comunello, Allmatic, Motorline, Centurion, Phantom/Hiland, KEY, Jolly Motors, IronLogic, DTM Neo, Gibidi, GSN, HomeGate, Elmes, Normstahl, JCM Tech, Pujol, ET Blue, ATA PTX4, Seav, Wisniowski, Fadini, Mc Garcia, Clemsa Mutancode, Doormatic, Elvox, Verex, CAME Space, Beninca KeeLoq, Superrollo, HCS101) i svaki statički protokol, kao što su CAME, Nice Flo, Marantec, Princeton, PPA, Prastel, Roger, Telcoma EDGE, Gate TX, BETT, Nord ICE, Revers RB2, Linear, Nero i [ZKTeco](/hr/subghz/zkteco-cmp200).
 
 ## Kada ne radi
 

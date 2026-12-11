@@ -33,12 +33,15 @@ nach Bereichen gruppiert und mit Links zu den jeweiligen Detailseiten.
   Nice FloR-S, FAAC SLH, KeeLoq): [Read](/de/subghz/read).
 - **Protokollnamen in Dateinamen**: mit `Radio Settings → Protocol Names = ON` bekommen gespeicherte Dateien einen
   Zeitstempel plus das Protokoll im Namen.
-- **Eigene Tastencodes** für KeeLoq, Alutech AT4N, Nice Flor S, Somfy Telis, Security+ 2.0, CAME Atomo, BelKorn und
+- **Eigene Tastencodes** für KeeLoq, Alutech AT4N, Nice Flor S, Somfy Telis, Security+ 2.0, CAME Atomo, BelKorn, PPA und
   weitere. Mit den Pfeiltasten des Steuerkreuzes sendest du den Code einer anderen Taste: [Als Fernbedienung nutzen](/de/subghz/remote).
 - **Erweitertes `Add manually`**: ein Eintrag je System, Bandauswahl, erweiterter Modus mit TE, Guard Time und
-  weiteren Feldern. Damit legst du Handsender für FAAC SLH, BFT Mitto, Somfy Telis, Nice Flor S, CAME Atomo und andere
+  weiteren Feldern. Damit legst du Handsender für FAAC SLH, BFT Mitto, Somfy Telis, Nice Flor S, CAME Atomo, PPA und andere
   an und lernst sie an einem Empfänger ein: [Add manually](/de/subghz/add-manually),
   [Neuen Handsender anlernen](/de/subghz/remote-prog).
+- **Manuelle Frequenzeingabe & Signal Settings**: bei aktivem Debug gibt `Read → Config → Manual Freq` jede nicht
+  gelistete Frequenz direkt ein, und [Signal Settings](/de/subghz/signal-settings) bearbeitet Zählermodus, Zähler,
+  Taste, Frequenz und Modulation eines gespeicherten Signals.
 - **Read RAW → More → Edit** öffnet eine RAW-Datei direkt in Sub-GHz RAW Edit: [RAW-Editor](/de/subghz/raw-editor).
 - **Ignore-Filter** für störende Protokolle (Alarme, Sensoren, Türklingeln, Schlüsselfinder, Feron-Leuchten …) und
   Debug-Optionen (Schrittweite des Zählers, Ausgabe auf einem Debug-Pin): [Sub-GHz-Einstellungen](/de/subghz/settings).
@@ -65,6 +68,7 @@ nach Bereichen gruppiert und mit Links zu den jeweiligen Detailseiten.
 - **Viele zusätzliche Karten-Parser** (Verkehrs- und Stadtkarten: Troika, Umarsh, Zolotaya Korona, Kazan, Metromoney,
   Moscow Social Card und weitere): [Unterstützte Karten](/de/nfc/supported-cards).
 - **NFC Magic 2.0** für Magic Cards, auch für Ultralight: [NFC Magic](/de/nfc/nfc-magic).
+- **NFC-Emulations-Traces**: bei aktivem Debug speichert `NFC → Debug → Emu Trace` (`OFF`/`ON`/`+Parity`) Emulationssitzungen als Proxmark3-`.trace`-Dateien.
 - **T5577-App**: Blöcke lesen, bearbeiten und schreiben, Passwort löschen oder zurücksetzen, Passwort-Sniffer (`Sniff Password`):
   [T5577-App](/de/rfid/t5577-app).
 - **Anzeigeformat EM4100 DEZ 8**: [RFID lesen](/de/rfid/read).
@@ -93,6 +97,7 @@ nach Bereichen gruppiert und mit Links zu den jeweiligen Detailseiten.
   [Eigener Name](/de/start/custom-name).
 - **Uhr auf dem Desktop** (`Settings → Desktop → Show Clock`) und **Akkuanzeigen** (`Battery View`: Bar, %, Inv. %,
   Retro 3, Retro 5, Bar %): [Desktop](/de/start/desktop).
+- **Quick-Settings-Panel (<kbd>↑</kbd> auf dem Desktop)**: ein einziger Bildschirm mit direkten Reglern für Helligkeit & Lautstärke sowie den Schaltern `BT`, `Dummy`, `Vibro`, `Mute`, `Left`/`Right` (Hand) und `Stealth`: [Desktop](/de/start/desktop#lock-menu).
 - **Sperren durch Halten von <kbd>↑</kbd>** auf dem Desktop: mit PIN, falls einer gesetzt ist, sonst als normale
   Sperre.
 - **Mehr Spiele im Dummy Mode**: jede Pfeiltaste (kurz und lang) und <kbd>OK</kbd> kann eine eigene App starten.

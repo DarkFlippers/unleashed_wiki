@@ -868,7 +868,7 @@ Keytis використовує новіший радіопротокол `NS`. 
 
 Будь-який пункт, якого немає в цій таблиці і для якого немає розділу вище, реєструється звичайним способом: **переведіть приймач у режим навчання його власною кнопкою, а потім натисніть `Send` на Flipper у межах часового вікна, яке дає ваш виробник.**
 
-Це охоплює більшість систем KeeLoq (Comunello, Allmatic, Motorline, Centurion, Phantom/Hiland, KEY, Jolly Motors, IronLogic, DTM Neo, Gibidi, GSN, HomeGate, Elmes, Normstahl, JCM Tech, Pujol, ET Blue, ATA PTX4, Seav, Wisniowski, Fadini, Mc Garcia, Clemsa Mutancode, Doormatic, Elvox, Verex, CAME Space, Beninca KeeLoq, Superrollo, HCS101) і всі статичні протоколи, зокрема CAME, Nice Flo, Marantec, Princeton, Prastel, Roger, Telcoma EDGE, Gate TX, BETT, Nord ICE, Revers RB2, Linear, Nero та [ZKTeco](/ua/subghz/zkteco-cmp200).
+Це охоплює більшість систем KeeLoq (Comunello, Allmatic, Motorline, Centurion, Phantom/Hiland, KEY, Jolly Motors, IronLogic, DTM Neo, Gibidi, GSN, HomeGate, Elmes, Normstahl, JCM Tech, Pujol, ET Blue, ATA PTX4, Seav, Wisniowski, Fadini, Mc Garcia, Clemsa Mutancode, Doormatic, Elvox, Verex, CAME Space, Beninca KeeLoq, Superrollo, HCS101) і всі статичні протоколи, зокрема CAME, Nice Flo, Marantec, Princeton, PPA, Prastel, Roger, Telcoma EDGE, Gate TX, BETT, Nord ICE, Revers RB2, Linear, Nero та [ZKTeco](/ua/subghz/zkteco-cmp200).
 
 ## Якщо не працює {#troubleshooting}
 

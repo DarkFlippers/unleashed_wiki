@@ -31,11 +31,14 @@ Unleashed построен на официальной прошивке (OFW) и
   Многосистемные протоколы показывают название распознанной системы (CAME, Nice FloR-S, FAAC SLH, KeeLoq): [Read](/ru/subghz/read).
 - **Имена протоколов в именах файлов**: `Radio Settings → Protocol Names = ON` — сохранённые файлы получают имя из
   метки времени и протокола.
-- **Кастомные кнопки** для KeeLoq, Alutech AT4N, Nice Flor S, Somfy Telis, Security+ 2.0, CAME Atomo, BelKorn и
+- **Кастомные кнопки** для KeeLoq, Alutech AT4N, Nice Flor S, Somfy Telis, Security+ 2.0, CAME Atomo, BelKorn, PPA и
   других: стрелками джойстика можно отправить сигнал с другим кодом кнопки: [Флиппер как пульт](/ru/subghz/remote).
 - **Расширенный `Add manually`**: один пункт на систему, выбор диапазона, продвинутый режим с TE, guard time и другими
-  полями. Можно создать пульты FAAC SLH, BFT Mitto, Somfy Telis, Nice Flor S, CAME Atomo и другие и привязать их к
+  полями. Можно создать пульты FAAC SLH, BFT Mitto, Somfy Telis, Nice Flor S, CAME Atomo, PPA и другие и привязать их к
   приёмнику: [Add manually](/ru/subghz/add-manually), [Привязка нового пульта](/ru/subghz/remote-prog).
+- **Ручной ввод частоты и Signal Settings**: при включённом Debug пункт `Read → Config → Manual Freq` позволяет
+  ввести любую частоту не из списка напрямую, а [Signal Settings](/ru/subghz/signal-settings) редактирует режим
+  счётчика, счётчик, кнопку, частоту и модуляцию сохранённого сигнала.
 - **Read RAW → More → Edit** открывает RAW-файл прямо в Sub-GHz RAW Edit: [RAW-редактор](/ru/subghz/raw-editor).
 - **Фильтры Ignore** для «шумных» протоколов (сигнализации, датчики, звонки, поисковые брелоки, светильники Feron…) и
   отладочные опции (шаг счётчика, вывод на отладочный пин): [Настройки Sub-GHz](/ru/subghz/settings).
@@ -62,6 +65,7 @@ Unleashed построен на официальной прошивке (OFW) и
 - **Много дополнительных парсеров карт** (транспортные и городские карты: Тройка, Умарш, Золотая Корона, Казань,
   Metromoney, Социальная карта москвича и другие): [Поддерживаемые карты](/ru/nfc/supported-cards).
 - **NFC Magic 2.0** для magic-карт, включая Ultralight: [NFC Magic](/ru/nfc/nfc-magic).
+- **Трассы эмуляции NFC**: при включённом Debug пункт `NFC → Debug → Emu Trace` (`OFF`/`ON`/`+Parity`) сохраняет сеансы эмуляции в файлы `.trace` формата Proxmark3.
 - **Приложение T5577**: чтение, редактирование и запись блоков, очистка и сброс пароля, сниффер пароля (`Sniff Password`):
   [Приложение T5577](/ru/rfid/t5577-app).
 - Формат отображения **DEZ 8** для EM4100: [Чтение RFID](/ru/rfid/read).
@@ -85,6 +89,7 @@ Unleashed построен на официальной прошивке (OFW) и
 - **Своё имя Флиппера** в **Settings → Desktop → Change Flipper Name**: [Своё имя](/ru/start/custom-name).
 - **Часы на рабочем столе** (`Settings → Desktop → Show Clock`) и **стили батареи** (`Battery View`: Bar, %, Inv. %,
   Retro 3, Retro 5, Bar %): [Рабочий стол](/ru/start/desktop).
+- **Панель Quick Settings (<kbd>↑</kbd> на рабочем столе)**: один экран с прямыми ползунками яркости и громкости, а также переключателями `BT`, `Dummy`, `Vibro`, `Mute`, `Left`/`Right` (рука) и `Stealth`: [Рабочий стол](/ru/start/desktop#lock-menu).
 - **Блокировка удержанием <kbd>↑</kbd>** на рабочем столе: с PIN, если он задан, иначе обычная блокировка.
 - **Больше игр в Dummy Mode**: каждая стрелка (короткое и долгое нажатие) и <kbd>OK</kbd> могут запускать своё приложение.
 - Поддержка **[RGB-мода подсветки](https://github.com/quen0n/flipperzero-firmware-rgb#readme)** в **LCD and Notifications → RGB Mod Settings** (только для Флипперов с аппаратным модом).

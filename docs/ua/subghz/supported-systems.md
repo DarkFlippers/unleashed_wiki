@@ -74,6 +74,7 @@ Jarolift, Nice O-Code, Telcoma EDGE, Treadmill37, Freezer та інші, 100+ в
 | Nice One | 433.92 | AM650 | 72, динамічний | `Nice FloR-S` | `Nice One` | |
 | Nice O-Code | 433.92 | AM650 | 52/72/112, динамічний | `Nice FloR-S` | `Nice O-Code`, `Nice O-Code One`, `Nice O-Code+Crt` | шифрується 16-бітним кодом інсталятора, див. [застосунок Nice O-Code](/ua/subghz/nice-o-code) |
 | Nord ICE | 433.92 | AM650 | 33, статичний | `Nord ICE` | `Nord ICE` | |
+| PPA | 433.92 | AM650 | 28, статичний / 56, динамічний | `PPA` | `PPA`, `PPA Static` | кастомні кнопки |
 | Prastel | 433.92, 868 | AM650 | 25, статичний | | | |
 | Prastel | 433.92, 868 | AM650 | 42, динамічний | `Prastel` | `Prastel` | лінійне кодування CAME, перемішаний серійник + лічильник |
 | Proteco MOVER (TX3) | 433.92 | AM650 | 24, статичний | `Proteco` | `Proteco` | |

@@ -48,6 +48,7 @@ Izbornik postavki u RAW načinu kraći je nego u načinu Read:
 | Stavka | Vrijednosti | Značenje |
 |---|---|---|
 | `Frequency` | popis frekvencija | Frekvencija prijama |
+| `Manual Freq` *(Debug)* | kotačić za unos (`MHz`, koraci od 1 kHz) | Prikazuje se samo kad je uključen **Debug**. Omogućuje izravan unos frekvencije koja nije na popisu (eksperimentalno) |
 | `Modulation` | `AM270`, `AM650`, `FM238`, `FM476`, `FM12K` + prilagođene | Predložak demodulacije |
 | `Sound` | `OFF` / `ON` | Reproduciraj primljeni signal kroz zvučnik |
 | `RSSI Threshold:` | `-----`, `-85.0` … `-40.0` | Snima samo dok je signal iznad te razine. `-----` = snima sve |

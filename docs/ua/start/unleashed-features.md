@@ -35,13 +35,16 @@ Unleashed побудований на офіційній прошивці (OFW) 
   KeeLoq): [Read](/ua/subghz/read).
 - **Назви протоколів в іменах файлів**: `Radio Settings → Protocol Names = ON` називає збережені файли за
   позначкою часу плюс протоколом.
-- **Кастомні кнопки** для KeeLoq, Alutech AT4N, Nice Flor S, Somfy Telis, Security+ 2.0, CAME Atomo, BelKorn та
+- **Кастомні кнопки** для KeeLoq, Alutech AT4N, Nice Flor S, Somfy Telis, Security+ 2.0, CAME Atomo, BelKorn, PPA та
   інших. Стрілками джойстика можна надіслати код іншої кнопки:
   [Використання як пульта](/ua/subghz/remote).
 - **Розширений `Add manually`**: по одному запису на систему, вибір діапазону, розширений режим із TE, guard time
-  та іншими полями. Можна створити пульт FAAC SLH, BFT Mitto, Somfy Telis, Nice Flor S, CAME Atomo та інші й
+  та іншими полями. Можна створити пульт FAAC SLH, BFT Mitto, Somfy Telis, Nice Flor S, CAME Atomo, PPA та інші й
   прописати їх у приймач: [Add Manually](/ua/subghz/add-manually),
   [Програмування нового пульта](/ua/subghz/remote-prog).
+- **Введення частоти вручну та Signal Settings**: з увімкненим Debug `Read → Config → Manual Freq` дозволяє ввести
+  будь-яку частоту поза списком напряму, а [Signal Settings](/ua/subghz/signal-settings) редагує режим лічильника,
+  лічильник, кнопку, частоту й модуляцію збереженого сигналу.
 - **Read RAW → More → Edit** відкриває RAW-файл прямо в Sub-GHz RAW Edit: [Редактор RAW](/ua/subghz/raw-editor).
 - **Фільтри ignore** для шумних протоколів (сигналізації, датчики, дзвінки, шукачі ключів, світильники Feron…) і
   відлагоджувальні опції (крок інкременту лічильника, вивід на debug-пін):
@@ -69,6 +72,7 @@ Unleashed побудований на офіційній прошивці (OFW) 
 - **Багато додаткових парсерів карток** (транспортні й міські картки: Troika, Umarsh, Zolotaya Korona, Kazan,
   Metromoney, Moscow Social Card та інші): [Підтримувані картки](/ua/nfc/supported-cards).
 - **NFC Magic 2.0** для magic-карток, включно з Ultralight: [NFC Magic](/ua/nfc/nfc-magic).
+- **Трасування емуляції NFC**: з увімкненим Debug `NFC → Debug → Emu Trace` (`OFF`/`ON`/`+Parity`) зберігає сеанси емуляції як файли `.trace` для Proxmark3.
 - **Застосунок T5577**: читання, редагування й запис блоків, очищення або скидання пароля, сніфер пароля (`Sniff Password`):
   [Застосунок T5577](/ua/rfid/t5577-app).
 - Формат відображення **EM4100 DEZ 8**: [Зчитування RFID](/ua/rfid/read).
@@ -96,6 +100,7 @@ Unleashed побудований на офіційній прошивці (OFW) 
   [Власне ім'я](/ua/start/custom-name).
 - **Годинник на робочому столі** (`Settings → Desktop → Show Clock`) і **стилі індикатора акумулятора**
   (`Battery View`: Bar, %, Inv. %, Retro 3, Retro 5, Bar %): [Робочий стіл](/ua/start/desktop).
+- **Панель Quick Settings (<kbd>↑</kbd> на робочому столі)**: єдиний екран із прямими повзунками Brightness і Volume та перемикачами `BT`, `Dummy`, `Vibro`, `Mute`, `Left`/`Right` і `Stealth`: [Робочий стіл](/ua/start/desktop#lock-menu).
 - **Блокування утриманням <kbd>↑</kbd>** на робочому столі: з PIN-кодом, якщо він заданий, інакше звичайне
   блокування.
 - **Більше ігор у Dummy Mode**: кожна стрілка (коротке й довге натискання) та <kbd>OK</kbd> можуть запускати

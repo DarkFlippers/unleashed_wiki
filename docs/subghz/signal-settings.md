@@ -6,9 +6,9 @@ sources: [unleashed-src]
 ---
 # Signal Settings
 
-**Signal Settings** edits a signal you have already saved: its counter mode, its current rolling counter and its
-button code. It is a small expert screen, hidden unless Debug is on, and most of it works only on the handful of
-protocols that support [counter modes](/subghz/counter-mode).
+**Signal Settings** edits a signal you have already saved: its counter mode, its current rolling counter, its button
+code, and its frequency and modulation. It is a small expert screen, hidden unless Debug is on; counter and button
+controls work on supported protocols, while `Edit Frequency` and `Modulation` work on any saved signal.
 
 ## Where it lives {#where}
 
@@ -25,7 +25,7 @@ It is an item in the menu of a saved signal, not an entry in the Sub-GHz main me
   ([Desktop → Device info screen](/start/desktop#info-screen)).
 - Or `Settings → System → Debug` = `ON` ([Settings](/start/settings)).
 
-## The three items {#items}
+## The five items {#items}
 
 ![Signal Settings: Counter Mode, Edit Counter and Edit Button](/screens/subghz/signal_settings.png)
 
@@ -34,6 +34,8 @@ It is an item in the menu of a saved signal, not an entry in the Sub-GHz main me
 | `Counter Mode` | <kbd>←</kbd>/<kbd>→</kbd> choose `System` (mode 0) or `Mode 1` … up to the protocol's limit. The choice is written into the `.sub` file as a `CounterMode:` line at once and the file is reloaded; nothing is transmitted |
 | `Edit Counter` | <kbd>OK</kbd> opens a hex input for the current counter, headed `Enter <N>-bits counter in HEX` with the protocol's counter length: 4 hex digits (2 bytes) up to 16 bits, 8 digits (4 bytes) above that |
 | `Edit Button` | <kbd>OK</kbd> opens a hex input for the button code, headed `Enter <N>-bits button in HEX` — always one byte, 2 hex digits |
+| `Edit Frequency` | <kbd>OK</kbd> opens a numeric wheel picker (`MHz`, 1 kHz steps) to change the saved `Frequency:` directly without transmitting. Respects the allowed default or extended frequency range |
+| `Modulation` | <kbd>←</kbd>/<kbd>→</kbd> selects a built-in (`AM270`, `AM650`, `FM238`, `FM476`, `FM12K`) or custom preset from `setting_user` and writes it to the `.sub` file when you leave the screen; nothing is transmitted |
 
 The value each item currently holds is shown on its row, in hex. What the counter modes themselves do to the
 counter, and how to set one by editing the file on a PC instead, is on

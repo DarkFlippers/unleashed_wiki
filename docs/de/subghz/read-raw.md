@@ -49,6 +49,7 @@ Das RAW-Konfigurationsmenü ist kürzer als in Read:
 | Punkt | Werte | Bedeutung |
 |---|---|---|
 | `Frequency` | Frequenzliste | Empfangsfrequenz |
+| `Manual Freq` *(Debug)* | Radeingabe (`MHz`, 1-kHz-Schritte) | Nur bei aktivem **Debug** sichtbar. Ermöglicht die direkte Eingabe einer nicht gelisteten Frequenz (experimentell) |
 | `Modulation` | `AM270`, `AM650`, `FM238`, `FM476`, `FM12K` + eigene | Demodulations-Preset |
 | `Sound` | `OFF` / `ON` | Das empfangene Signal über den Lautsprecher ausgeben |
 | `RSSI Threshold:` | `-----`, `-85.0` … `-40.0` | Nimmt nur auf, solange das Signal über diesem Pegel liegt. `-----` = alles aufnehmen |

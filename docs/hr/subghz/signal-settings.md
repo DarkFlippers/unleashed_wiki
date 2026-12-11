@@ -6,7 +6,7 @@ sources: [unleashed-src]
 ---
 # Postavke signala (Signal Settings)
 
-**Signal Settings** uređuje signal koji ste već spremili: njegov način rada brojača, trenutni promjenjivi brojač i kod tipke. To je mali stručni zaslon, skriven osim ako je uključen Debug način rada, a većina njegovih opcija radi samo na nekolicini protokola koji podržavaju [načine brojača](/hr/subghz/counter-mode).
+**Signal Settings** uređuje signal koji ste već spremili: njegov način rada brojača, trenutni promjenjivi brojač, kod tipke te frekvenciju i modulaciju. To je mali stručni zaslon, skriven osim ako je uključen Debug način rada; kontrole brojača i tipke rade na podržanim protokolima, dok `Edit Frequency` i `Modulation` rade na bilo kojem spremljenom signalu.
 
 ## Gdje se nalazi {#where}
 
@@ -21,7 +21,7 @@ To je stavka u izborniku spremljenog signala, a ne stavka u glavnom izborniku Su
 - Brzi način: držite <kbd>↓</kbd> na radnoj površini, zatim držite <kbd>OK</kbd> na zaslonu s informacijama ([Radna površina → Zaslon s informacijama o uređaju](/hr/start/desktop#info-screen)).
 - Ili `Settings → System → Debug` = `ON` ([Postavke](/hr/start/settings)).
 
-## Tri stavke {#items}
+## Pet stavki {#items}
 
 ![Signal Settings: Counter Mode, Edit Counter i Edit Button](/screens/subghz/signal_settings.png)
 
@@ -30,6 +30,8 @@ To je stavka u izborniku spremljenog signala, a ne stavka u glavnom izborniku Su
 | `Counter Mode` | Tipkama <kbd>←</kbd>/<kbd>→</kbd> odaberite `System` (način 0) ili `Mode 1` … do ograničenja protokola. Odabir se odmah zapisuje u `.sub` datoteku kao redak `CounterMode:` i datoteka se ponovno učitava; ništa se ne odašilje |
 | `Edit Counter` | Tipka <kbd>OK</kbd> otvara heksadekadski unos za trenutni brojač s naslovom `Enter <N>-bits counter in HEX` i duljinom brojača za taj protokol: 4 hex znamenke (2 bajta) do 16 bitova, 8 znamenki (4 bajta) iznad toga |
 | `Edit Button` | Tipka <kbd>OK</kbd> otvara heksadekadski unos za kod tipke s naslovom `Enter <N>-bits button in HEX` — uvijek jedan bajt, 2 hex znamenke |
+| `Edit Frequency` | Tipka <kbd>OK</kbd> otvara brojčani kotačić (`MHz`, koraci od 1 kHz) za izravnu promjenu spremljene vrijednosti `Frequency:` bez odašiljanja. Poštuje dopušteni zadani ili prošireni raspon frekvencija |
+| `Modulation` | Tipkama <kbd>←</kbd>/<kbd>→</kbd> odabire se ugrađeni (`AM270`, `AM650`, `FM238`, `FM476`, `FM12K`) ili prilagođeni predložak iz `setting_user` i zapisuje u `.sub` datoteku pri napuštanju zaslona; ništa se ne odašilje |
 
 Vrijednost koju svaka stavka trenutno sadrži prikazana je u njezinom retku, u heksadekadskom zapisu. Što sami načini brojača rade brojaču i kako ga umjesto toga postaviti uređivanjem datoteke na računalu, opisano je na stranici [Načini brojača](/hr/subghz/counter-mode#modes-by-protocol).
 

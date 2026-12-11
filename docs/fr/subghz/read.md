@@ -70,6 +70,7 @@ Appuyez sur <kbd>←</kbd> **Config** depuis l'écran Read :
 | Entrée | Valeurs | Rôle |
 |---|---|---|
 | `Frequency` | liste issue de [Fréquences](/fr/subghz/frequencies) | Fréquence de réception fixe. Affiche ` -----` quand le hopping est activé |
+| `Manual Freq` *(Debug)* | saisie à la molette (`MHz`, pas de 1 kHz) | Affiché uniquement avec **Debug** activé. Permet de saisir directement une fréquence absente de la liste (expérimental) |
 | `Modulation` | `AM270`, `AM650`, `FM238`, `FM476`, `FM12K` + presets personnalisés | Preset de démodulation. `AM650` convient à la plupart des télécommandes |
 | `Hopping` / `Hopping RSSI` | `OFF`, `-90dBm` … `-40dBm` | Parcourt la liste de hopping (315, 390, 430.5, 433.92, 434.42, 868.35 MHz). La valeur est le niveau RSSI qui arrête le balayage sur une fréquence |
 | `Bin RAW` | `OFF` / `ON` | Fonctionne comme le RAW classique, mais tente de supprimer les délais inutiles et le bruit pour extraire uniquement les octets transmis directement (sans analyse ni déchiffrement — inclut en-têtes, octets de fin, etc.). Peut capter **n'importe quel** signal, même du bruit, pas uniquement les télécommandes statiques. Utile pour enregistrer une capture plus propre des télécommandes **statiques** non prises en charge ; maintenez le bouton un peu plus longtemps pour accumuler assez de données. **N'utilisez pas** BinRAW pour les captures envoyées aux développeurs d'Unleashed — utilisez plutôt [Read RAW](/fr/subghz/read-raw) |
@@ -109,7 +110,7 @@ données de la clé, la fréquence, la modulation et `R: Int` / `R: Ext` (quelle
 Pour de nombreux protocoles, les touches fléchées envoient **la même télécommande avec un autre code de bouton** :
 un seul fichier enregistré se comporte alors comme la télécommande complète. Sont pris en charge, entre autres :
 KeeLoq, Alutech AT-4N, Nice Flor-S, Somfy Telis/Keytis, Security+ 2.0, CAME Atomo, FAAC SLH, BelKorn, Beninca ARC,
-Ditec GOL4, Jarolift, KingGates Stylo 4k, V2 Phoenix, Prastel, Roger, Nord ICE, Princeton, Proteco, Dooya, Hay21,
+Ditec GOL4, Jarolift, KingGates Stylo 4k, V2 Phoenix, PPA, Prastel, Roger, Nord ICE, Princeton, Proteco, Dooya, Hay21,
 GangQi, Hollarm. Pendant qu'une flèche est maintenue, le code de bouton envoyé s'affiche sur le bord droit de
 l'écran. La correspondance entre flèche et bouton dépend du protocole — voir
 [Codes tournants](/fr/subghz/rolling-codes) et

@@ -868,7 +868,7 @@ Estas son las teclas de un mando tal como lo crea `Add Manually`. Si cambias el 
 
 Cualquier entrada que no esté en esta tabla y no tenga sección más arriba se registra de la forma habitual: **pon el receptor en modo de aprendizaje con su propio botón y después pulsa `Send` en el Flipper dentro de la ventana de tiempo que indique tu fabricante.**
 
-Eso cubre la mayoría de los sistemas KeeLoq (Comunello, Allmatic, Motorline, Centurion, Phantom/Hiland, KEY, Jolly Motors, IronLogic, DTM Neo, Gibidi, GSN, HomeGate, Elmes, Normstahl, JCM Tech, Pujol, ET Blue, ATA PTX4, Seav, Wisniowski, Fadini, Mc Garcia, Clemsa Mutancode, Doormatic, Elvox, Verex, CAME Space, Beninca KeeLoq, Superrollo, HCS101) y todos los protocolos estáticos, como CAME, Nice Flo, Marantec, Princeton, Prastel, Roger, Telcoma EDGE, Gate TX, BETT, Nord ICE, Revers RB2, Linear, Nero y [ZKTeco](/es/subghz/zkteco-cmp200).
+Eso cubre la mayoría de los sistemas KeeLoq (Comunello, Allmatic, Motorline, Centurion, Phantom/Hiland, KEY, Jolly Motors, IronLogic, DTM Neo, Gibidi, GSN, HomeGate, Elmes, Normstahl, JCM Tech, Pujol, ET Blue, ATA PTX4, Seav, Wisniowski, Fadini, Mc Garcia, Clemsa Mutancode, Doormatic, Elvox, Verex, CAME Space, Beninca KeeLoq, Superrollo, HCS101) y todos los protocolos estáticos, como CAME, Nice Flo, Marantec, Princeton, PPA, Prastel, Roger, Telcoma EDGE, Gate TX, BETT, Nord ICE, Revers RB2, Linear, Nero y [ZKTeco](/es/subghz/zkteco-cmp200).
 
 ## Cuando no funciona
 

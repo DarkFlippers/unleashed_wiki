@@ -7,9 +7,9 @@ sources: [unleashed-src]
 # Signal Settings
 
 **Signal Settings** bearbeitet ein Signal, das du schon gespeichert hast: seinen Zählermodus, seinen aktuellen
-rollierenden Zähler und seinen Tastencode. Es ist ein kleiner Bildschirm für Fortgeschrittene, versteckt solange
-Debug aus ist, und das meiste darin funktioniert nur bei den wenigen Protokollen, die
-[Zählermodi](/de/subghz/counter-mode) unterstützen.
+rollierenden Zähler, seinen Tastencode sowie seine Frequenz und Modulation. Es ist ein kleiner Bildschirm für
+Fortgeschrittene, versteckt solange Debug aus ist; die Zähler- und Tastenfunktionen arbeiten bei unterstützten
+Protokollen, während `Edit Frequency` und `Modulation` bei jedem gespeicherten Signal funktionieren.
 
 ## Wo er liegt {#where}
 
@@ -27,7 +27,7 @@ der Punkt.
   ([Desktop → Geräte-Infobildschirm](/de/start/desktop#info-screen)).
 - Oder `Settings → System → Debug` = `ON` ([Einstellungen](/de/start/settings)).
 
-## Die drei Punkte {#items}
+## Die fünf Punkte {#items}
 
 ![Signal Settings: Counter Mode, Edit Counter und Edit Button](/screens/subghz/signal_settings.png)
 
@@ -36,6 +36,8 @@ der Punkt.
 | `Counter Mode` | Mit <kbd>←</kbd>/<kbd>→</kbd> wählst du `System` (Modus 0) oder `Mode 1` … bis zur Grenze des Protokolls. Die Wahl landet sofort als Zeile `CounterMode:` in der `.sub`-Datei und die Datei wird neu geladen; gesendet wird nichts |
 | `Edit Counter` | <kbd>OK</kbd> öffnet eine Hex-Eingabe für den aktuellen Zähler, überschrieben mit `Enter <N>-bits counter in HEX` und der Zählerlänge des Protokolls: 4 Hex-Ziffern (2 Byte) bis 16 Bit, darüber 8 Ziffern (4 Byte) |
 | `Edit Button` | <kbd>OK</kbd> öffnet eine Hex-Eingabe für den Tastencode, überschrieben mit `Enter <N>-bits button in HEX` — immer ein Byte, also 2 Hex-Ziffern |
+| `Edit Frequency` | <kbd>OK</kbd> öffnet eine numerische Radauswahl (`MHz`, 1-kHz-Schritte), um das gespeicherte `Frequency:` direkt ohne Senden zu ändern. Berücksichtigt den erlaubten Standard- oder erweiterten Frequenzbereich |
+| `Modulation` | Mit <kbd>←</kbd>/<kbd>→</kbd> wählst du ein eingebautes (`AM270`, `AM650`, `FM238`, `FM476`, `FM12K`) oder eigenes Preset aus `setting_user` und schreibst es beim Verlassen des Bildschirms in die `.sub`-Datei; gesendet wird nichts |
 
 Welchen Wert ein Punkt gerade enthält, steht hexadezimal in seiner Zeile. Was die Zählermodi selbst mit dem Zähler
 machen und wie du einen davon stattdessen durch Bearbeiten der Datei am PC setzt, steht unter

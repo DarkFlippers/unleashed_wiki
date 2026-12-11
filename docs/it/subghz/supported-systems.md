@@ -75,6 +75,7 @@ KeeLoq e la possibilità di **inviare** i protocolli a codice rolling, con
 | Nice One | 433.92 | AM650 | 72, dinamico | `Nice FloR-S` | `Nice One` | |
 | Nice O-Code | 433.92 | AM650 | 52/72/112, dinamico | `Nice FloR-S` | `Nice O-Code`, `Nice O-Code One`, `Nice O-Code+Crt` | cifrato con un codice installatore a 16 bit, vedi [App Nice O-Code](/it/subghz/nice-o-code) |
 | Nord ICE | 433.92 | AM650 | 33, statico | `Nord ICE` | `Nord ICE` | |
+| PPA | 433.92 | AM650 | 28, statico / 56, dinamico | `PPA` | `PPA`, `PPA Static` | tasti personalizzati |
 | Prastel | 433.92, 868 | AM650 | 25, statico | | | |
 | Prastel | 433.92, 868 | AM650 | 42, dinamico | `Prastel` | `Prastel` | codifica di linea CAME, seriale mescolato + contatore |
 | Proteco MOVER (TX3) | 433.92 | AM650 | 24, statico | `Proteco` | `Proteco` | |

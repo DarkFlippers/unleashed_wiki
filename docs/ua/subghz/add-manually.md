@@ -85,7 +85,7 @@ Security+ 2.0, …), дає вибрати для кожної з них буд�
 | `KL: FAAC FIX`, `KL: Monarch`, `KL:Phantom(Hiland)`, `KL: DEA Mio`, `KL: Stilmatic` | `SERIAL` → `BUTTON` → `COUNTER` → `DISC.` (дискримінатор hop, зберігається в полі `Seed`) |
 | FAAC SLH, Genius | `SERIAL` → `BUTTON` → `COUNTER` (32 біти) → `SEED` |
 | CAME Atomo, V2 Phoenix | `SERIAL` → `COUNTER` |
-| Alutech AT4N / AT4L, Somfy Telis/Keytis, KingGates, Beninca ARC, Jarolift, Ditec GOL4, Prastel, BelKorn, Security+2.0 | `SERIAL` → `BUTTON` → `COUNTER` |
+| Alutech AT4N / AT4L, Somfy Telis/Keytis, KingGates, Beninca ARC, Jarolift, Ditec GOL4, PPA, Prastel, BelKorn, Security+2.0 | `SERIAL` → `BUTTON` → `COUNTER` |
 | Nice FloR-S, Nice One | `SERIAL` → `BUTTON` → `COUNTER` |
 | Nice O-Code, Nice O-Code One | `SERIAL` → `BUTTON` → `COUNTER` → `IC` (код інсталятора) |
 | Nice O-Code+Crt | `SERIAL` → `BUTTON` → `COUNTER` → `IC` → `CERT` (запитується навіть у звичайному Add Manually) |
@@ -176,6 +176,8 @@ Security+ 2.0, …), дає вибрати для кожної з них буд�
 | `Nord ICE` | 433.92 AM650 | | статичний |
 | `KL: Normstahl` | 433.92 AM650 | | KeeLoq |
 | `KL: Novoferm` | 433.92 AM650 | | KeeLoq |
+| `PPA` | 433.92 AM650 | | динамічний (56 бітів) |
+| `PPA Static` | 433.92 AM650 | | статичний (28 бітів) |
 | `KL:Phantom(Hiland)` | 433.92 AM650 | | KeeLoq + дискримінатор |
 | `Prastel` | 433.92 AM650 | | динамічний (42 біти) |
 | `Princeton` | 433.92 AM650 | 315.00 AM650 | статичний (24 біти) |

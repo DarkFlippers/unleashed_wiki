@@ -6,9 +6,10 @@ sources: [unleashed-src]
 ---
 # Signal Settings
 
-**Signal Settings** modifica un segnale che hai già salvato: la sua modalità contatore, il contatore rolling corrente
-e il codice del tasto. È una piccola schermata per utenti esperti, nascosta se Debug non è attivo, e quasi tutto al
-suo interno funziona solo sui pochi protocolli che supportano le [modalità contatore](/it/subghz/counter-mode).
+**Signal Settings** modifica un segnale che hai già salvato: la sua modalità contatore, il contatore rolling corrente,
+il codice del tasto, oltre alla frequenza e alla modulazione. È una piccola schermata per utenti esperti, nascosta se
+Debug non è attivo; i controlli di contatore e tasto funzionano sui protocolli supportati, mentre `Edit Frequency` e
+`Modulation` funzionano su qualsiasi segnale salvato.
 
 ## Dove si trova {#where}
 
@@ -25,7 +26,7 @@ suo interno funziona solo sui pochi protocolli che supportano le [modalità cont
   ([Desktop → Schermata informativa del dispositivo](/it/start/desktop#info-screen)).
 - Oppure `Settings → System → Debug` = `ON` ([Impostazioni](/it/start/settings)).
 
-## Le tre voci {#items}
+## Le cinque voci {#items}
 
 ![Signal Settings: Counter Mode, Edit Counter e Edit Button](/screens/subghz/signal_settings.png)
 
@@ -34,6 +35,8 @@ suo interno funziona solo sui pochi protocolli che supportano le [modalità cont
 | `Counter Mode` | <kbd>←</kbd>/<kbd>→</kbd> scelgono `System` (modalità 0) oppure `Mode 1` … fino al limite del protocollo. La scelta viene scritta subito nel file `.sub` come riga `CounterMode:` e il file viene ricaricato; non si trasmette nulla |
 | `Edit Counter` | <kbd>OK</kbd> apre un campo esadecimale per il contatore corrente, intitolato `Enter <N>-bits counter in HEX` con la lunghezza del contatore del protocollo: 4 cifre esadecimali (2 byte) fino a 16 bit, 8 cifre (4 byte) oltre |
 | `Edit Button` | <kbd>OK</kbd> apre un campo esadecimale per il codice del tasto, intitolato `Enter <N>-bits button in HEX`: sempre un byte, 2 cifre esadecimali |
+| `Edit Frequency` | <kbd>OK</kbd> apre un selettore numerico (`MHz`, passi da 1 kHz) per cambiare direttamente la `Frequency:` salvata senza trasmettere. Rispetta l'intervallo di frequenze consentito (predefinito o esteso) |
+| `Modulation` | <kbd>←</kbd>/<kbd>→</kbd> seleziona un preset integrato (`AM270`, `AM650`, `FM238`, `FM476`, `FM12K`) o personalizzato da `setting_user` e lo scrive nel file `.sub` quando esci dalla schermata; non si trasmette nulla |
 
 Il valore che ogni voce contiene al momento è mostrato nella sua riga, in esadecimale. Cosa fanno le modalità
 contatore al contatore, e come impostarne una modificando il file su un PC, sono spiegati in

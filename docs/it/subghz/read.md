@@ -68,6 +68,7 @@ Premi <kbd>←</kbd> **Config** nella schermata Read:
 | Voce | Valori | Cosa fa |
 |---|---|---|
 | `Frequency` | elenco da [Frequenze e portata](/it/subghz/frequencies) | Frequenza di ricezione fissa. Mostra ` -----` quando l'hopping è attivo |
+| `Manual Freq` *(Debug)* | selettore numerico (`MHz`, passi da 1 kHz) | Mostrata solo con **Debug** attivo. Permette di inserire direttamente una frequenza non in elenco (sperimentale) |
 | `Modulation` | `AM270`, `AM650`, `FM238`, `FM476`, `FM12K` + preset personalizzati | Preset di demodulazione. `AM650` va bene per la maggior parte dei telecomandi |
 | `Hopping` / `Hopping RSSI` | `OFF`, `-90dBm` … `-40dBm` | Cicla sull'elenco dell'hopper (315, 390, 430.5, 433.92, 434.42, 868.35 MHz). Il valore è il livello RSSI che ferma l'hopping su una frequenza |
 | `Bin RAW` | `OFF` / `ON` | Funziona come il RAW normale, ma cerca di rimuovere ritardi inutili e rumore ed estrarre direttamente solo i byte trasmessi (non analizzati né decifrati — include header, byte finali, ecc.). Può captare **qualsiasi** segnale, perfino rumore, non solo telecomandi statici. Utile per salvare un'acquisizione più pulita di telecomandi **statici** non supportati; tieni premuto il tasto un po' più a lungo, così si accumulano dati sufficienti. **Non** usare BinRAW per acquisizioni da inviare agli sviluppatori di Unleashed — usa invece [Read RAW](/it/subghz/read-raw) |
@@ -107,7 +108,7 @@ della chiave, la frequenza, la modulazione e `R: Int` / `R: Ext` (quale radio tr
 Per molti protocolli i tasti freccia inviano lo **stesso telecomando con un altro codice tasto**, così un singolo file
 salvato si comporta come il telecomando completo. Supportati, tra gli altri: KeeLoq, Alutech AT-4N, Nice Flor-S,
 Somfy Telis/Keytis, Security+ 2.0, CAME Atomo, FAAC SLH, BelKorn, Beninca ARC, Ditec GOL4, Jarolift,
-KingGates Stylo 4k, V2 Phoenix, Prastel, Roger, Nord ICE, Princeton, Proteco, Dooya, Hay21, GangQi, Hollarm. Mentre una
+KingGates Stylo 4k, V2 Phoenix, PPA, Prastel, Roger, Nord ICE, Princeton, Proteco, Dooya, Hay21, GangQi, Hollarm. Mentre una
 freccia è premuta, il codice tasto inviato viene mostrato sul bordo destro dello schermo. Quale freccia corrisponda a
 quale tasto dipende dal protocollo — vedi [Codici rolling](/it/subghz/rolling-codes) e
 [Il Flipper come nuovo telecomando](/it/subghz/remote-prog).

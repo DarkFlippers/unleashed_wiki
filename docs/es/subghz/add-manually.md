@@ -86,7 +86,7 @@ hexadecimal. Qué pantallas aparecen depende de la familia de protocolos:
 | `KL: FAAC FIX`, `KL: Monarch`, `KL:Phantom(Hiland)`, `KL: DEA Mio`, `KL: Stilmatic` | `SERIAL` → `BUTTON` → `COUNTER` → `DISC.` (discriminador del hop, almacenado en el campo `Seed`) |
 | FAAC SLH, Genius | `SERIAL` → `BUTTON` → `COUNTER` (32 bits) → `SEED` |
 | CAME Atomo, V2 Phoenix | `SERIAL` → `COUNTER` |
-| Alutech AT4N / AT4L, Somfy Telis/Keytis, KingGates, Beninca ARC, Jarolift, Ditec GOL4, Prastel, BelKorn, Security+2.0 | `SERIAL` → `BUTTON` → `COUNTER` |
+| Alutech AT4N / AT4L, Somfy Telis/Keytis, KingGates, Beninca ARC, Jarolift, Ditec GOL4, PPA, Prastel, BelKorn, Security+2.0 | `SERIAL` → `BUTTON` → `COUNTER` |
 | Nice FloR-S, Nice One | `SERIAL` → `BUTTON` → `COUNTER` |
 | Nice O-Code, Nice O-Code One | `SERIAL` → `BUTTON` → `COUNTER` → `IC` (código de instalador) |
 | Nice O-Code+Crt | `SERIAL` → `BUTTON` → `COUNTER` → `IC` → `CERT` (se pide incluso desde el Add Manually normal) |
@@ -178,6 +178,8 @@ El orden y las etiquetas son exactamente los del menú del firmware. «Por defec
 | `Nord ICE` | 433.92 AM650 | | Estático |
 | `KL: Normstahl` | 433.92 AM650 | | KeeLoq |
 | `KL: Novoferm` | 433.92 AM650 | | KeeLoq |
+| `PPA` | 433.92 AM650 | | Dinámico (56 bits) |
+| `PPA Static` | 433.92 AM650 | | Estático (28 bits) |
 | `KL:Phantom(Hiland)` | 433.92 AM650 | | KeeLoq + discriminador |
 | `Prastel` | 433.92 AM650 | | Dinámico (42 bits) |
 | `Princeton` | 433.92 AM650 | 315.00 AM650 | Estático (24 bits) |

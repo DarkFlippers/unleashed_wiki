@@ -66,6 +66,7 @@ Press <kbd>←</kbd> **Config** on the Read screen:
 | Item | Values | What it does |
 |---|---|---|
 | `Frequency` | list from [Frequencies](/subghz/frequencies) | Fixed receive frequency. Shows ` -----` while hopping is on |
+| `Manual Freq` *(Debug)* | wheel input (`MHz`, 1 kHz steps) | Shown only with **Debug** on. Lets you enter a non-listed frequency directly (experimental) |
 | `Modulation` | `AM270`, `AM650`, `FM238`, `FM476`, `FM12K` + custom presets | Demodulation preset. `AM650` fits most remotes |
 | `Hopping` / `Hopping RSSI` | `OFF`, `-90dBm` … `-40dBm` | Cycles through the hopper list (315, 390, 430.5, 433.92, 434.42, 868.35 MHz). The value is the RSSI level that stops hopping on a frequency |
 | `Bin RAW` | `OFF` / `ON` | Works like regular RAW, but tries to strip unnecessary delays and noise and extract only the transmitted bytes directly (not parsed or decrypted — includes headers, end bytes, etc.). Can pick up **any** signal, even noise, not just static remotes. Useful for saving a cleaner capture of unsupported **static** remotes; hold the button a bit longer so enough data accumulates. **Do not** use BinRAW for captures sent to Unleashed developers — use [Read RAW](/subghz/read-raw) instead |
@@ -104,7 +105,7 @@ frequency, modulation and `R: Int` / `R: Ext` (which radio will send).
 ::: tip Unleashed
 For many protocols the arrow keys send the **same remote with another button code** — so one saved file acts like
 the whole remote. Supported, among others: KeeLoq, Alutech AT-4N, Nice Flor-S, Somfy Telis/Keytis, Security+ 2.0,
-CAME Atomo, FAAC SLH, BelKorn, Beninca ARC, Ditec GOL4, Jarolift, KingGates Stylo 4k, V2 Phoenix, Prastel, Roger,
+CAME Atomo, FAAC SLH, BelKorn, Beninca ARC, Ditec GOL4, Jarolift, KingGates Stylo 4k, V2 Phoenix, PPA, Prastel, Roger,
 Nord ICE, Princeton, Proteco, Dooya, Hay21, GangQi, Hollarm. While an arrow is held, the button code sent is shown on
 the right edge of the screen. Which arrow means which button depends on the protocol — see
 [Rolling codes](/subghz/rolling-codes) and [Programming a new remote](/subghz/remote-prog).
