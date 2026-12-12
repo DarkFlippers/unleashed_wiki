@@ -186,9 +186,12 @@ steht, ist das Anlernverfahren „simple" mit einem 10-Bit-Seriennummernanteil i
 | Nice Smilo | 433.92, AM650 | simple, 8 Bit |
 | Normstahl | 433.92, AM650 | |
 | Novoferm | 433.92, AM650 | |
+| Pecinin | | simple, 12 Bit; kein Tastencode im Fix |
 | Phantom / Hiland | 433.92, AM650 | HCS300, normal, 10 Bit; 12-Bit-Diskriminator wird in `Seed` gehalten |
 | Pujol (Vario 4 …) | 433.92, AM650 | spezial, 8 Bit |
 | Pujol Vario (älter) | 433.92, AM650 | simple, 8 Bit |
+| Rosh | | simple, 12 Bit |
+| Rossi | | simple, 12 Bit |
 | SEA | | simple |
 | Seav | | normal, 12 Bit |
 | Sommer (TX03-868-4, Pearl, SOMloq) | 434.42, 868.80, FM12K oder FM476 | normal |
@@ -205,8 +208,8 @@ steht, ist das Anlernverfahren „simple" mit einem 10-Bit-Seriennummernanteil i
 Alligator, Alligator S-275, APS-1100/APS-2550, Cenmax, Cenmax St-5, Cenmax St-7, Faraon, FFFF Normal, FFFF Simple,
 Guard RF-311A (normal), Harpoon, KGB/Subaru (Magic Serial Type 1), Leopard, Magic 1 / Magic 2 (Magic Serial
 Type 2), Magic 3 / Magic 4 (Magic Serial Type 3), Merlin (einfaches XOR, keine Seriennummer im Hop), Miserere
-(normal), Mongoose (normal), Pantera, Pantera CLK, Pantera XS/Jaguar, Partisan RX, Pecinin (simple, 12 Bit), Reff,
-Rosh (simple, 12 Bit), Rossi (simple, 12 Bit), Sheriff, SL A2-A4, SL A6-A9/Tomahawk 9010, SL B6,B9 dop, Teco,
+(normal), Mongoose (normal), Pantera, Pantera CLK, Pantera XS/Jaguar, Partisan RX, Reff,
+Sheriff, SL A2-A4, SL A6-A9/Tomahawk 9010, SL B6,B9 dop, Teco,
 Tomahawk TZ-9030, Tomahawk Z,X 3-5, Zero Normal, Zero Simple, ZX-730-750-1055.
 
 ## Meine Fernbedienung steht nicht in der Liste

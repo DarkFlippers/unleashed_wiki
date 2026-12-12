@@ -868,7 +868,7 @@ Il s'agit des touches d'une télécommande telle que `Add Manually` la crée. Si
 
 Toute entrée qui n'est pas dans ce tableau et qui n'a pas de section ci-dessus s'enregistre de la façon ordinaire : **mettez le récepteur en mode apprentissage avec son propre bouton, puis appuyez sur `Send` sur le Flipper dans la fenêtre de temps indiquée par votre fabricant.**
 
-Cela couvre la plupart des systèmes KeeLoq (Comunello, Allmatic, Motorline, Centurion, Phantom/Hiland, KEY, Jolly Motors, IronLogic, DTM Neo, Gibidi, GSN, HomeGate, Elmes, Normstahl, JCM Tech, Pujol, ET Blue, ATA PTX4, Seav, Wisniowski, Fadini, Mc Garcia, Clemsa Mutancode, Doormatic, Elvox, Verex, CAME Space, Beninca KeeLoq, Superrollo, HCS101) et tous les protocoles statiques, comme CAME, Nice Flo, Marantec, Princeton, PPA, Prastel, Roger, Telcoma EDGE, Gate TX, BETT, Nord ICE, Revers RB2, Linear, Nero et [ZKTeco](/fr/subghz/zkteco-cmp200).
+Cela couvre la plupart des systèmes KeeLoq (Comunello, Allmatic, Motorline, Centurion, Phantom/Hiland, KEY, Jolly Motors, IronLogic, DTM Neo, Gibidi, GSN, HomeGate, Elmes, Normstahl, JCM Tech, Pujol, ET Blue, ATA PTX4, Seav, Wisniowski, Fadini, Mc Garcia, Clemsa Mutancode, Doormatic, Elvox, Verex, CAME Space, Beninca KeeLoq, Superrollo, HCS101, Pecinin, Rosh, Rossi) et tous les protocoles statiques, comme CAME, Nice Flo, Marantec, Princeton, PPA, Prastel, Roger, Telcoma EDGE, Gate TX, BETT, Nord ICE, Revers RB2, Linear, Nero et [ZKTeco](/fr/subghz/zkteco-cmp200).
 
 ## Quand ça ne fonctionne pas {#troubleshooting}
 

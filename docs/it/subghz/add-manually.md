@@ -175,9 +175,10 @@ le bande alternative del sistema, elencate subito dopo.
 | `Nord ICE` | 433.92 AM650 | | Statico |
 | `KL: Normstahl` | 433.92 AM650 | | KeeLoq |
 | `KL: Novoferm` | 433.92 AM650 | | KeeLoq |
+| `KL: Pecinin` | 433.92 AM650 | | KeeLoq |
+| `KL:Phantom(Hiland)` | 433.92 AM650 | | KeeLoq + discriminatore |
 | `PPA` | 433.92 AM650 | | Dinamico (56 bit) |
 | `PPA Static` | 433.92 AM650 | | Statico (28 bit) |
-| `KL:Phantom(Hiland)` | 433.92 AM650 | | KeeLoq + discriminatore |
 | `Prastel` | 433.92 AM650 | | Dinamico (42 bit) |
 | `Princeton` | 433.92 AM650 | 315.00 AM650 | Statico (24 bit) |
 | `Proteco` | 433.92 AM650 | | Statico |
@@ -185,6 +186,8 @@ le bande alternative del sistema, elencate subito dopo.
 | `KL: Pujol Vario` | 433.92 AM650 | | KeeLoq |
 | `Revers RB2` | 433.92 AM650 | | Statico |
 | `Roger` | 433.92 AM650 | | Statico |
+| `KL: Rosh` | 433.92 AM650 | | KeeLoq |
+| `KL: Rossi` | 433.92 AM650 | | KeeLoq |
 | `KL: Seav` | 433.92 AM650 | | KeeLoq |
 | `Security+1.0` | 433.92 AM650 | 315.00, 390.00 AM650 | Dinamico |
 | `Security+2.0` | 433.92 AM650 | 310.00, 315.00, 390.00 AM650 | Dinamico |

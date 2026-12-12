@@ -188,9 +188,12 @@ contraria, el aprendizaje es «simple» con una parte de serial de 10 bits en el
 | Nice Smilo | 433.92, AM650 | simple, 8 bits |
 | Normstahl | 433.92, AM650 | |
 | Novoferm | 433.92, AM650 | |
+| Pecinin | | simple, 12 bits; sin código de botón en Fix |
 | Phantom / Hiland | 433.92, AM650 | HCS300, normal, 10 bits; el discriminador de 12 bits se guarda en `Seed` |
 | Pujol (Vario 4…) | 433.92, AM650 | especial, 8 bits |
 | Pujol Vario (más antiguos) | 433.92, AM650 | simple, 8 bits |
+| Rosh | | simple, 12 bits |
+| Rossi | | simple, 12 bits |
 | SEA | | simple |
 | Seav | | normal, 12 bits |
 | Sommer (TX03-868-4, Pearl, SOMloq) | 434.42, 868.80, FM12K o FM476 | normal |
@@ -207,8 +210,7 @@ contraria, el aprendizaje es «simple» con una parte de serial de 10 bits en el
 Alligator, Alligator S-275, APS-1100/APS-2550, Cenmax, Cenmax St-5, Cenmax St-7, Faraon, FFFF Normal, FFFF Simple,
 Guard RF-311A (normal), Harpoon, KGB/Subaru (magic serial type 1), Leopard, Magic 1 / Magic 2 (magic serial type 2),
 Magic 3 / Magic 4 (magic serial type 3), Merlin (XOR simple, sin serial en el hop), Miserere (normal), Mongoose
-(normal), Pantera, Pantera CLK, Pantera XS/Jaguar, Partisan RX, Pecinin (simple, 12 bits), Reff, Rosh (simple,
-12 bits), Rossi (simple, 12 bits), Sheriff, SL A2-A4, SL A6-A9/Tomahawk 9010, SL B6,B9 dop, Teco, Tomahawk TZ-9030,
+(normal), Pantera, Pantera CLK, Pantera XS/Jaguar, Partisan RX, Reff, Sheriff, SL A2-A4, SL A6-A9/Tomahawk 9010, SL B6,B9 dop, Teco, Tomahawk TZ-9030,
 Tomahawk Z,X 3-5, Zero Normal, Zero Simple, ZX-730-750-1055.
 
 ## Mi mando no está en la lista

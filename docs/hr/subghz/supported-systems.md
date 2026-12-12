@@ -169,9 +169,12 @@ Svi se dekodiraju kao `Protocol: KeeLoq` s poljem `Manufacture:`; prikazuje se k
 | Nice Smilo | 433.92, AM650 | simple, 8-bitni |
 | Normstahl | 433.92, AM650 | |
 | Novoferm | 433.92, AM650 | |
+| Pecinin | | simple, 12-bitni; bez koda gumba u Fix |
 | Phantom / Hiland | 433.92, AM650 | HCS300, normal, 10-bitni; 12-bitni diskriminator čuva se u `Seed` |
 | Pujol (Vario 4…) | 433.92, AM650 | posebno, 8-bitni |
 | Pujol Vario (stariji) | 433.92, AM650 | simple, 8-bitni |
+| Rosh | | simple, 12-bitni |
+| Rossi | | simple, 12-bitni |
 | SEA | | simple |
 | Seav | | normal, 12-bitni |
 | Sommer (TX03-868-4, Pearl, SOMloq) | 434.42, 868.80, FM12K ili FM476 | normal |
@@ -185,7 +188,7 @@ Svi se dekodiraju kao `Protocol: KeeLoq` s poljem `Manufacture:`; prikazuje se k
 
 ### Alarmi i ostalo
 
-Alligator, Alligator S-275, APS-1100/APS-2550, Cenmax, Cenmax St-5, Cenmax St-7, Faraon, FFFF Normal, FFFF Simple, Guard RF-311A (normal), Harpoon, KGB/Subaru (magic serial type 1), Leopard, Magic 1 / Magic 2 (magic serial type 2), Magic 3 / Magic 4 (magic serial type 3), Merlin (simple XOR, bez serijskog broja u hopu), Miserere (normal), Mongoose (normal), Pantera, Pantera CLK, Pantera XS/Jaguar, Partisan RX, Pecinin (simple, 12-bitni), Reff, Rosh (simple, 12-bitni), Rossi (simple, 12-bitni), Sheriff, SL A2-A4, SL A6-A9/Tomahawk 9010, SL B6,B9 dop, Teco, Tomahawk TZ-9030, Tomahawk Z,X 3-5, Zero Normal, Zero Simple, ZX-730-750-1055.
+Alligator, Alligator S-275, APS-1100/APS-2550, Cenmax, Cenmax St-5, Cenmax St-7, Faraon, FFFF Normal, FFFF Simple, Guard RF-311A (normal), Harpoon, KGB/Subaru (magic serial type 1), Leopard, Magic 1 / Magic 2 (magic serial type 2), Magic 3 / Magic 4 (magic serial type 3), Merlin (simple XOR, bez serijskog broja u hopu), Miserere (normal), Mongoose (normal), Pantera, Pantera CLK, Pantera XS/Jaguar, Partisan RX, Reff, Sheriff, SL A2-A4, SL A6-A9/Tomahawk 9010, SL B6,B9 dop, Teco, Tomahawk TZ-9030, Tomahawk Z,X 3-5, Zero Normal, Zero Simple, ZX-730-750-1055.
 
 ## Moj daljinski upravljač nije na popisu
 

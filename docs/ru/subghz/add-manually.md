@@ -172,9 +172,10 @@ Somfy, Security+ 2.0 и др.), для каждой можно выбрать л
 | `Nord ICE` | 433.92 AM650 | | Статический |
 | `KL: Normstahl` | 433.92 AM650 | | KeeLoq |
 | `KL: Novoferm` | 433.92 AM650 | | KeeLoq |
+| `KL: Pecinin` | 433.92 AM650 | | KeeLoq |
+| `KL:Phantom(Hiland)` | 433.92 AM650 | | KeeLoq + дискриминатор |
 | `PPA` | 433.92 AM650 | | Динамический (56 бит) |
 | `PPA Static` | 433.92 AM650 | | Статический (28 бит) |
-| `KL:Phantom(Hiland)` | 433.92 AM650 | | KeeLoq + дискриминатор |
 | `Prastel` | 433.92 AM650 | | Динамический (42 бита) |
 | `Princeton` | 433.92 AM650 | 315.00 AM650 | Статический (24 бита) |
 | `Proteco` | 433.92 AM650 | | Статический |
@@ -182,6 +183,8 @@ Somfy, Security+ 2.0 и др.), для каждой можно выбрать л
 | `KL: Pujol Vario` | 433.92 AM650 | | KeeLoq |
 | `Revers RB2` | 433.92 AM650 | | Статический (Реверс РБ-2) |
 | `Roger` | 433.92 AM650 | | Статический |
+| `KL: Rosh` | 433.92 AM650 | | KeeLoq |
+| `KL: Rossi` | 433.92 AM650 | | KeeLoq |
 | `KL: Seav` | 433.92 AM650 | | KeeLoq |
 | `Security+1.0` | 433.92 AM650 | 315.00, 390.00 AM650 | Динамический |
 | `Security+2.0` | 433.92 AM650 | 310.00, 315.00, 390.00 AM650 | Динамический |

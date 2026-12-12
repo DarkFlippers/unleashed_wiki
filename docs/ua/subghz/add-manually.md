@@ -176,9 +176,10 @@ Security+ 2.0, …), дає вибрати для кожної з них буд�
 | `Nord ICE` | 433.92 AM650 | | статичний |
 | `KL: Normstahl` | 433.92 AM650 | | KeeLoq |
 | `KL: Novoferm` | 433.92 AM650 | | KeeLoq |
+| `KL: Pecinin` | 433.92 AM650 | | KeeLoq |
+| `KL:Phantom(Hiland)` | 433.92 AM650 | | KeeLoq + дискримінатор |
 | `PPA` | 433.92 AM650 | | динамічний (56 бітів) |
 | `PPA Static` | 433.92 AM650 | | статичний (28 бітів) |
-| `KL:Phantom(Hiland)` | 433.92 AM650 | | KeeLoq + дискримінатор |
 | `Prastel` | 433.92 AM650 | | динамічний (42 біти) |
 | `Princeton` | 433.92 AM650 | 315.00 AM650 | статичний (24 біти) |
 | `Proteco` | 433.92 AM650 | | статичний |
@@ -186,6 +187,8 @@ Security+ 2.0, …), дає вибрати для кожної з них буд�
 | `KL: Pujol Vario` | 433.92 AM650 | | KeeLoq |
 | `Revers RB2` | 433.92 AM650 | | статичний |
 | `Roger` | 433.92 AM650 | | статичний |
+| `KL: Rosh` | 433.92 AM650 | | KeeLoq |
+| `KL: Rossi` | 433.92 AM650 | | KeeLoq |
 | `KL: Seav` | 433.92 AM650 | | KeeLoq |
 | `Security+1.0` | 433.92 AM650 | 315.00, 390.00 AM650 | динамічний |
 | `Security+2.0` | 433.92 AM650 | 310.00, 315.00, 390.00 AM650 | динамічний |

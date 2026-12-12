@@ -872,7 +872,7 @@ Questi sono i tasti di un telecomando come lo crea `Add Manually`. Se cambi il c
 
 Qualsiasi voce che non sia in questa tabella e non abbia una sezione sopra si registra nel modo semplice: **porta il ricevitore in modalità di apprendimento con il suo stesso tasto, poi premi `Send` sul Flipper entro la finestra temporale indicata dal produttore.**
 
-Questo copre la maggior parte dei sistemi KeeLoq (Comunello, Allmatic, Motorline, Centurion, Phantom/Hiland, KEY, Jolly Motors, IronLogic, DTM Neo, Gibidi, GSN, HomeGate, Elmes, Normstahl, JCM Tech, Pujol, ET Blue, ATA PTX4, Seav, Wisniowski, Fadini, Mc Garcia, Clemsa Mutancode, Doormatic, Elvox, Verex, CAME Space, Beninca KeeLoq, Superrollo, HCS101) e tutti i protocolli statici, come CAME, Nice Flo, Marantec, Princeton, PPA, Prastel, Roger, Telcoma EDGE, Gate TX, BETT, Nord ICE, Revers RB2, Linear, Nero e [ZKTeco](/it/subghz/zkteco-cmp200).
+Questo copre la maggior parte dei sistemi KeeLoq (Comunello, Allmatic, Motorline, Centurion, Phantom/Hiland, KEY, Jolly Motors, IronLogic, DTM Neo, Gibidi, GSN, HomeGate, Elmes, Normstahl, JCM Tech, Pujol, ET Blue, ATA PTX4, Seav, Wisniowski, Fadini, Mc Garcia, Clemsa Mutancode, Doormatic, Elvox, Verex, CAME Space, Beninca KeeLoq, Superrollo, HCS101, Pecinin, Rosh, Rossi) e tutti i protocolli statici, come CAME, Nice Flo, Marantec, Princeton, PPA, Prastel, Roger, Telcoma EDGE, Gate TX, BETT, Nord ICE, Revers RB2, Linear, Nero e [ZKTeco](/it/subghz/zkteco-cmp200).
 
 ## Quando non funziona {#troubleshooting}
 

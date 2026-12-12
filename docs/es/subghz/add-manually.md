@@ -178,9 +178,10 @@ El orden y las etiquetas son exactamente los del menú del firmware. «Por defec
 | `Nord ICE` | 433.92 AM650 | | Estático |
 | `KL: Normstahl` | 433.92 AM650 | | KeeLoq |
 | `KL: Novoferm` | 433.92 AM650 | | KeeLoq |
+| `KL: Pecinin` | 433.92 AM650 | | KeeLoq |
+| `KL:Phantom(Hiland)` | 433.92 AM650 | | KeeLoq + discriminador |
 | `PPA` | 433.92 AM650 | | Dinámico (56 bits) |
 | `PPA Static` | 433.92 AM650 | | Estático (28 bits) |
-| `KL:Phantom(Hiland)` | 433.92 AM650 | | KeeLoq + discriminador |
 | `Prastel` | 433.92 AM650 | | Dinámico (42 bits) |
 | `Princeton` | 433.92 AM650 | 315.00 AM650 | Estático (24 bits) |
 | `Proteco` | 433.92 AM650 | | Estático |
@@ -188,6 +189,8 @@ El orden y las etiquetas son exactamente los del menú del firmware. «Por defec
 | `KL: Pujol Vario` | 433.92 AM650 | | KeeLoq |
 | `Revers RB2` | 433.92 AM650 | | Estático |
 | `Roger` | 433.92 AM650 | | Estático |
+| `KL: Rosh` | 433.92 AM650 | | KeeLoq |
+| `KL: Rossi` | 433.92 AM650 | | KeeLoq |
 | `KL: Seav` | 433.92 AM650 | | KeeLoq |
 | `Security+1.0` | 433.92 AM650 | 315.00, 390.00 AM650 | Dinámico |
 | `Security+2.0` | 433.92 AM650 | 310.00, 315.00, 390.00 AM650 | Dinámico |

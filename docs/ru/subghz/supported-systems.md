@@ -184,9 +184,12 @@ Ditec GOL4, Jarolift, Nice O-Code, Telcoma EDGE, Treadmill37, Freezer и дру�
 | Nice Smilo | 433.92, AM650 | simple, 8 бит |
 | Normstahl | 433.92, AM650 | |
 | Novoferm | 433.92, AM650 | |
+| Pecinin | | simple, 12 бит; нет кода кнопки в Fix |
 | Phantom / Hiland | 433.92, AM650 | HCS300, normal, 10 бит; 12-битный дискриминатор хранится в `Seed` |
 | Pujol (Vario 4…) | 433.92, AM650 | special, 8 бит |
 | Pujol Vario (старые) | 433.92, AM650 | simple, 8 бит |
+| Rosh | | simple, 12 бит |
+| Rossi | | simple, 12 бит |
 | SEA | | simple |
 | Seav | | normal, 12 бит |
 | Sommer (TX03-868-4, Pearl, SOMloq) | 434.42, 868.80, FM12K или FM476 | normal |
@@ -203,8 +206,7 @@ Ditec GOL4, Jarolift, Nice O-Code, Telcoma EDGE, Treadmill37, Freezer и дру�
 Alligator, Alligator S-275, APS-1100/APS-2550, Cenmax, Cenmax St-5, Cenmax St-7, Faraon, FFFF Normal, FFFF Simple,
 Guard RF-311A (normal), Harpoon, KGB/Subaru (magic serial тип 1), Leopard, Magic 1 / Magic 2 (magic serial тип 2),
 Magic 3 / Magic 4 (magic serial тип 3), Merlin (simple XOR, без серийника в hop), Miserere (normal), Mongoose
-(normal), Pantera, Pantera CLK, Pantera XS/Jaguar, Partisan RX, Pecinin (simple, 12 бит), Reff, Rosh (simple,
-12-bit), Rossi (simple, 12 бит), Sheriff, SL A2-A4, SL A6-A9/Tomahawk 9010, SL B6,B9 dop, Teco, Tomahawk TZ-9030,
+(normal), Pantera, Pantera CLK, Pantera XS/Jaguar, Partisan RX, Reff, Sheriff, SL A2-A4, SL A6-A9/Tomahawk 9010, SL B6,B9 dop, Teco, Tomahawk TZ-9030,
 Tomahawk Z,X 3-5, Zero Normal, Zero Simple, ZX-730-750-1055.
 
 ## Моего пульта нет в списке

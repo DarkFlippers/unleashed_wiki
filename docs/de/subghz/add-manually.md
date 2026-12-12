@@ -177,9 +177,10 @@ sind die alternativen Bänder des Systems, die direkt danach aufgeführt werden.
 | `Nord ICE` | 433.92 AM650 | | Statisch |
 | `KL: Normstahl` | 433.92 AM650 | | KeeLoq |
 | `KL: Novoferm` | 433.92 AM650 | | KeeLoq |
+| `KL: Pecinin` | 433.92 AM650 | | KeeLoq |
+| `KL:Phantom(Hiland)` | 433.92 AM650 | | KeeLoq + Diskriminator |
 | `PPA` | 433.92 AM650 | | Dynamisch (56 Bit) |
 | `PPA Static` | 433.92 AM650 | | Statisch (28 Bit) |
-| `KL:Phantom(Hiland)` | 433.92 AM650 | | KeeLoq + Diskriminator |
 | `Prastel` | 433.92 AM650 | | Dynamisch (42 Bit) |
 | `Princeton` | 433.92 AM650 | 315.00 AM650 | Statisch (24 Bit) |
 | `Proteco` | 433.92 AM650 | | Statisch |
@@ -187,6 +188,8 @@ sind die alternativen Bänder des Systems, die direkt danach aufgeführt werden.
 | `KL: Pujol Vario` | 433.92 AM650 | | KeeLoq |
 | `Revers RB2` | 433.92 AM650 | | Statisch |
 | `Roger` | 433.92 AM650 | | Statisch |
+| `KL: Rosh` | 433.92 AM650 | | KeeLoq |
+| `KL: Rossi` | 433.92 AM650 | | KeeLoq |
 | `KL: Seav` | 433.92 AM650 | | KeeLoq |
 | `Security+1.0` | 433.92 AM650 | 315.00, 390.00 AM650 | Dynamisch |
 | `Security+2.0` | 433.92 AM650 | 310.00, 315.00, 390.00 AM650 | Dynamisch |

@@ -172,9 +172,10 @@ alternativni pojasevi sustava navedeni odmah nakon njega.
 | `Nord ICE` | 433.92 AM650 | | Statički |
 | `KL: Normstahl` | 433.92 AM650 | | KeeLoq |
 | `KL: Novoferm` | 433.92 AM650 | | KeeLoq |
+| `KL: Pecinin` | 433.92 AM650 | | KeeLoq |
+| `KL:Phantom(Hiland)` | 433.92 AM650 | | KeeLoq + diskriminator |
 | `PPA` | 433.92 AM650 | | Dinamički (56 bitova) |
 | `PPA Static` | 433.92 AM650 | | Statički (28 bitova) |
-| `KL:Phantom(Hiland)` | 433.92 AM650 | | KeeLoq + diskriminator |
 | `Prastel` | 433.92 AM650 | | Dinamički (42 bita) |
 | `Princeton` | 433.92 AM650 | 315.00 AM650 | Statički (24 bita) |
 | `Proteco` | 433.92 AM650 | | Statički |
@@ -182,6 +183,8 @@ alternativni pojasevi sustava navedeni odmah nakon njega.
 | `KL: Pujol Vario` | 433.92 AM650 | | KeeLoq |
 | `Revers RB2` | 433.92 AM650 | | Statički |
 | `Roger` | 433.92 AM650 | | Statički |
+| `KL: Rosh` | 433.92 AM650 | | KeeLoq |
+| `KL: Rossi` | 433.92 AM650 | | KeeLoq |
 | `KL: Seav` | 433.92 AM650 | | KeeLoq |
 | `Security+1.0` | 433.92 AM650 | 315.00, 390.00 AM650 | Dinamički |
 | `Security+2.0` | 433.92 AM650 | 310.00, 315.00, 390.00 AM650 | Dinamički |
