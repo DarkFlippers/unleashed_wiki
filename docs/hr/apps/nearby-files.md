@@ -66,7 +66,7 @@ Pritisnite <kbd>Back</kbd> s popisa datoteka (ili sa zaslona čekanja GPS-a) za 
 Odaberite **`Companion app (RPC)`** za preuzimanje GPS koordinata s mobitela pomoću prateće aplikacije
 **[qUnleashed](/hr/mobile/qunleashed-app)**, bez ikakvog dodatnog hardvera priključenog na Flipper.
 
-::: important Zahtjevi na mobitelu za RPC način
+::: warning Zahtjevi na mobitelu za RPC način
 - Povežite **[qUnleashed](/hr/mobile/qunleashed-app)** sa svojim Flipperom putem Bluetootha (BLE) ili USB-a.
 - Odobrite **pristup lokaciji** aplikaciji qUnleashed na svom mobitelu.
 - **Držite qUnleashed pokrenutim** dok koristite Nearby Files (ako je aplikacija zatvorena ili nije povezana, Nearby Files

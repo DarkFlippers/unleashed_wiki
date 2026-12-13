@@ -42,7 +42,7 @@ Sub-GHz WarDriving входить до набору **Base Apps**, який по
 Виберіть **`GPS source` → `RPC`**, щоб брати координати напряму з мобільного пристрою через з'єднання **Bluetooth (BLE)**
 (або USB) із супутнього застосунку **[qUnleashed](/ua/mobile/qunleashed-app)**.
 
-::: important Вимоги до смартфона для режиму RPC
+::: warning Вимоги до смартфона для режиму RPC
 - Встановіть і підключіть **[qUnleashed](/ua/mobile/qunleashed-app)** до свого Flipper через Bluetooth (або USB).
 - Надайте qUnleashed **доступ до геолокації** в налаштуваннях дозволів смартфона.
 - **Тримайте qUnleashed запущеним** під час вардрайвінгу, щоб Flipper продовжував отримувати координати (на Android

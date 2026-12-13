@@ -55,7 +55,7 @@ Nearby Files рекурсивно сканирует эти четыре пап�
 
 Выберите **`Companion app (RPC)`**, чтобы получать GPS-координаты с телефона через приложение-компаньон **[qUnleashed](/ru/mobile/qunleashed-app)** без какого-либо дополнительного оборудования на Флиппере.
 
-::: important Требования к телефону для режима RPC
+::: warning Требования к телефону для режима RPC
 - Подключите **[qUnleashed](/ru/mobile/qunleashed-app)** к Флипперу по Bluetooth (BLE) или USB.
 - Разрешите qUnleashed **доступ к геолокации** на телефоне.
 - **Держите qUnleashed запущенным** во время использования Nearby Files (если приложение закрыто или не подключено, Nearby Files покажет `No USB/BLE GPS` / `Connect companion GPS`).

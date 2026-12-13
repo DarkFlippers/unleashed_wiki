@@ -67,7 +67,7 @@ Pulsa <kbd>Back</kbd> desde la lista de ficheros (o desde la pantalla de espera 
 Elige **`Companion app (RPC)`** para obtener las coordenadas GPS de tu móvil mediante la aplicación complementaria
 **[qUnleashed](/es/mobile/qunleashed-app)**, sin conectar hardware adicional al Flipper.
 
-::: important Requisitos del móvil para el modo RPC
+::: warning Requisitos del móvil para el modo RPC
 - Conecta **[qUnleashed](/es/mobile/qunleashed-app)** a tu Flipper por Bluetooth (BLE) o USB.
 - Concede **permiso de ubicación** a qUnleashed en tu móvil.
 - **Mantén qUnleashed en ejecución** mientras uses Nearby Files (si la app está cerrada o desconectada, Nearby Files

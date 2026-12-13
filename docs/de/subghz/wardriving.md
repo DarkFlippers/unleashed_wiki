@@ -42,7 +42,7 @@ Nutze diese App nur mit deiner eigenen Technik oder für legale Forschung und St
 Stelle **`GPS source` → `RPC`** ein, um Koordinaten direkt über eine **Bluetooth-(BLE)-** oder USB-Verbindung von
 deinem Mobilgerät aus der Begleit-App **[qUnleashed](/de/mobile/qunleashed-app)** zu übernehmen.
 
-::: important Telefon-Anforderungen für den RPC-Modus
+::: warning Telefon-Anforderungen für den RPC-Modus
 - Installiere **[qUnleashed](/de/mobile/qunleashed-app)** und verbinde die App über Bluetooth (oder USB) mit deinem Flipper.
 - Erlaube den **Standortzugriff** für qUnleashed in den Berechtigungen deines Telefons.
 - **Lass qUnleashed während des Wardrivings geöffnet**, damit der Flipper weiterhin Koordinaten erhält (unter Android

@@ -42,7 +42,7 @@ Apri `Radio Settings` e imposta `GPS source` in base a come fornisci i dati di p
 Imposta **`GPS source` → `RPC`** per ricevere le coordinate direttamente dal tuo dispositivo mobile tramite
 collegamento **Bluetooth (BLE)** (o USB) dall'app companion **[qUnleashed](/it/mobile/qunleashed-app)**.
 
-::: important Requisiti sul telefono per la modalità RPC
+::: warning Requisiti sul telefono per la modalità RPC
 - Installa e collega **[qUnleashed](/it/mobile/qunleashed-app)** al Flipper via Bluetooth (o USB).
 - Consenti l'**accesso alla posizione** per qUnleashed nelle autorizzazioni del telefono.
 - **Tieni qUnleashed in esecuzione** durante il wardriving in modo che il Flipper continui a ricevere le coordinate

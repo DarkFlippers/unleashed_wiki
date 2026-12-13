@@ -41,7 +41,7 @@ Otvorite `Radio Settings` i postavite `GPS source` prema načinu na koji isporu�
 Postavite **`GPS source` → `RPC`** kako biste preuzimali koordinate izravno sa svog mobilnog uređaja putem veze
 **Bluetooth (BLE)** (ili USB-a) iz prateće aplikacije **[qUnleashed](/hr/mobile/qunleashed-app)**.
 
-::: important Zahtjevi na mobitelu za RPC način
+::: warning Zahtjevi na mobitelu za RPC način
 - Instalirajte i povežite **[qUnleashed](/hr/mobile/qunleashed-app)** sa svojim Flipperom putem Bluetootha (ili USB-a).
 - Dopustite **pristup lokaciji** za qUnleashed u dopuštenjima svog mobitela.
 - **Držite qUnleashed pokrenutim** tijekom wardrivinga kako bi Flipper nastavio primati koordinate (na Androidu servis u
