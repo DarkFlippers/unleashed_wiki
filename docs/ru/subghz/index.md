@@ -76,6 +76,7 @@ original: [https://github.com/DarkFlippers/unleashed-firmware/tree/dev/applicati
 - [Security+ PIN](/ru/subghz/secplus-pin) — PIN клавиатуры Security+ 2.0
 - [Seed Capturer](/ru/subghz/seed-capturer) — сбор hop'ов для восстановления сида
 - [Sub-GHz RAW Edit](/ru/subghz/raw-editor) — обрезка, склейка и декодирование RAW
+- [Sub-GHz WarDriving](/ru/subghz/wardriving) — перехват и нанесение сигналов на карту по GPS (RPC через qUnleashed или UART)
 
 **Заметки из практики**
 - [ZKTeco CMP200](/ru/subghz/zkteco-cmp200) — Princeton в китайской обёртке
@@ -85,6 +86,7 @@ original: [https://github.com/DarkFlippers/unleashed-firmware/tree/dev/applicati
 | Путь | Содержимое |
 |---|---|
 | `/ext/subghz/` | Сохранённые сигналы (`.sub`), RAW-записи |
+| `/ext/subghz/wardriving/` | Захваты Sub-GHz WarDriving (и `/autosaved/` при включённом Autosave) |
 | `/ext/subghz/assets/setting_user` | Свои частоты, список hopper, пользовательские пресеты |
 | `/ext/subghz/assets/keeloq_mfcodes_user` | Свои мануфактурные ключи KeeLoq |
 | `/ext/subghz/assets/dangerous_settings` | Переключатель расширенного диапазона |

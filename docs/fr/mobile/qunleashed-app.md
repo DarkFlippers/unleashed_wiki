@@ -55,8 +55,10 @@ maintient le lien Bluetooth pendant que l'application est en arrière-plan.
 ## Appareil {#device}
 
 - **Infos appareil** : version et date de build du firmware, batterie, stockage.
-- **Partage du GPS et d'internet** : le téléphone donne sa position aux applications du Flipper et transporte
-  le trafic réseau du Flipper. Votre firmware doit disposer de l'extension RPC GPS/réseau.
+- **Partage du GPS et d'internet** : le téléphone donne sa position aux applications du Flipper (comme
+  [Sub-GHz WarDriving](/fr/subghz/wardriving) et [Nearby Files](/fr/apps/nearby-files) en mode RPC) et transporte
+  le trafic réseau du Flipper. Votre firmware doit disposer de l'extension RPC GPS/réseau pour cela, et qUnleashed
+  doit avoir l'autorisation de localisation et rester ouvert.
 - **Bureau à distance** : l'écran du Flipper en direct sur le téléphone ou le PC, avec les boutons à l'écran.
   Sur ordinateur, vous pouvez utiliser le vrai clavier. Les captures d'écran s'exportent et l'écran
   s'enregistre en GIF.
@@ -135,6 +137,8 @@ N'utilisez ceci que sur vos propres télécommandes et portails.
 
 - [Récupération rapide des clés avec qUnleashed](/fr/nfc/qunleashed)
 - [Seed Capturer](/fr/subghz/seed-capturer)
+- [Sub-GHz WarDriving](/fr/subghz/wardriving)
+- [Nearby Files](/fr/apps/nearby-files)
 - [Application mobile Flipper](/fr/mobile/mobile-app)
 - [qFlipper](/fr/mobile/qflipper)
 - [Outils web](/fr/mobile/web-tools)

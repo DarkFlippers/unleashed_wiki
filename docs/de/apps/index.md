@@ -39,6 +39,7 @@ Unleashed bleibt API-kompatibel zur offiziellen Firmware, deshalb funktionieren 
 - [Barcode Generator](/de/apps/barcode)
 - [Multi Converter](/de/apps/multi-converter)
 - [Sentry Safe](/de/apps/sentry-safe)
+- [Nearby Files](/de/apps/nearby-files) — Sub-GHz-, NFC-, RFID- und iButton-Dateien mit Geotag nach Entfernung sortiert durchsuchen
 
 Die Hilfs-Apps für Sub-GHz, NFC und RFID (Seed Capturer, Remote Analyzer, MFKey, T5577 und andere) sind in ihren
 eigenen Abschnitten beschrieben, zum Beispiel [Seed Capturer](/de/subghz/seed-capturer),

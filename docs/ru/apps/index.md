@@ -39,6 +39,7 @@ Lab или мобильное приложение) в большинстве с
 - [Barcode Generator](/ru/apps/barcode)
 - [Multi Converter](/ru/apps/multi-converter)
 - [Sentry Safe](/ru/apps/sentry-safe)
+- [Nearby Files](/ru/apps/nearby-files) — просмотр файлов Sub-GHz, NFC, RFID и iButton с геометками, отсортированных по расстоянию
 
 Вспомогательные приложения для Sub-GHz, NFC и RFID (Seed Capturer, Remote Analyzer, MFKey, T5577 и другие) описаны в
 своих разделах, например [Seed Capturer](/ru/subghz/seed-capturer), [Приложение MFKey](/ru/nfc/mfkey-app) и

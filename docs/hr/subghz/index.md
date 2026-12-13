@@ -74,6 +74,7 @@ Koristite ove značajke samo na vlastitoj opremi ili za zakonito istraživanje.
 - [Security+ PIN](/hr/subghz/secplus-pin) — PIN tipkovnice za Security+ 2.0
 - [Seed Capturer](/hr/subghz/seed-capturer) — prikupljanje skokova za oporavak seeda
 - [Sub-GHz RAW Edit](/hr/subghz/raw-editor) — rezanje, spajanje i dekodiranje RAW datoteka
+- [Sub-GHz WarDriving](/hr/subghz/wardriving) — snimanje i mapiranje signala pomoću GPS-a (mobitel RPC preko qUnleasheda ili UART)
 
 **Terenske bilješke**
 - [ZKTeco CMP200](/hr/subghz/zkteco-cmp200) — prikriveni Princeton daljinski upravljač
@@ -83,6 +84,7 @@ Koristite ove značajke samo na vlastitoj opremi ili za zakonito istraživanje.
 | Putanja | Sadržaj |
 |---|---|
 | `/ext/subghz/` | Spremljeni signali (`.sub`), RAW snimke |
+| `/ext/subghz/wardriving/` | Snimke aplikacije Sub-GHz WarDriving (i `/autosaved/` kada je Autosave uključen) |
 | `/ext/subghz/assets/setting_user` | Vaše vlastite frekvencije, popis za preskakanje (hopper), prilagođeni preseti |
 | `/ext/subghz/assets/keeloq_mfcodes_user` | Vaši vlastiti KeeLoq proizvođački ključevi |
 | `/ext/subghz/assets/dangerous_settings` | Prekidač za prošireni frekvencijski raspon |

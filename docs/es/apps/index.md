@@ -39,6 +39,7 @@ preinstala el pack **Extra Apps** de apps de la comunidad. Consulta
 - [Barcode Generator](/es/apps/barcode)
 - [Multi Converter](/es/apps/multi-converter)
 - [Sentry Safe](/es/apps/sentry-safe)
+- [Nearby Files](/es/apps/nearby-files) — explorar ficheros Sub-GHz, NFC, RFID e iButton geoetiquetados ordenados por distancia
 
 Las apps auxiliares de Sub-GHz, NFC y RFID (Seed Capturer, Remote Analyzer, MFKey, T5577 y otras) se tratan en sus
 propias secciones, por ejemplo [Seed Capturer](/es/subghz/seed-capturer), [App MFKey](/es/nfc/mfkey-app) y

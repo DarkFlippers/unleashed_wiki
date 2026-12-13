@@ -53,8 +53,10 @@ Bluetooth-Verbindung offen, während die App im Hintergrund ist.
 ## Gerät
 
 - **Geräteinformationen**: Firmware-Version und Build-Datum, Akku, Speicher.
-- **GPS und Internet teilen**: das Telefon gibt seinen Standort an Apps auf dem Flipper weiter und leitet dessen
-  Netzwerkverkehr durch. Deine Firmware braucht dafür die RPC-GPS/Netzwerk-Erweiterung.
+- **GPS und Internet teilen**: das Telefon gibt seinen Standort an Apps auf dem Flipper weiter (wie
+  [Sub-GHz WarDriving](/de/subghz/wardriving) und [Nearby Files](/de/apps/nearby-files) im RPC-Modus) und leitet
+  dessen Netzwerkverkehr durch. Deine Firmware braucht dafür die RPC-GPS/Netzwerk-Erweiterung, und qUnleashed muss
+  Standortberechtigung haben sowie geöffnet bleiben.
 - **Remote Desktop**: der Bildschirm des Flippers live auf Telefon oder PC, mit Tasten auf dem Display. Am Computer
   kannst du die echte Tastatur nutzen. Screenshots lassen sich exportieren, und der Bildschirm kann als GIF
   aufgezeichnet werden.
@@ -131,6 +133,8 @@ Nutze das nur bei deinen eigenen Fernbedienungen und Toren.
 
 - [Schnelle Schlüsselsuche mit qUnleashed](/de/nfc/qunleashed)
 - [Seed Capturer](/de/subghz/seed-capturer)
+- [Sub-GHz WarDriving](/de/subghz/wardriving)
+- [Nearby Files](/de/apps/nearby-files)
 - [Flipper Mobile App](/de/mobile/mobile-app)
 - [qFlipper](/de/mobile/qflipper)
 - [Web-Tools](/de/mobile/web-tools)

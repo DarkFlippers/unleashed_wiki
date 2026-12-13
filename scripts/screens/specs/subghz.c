@@ -291,3 +291,77 @@ SCREEN(subghz_signal_settings,
     spec_var_item(list, "Modulation", 5, 1, "AM650");
     screen_draw_view(canvas, variable_item_list_get_view(list));
 }
+
+/* ---- Sub-GHz WarDriving (base_pack/subghz_wardriving) ----------------- */
+
+SCREEN(subghz_wardriving_menu,
+       .file = "subghz/wardriving_menu",
+       .section = "subghz",
+       .title = "Sub-GHz WarDriving main menu",
+       .menu_path = "Apps → Sub-GHz → Sub-GHz WarDriving",
+       .scene = "base_pack/subghz_wardriving/scenes/subghz_wardriving_scene_start.c") {
+    Submenu* submenu = submenu_alloc();
+    spec_submenu_items(submenu, "Read", "Saved", "Radio Settings", NULL);
+    screen_draw_view(canvas, submenu_get_view(submenu));
+}
+
+SCREEN(subghz_wardriving_radio_settings,
+       .file = "subghz/wardriving_radio_settings",
+       .section = "subghz",
+       .title = "Sub-GHz WarDriving: Radio Settings (RPC GPS)",
+       .menu_path = "Apps → Sub-GHz → Sub-GHz WarDriving → Radio Settings",
+       .scene = "base_pack/subghz_wardriving/scenes/subghz_wardriving_scene_radio_settings.c") {
+    VariableItemList* list = variable_item_list_alloc();
+    spec_var_item(list, "Module", 2, 0, "Internal");
+    spec_var_item(list, "TX Power", 9, 0, "Preset");
+    spec_var_item(list, "GPS source", 4, 1, "RPC");
+    VariableItem* baud = spec_var_item(list, "GPS Baudrate", 6, 1, "9600");
+    variable_item_set_locked(baud, true, "Not used in\nthis source");
+    VariableItem* pins = spec_var_item(list, "GPS Pins", 2, 0, "13,14");
+    variable_item_set_locked(pins, true, "Not used in\nthis source");
+    spec_var_item(list, "Protocol Names", 2, 0, "OFF");
+    spec_var_item(list, "Counter Incr.", 3, 0, "+1");
+    variable_item_list_set_selected_item(list, 2);
+    screen_draw_view(canvas, variable_item_list_get_view(list));
+}
+
+SCREEN(subghz_wardriving_config,
+       .file = "subghz/wardriving_config",
+       .section = "subghz",
+       .title = "Sub-GHz WarDriving: Read Config (Autosave)",
+       .menu_path = "Apps → Sub-GHz → Sub-GHz WarDriving → Read → Config",
+       .scene = "base_pack/subghz_wardriving/scenes/subghz_wardriving_scene_receiver_config.c") {
+    VariableItemList* list = variable_item_list_alloc();
+    spec_var_item(list, "Frequency", 60, 44, DEMO_FREQ);
+    spec_var_item(list, "Modulation", 5, 1, "AM650");
+    spec_var_item(list, "Hopping", 12, 1, "-90dBm");
+    spec_var_item(list, "Bin RAW", 2, 0, "OFF");
+    spec_var_item(list, "Repeater", 4, 0, "OFF");
+    spec_var_item(list, "Remove Duplicates", 2, 1, "ON");
+    spec_var_item(list, "Delete Old Signals on Full Memory", 2, 1, "ON");
+    spec_var_item(list, "Autosave", 2, 1, "ON");
+    spec_var_item(list, "Ignore ReversRB2", 2, 0, "OFF");
+    variable_item_list_set_selected_item(list, 7);
+    screen_draw_view(canvas, variable_item_list_get_view(list));
+}
+
+SCREEN(subghz_wardriving_geo,
+       .file = "subghz/wardriving_geo",
+       .section = "subghz",
+       .title = "Sub-GHz WarDriving: Geographic info",
+       .menu_path = "Apps → Sub-GHz → Sub-GHz WarDriving → Read → (signal) → Geo",
+       .scene = "base_pack/subghz_wardriving/scenes/subghz_wardriving_scene_show_gps.c") {
+    Widget* w = widget_alloc();
+    widget_add_text_scroll_element(
+        w,
+        0,
+        0,
+        128,
+        64,
+        "Captured at: 55.755826,\n"
+        "37.617300\n\n"
+        "Realtime:  Sats: 8\n"
+        "Distance: 42.00m Dir: NE\n"
+        "GPS time: 14:32:10 UTC");
+    screen_draw_view(canvas, widget_get_view(w));
+}

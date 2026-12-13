@@ -42,7 +42,8 @@ Alternativno, svako [GitHub izdanje](https://github.com/DarkFlippers/unleashed-f
 ### Karta Sub-GHz i koordinata
 
 [map.unleashedflip.com](https://map.unleashedflip.com) prikazuje vaše Sub-GHz snimke s koordinatama (na primjer iz
-Sub-GHz wardrivinga s GPS modulom) i sve druge datoteke koje sadrže koordinate na karti.
+aplikacije [Sub-GHz WarDriving](/hr/subghz/wardriving) s RPC GPS-om s mobitela ili UART GPS modulom) i sve druge datoteke koje sadrže
+koordinate (kao što su datoteke označene pomoću [Nearby Files](/hr/apps/nearby-files)) na karti.
 
 ### Karta Wi-Fi wardrivinga
 

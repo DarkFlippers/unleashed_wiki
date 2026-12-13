@@ -42,7 +42,8 @@ Alternativ hat jeder [GitHub-Release](https://github.com/DarkFlippers/unleashed-
 ### Sub-GHz & Coordinates Map
 
 [map.unleashedflip.com](https://map.unleashedflip.com) zeigt deine Sub-GHz-Captures mit Koordinaten (zum Beispiel aus
-Sub-GHz-Wardriving mit einem GPS-Modul) und alle anderen Dateien, die Koordinaten enthalten, auf einer Karte.
+[Sub-GHz WarDriving](/de/subghz/wardriving) mit Telefon-RPC-GPS oder einem UART-GPS-Modul) und alle anderen Dateien, die
+Koordinaten enthalten (wie etwa Dateien, die mit [Nearby Files](/de/apps/nearby-files) getaggt wurden), auf einer Karte.
 
 ### Wi-Fi Wardriving Map
 

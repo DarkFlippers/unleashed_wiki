@@ -75,6 +75,7 @@ Usa queste funzioni solo con apparecchiature di tua proprietà o per ricerca lec
 - [Security+ PIN](/it/subghz/secplus-pin) — PIN della tastiera di Security+ 2.0
 - [Seed Capturer](/it/subghz/seed-capturer) — raccogliere hop per il recupero del seed
 - [Sub-GHz RAW Edit](/it/subghz/raw-editor) — tagliare, unire e decodificare file RAW
+- [Sub-GHz WarDriving](/it/subghz/wardriving) — acquisire e mappare segnali con GPS (RPC dal telefono via qUnleashed o UART)
 
 **Note dal campo**
 - [ZKTeco CMP200](/it/subghz/zkteco-cmp200) — un telecomando Princeton travestito
@@ -84,6 +85,7 @@ Usa queste funzioni solo con apparecchiature di tua proprietà o per ricerca lec
 | Percorso | Contenuto |
 |---|---|
 | `/ext/subghz/` | Segnali salvati (`.sub`), registrazioni RAW |
+| `/ext/subghz/wardriving/` | Acquisizioni di Sub-GHz WarDriving (e `/autosaved/` quando Autosave è attivo) |
 | `/ext/subghz/assets/setting_user` | Frequenze personalizzate, elenco dell'hopper, preset personalizzati |
 | `/ext/subghz/assets/keeloq_mfcodes_user` | Chiavi del produttore KeeLoq personalizzate |
 | `/ext/subghz/assets/dangerous_settings` | Interruttore della gamma di frequenze estesa |

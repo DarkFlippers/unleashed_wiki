@@ -53,8 +53,10 @@ while the app is in the background.
 ## Device
 
 - **Device info**: firmware version and build date, battery, storage.
-- **GPS and internet sharing**: the phone hands its location to apps on the Flipper and carries the
-  Flipper's network traffic. Your firmware needs the RPC GPS/network extension for this.
+- **GPS and internet sharing**: the phone hands its location to apps on the Flipper (such as
+  [Sub-GHz WarDriving](/subghz/wardriving) and [Nearby Files](/apps/nearby-files) in RPC mode) and carries the
+  Flipper's network traffic. Your firmware needs the RPC GPS/network extension for this, and qUnleashed must have
+  location permission and stay running.
 - **Remote desktop**: the Flipper's screen live on your phone or PC, with the buttons on screen. On a
   computer you can use the real keyboard. Screenshots can be exported, and the screen can be recorded as
   a GIF.
@@ -131,6 +133,8 @@ Use this only on your own remotes and gates.
 
 - [Fast key recovery with qUnleashed](/nfc/qunleashed)
 - [Seed Capturer](/subghz/seed-capturer)
+- [Sub-GHz WarDriving](/subghz/wardriving)
+- [Nearby Files](/apps/nearby-files)
 - [Flipper mobile app](/mobile/mobile-app)
 - [qFlipper](/mobile/qflipper)
 - [Web tools](/mobile/web-tools)

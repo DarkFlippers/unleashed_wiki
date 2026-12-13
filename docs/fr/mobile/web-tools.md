@@ -44,8 +44,9 @@ puis sur **Install**. Guide complet : [Installer Unleashed](/fr/start/install).
 ### Sub-GHz & Coordinates Map
 
 [map.unleashedflip.com](https://map.unleashedflip.com) place sur une carte vos captures Sub-GHz contenant des
-coordonnées (par exemple issues du wardriving Sub-GHz avec un module GPS) ainsi que tout autre fichier contenant des
-coordonnées.
+coordonnées (par exemple issues de [Sub-GHz WarDriving](/fr/subghz/wardriving) avec le GPS RPC du téléphone ou un module
+GPS UART) ainsi que tout autre fichier contenant des coordonnées (comme les fichiers marqués avec
+[Nearby Files](/fr/apps/nearby-files)).
 
 ### Wi-Fi Wardriving Map
 

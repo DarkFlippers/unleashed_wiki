@@ -33,5 +33,6 @@ Unleashed ostaje API-kompatibilan sa službenim firmverom, pa aplikacije iz slu�
 - [Generator crtičnih kodova](/hr/apps/barcode)
 - [Multi Converter](/hr/apps/multi-converter)
 - [Sentry Safe](/hr/apps/sentry-safe)
+- [Nearby Files](/hr/apps/nearby-files) — pregledavanje geooznačenih Sub-GHz, NFC, RFID i iButton datoteka sortiranih po udaljenosti
 
 Pomoćne aplikacije za Sub-GHz, NFC i RFID (Seed Capturer, Remote Analyzer, MFKey, T5577 i druge) obrađene su u vlastitim odjeljcima, primjerice [Seed Capturer](/hr/subghz/seed-capturer), [aplikacija MFKey](/hr/nfc/mfkey-app) i [aplikacija T5577](/hr/rfid/t5577-app).

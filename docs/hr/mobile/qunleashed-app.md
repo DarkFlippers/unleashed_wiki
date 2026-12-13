@@ -53,8 +53,10 @@ dok je aplikacija u pozadini.
 ## Uređaj
 
 - **Podatci o uređaju**: inačica firmvera i datum gradnje, baterija, pohrana.
-- **Dijeljenje GPS-a i interneta**: mobitel prosljeđuje svoju lokaciju aplikacijama na Flipperu i prenosi
-  mrežni promet Flippera. Vaš firmver mora imati RPC GPS/mrežno proširenje za ovo.
+- **Dijeljenje GPS-a i interneta**: mobitel prosljeđuje svoju lokaciju aplikacijama na Flipperu (kao što su
+  [Sub-GHz WarDriving](/hr/subghz/wardriving) i [Nearby Files](/hr/apps/nearby-files) u RPC načinu) i prenosi
+  mrežni promet Flippera. Vaš firmver mora imati RPC GPS/mrežno proširenje za ovo, a qUnleashed mora imati
+  dopuštenje za lokaciju i ostati pokrenut.
 - **Udaljena radna površina**: zaslon Flippera uživo na vašem mobitelu ili računalu, s gumbima na zaslonu. Na
   računalu možete koristiti pravu tipkovnicu. Snimke zaslona mogu se izvesti, a zaslon se može snimiti kao
   GIF.
@@ -131,6 +133,8 @@ Koristite ovo samo na vlastitim daljinskim upravljačima i vratima.
 
 - [Brzi oporavak ključeva pomoću qUnleasheda](/hr/nfc/qunleashed)
 - [Seed Capturer](/hr/subghz/seed-capturer)
+- [Sub-GHz WarDriving](/hr/subghz/wardriving)
+- [Nearby Files](/hr/apps/nearby-files)
 - [Mobilna aplikacija Flipper](/hr/mobile/mobile-app)
 - [qFlipper](/hr/mobile/qflipper)
 - [Web alati](/hr/mobile/web-tools)

@@ -38,6 +38,7 @@ pacchetto **Extra Apps** di app della comunità. Vedi [App incluse in Unleashed]
 - [Barcode Generator](/it/apps/barcode)
 - [Multi Converter](/it/apps/multi-converter)
 - [Sentry Safe](/it/apps/sentry-safe)
+- [Nearby Files](/it/apps/nearby-files) — sfogliare file Sub-GHz, NFC, RFID e iButton geotaggati ordinati per distanza
 
 Le app di supporto per Sub-GHz, NFC e RFID (Seed Capturer, Remote Analyzer, MFKey, T5577 e altre) sono trattate nelle
 rispettive sezioni, per esempio [Seed Capturer](/it/subghz/seed-capturer), [App MFKey](/it/nfc/mfkey-app) e

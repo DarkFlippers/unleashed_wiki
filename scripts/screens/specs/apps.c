@@ -139,3 +139,52 @@ SCREEN(apps_snake,
     snake_state.mutex = furi_mutex_alloc(FuriMutexTypeNormal);
     screen_draw_fullscreen(canvas, snake_game_render_callback, &snake_state);
 }
+
+/* ---- Nearby Files (base_pack/nearby_files) ---------------------------- */
+
+SCREEN(apps_nearby_files_list,
+       .file = "apps/nearby_files_list",
+       .section = "apps",
+       .title = "Nearby Files: files sorted by distance",
+       .menu_path = "Apps → GPIO → Nearby Files",
+       .scene = "base_pack/nearby_files/scenes/nearby_files_scene_file_list.c") {
+    VariableItemList* list = variable_item_list_alloc();
+    variable_item_list_add(list, "[15m] Home_Gate", 0, NULL, NULL);
+    variable_item_list_add(list, "[45m] Office_Door", 0, NULL, NULL);
+    variable_item_list_add(list, "[180m] Garage_Barrier", 0, NULL, NULL);
+    variable_item_list_add(list, "[1.3km] Barrier_South", 0, NULL, NULL);
+    variable_item_list_add(list, "[4.2km] Work_Badge", 0, NULL, NULL);
+    screen_draw_view(canvas, variable_item_list_get_view(list));
+}
+
+SCREEN(apps_nearby_files_menu,
+       .file = "apps/nearby_files_menu",
+       .section = "apps",
+       .title = "Nearby Files: menu",
+       .menu_path = "Apps → GPIO → Nearby Files → Back",
+       .scene = "base_pack/nearby_files/scenes/nearby_files_scene_menu.c") {
+    Submenu* submenu = submenu_alloc();
+    submenu_set_header(submenu, "Nearby Files v1.8");
+    submenu_add_item(submenu, "Refresh List", 0, spec_noop_submenu_cb, NULL);
+    submenu_add_item(submenu, "Add GPS to file", 1, spec_noop_submenu_cb, NULL);
+    submenu_add_item(submenu, "GPS Source", 2, spec_noop_submenu_cb, NULL);
+    submenu_add_lockable_item(
+        submenu, "GPS Baudrate", 3, spec_noop_submenu_cb, NULL, true, "Not used in\nRPC mode");
+    submenu_add_item(submenu, "About", 4, spec_noop_submenu_cb, NULL);
+    submenu_add_item(submenu, "Exit", 5, spec_noop_submenu_cb, NULL);
+    screen_draw_view(canvas, submenu_get_view(submenu));
+}
+
+SCREEN(apps_nearby_files_gps_source,
+       .file = "apps/nearby_files_gps_source",
+       .section = "apps",
+       .title = "Nearby Files: Select GPS Source",
+       .menu_path = "Apps → GPIO → Nearby Files → Back → GPS Source",
+       .scene = "base_pack/nearby_files/scenes/nearby_files_scene_gps_source.c") {
+    Submenu* submenu = submenu_alloc();
+    submenu_set_header(submenu, "Select GPS Source");
+    submenu_add_item(submenu, "UART module (NMEA)", 0, spec_noop_submenu_cb, NULL);
+    submenu_add_item(submenu, "Companion app (RPC)", 1, spec_noop_submenu_cb, NULL);
+    submenu_set_selected_item(submenu, 1);
+    screen_draw_view(canvas, submenu_get_view(submenu));
+}

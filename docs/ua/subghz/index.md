@@ -76,6 +76,7 @@ Seed Capturer, Nice O-Code, Security+ PIN, Sub-GHz RAW Edit, Sub-GHz Remote).
 - [Security+ PIN](/ua/subghz/secplus-pin) — PIN-код клавіатури Security+ 2.0
 - [Seed Capturer](/ua/subghz/seed-capturer) — збір хопів для відновлення seed
 - [Sub-GHz RAW Edit](/ua/subghz/raw-editor) — обрізання, склеювання та декодування RAW-файлів
+- [Sub-GHz WarDriving](/ua/subghz/wardriving) — захоплення й картографування сигналів із GPS (телефонний RPC через qUnleashed або UART)
 
 **Нотатки з практики**
 - [ZKTeco CMP200](/ua/subghz/zkteco-cmp200) — замаскований пульт Princeton
@@ -85,6 +86,7 @@ Seed Capturer, Nice O-Code, Security+ PIN, Sub-GHz RAW Edit, Sub-GHz Remote).
 | Шлях | Вміст |
 |---|---|
 | `/ext/subghz/` | Збережені сигнали (`.sub`), RAW-записи |
+| `/ext/subghz/wardriving/` | Записи Sub-GHz WarDriving (і `/autosaved/`, коли Autosave увімкнено) |
 | `/ext/subghz/assets/setting_user` | Власні частоти, список хопінгу, користувацькі пресети |
 | `/ext/subghz/assets/keeloq_mfcodes_user` | Власні ключі виробників KeeLoq |
 | `/ext/subghz/assets/dangerous_settings` | Перемикач розширеного діапазону частот |

@@ -43,7 +43,8 @@ link **Install via Web Updater** che apre la release nel web updater di Flipper 
 ### Mappa Sub-GHz e coordinate
 
 [map.unleashedflip.com](https://map.unleashedflip.com) mostra su una mappa le tue acquisizioni Sub-GHz con coordinate
-(per esempio da una sessione di wardriving Sub-GHz con un modulo GPS) e qualsiasi altro file che contenga coordinate.
+(per esempio da [Sub-GHz WarDriving](/it/subghz/wardriving) con GPS RPC dal telefono o modulo GPS UART) e qualsiasi
+altro file che contenga coordinate (come i file etichettati con [Nearby Files](/it/apps/nearby-files)).
 
 ### Mappa di wardriving Wi-Fi
 

@@ -43,8 +43,9 @@ sources: [unleashed-readme, unleashed-docs, flipper-docs]
 
 ### Карта Sub-GHz і координат
 
-[map.unleashedflip.com](https://map.unleashedflip.com) розміщує на карті ваші записи Sub-GHz із координатами
-(наприклад, зібрані під час Sub-GHz-вардрайвінгу з GPS-модулем) та будь-які інші файли, що містять координати.
+[map.unleashedflip.com](https://map.unleashedflip.com) розміщує на карті ваші записи Sub-GHz із координатами (наприклад, зібрані через
+[Sub-GHz WarDriving](/ua/subghz/wardriving) із телефонним RPC GPS або UART GPS-модулем) та будь-які інші файли, що
+містять координати (зокрема позначені в [Nearby Files](/ua/apps/nearby-files)).
 
 ### Карта Wi-Fi-вардрайвінгу
 

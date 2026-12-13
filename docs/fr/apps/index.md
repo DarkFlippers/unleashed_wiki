@@ -47,6 +47,7 @@ dispose d’un build `e` qui préinstalle le pack **Extra Apps** d’application
 - [Barcode Generator](/fr/apps/barcode)
 - [Multi Converter](/fr/apps/multi-converter)
 - [Sentry Safe](/fr/apps/sentry-safe)
+- [Nearby Files](/fr/apps/nearby-files) — parcourir les fichiers Sub-GHz, NFC, RFID et iButton géolocalisés triés par distance
 
 Les applications auxiliaires Sub-GHz, NFC et RFID (Seed Capturer, Remote Analyzer, MFKey, T5577 et d’autres) sont
 traitées dans leurs sections respectives, par exemple [Seed Capturer](/fr/subghz/seed-capturer),

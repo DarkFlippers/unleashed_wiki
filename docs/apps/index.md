@@ -38,6 +38,7 @@ the mobile app) generally work too. On top of that every Unleashed release has a
 - [Barcode Generator](/apps/barcode)
 - [Multi Converter](/apps/multi-converter)
 - [Sentry Safe](/apps/sentry-safe)
+- [Nearby Files](/apps/nearby-files) — browse geotagged Sub-GHz, NFC, RFID and iButton files sorted by distance
 
 Sub-GHz, NFC and RFID helper apps (Seed Capturer, Remote Analyzer, MFKey, T5577 and others) are covered in their own
 sections, for example [Seed Capturer](/subghz/seed-capturer), [MFKey app](/nfc/mfkey-app) and
