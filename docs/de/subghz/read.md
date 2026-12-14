@@ -18,8 +18,9 @@ Code lies **vor** dem Senden [Rolling Codes](/de/subghz/rolling-codes).
 Gegenüber der Stock-Firmware ergänzt Unleashed: dutzende zusätzliche Protokolle
 ([vollständige Liste](/de/subghz/supported-systems)), Speichern und Senden vieler **Rolling-Code**-Protokolle,
 **eigene Tasten** auf den Pfeiltasten beim Senden, Hopping mit RSSI-Schwelle, die Filter `Ignore …`,
-`Delete old signals when memory is full`, **<kbd>→</kbd> halten löscht** ein Signal aus der Liste, die Empfangszeit
-bei jedem Signal und das Merken der letzten Einstellungen.
+`Delete old signals when memory is full`, **<kbd>→</kbd> halten löscht** ein Signal aus der Liste, Signalnummer
+und Empfangszeit beim Scrollen, direktes Wechseln zwischen empfangenen Signalen mit <kbd>↑</kbd>/<kbd>↓</kbd> in der
+Signaldetailansicht und das Merken der letzten Einstellungen.
 :::
 
 ## Eine Fernbedienung lesen
@@ -38,7 +39,9 @@ bei jedem Signal und das Merken der letzten Einstellungen.
    ![Read-Liste mit drei empfangenen Signalen: Princeton, CAME 12bit und KL: DoorHan](/screens/subghz/read_list.png)
 
 5. Wähle es mit <kbd>↑</kbd> <kbd>↓</kbd> aus und drücke <kbd>OK</kbd>, um die Details zu sehen (Key, Bitzahl,
-   Seriennummer, Taste, Zähler, bei KeeLoq der Hersteller usw.).
+   Seriennummer, Taste, Zähler, bei KeeLoq der Hersteller usw.). In der Detailansicht kannst du mit
+   <kbd>↑</kbd> / <kbd>↓</kbd> direkt durch die anderen in dieser Sitzung empfangenen Signale blättern, ohne
+   zur Liste zurückzukehren.
 
    ![Signaldetails: Princeton 24bit mit Key, Seriennummer und Taste, Schaltflächen Send und Save](/screens/subghz/signal_info.png)
 

@@ -73,7 +73,7 @@ to **send** rolling-code protocols, with [custom buttons](/subghz/rolling-codes#
 | Nice One | 433.92 | AM650 | 72, dynamic | `Nice FloR-S` | `Nice One` | |
 | Nice O-Code | 433.92 | AM650 | 52/72/112, dynamic | `Nice FloR-S` | `Nice O-Code`, `Nice O-Code One`, `Nice O-Code+Crt` | keyed by 16-bit installer code, see [Nice O-Code app](/subghz/nice-o-code) |
 | Nord ICE | 433.92 | AM650 | 33, static | `Nord ICE` | `Nord ICE` | |
-| PPA | 433.92 | AM650 | 28, static / 56, dynamic | `PPA` | `PPA`, `PPA Static` | custom buttons |
+| PPA | 433.92 | AM650 | 56, dynamic | `PPA` | `PPA` | custom buttons; 28-bit static remotes use **Holtek HT6P20B** |
 | Prastel | 433.92, 868 | AM650 | 25, static | | | |
 | Prastel | 433.92, 868 | AM650 | 42, dynamic | `Prastel` | `Prastel` | CAME line coding, scrambled serial + counter |
 | Proteco MOVER (TX3) | 433.92 | AM650 | 24, static | `Proteco` | `Proteco` | |
@@ -119,6 +119,7 @@ to **send** rolling-code protocols, with [custom buttons](/subghz/rolling-codes#
 | Hay21 | 433.92 | AM650 | 21, dynamic | `Hay21` | |
 | Holtek | 433/868/315 | AM650 | 40, static | `Holtek` | |
 | Holtek HT12X | 433/868/315 | AM650/FM | 12, static | `Holtek_HT12X` | |
+| Holtek HT6P20B | 315, 433.92 | AM650 | 28, static | `Holtek_HT6P20B` | also covers PPA Static; Add Manually `Holtek HT6P20B` |
 | KeyFinder | 433.92 | AM650 | 24, static | `KeyFinder` | key finder fobs |
 | KeyFinder2 | 433.92 | AM650 | 11, static | `KeyFinder2` | btn(3)+10011+btn(3), no serial |
 | Princeton (PT2262…) | 315, 433.92, any | AM650 | 24, static | `Princeton` | own "Ignore Princeton" filter |

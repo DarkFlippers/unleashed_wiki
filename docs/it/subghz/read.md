@@ -18,8 +18,8 @@ leggi [Codici rolling](/it/subghz/rolling-codes) **prima** di inviare qualsiasi 
 Rispetto al firmware di serie, Unleashed aggiunge: decine di protocolli in più
 ([elenco completo](/it/subghz/supported-systems)), salvataggio e invio di molti protocolli a **codice rolling**,
 **tasti personalizzati** sulle frecce durante l'invio, hopping con soglia RSSI, filtri `Ignore …`,
-`Delete old signals when memory is full`, **tenere premuto <kbd>→</kbd> per eliminare** un segnale dall'elenco, l'ora
-di ricezione mostrata per ogni segnale e le ultime impostazioni ricordate.
+`Delete old signals when memory is full`, **tenere premuto <kbd>→</kbd> per eliminare** un segnale dall'elenco, numero del segnale e ora
+di ricezione mostrati durante lo scorrimento, passaggio tra i segnali acquisiti con <kbd>↑</kbd>/<kbd>↓</kbd> direttamente nella schermata dei dettagli del segnale e le ultime impostazioni ricordate.
 :::
 
 ## Leggere un telecomando
@@ -38,7 +38,8 @@ di ricezione mostrata per ogni segnale e le ultime impostazioni ricordate.
    ![Elenco di Read con tre segnali ricevuti: Princeton, CAME 12bit e KL: DoorHan](/screens/subghz/read_list.png)
 
 5. Selezionalo con <kbd>↑</kbd> <kbd>↓</kbd> e premi <kbd>OK</kbd> per vedere i dettagli (chiave, numero di bit,
-   seriale, tasto, contatore, produttore per KeeLoq ecc.).
+   seriale, tasto, contatore, produttore per KeeLoq ecc.). Nella schermata dei dettagli puoi premere <kbd>↑</kbd> / <kbd>↓</kbd>
+   per scorrere gli altri segnali acquisiti nella sessione senza tornare all'elenco.
 
    ![Dettagli del segnale: Princeton 24bit con chiave, seriale e tasto, pulsanti Send e Save](/screens/subghz/signal_info.png)
 

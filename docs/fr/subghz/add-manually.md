@@ -152,6 +152,7 @@ Ordre et étiquettes exactement comme dans le menu du firmware. « Par défaut �
 | `KL: GSN` | 433.92 AM650 | | KeeLoq |
 | `KL: HCS101` | 433.92 AM650 | | Type KeeLoq |
 | `Hollarm` | 433.92 AM650 | | Statique (alarme de vélo) |
+| `Holtek HT6P20B` | 433.92 AM650 | | Statique (28 bits, couvre aussi PPA Static) |
 | `KL: HomeGate` | 433.92 AM650 | | KeeLoq |
 | `KL: Hor. EcoStar` | 433.92 AM650 | | KeeLoq (Hormann EcoStar) |
 | `KL: IronLogic` | 433.92 AM650 | | KeeLoq |
@@ -182,7 +183,6 @@ Ordre et étiquettes exactement comme dans le menu du firmware. « Par défaut �
 | `KL: Pecinin` | 433.92 AM650 | | KeeLoq |
 | `KL:Phantom(Hiland)` | 433.92 AM650 | | KeeLoq + discriminateur |
 | `PPA` | 433.92 AM650 | | Dynamique (56 bits) |
-| `PPA Static` | 433.92 AM650 | | Statique (28 bits) |
 | `Prastel` | 433.92 AM650 | | Dynamique (42 bits) |
 | `Princeton` | 433.92 AM650 | 315.00 AM650 | Statique (24 bits) |
 | `Proteco` | 433.92 AM650 | | Statique |

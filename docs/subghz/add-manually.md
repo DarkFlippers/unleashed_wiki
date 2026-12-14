@@ -145,6 +145,7 @@ alternative bands listed right after it.
 | `KL: GSN` | 433.92 AM650 | | KeeLoq |
 | `KL: HCS101` | 433.92 AM650 | | KeeLoq-like |
 | `Hollarm` | 433.92 AM650 | | Static (bike alarm) |
+| `Holtek HT6P20B` | 433.92 AM650 | | Static (28 bit, also covers PPA Static) |
 | `KL: HomeGate` | 433.92 AM650 | | KeeLoq |
 | `KL: Hor. EcoStar` | 433.92 AM650 | | KeeLoq (Hormann EcoStar) |
 | `KL: IronLogic` | 433.92 AM650 | | KeeLoq |
@@ -175,7 +176,6 @@ alternative bands listed right after it.
 | `KL: Pecinin` | 433.92 AM650 | | KeeLoq |
 | `KL:Phantom(Hiland)` | 433.92 AM650 | | KeeLoq + discriminator |
 | `PPA` | 433.92 AM650 | | Dynamic (56 bit) |
-| `PPA Static` | 433.92 AM650 | | Static (28 bit) |
 | `Prastel` | 433.92 AM650 | | Dynamic (42 bit) |
 | `Princeton` | 433.92 AM650 | 315.00 AM650 | Static (24 bit) |
 | `Proteco` | 433.92 AM650 | | Static |

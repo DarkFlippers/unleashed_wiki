@@ -149,6 +149,7 @@ Security+ 2.0, …), дає вибрати для кожної з них буд�
 | `KL: GSN` | 433.92 AM650 | | KeeLoq |
 | `KL: HCS101` | 433.92 AM650 | | схожий на KeeLoq |
 | `Hollarm` | 433.92 AM650 | | статичний (велосигналізація) |
+| `Holtek HT6P20B` | 433.92 AM650 | | статичний (28 бітів, також охоплює PPA Static) |
 | `KL: HomeGate` | 433.92 AM650 | | KeeLoq |
 | `KL: Hor. EcoStar` | 433.92 AM650 | | KeeLoq (Hormann EcoStar) |
 | `KL: IronLogic` | 433.92 AM650 | | KeeLoq |
@@ -179,7 +180,6 @@ Security+ 2.0, …), дає вибрати для кожної з них буд�
 | `KL: Pecinin` | 433.92 AM650 | | KeeLoq |
 | `KL:Phantom(Hiland)` | 433.92 AM650 | | KeeLoq + дискримінатор |
 | `PPA` | 433.92 AM650 | | динамічний (56 бітів) |
-| `PPA Static` | 433.92 AM650 | | статичний (28 бітів) |
 | `Prastel` | 433.92 AM650 | | динамічний (42 біти) |
 | `Princeton` | 433.92 AM650 | 315.00 AM650 | статичний (24 біти) |
 | `Proteco` | 433.92 AM650 | | статичний |

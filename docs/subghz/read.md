@@ -17,7 +17,7 @@ For remotes that Read does not recognise, use [Read RAW](/subghz/read-raw). For 
 Compared with stock firmware Unleashed adds: dozens of extra protocols ([full list](/subghz/supported-systems)),
 saving and sending of many **rolling-code** protocols, arrow-key **custom buttons** when sending, hopping with an
 RSSI threshold, `Ignore …` filters, `Delete old signals when memory is full`, **hold <kbd>→</kbd> to delete** a
-signal from the list, receive time shown for each signal, and remembered last settings.
+signal from the list, signal number and receive time shown while scrolling, stepping between captured signals with <kbd>↑</kbd>/<kbd>↓</kbd> inside the signal details screen, and remembered last settings.
 :::
 
 ## Reading a remote
@@ -36,7 +36,8 @@ signal from the list, receive time shown for each signal, and remembered last se
    ![Read list with three received signals: Princeton, CAME 12bit and KL: DoorHan](/screens/subghz/read_list.png)
 
 5. Select it with <kbd>↑</kbd> <kbd>↓</kbd> and press <kbd>OK</kbd> to see the details (key, bit count, serial,
-   button, counter, manufacturer for KeeLoq, etc.).
+   button, counter, manufacturer for KeeLoq, etc.). Inside the details screen you can press <kbd>↑</kbd> / <kbd>↓</kbd>
+   to step through the other captured signals in the session without going back to the list.
 
    ![Signal details: Princeton 24bit with key, serial and button, Send and Save buttons](/screens/subghz/signal_info.png)
 

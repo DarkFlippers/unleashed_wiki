@@ -19,7 +19,7 @@ Par rapport au firmware d'origine, Unleashed ajoute : des dizaines de protocoles
 ([liste complète](/fr/subghz/supported-systems)), l'enregistrement et l'émission de nombreux protocoles à **code
 tournant**, des **boutons personnalisés** sur les touches fléchées lors de l'émission, le hopping avec un seuil
 RSSI, les filtres `Ignore …`, `Delete old signals when memory is full`, le **maintien de <kbd>→</kbd> pour
-supprimer** un signal de la liste, l'heure de réception affichée pour chaque signal, et la mémorisation des
+supprimer** un signal de la liste, le numéro du signal et l'heure de réception affichés pendant le défilement, le passage d'un signal capturé à l'autre avec <kbd>↑</kbd>/<kbd>↓</kbd> directement dans l'écran de détails du signal, et la mémorisation des
 derniers réglages.
 :::
 
@@ -40,7 +40,8 @@ derniers réglages.
    ![Liste Read avec trois signaux reçus : Princeton, CAME 12bit et KL: DoorHan](/screens/subghz/read_list.png)
 
 5. Sélectionnez-le avec <kbd>↑</kbd> <kbd>↓</kbd> et appuyez sur <kbd>OK</kbd> pour voir les détails (clé, nombre de
-   bits, numéro de série, bouton, compteur, constructeur pour KeeLoq, etc.).
+   bits, numéro de série, bouton, compteur, constructeur pour KeeLoq, etc.). Dans l'écran de détails, vous pouvez
+   appuyer sur <kbd>↑</kbd> / <kbd>↓</kbd> pour parcourir les autres signaux capturés durant la session sans revenir à la liste.
 
    ![Détails du signal : Princeton 24bit avec la clé, le numéro de série et le bouton, boutons Send et Save](/screens/subghz/signal_info.png)
 

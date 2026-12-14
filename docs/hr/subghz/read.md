@@ -17,7 +17,7 @@ Za daljinske upravljače koje Read ne prepoznaje koristite [Read RAW](/hr/subghz
 U usporedbi sa službenim firmverom, Unleashed dodaje: desetke dodatnih protokola ([cijeli popis](/hr/subghz/supported-systems)),
 spremanje i slanje mnogih protokola s **promjenjivim kodom**, **prilagođene tipke** na strelicama pri slanju, skakanje frekvencija (hopping) s
 RSSI pragom, filtre `Ignore …`, `Delete old signals when memory is full`, **držanje <kbd>→</kbd> za brisanje**
-signala s popisa, prikaz vremena prijama za svaki signal te pamćenje zadnjih postavki.
+signala s popisa, prikaz broja signala i vremena prijama pri listanju, prelazak između uhvaćenih signala pomoću <kbd>↑</kbd>/<kbd>↓</kbd> izravno unutar zaslona s pojedinostima signala te pamćenje zadnjih postavki.
 :::
 
 ## Čitanje daljinskog upravljača
@@ -36,7 +36,8 @@ signala s popisa, prikaz vremena prijama za svaki signal te pamćenje zadnjih po
    ![Popis Read s tri primljena signala: Princeton, CAME 12bit i KL: DoorHan](/screens/subghz/read_list.png)
 
 5. Odaberite ga pomoću <kbd>↑</kbd> <kbd>↓</kbd> i pritisnite <kbd>OK</kbd> za pregled pojedinosti (ključ, broj bitova, serijski broj,
-   tipka, brojač, proizvođač za KeeLoq itd.).
+   tipka, brojač, proizvođač za KeeLoq itd.). Unutar zaslona s pojedinostima možete pritisnuti <kbd>↑</kbd> / <kbd>↓</kbd>
+   za prelazak na ostale uhvaćene signale u sesiji bez povratka na popis.
 
    ![Pojedinosti signala: Princeton 24bit s ključem, serijskim brojem i tipkom, gumbi Send i Save](/screens/subghz/signal_info.png)
 

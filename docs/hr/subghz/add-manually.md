@@ -145,6 +145,7 @@ alternativni pojasevi sustava navedeni odmah nakon njega.
 | `KL: GSN` | 433.92 AM650 | | KeeLoq |
 | `KL: HCS101` | 433.92 AM650 | | Sličan KeeLoqu |
 | `Hollarm` | 433.92 AM650 | | Statički (alarm za bicikl) |
+| `Holtek HT6P20B` | 433.92 AM650 | | Statički (28 bitova, pokriva i PPA Static) |
 | `KL: HomeGate` | 433.92 AM650 | | KeeLoq |
 | `KL: Hor. EcoStar` | 433.92 AM650 | | KeeLoq (Hormann EcoStar) |
 | `KL: IronLogic` | 433.92 AM650 | | KeeLoq |
@@ -175,7 +176,6 @@ alternativni pojasevi sustava navedeni odmah nakon njega.
 | `KL: Pecinin` | 433.92 AM650 | | KeeLoq |
 | `KL:Phantom(Hiland)` | 433.92 AM650 | | KeeLoq + diskriminator |
 | `PPA` | 433.92 AM650 | | Dinamički (56 bitova) |
-| `PPA Static` | 433.92 AM650 | | Statički (28 bitova) |
 | `Prastel` | 433.92 AM650 | | Dinamički (42 bita) |
 | `Princeton` | 433.92 AM650 | 315.00 AM650 | Statički (24 bita) |
 | `Proteco` | 433.92 AM650 | | Statički |

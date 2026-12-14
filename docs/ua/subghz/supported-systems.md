@@ -74,7 +74,7 @@ Jarolift, Nice O-Code, Telcoma EDGE, Treadmill37, Freezer та інші, 100+ в
 | Nice One | 433.92 | AM650 | 72, динамічний | `Nice FloR-S` | `Nice One` | |
 | Nice O-Code | 433.92 | AM650 | 52/72/112, динамічний | `Nice FloR-S` | `Nice O-Code`, `Nice O-Code One`, `Nice O-Code+Crt` | шифрується 16-бітним кодом інсталятора, див. [застосунок Nice O-Code](/ua/subghz/nice-o-code) |
 | Nord ICE | 433.92 | AM650 | 33, статичний | `Nord ICE` | `Nord ICE` | |
-| PPA | 433.92 | AM650 | 28, статичний / 56, динамічний | `PPA` | `PPA`, `PPA Static` | кастомні кнопки |
+| PPA | 433.92 | AM650 | 56, динамічний | `PPA` | `PPA` | кастомні кнопки; 28-бітні статичні пульти використовують **Holtek HT6P20B** |
 | Prastel | 433.92, 868 | AM650 | 25, статичний | | | |
 | Prastel | 433.92, 868 | AM650 | 42, динамічний | `Prastel` | `Prastel` | лінійне кодування CAME, перемішаний серійник + лічильник |
 | Proteco MOVER (TX3) | 433.92 | AM650 | 24, статичний | `Proteco` | `Proteco` | |
@@ -120,6 +120,7 @@ Jarolift, Nice O-Code, Telcoma EDGE, Treadmill37, Freezer та інші, 100+ в
 | Hay21 | 433.92 | AM650 | 21, динамічний | `Hay21` | |
 | Holtek | 433/868/315 | AM650 | 40, статичний | `Holtek` | |
 | Holtek HT12X | 433/868/315 | AM650/FM | 12, статичний | `Holtek_HT12X` | |
+| Holtek HT6P20B | 315, 433.92 | AM650 | 28, статичний | `Holtek_HT6P20B` | також охоплює PPA Static; Add Manually `Holtek HT6P20B` |
 | KeyFinder | 433.92 | AM650 | 24, статичний | `KeyFinder` | брелоки-шукачі ключів |
 | KeyFinder2 | 433.92 | AM650 | 11, статичний | `KeyFinder2` | btn(3)+10011+btn(3), без серійника |
 | Princeton (PT2262…) | 315, 433.92, будь-яка | AM650 | 24, статичний | `Princeton` | має власний фільтр «Ignore Princeton» |

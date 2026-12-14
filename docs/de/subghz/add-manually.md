@@ -150,6 +150,7 @@ sind die alternativen Bänder des Systems, die direkt danach aufgeführt werden.
 | `KL: GSN` | 433.92 AM650 | | KeeLoq |
 | `KL: HCS101` | 433.92 AM650 | | KeeLoq-artig |
 | `Hollarm` | 433.92 AM650 | | Statisch (Fahrradalarm) |
+| `Holtek HT6P20B` | 433.92 AM650 | | Statisch (28 Bit, deckt auch PPA Static ab) |
 | `KL: HomeGate` | 433.92 AM650 | | KeeLoq |
 | `KL: Hor. EcoStar` | 433.92 AM650 | | KeeLoq (Hormann EcoStar) |
 | `KL: IronLogic` | 433.92 AM650 | | KeeLoq |
@@ -180,7 +181,6 @@ sind die alternativen Bänder des Systems, die direkt danach aufgeführt werden.
 | `KL: Pecinin` | 433.92 AM650 | | KeeLoq |
 | `KL:Phantom(Hiland)` | 433.92 AM650 | | KeeLoq + Diskriminator |
 | `PPA` | 433.92 AM650 | | Dynamisch (56 Bit) |
-| `PPA Static` | 433.92 AM650 | | Statisch (28 Bit) |
 | `Prastel` | 433.92 AM650 | | Dynamisch (42 Bit) |
 | `Princeton` | 433.92 AM650 | 315.00 AM650 | Statisch (24 Bit) |
 | `Proteco` | 433.92 AM650 | | Statisch |

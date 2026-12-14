@@ -151,6 +151,7 @@ El orden y las etiquetas son exactamente los del menú del firmware. «Por defec
 | `KL: GSN` | 433.92 AM650 | | KeeLoq |
 | `KL: HCS101` | 433.92 AM650 | | Similar a KeeLoq |
 | `Hollarm` | 433.92 AM650 | | Estático (alarma de bicicleta) |
+| `Holtek HT6P20B` | 433.92 AM650 | | Estático (28 bits, también cubre PPA Static) |
 | `KL: HomeGate` | 433.92 AM650 | | KeeLoq |
 | `KL: Hor. EcoStar` | 433.92 AM650 | | KeeLoq (Hormann EcoStar) |
 | `KL: IronLogic` | 433.92 AM650 | | KeeLoq |
@@ -181,7 +182,6 @@ El orden y las etiquetas son exactamente los del menú del firmware. «Por defec
 | `KL: Pecinin` | 433.92 AM650 | | KeeLoq |
 | `KL:Phantom(Hiland)` | 433.92 AM650 | | KeeLoq + discriminador |
 | `PPA` | 433.92 AM650 | | Dinámico (56 bits) |
-| `PPA Static` | 433.92 AM650 | | Estático (28 bits) |
 | `Prastel` | 433.92 AM650 | | Dinámico (42 bits) |
 | `Princeton` | 433.92 AM650 | 315.00 AM650 | Estático (24 bits) |
 | `Proteco` | 433.92 AM650 | | Estático |

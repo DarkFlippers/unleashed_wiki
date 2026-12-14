@@ -74,7 +74,7 @@ KeeLoq-Hersteller und die Fähigkeit, Rolling-Code-Protokolle zu **senden**, mit
 | Nice One | 433.92 | AM650 | 72, dynamisch | `Nice FloR-S` | `Nice One` | |
 | Nice O-Code | 433.92 | AM650 | 52/72/112, dynamisch | `Nice FloR-S` | `Nice O-Code`, `Nice O-Code One`, `Nice O-Code+Crt` | per 16-Bit-Installationscode verschlüsselt, siehe [Nice-O-Code-App](/de/subghz/nice-o-code) |
 | Nord ICE | 433.92 | AM650 | 33, statisch | `Nord ICE` | `Nord ICE` | |
-| PPA | 433.92 | AM650 | 28, statisch / 56, dynamisch | `PPA` | `PPA`, `PPA Static` | eigene Tasten |
+| PPA | 433.92 | AM650 | 56, dynamisch | `PPA` | `PPA` | eigene Tasten; statische 28-Bit-Fernbedienungen nutzen **Holtek HT6P20B** |
 | Prastel | 433.92, 868 | AM650 | 25, statisch | | | |
 | Prastel | 433.92, 868 | AM650 | 42, dynamisch | `Prastel` | `Prastel` | CAME-Leitungskodierung, verschleierte Seriennummer + Zähler |
 | Proteco MOVER (TX3) | 433.92 | AM650 | 24, statisch | `Proteco` | `Proteco` | |
@@ -120,6 +120,7 @@ KeeLoq-Hersteller und die Fähigkeit, Rolling-Code-Protokolle zu **senden**, mit
 | Hay21 | 433.92 | AM650 | 21, dynamisch | `Hay21` | |
 | Holtek | 433/868/315 | AM650 | 40, statisch | `Holtek` | |
 | Holtek HT12X | 433/868/315 | AM650/FM | 12, statisch | `Holtek_HT12X` | |
+| Holtek HT6P20B | 315, 433.92 | AM650 | 28, statisch | `Holtek_HT6P20B` | deckt auch PPA Static ab; Add Manually `Holtek HT6P20B` |
 | KeyFinder | 433.92 | AM650 | 24, statisch | `KeyFinder` | Schlüsselfinder-Anhänger |
 | KeyFinder2 | 433.92 | AM650 | 11, statisch | `KeyFinder2` | btn(3)+10011+btn(3), keine Seriennummer |
 | Princeton (PT2262 …) | 315, 433.92, beliebig | AM650 | 24, statisch | `Princeton` | eigener Filter „Ignore Princeton" |
