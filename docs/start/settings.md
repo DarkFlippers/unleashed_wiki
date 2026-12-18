@@ -132,7 +132,7 @@ backlight stops working. If that happened, go back here and set it to `OFF` (see
 Customises the main menu: switch the visual **Style** (moved here from Desktop settings), pick **Ext Icon** scaling
 for pinned `.fap` icons, reorder or hide built-in apps, and pin up to 30 external `.fap` apps from `/ext/apps/`.
 
-![Main Menu settings showing Style, Ext Icon, Add external app, and 1. Apps](/screens/settings/main_menu.png)
+![Main Menu settings showing Style, Ext Icon, Reset to default, and Add external app](/screens/settings/main_menu.png)
 
 Full guide with controls and layout storage: [Main Menu settings](/start/main-menu-settings).
 

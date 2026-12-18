@@ -17,17 +17,18 @@ zusammen mit der vollständigen Layout-Bearbeitung hierher gewandert.
 
 ## Überblick
 
-![Main Menu-Einstellungen mit Style, Ext Icon, Add external app und 1. Apps](/screens/settings/main_menu.png)
+![Main Menu-Einstellungen mit Style, Ext Icon, Reset to default und Add external app](/screens/settings/main_menu.png)
 
-Die Kopfzeile zeigt links **Main Menu** und rechts einen Kontexthinweis (`◄ ►`, `OK:Add`, `Hold:Hide`,
+Die Kopfzeile zeigt links **Main Menu** und rechts einen Kontexthinweis (`◄ ►`, `Hold:Reset`, `OK:Add`, `Hold:Hide`,
 `Hold:Show`, `Hold:Del`, `OK:Move`, oder `▲▼` beim Verschieben eines Eintrags).
 
-Die obersten Zeilen steuern das Aussehen des Menüs (durch eine gepunktete Linie von der Eintragsliste getrennt):
+Die obersten drei Zeilen steuern globale Optionen (durch eine gepunktete Linie von der Eintragsliste getrennt):
 
-| Zeile | Werte | Funktion |
+| Zeile | Werte / Aktion | Funktion |
 |---|---|---|
 | **Style** | `Default` + installierte Stile | Wechselt den visuellen Stil des Hauptmenüs (`menu_style_*.fal`-Plugins in `/ext/apps_data/loader/plugins/`). Zeigt `Missing`, wenn die gewählte Style-Datei gelöscht wurde, oder `Unknown`, wenn die SD-Karte nicht gelesen werden konnte. Siehe [Hauptmenü-Stile](/de/apps/menu-styles) |
 | **Ext Icon** | `Zoom`, `Smooth`, `Frame`, `10px` | Wie das 10×10-Icon einer angepinnten `.fap` auf den 14×14-Icon-Platz des Hauptmenüs skaliert wird (siehe unten) |
+| **Reset to default** | **<kbd>OK</kbd> gedrückt halten** | Stellt die Standard-Reihenfolge der eingebauten Apps wieder her, blendet alle eingebauten Apps wieder ein, entfernt alle angepinnten externen `.fap`-Apps und setzt **Style** auf `Default` sowie **Ext Icon** auf `Zoom` zurück. Ein kurzes <kbd>OK</kbd> bewirkt nichts, um versehentliches Zurücksetzen zu verhindern |
 | **Add external app** | öffnet `/ext/apps/` | Die microSD-Karte durchsuchen und eine beliebige `.fap`-App ins Hauptmenü anpinnen (bis zu 30 angepinnte Apps) |
 
 Ändere **Style** oder **Ext Icon** mit <kbd>←</kbd> / <kbd>→</kbd> (oder drücke <kbd>OK</kbd>, um zum nächsten Wert
@@ -69,6 +70,7 @@ Unterhalb von `Add external app` steht jeder Eintrag deines Hauptmenüs in numme
 | **Eingebaute App aus-/einblenden** | **<kbd>OK</kbd> gedrückt halten**, bis der Fortschrittsbalken voll ist (kurze Vibration bestätigt). Gilt nicht für `Settings` |
 | **Externe `.fap` anpinnen** | **Add external app** wählen und <kbd>OK</kbd> drücken, dann eine `.fap` aus `/ext/apps/` auswählen. Neue Pins landen auf Position `1.`, sodass du sie sofort an die gewünschte Stelle schieben kannst. Wählst du eine bereits angepinnte App, springt die Auswahl zu ihrem vorhandenen Eintrag |
 | **Externe App lösen** | **<kbd>OK</kbd> gedrückt halten** auf einem `EXT`- oder `N/A`-Eintrag, bis der Fortschrittsbalken voll ist |
+| **Reset to default** | **Reset to default** wählen und **<kbd>OK</kbd> gedrückt halten**, bis der Fortschrittsbalken voll ist (stellt die Standard-Reihenfolge wieder her, blendet alle Einträge wieder ein, entfernt angepinnte Apps und setzt `Style` auf `Default` sowie `Ext Icon` auf `Zoom` zurück) |
 | **Speichern und übernehmen** | Drücke <kbd>Back</kbd>, um **Main Menu** zu verlassen; Änderungen werden automatisch gespeichert und das Hauptmenü baut sich neu auf, sobald du **Settings** verlässt |
 
 ## Wo das Layout gespeichert wird

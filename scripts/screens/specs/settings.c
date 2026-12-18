@@ -136,12 +136,13 @@ SCREEN(settings_power_off,
 
 /* ---- Main Menu settings ------------------------------------------------
  * Drawing code matches applications/settings/main_menu_settings/main_menu_settings_app.c
- * (commit e912e3bd9, including filled-cube checkboxes). */
+ * (commit 8c3584fae, with Reset to default and filled-cube checkboxes). */
 #include <gui/elements.h>
 
 typedef enum {
     MmsKindStyle,
     MmsKindIconMode,
+    MmsKindReset,
     MmsKindAddExternal,
     MmsKindBuiltin,
     MmsKindExternal,
@@ -202,6 +203,8 @@ static void mms_render(
     size_t list_offset,
     const char* style_name,
     const char* icon_mode_name) {
+    const size_t add_row_idx = 3;
+    const size_t first_app_idx = 4;
     canvas_clear(canvas);
     canvas_set_font(canvas, FontSecondary);
     canvas_draw_icon(canvas, 0, 0, &I_Background_128x11);
@@ -216,7 +219,8 @@ static void mms_render(
         canvas_draw_icon(canvas, 119, 2, &I_ButtonRight_4x7);
     } else {
         const char* hint = "Hold:Hide";
-        if(selected->kind == MmsKindAddExternal) hint = "OK:Add";
+        if(selected->kind == MmsKindReset) hint = "Hold:Reset";
+        else if(selected->kind == MmsKindAddExternal) hint = "OK:Add";
         else if(selected->kind == MmsKindExternal) hint = "Hold:Del";
         else if(selected->locked) hint = "OK:Move";
         else if(selected->hidden) hint = "Hold:Show";
@@ -227,19 +231,19 @@ static void mms_render(
     }
 
     const bool scrollbar = count > 4;
-    const bool has_sep = list_offset < 2;
+    const bool has_sep = list_offset < add_row_idx;
     const uint8_t right_edge = scrollbar ? 120 : 125;
 
     for(size_t i = 0; i < 4 && list_offset + i < count; i++) {
         const size_t idx = list_offset + i;
         const MmsItem* item = &items[idx];
         const bool is_sel = (idx == item_idx);
-        const uint8_t row_y = 14 + i * 12 + (has_sep ? (idx >= 2 ? 2 : 0) : 1);
+        const uint8_t row_y = 14 + i * 12 + (has_sep ? (idx >= add_row_idx ? 2 : 0) : 1);
         const uint8_t icon_y = row_y + 1;
         const uint8_t text_y = row_y + 9;
         const uint8_t x = 2;
 
-        if(has_sep && idx == 2) {
+        if(has_sep && idx == add_row_idx) {
             canvas_set_color(canvas, ColorBlack);
             for(uint8_t sx = 2; sx <= right_edge; sx += 2) {
                 canvas_draw_dot(canvas, sx, row_y - 2);
@@ -268,9 +272,9 @@ static void mms_render(
         }
 
         uint8_t label_x = x + 13;
-        if(idx >= 3) {
+        if(idx >= first_app_idx) {
             char pos_str[16];
-            snprintf(pos_str, sizeof(pos_str), "%zu. ", idx - 3 + 1);
+            snprintf(pos_str, sizeof(pos_str), "%zu. ", idx - first_app_idx + 1);
             canvas_draw_str(canvas, label_x, text_y, pos_str);
             label_x += canvas_string_width(canvas, pos_str);
         }
@@ -289,6 +293,8 @@ static void mms_render(
                     canvas_draw_box(canvas, right_edge - 5, icon_y + 3, 3, 3);
                 }
             }
+        } else if(item->kind == MmsKindReset) {
+            canvas_draw_str(canvas, label_x, text_y, item->name);
         } else if(item->kind == MmsKindAddExternal) {
             canvas_draw_str(canvas, label_x, text_y, item->name);
             canvas_draw_icon(canvas, right_edge - 5, icon_y + 1, &I_ButtonRight_4x7);
@@ -310,6 +316,7 @@ static void mms_render(
 static const MmsItem mms_demo_items[] = {
     {.kind = MmsKindStyle, .name = "Style"},
     {.kind = MmsKindIconMode, .name = "Ext Icon"},
+    {.kind = MmsKindReset, .name = "Reset to default", .icon = &I_back_10px},
     {.kind = MmsKindAddExternal, .name = "Add external app"},
     {.kind = MmsKindExternal, .name = "MFKey", .icon = &I_Nfc_10px},
     {.kind = MmsKindBuiltin, .name = "Sub-GHz", .icon = &I_sub1_10px},
@@ -320,12 +327,13 @@ static const MmsItem mms_demo_items[] = {
 SCREEN(settings_main_menu,
        .file = "settings/main_menu",
        .section = "settings",
-       .title = "Main Menu settings (Style, Ext Icon, Add external app)",
+       .title = "Main Menu settings (Style, Ext Icon, Reset to default, Add external app)",
        .menu_path = "Settings → Main Menu",
        .scene = "applications/settings/main_menu_settings/main_menu_settings_app.c") {
     static const MmsItem top_items[] = {
         {.kind = MmsKindStyle, .name = "Style"},
         {.kind = MmsKindIconMode, .name = "Ext Icon"},
+        {.kind = MmsKindReset, .name = "Reset to default", .icon = &I_back_10px},
         {.kind = MmsKindAddExternal, .name = "Add external app"},
         {.kind = MmsKindBuiltin, .name = "Apps", .icon = &I_Apps_10px},
         {.kind = MmsKindBuiltin, .name = "Sub-GHz", .icon = &I_sub1_10px},
@@ -346,8 +354,8 @@ SCREEN(settings_main_menu_items,
         canvas,
         mms_demo_items,
         sizeof(mms_demo_items) / sizeof(mms_demo_items[0]),
+        5,
         4,
-        3,
         "Default",
         "Zoom");
 }

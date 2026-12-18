@@ -140,7 +140,7 @@ Personaliza el menú principal: cambia el **Style** visual (movido aquí desde l
 **Ext Icon** para los iconos de `.fap` fijados, reordena u oculta aplicaciones integradas y fija hasta 30 aplicaciones
 `.fap` externas desde `/ext/apps/`.
 
-![Ajustes de Main Menu mostrando Style, Ext Icon, Add external app y 1. Apps](/screens/settings/main_menu.png)
+![Ajustes de Main Menu mostrando Style, Ext Icon, Reset to default y Add external app](/screens/settings/main_menu.png)
 
 Guía completa con controles y almacenamiento del diseño: [Ajustes del menú principal](/es/start/main-menu-settings).
 

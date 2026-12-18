@@ -17,17 +17,18 @@ aquí junto con la edición completa del diseño del menú.
 
 ## Vista general
 
-![Ajustes de Main Menu mostrando Style, Ext Icon, Add external app y 1. Apps](/screens/settings/main_menu.png)
+![Ajustes de Main Menu mostrando Style, Ext Icon, Reset to default y Add external app](/screens/settings/main_menu.png)
 
-La cabecera muestra **Main Menu** a la izquierda y una indicación de contexto a la derecha (`◄ ►`, `OK:Add`,
+La cabecera muestra **Main Menu** a la izquierda y una indicación de contexto a la derecha (`◄ ►`, `Hold:Reset`, `OK:Add`,
 `Hold:Hide`, `Hold:Show`, `Hold:Del`, `OK:Move`, o `▲▼` mientras mueves un elemento).
 
-Las dos primeras filas controlan el aspecto del menú (separadas de la lista de elementos por una línea de puntos):
+Las tres primeras filas controlan las opciones globales (separadas de la lista de elementos por una línea de puntos):
 
-| Fila | Valores | Qué hace |
+| Fila | Valores / acción | Qué hace |
 |---|---|---|
 | **Style** | `Default` + estilos instalados | Cambia el estilo visual del menú principal (plugins `menu_style_*.fal` en `/ext/apps_data/loader/plugins/`). Muestra `Missing` si se ha borrado el archivo del estilo seleccionado, o `Unknown` si no se ha podido leer la tarjeta SD. Consulta [Estilos del menú principal](/es/apps/menu-styles) |
 | **Ext Icon** | `Zoom`, `Smooth`, `Frame`, `10px` | Cómo se renderiza el icono de 10×10 de un `.fap` fijado en el espacio de 14×14 del menú principal (véase más abajo) |
+| **Reset to default** | **Mantén <kbd>OK</kbd>** | Restaura el orden predeterminado del menú integrado, vuelve a mostrar todas las aplicaciones integradas, quita todas las aplicaciones `.fap` externas fijadas y restablece **Style** a `Default` y **Ext Icon** a `Zoom`. Una pulsación corta de <kbd>OK</kbd> no hace nada para evitar restablecimientos accidentales |
 | **Add external app** | abre `/ext/apps/` | Explora la tarjeta microSD y fija cualquier aplicación `.fap` en el menú principal (hasta 30 aplicaciones fijadas) |
 
 Cambia **Style** o **Ext Icon** con <kbd>←</kbd> / <kbd>→</kbd> (o pulsa <kbd>OK</kbd> para avanzar al siguiente valor).
@@ -69,6 +70,7 @@ Debajo de `Add external app`, cada entrada de tu menú principal aparece listada
 | **Ocultar / mostrar una app integrada** | **Mantén <kbd>OK</kbd>** hasta que se llene la barra de progreso (una vibración corta lo confirma). No se aplica a `Settings` |
 | **Fijar un `.fap` externo** | Selecciona **Add external app** y pulsa <kbd>OK</kbd>, luego elige un `.fap` de `/ext/apps/`. Los elementos recién fijados se colocan en la posición `1.` para que puedas moverlos enseguida adonde quieras. Si eliges una app que ya está fijada, salta a su entrada existente |
 | **Quitar una app externa fijada** | **Mantén <kbd>OK</kbd>** sobre una entrada `EXT` o `N/A` hasta que se llene la barra de progreso |
+| **Reset to default** | Selecciona **Reset to default** y **mantén <kbd>OK</kbd>** hasta que se llene la barra de progreso (restaura el orden integrado, vuelve a mostrar todos los elementos, quita las apps fijadas y restablece `Style` a `Default` y `Ext Icon` a `Zoom`) |
 | **Guardar y aplicar** | Pulsa <kbd>Back</kbd> para salir de **Main Menu**; los cambios se guardan automáticamente y el menú principal se reconstruye al salir de **Settings** |
 
 ## Dónde se guarda el diseño

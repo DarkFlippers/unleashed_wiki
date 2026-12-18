@@ -139,7 +139,7 @@ Flipper підсвітка перестане працювати. Якщо та�
 масштабування **Ext Icon** для піктограм закріплених `.fap`, змінює порядок чи приховує вбудовані застосунки та
 закріплює до 30 зовнішніх застосунків `.fap` із `/ext/apps/`.
 
-![Налаштування Main Menu: Style, Ext Icon, Add external app та 1. Apps](/screens/settings/main_menu.png)
+![Налаштування Main Menu: Style, Ext Icon, Reset to default та Add external app](/screens/settings/main_menu.png)
 
 Повний посібник з керуванням і зберіганням конфігурації меню: [Налаштування Main Menu](/ua/start/main-menu-settings).
 

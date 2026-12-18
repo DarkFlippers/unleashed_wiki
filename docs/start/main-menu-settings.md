@@ -17,17 +17,18 @@ together with full menu-layout editing.
 
 ## Overview
 
-![Main Menu settings showing Style, Ext Icon, Add external app, and 1. Apps](/screens/settings/main_menu.png)
+![Main Menu settings showing Style, Ext Icon, Reset to default, and Add external app](/screens/settings/main_menu.png)
 
-The header shows **Main Menu** on the left and a context hint on the right (`◄ ►`, `OK:Add`, `Hold:Hide`,
-`Hold:Show`, `Hold:Del`, `OK:Move`, or `▲▼` while moving an item).
+The header shows **Main Menu** on the left and a context hint on the right (`◄ ►`, `Hold:Reset`, `OK:Add`,
+`Hold:Hide`, `Hold:Show`, `Hold:Del`, `OK:Move`, or `▲▼` while moving an item).
 
-The top two rows control the look of the menu (separated from the item list by a dotted line):
+The top three rows control global options (separated from the item list by a dotted line):
 
-| Row | Values | What it does |
+| Row | Values / action | What it does |
 |---|---|---|
 | **Style** | `Default` + installed styles | Switches the main menu visual style (`menu_style_*.fal` plugins in `/ext/apps_data/loader/plugins/`). Shows `Missing` if the selected style file was deleted, or `Unknown` if the SD card could not be read. See [Main menu styles](/apps/menu-styles) |
 | **Ext Icon** | `Zoom`, `Smooth`, `Frame`, `10px` | How a pinned `.fap`'s 10×10 icon is rendered into the main menu's 14×14 icon slot (see below) |
+| **Reset to default** | **Hold <kbd>OK</kbd>** | Restores the default built-in menu order, unhides all built-in apps, removes all pinned external `.fap` apps, and resets **Style** to `Default` and **Ext Icon** to `Zoom`. Short <kbd>OK</kbd> does nothing to prevent accidental resets |
 | **Add external app** | opens `/ext/apps/` | Browse the microSD card and pin any `.fap` app into the main menu (up to 30 pinned apps) |
 
 Change **Style** or **Ext Icon** with <kbd>←</kbd> / <kbd>→</kbd> (or press <kbd>OK</kbd> to step to the next value).
@@ -68,6 +69,7 @@ Below `Add external app`, every entry in your main menu is listed in numbered or
 | **Hide / show a built-in app** | **Hold <kbd>OK</kbd>** until the progress bar fills (short vibration confirms). Does not apply to `Settings` |
 | **Pin an external `.fap`** | Select **Add external app** and press <kbd>OK</kbd>, then pick a `.fap` from `/ext/apps/`. New pins are placed at position `1.` so you can immediately move them where you want. Picking an app that is already pinned jumps to its existing entry |
 | **Unpin an external app** | **Hold <kbd>OK</kbd>** on an `EXT` or `N/A` entry until the progress bar fills |
+| **Reset to default** | Select **Reset to default** and **hold <kbd>OK</kbd>** until the progress bar fills (restores built-in order, unhides all items, removes pinned apps, resets `Style` to `Default` and `Ext Icon` to `Zoom`) |
 | **Save and apply** | Press <kbd>Back</kbd> to leave **Main Menu**; changes are saved automatically, and the main menu rebuilds when you leave **Settings** |
 
 ## Where the layout is stored

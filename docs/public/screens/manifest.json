@@ -74,6 +74,6 @@
   {"file": "/screens/settings/system.png", "section": "settings", "title": "System settings", "menuPath": "Settings → System", "scene": "applications/settings/system/system_settings.c"},
   {"file": "/screens/settings/passport.png", "section": "settings", "title": "Passport", "menuPath": "Settings → Passport", "scene": "applications/settings/dolphin_passport/passport.c"},
   {"file": "/screens/settings/power_off.png", "section": "settings", "title": "Power off confirmation", "menuPath": "Settings → Power → Power OFF (or hold BACK on the desktop)", "scene": "applications/settings/power_settings_app/scenes/power_settings_scene_power_off.c"},
-  {"file": "/screens/settings/main_menu.png", "section": "settings", "title": "Main Menu settings (Style, Ext Icon, Add external app)", "menuPath": "Settings → Main Menu", "scene": "applications/settings/main_menu_settings/main_menu_settings_app.c"},
+  {"file": "/screens/settings/main_menu.png", "section": "settings", "title": "Main Menu settings (Style, Ext Icon, Reset to default, Add external app)", "menuPath": "Settings → Main Menu", "scene": "applications/settings/main_menu_settings/main_menu_settings_app.c"},
   {"file": "/screens/settings/main_menu_items.png", "section": "settings", "title": "Main Menu settings (pinned app, shown/hidden items, locked Settings)", "menuPath": "Settings → Main Menu", "scene": "applications/settings/main_menu_settings/main_menu_settings_app.c"}
 ]

@@ -136,7 +136,7 @@ Change Flipper Name, Battery View, Show Clock и 9 слотов Dummy Mode — �
 масштабирования **Ext Icon** для иконок закреплённых `.fap`, сортировка и скрытие встроенных приложений, а также
 закрепление до 30 внешних `.fap`-приложений из `/ext/apps/`.
 
-![Настройки Main Menu: пункты Style, Ext Icon, Add external app и 1. Apps](/screens/settings/main_menu.png)
+![Настройки Main Menu: пункты Style, Ext Icon, Reset to default и Add external app](/screens/settings/main_menu.png)
 
 Подробное руководство по управлению и хранению раскладки: [Настройки главного меню](/ru/start/main-menu-settings).
 

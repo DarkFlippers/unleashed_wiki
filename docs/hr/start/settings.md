@@ -132,7 +132,7 @@ pozadinsko osvjetljenje prestaje raditi. Ako se to dogodilo, vratite se ovamo i 
 Prilagođava glavni izbornik: promjena vizualnog stila **Style** (premješteno ovamo iz postavki Desktop), odabir skaliranja **Ext Icon**
 za prikvačene `.fap` ikone, promjena redoslijeda ili skrivanje ugrađenih aplikacija te prikvačivanje do 30 vanjskih `.fap` aplikacija iz `/ext/apps/`.
 
-![Postavke glavnog izbornika s prikazanim stavkama Style, Ext Icon, Add external app i 1. Apps](/screens/settings/main_menu.png)
+![Postavke glavnog izbornika s prikazanim stavkama Style, Ext Icon, Reset to default i Add external app](/screens/settings/main_menu.png)
 
 Potpuni vodič s kontrolama i pohranom rasporeda: [Postavke glavnog izbornika](/hr/start/main-menu-settings).
 

@@ -17,17 +17,18 @@ zajedno s potpunim uređivanjem rasporeda izbornika.
 
 ## Pregled
 
-![Postavke glavnog izbornika s prikazanim stavkama Style, Ext Icon, Add external app i 1. Apps](/screens/settings/main_menu.png)
+![Postavke glavnog izbornika s prikazanim stavkama Style, Ext Icon, Reset to default i Add external app](/screens/settings/main_menu.png)
 
-Zaglavlje prikazuje **Main Menu** s lijeve strane i kontekstni savjet s desne strane (`◄ ►`, `OK:Add`, `Hold:Hide`,
+Zaglavlje prikazuje **Main Menu** s lijeve strane i kontekstni savjet s desne strane (`◄ ►`, `Hold:Reset`, `OK:Add`, `Hold:Hide`,
 `Hold:Show`, `Hold:Del`, `OK:Move` ili `▲▼` dok premještate stavku).
 
-Prva dva retka upravljaju izgledom izbornika (odvojena od popisa stavki isprekidanom crtom):
+Prva tri retka upravljaju općim opcijama (odvojena od popisa stavki isprekidanom crtom):
 
-| Redak | Vrijednosti | Što radi |
+| Redak | Vrijednosti / radnja | Što radi |
 |---|---|---|
 | **Style** | `Default` + instalirani stilovi | Mijenja vizualni stil glavnog izbornika (dodaci `menu_style_*.fal` u `/ext/apps_data/loader/plugins/`). Prikazuje `Missing` ako je odabrana datoteka stila izbrisana ili `Unknown` ako SD kartica nije mogla biti pročitana. Pogledajte [Stilovi glavnog izbornika](/hr/apps/menu-styles) |
 | **Ext Icon** | `Zoom`, `Smooth`, `Frame`, `10px` | Način prikaza 10×10 ikone prikvačene `.fap` aplikacije unutar 14×14 okvira ikone glavnog izbornika (pogledajte u nastavku) |
+| **Reset to default** | **Zadržite <kbd>OK</kbd>** | Vraća zadani redoslijed ugrađenog izbornika, ponovno prikazuje sve ugrađene aplikacije, uklanja sve prikvačene vanjske `.fap` aplikacije te vraća **Style** na `Default` i **Ext Icon** na `Zoom`. Kratki pritisak na <kbd>OK</kbd> ne čini ništa kako bi se spriječilo slučajno resetiranje |
 | **Add external app** | otvara `/ext/apps/` | Pregledajte microSD karticu i prikvačite bilo koju `.fap` aplikaciju u glavni izbornik (do 30 prikvačenih aplikacija) |
 
 Promijenite **Style** ili **Ext Icon** pomoću <kbd>←</kbd> / <kbd>→</kbd> (ili pritisnite <kbd>OK</kbd> za prelazak na sljedeću vrijednost).
@@ -68,6 +69,7 @@ Ispod stavke `Add external app` svaka je stavka u vašem glavnom izborniku naved
 | **Skrivanje / prikazivanje ugrađene aplikacije** | **Zadržite <kbd>OK</kbd>** dok se traka napretka ne ispuni (kratka vibracija potvrđuje radnju). Ne vrijedi za `Settings` |
 | **Prikvačivanje vanjske `.fap` aplikacije** | Odaberite **Add external app** i pritisnite <kbd>OK</kbd>, zatim odaberite `.fap` iz `/ext/apps/`. Novo prikvačene aplikacije stavljaju se na poziciju `1.` kako biste ih odmah mogli premjestiti kamo želite. Odabir aplikacije koja je već prikvačena skače na njezin postojeći unos |
 | **Uklanjanje prikvačene vanjske aplikacije** | **Zadržite <kbd>OK</kbd>** na stavci s oznakom `EXT` ili `N/A` dok se traka napretka ne ispuni |
+| **Reset to default** | Odaberite **Reset to default** i **zadržite <kbd>OK</kbd>** dok se traka napretka ne ispuni (vraća ugrađeni redoslijed, ponovno prikazuje sve stavke, uklanja prikvačene aplikacije te vraća `Style` na `Default` i `Ext Icon` na `Zoom`) |
 | **Spremanje i primjena** | Pritisnite <kbd>Back</kbd> za izlaz iz **Main Menu**; promjene se automatski spremaju, a glavni izbornik se ponovno gradi kad napustite **Settings** |
 
 ## Gdje je raspored pohranjen

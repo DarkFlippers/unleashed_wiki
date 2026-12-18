@@ -138,7 +138,7 @@ Passt das Hauptmenü an: visuellen **Style** wechseln (aus den Desktop-Einstellu
 **Ext Icon**-Skalierung für angepinnte `.fap`-Icons wählen, eingebaute Apps neu anordnen oder ausblenden und bis zu
 30 externe `.fap`-Apps aus `/ext/apps/` anpinnen.
 
-![Main Menu-Einstellungen mit Style, Ext Icon, Add external app und 1. Apps](/screens/settings/main_menu.png)
+![Main Menu-Einstellungen mit Style, Ext Icon, Reset to default und Add external app](/screens/settings/main_menu.png)
 
 Vollständige Anleitung mit Bedienung und Layout-Speicherung: [Hauptmenü-Einstellungen](/de/start/main-menu-settings).
 
