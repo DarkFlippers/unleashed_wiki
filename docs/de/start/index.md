@@ -81,6 +81,7 @@ Community-Apps). Details unter [Unleashed installieren](/de/start/install#which-
 - [Stromversorgung und Akku](/de/start/power) — Laden, Ausschalten, Auto PowerOff, Limit Charge
 - [microSD-Karte](/de/start/sd-card) — Auswahl, Formatieren, Ordnerstruktur
 - [Einstellungen](/de/start/settings) — alle Punkte im Menü `Settings`, der Reihe nach
+- [Hauptmenü-Einstellungen](/de/start/main-menu-settings) — Menüstil, Apps neu anordnen/ausblenden und externe `.fap`-Apps anpinnen
 - [Eigener Flipper-Name](/de/start/custom-name)
 
 **Wenn etwas schiefgeht**

@@ -67,9 +67,10 @@ on **Apps** jumps straight to **Settings**.
 
 ![Main menu with Apps selected, Settings above it and Sub-GHz below](/screens/mainmenu/main.png)
 
-::: tip Menu styles
-**Settings → Desktop → Menu Style** switches the main-menu look. Styles are plugins in
-`/ext/apps_data/loader/plugins/` (files starting with `menu_style_`). `Default` is the built-in list.
+::: tip Customising the Main Menu
+**Settings → Main Menu** lets you switch the menu **Style** (plugins in `/ext/apps_data/loader/plugins/` starting
+with `menu_style_`; `Default` is the built-in list), reorder or hide built-in items, and pin external `.fap` apps.
+See [Main Menu settings](/start/main-menu-settings) and [Main menu styles](/apps/menu-styles).
 :::
 
 ## Quick Settings {#lock-menu}

@@ -9,7 +9,7 @@ sources: [unleashed-src, flipper-docs, unleashed-docs]
 **Main Menu → Settings** contient les entrées suivantes, dans l'ordre où elles apparaissent sur l'appareil :
 
 **About** · **Bluetooth** · **Clock & Alarm** · **Desktop** · **Expansion Modules** · **Input** ·
-**LCD and Notifications** · **Passport** · **Power** · **Storage** · **System**
+**LCD and Notifications** · **Main Menu** · **Passport** · **Power** · **Storage** · **System**
 
 Dans ce genre de listes, <kbd>↑</kbd>/<kbd>↓</kbd> déplacent la sélection, <kbd>←</kbd>/<kbd>→</kbd> changent une
 valeur, et <kbd>OK</kbd> ouvre une entrée qui possède un sous-écran.
@@ -23,7 +23,7 @@ de l'Archive (ou l'en retirer). Vous y avez alors accès rapidement depuis le bu
 
 ::: info
 La plupart des applications de réglages (About, Bluetooth, Clock & Alarm, Desktop, Expansion Modules, Input,
-LCD and Notifications, Passport) sont des fichiers `.fap` que la mise à jour du firmware installe dans
+LCD and Notifications, Main Menu, Passport) sont des fichiers `.fap` que la mise à jour du firmware installe dans
 `/ext/apps/assets/`. **Power**, **Storage** et **System** sont intégrés au firmware et fonctionnent même sans carte SD.
 :::
 
@@ -71,7 +71,6 @@ grande horloge et propose des réglages de luminosité, l'alarme et un minuteur.
 | **Auto Lock disarm by active USB session** | `OFF` / `ON` | Pas de verrouillage automatique pendant une connexion USB |
 | **Battery View** | `Bar`, `%`, `Inv. %`, `Retro 3`, `Retro 5`, `Bar %` | Style de l'icône de batterie |
 | **Show Clock** | `OFF` / `ON` | Horloge sur le bureau |
-| **Menu Style** | `Default` + styles installés | Apparence du menu principal. Les styles sont des plugins `menu_style_*` dans `/ext/apps_data/loader/plugins/`. Affiche `Missing` si le fichier du style sélectionné a été supprimé |
 | **Change Flipper Name** | texte | [Nom personnalisé du Flipper](/fr/start/custom-name) |
 | **Happy Mode** | Enable / Disable | Le dauphin ne se fâche jamais ([Le dauphin](/fr/start/dolphin)) |
 | **Favorite App - Left Short / Left Long / Right Short / Right Long / Ok Long** | application | Applications à accès rapide depuis le bureau |
@@ -135,6 +134,16 @@ d'origine, le rétroéclairage cesse de fonctionner. Si cela vous est arrivé, r
 `OFF` (voir la [FAQ](/fr/start/faq#backlight-does-not-work)).
 :::
 
+## Main Menu
+
+Personnalise le menu principal : change le **Style** visuel (déplacé ici depuis les réglages Desktop), choisit la mise
+à l'échelle **Ext Icon** pour les icônes des `.fap` épinglés, réorganise ou masque les applications intégrées, et
+épingle jusqu'à 30 applications `.fap` externes depuis `/ext/apps/`.
+
+![Réglages Main Menu affichant Style, Ext Icon, Add external app et 1. Apps](/screens/settings/main_menu.png)
+
+Guide complet avec les commandes et le stockage de la disposition : [Réglages du menu principal](/fr/start/main-menu-settings).
+
 ## Passport
 
 Le profil du dauphin : nom, humeur et niveau. S'ouvre aussi avec <kbd>→</kbd> depuis le bureau. Voir
@@ -194,5 +203,6 @@ réglages de débogage ralentissent l'appareil et l'empêchent de se mettre en v
 ## Pour aller plus loin
 
 - [Bureau](/fr/start/desktop) : ce que font concrètement les réglages du bureau
+- [Réglages du menu principal](/fr/start/main-menu-settings) : style du menu, réorganisation/masquage d'applications et épinglage de `.fap` externes
 - [Nom personnalisé du Flipper](/fr/start/custom-name)
 - [Réglages Sub-GHz](/fr/subghz/settings) : les réglages radio au sein de l'application Sub-GHz

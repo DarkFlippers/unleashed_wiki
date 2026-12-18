@@ -78,6 +78,7 @@ Pogledajte [Instalacija Unleasheda](/hr/start/install#which-file-to-download) za
 - [Napajanje i baterija](/hr/start/power): punjenje, gašenje, Auto PowerOff, Limit Charge
 - [microSD kartica](/hr/start/sd-card): odabir, formatiranje, struktura mapa
 - [Postavke](/hr/start/settings): svaka stavka izbornika Settings, jedna po jedna
+- [Postavke glavnog izbornika](/hr/start/main-menu-settings): stil izbornika, promjena redoslijeda/skrivanje aplikacija i prikvačivanje vanjskih `.fap` aplikacija
 - [Prilagođeni naziv Flippera](/hr/start/custom-name)
 
 **Kada nešto pođe po zlu**

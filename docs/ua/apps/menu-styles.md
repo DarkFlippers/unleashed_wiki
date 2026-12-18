@@ -1,7 +1,7 @@
 ---
 title: Стилі головного меню
 order: 80
-original: [https://github.com/DarkFlippers/unleashed-firmware/tree/dev/applications/system/menu_styles, https://github.com/DarkFlippers/unleashed-firmware/tree/dev/applications/settings/desktop_settings]
+original: [https://github.com/DarkFlippers/unleashed-firmware/tree/dev/applications/system/menu_styles, https://github.com/DarkFlippers/unleashed-firmware/tree/dev/applications/settings/main_menu_settings]
 sources: [unleashed-src]
 ---
 # Стилі головного меню
@@ -14,9 +14,9 @@ Unleashed дозволяє змінити вигляд **головного ме
 
 ## Вибір стилю
 
-1. Відкрийте `Main Menu → Settings → Desktop`.
-2. Прокрутіть до **Menu Style**.
-3. Натискайте <kbd>←</kbd> / <kbd>→</kbd>, щоб обрати стиль. **Default** — стандартне меню.
+1. Відкрийте `Main Menu → Settings → Main Menu`.
+2. Виберіть **Style** (перший рядок).
+3. Натискайте <kbd>←</kbd> / <kbd>→</kbd> (або <kbd>OK</kbd>), щоб обрати стиль. **Default** — стандартне меню.
 4. Вийдіть із налаштувань і натисніть <kbd>OK</kbd> на робочому столі: меню відкриється в новому стилі.
 
 ## Доступні стилі
@@ -41,7 +41,7 @@ Unleashed дозволяє змінити вигляд **головного ме
 ## Де лежать стилі
 
 Стилі — це плагіни завантажувача: файли `.fal` з назвами `menu_style_<name>.fal` у
-`/ext/apps_data/loader/plugins/`. Список **Menu Style** будується з файлів, знайдених у цій папці, тому:
+`/ext/apps_data/loader/plugins/`. Список **Style** будується з файлів, знайдених у цій папці, тому:
 
 - стилям потрібна **SD-карта**;
 - стиль показується як **Missing**, якщо вибраний файл видалено (щоб відновити його, перевстановіть прошивку), і
@@ -56,6 +56,7 @@ Unleashed дозволяє змінити вигляд **головного ме
 
 ## Пов’язані сторінки
 
+- [Налаштування Main Menu](/ua/start/main-menu-settings)
 - [Робочий стіл](/ua/start/desktop)
 - [Налаштування](/ua/start/settings)
 - [Можливості Unleashed](/ua/start/unleashed-features)

@@ -95,6 +95,8 @@ nach Bereichen gruppiert und mit Links zu den jeweiligen Detailseiten.
 
 - **Eigener Flipper-Name** unter **Settings → Desktop → Change Flipper Name**:
   [Eigener Name](/de/start/custom-name).
+- **Anpassbares Hauptmenü** unter **Settings → Main Menu**: Menüstil wechseln, eingebaute Einträge neu anordnen oder
+  ausblenden und bis zu 30 externe `.fap`-Apps anpinnen: [Hauptmenü-Einstellungen](/de/start/main-menu-settings).
 - **Uhr auf dem Desktop** (`Settings → Desktop → Show Clock`) und **Akkuanzeigen** (`Battery View`: Bar, %, Inv. %,
   Retro 3, Retro 5, Bar %): [Desktop](/de/start/desktop).
 - **Quick-Settings-Panel (<kbd>↑</kbd> auf dem Desktop)**: ein einziger Bildschirm mit direkten Reglern für Helligkeit & Lautstärke sowie den Schaltern `BT`, `Dummy`, `Vibro`, `Mute`, `Left`/`Right` (Hand) und `Stealth`: [Desktop](/de/start/desktop#lock-menu).

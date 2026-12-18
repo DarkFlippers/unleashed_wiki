@@ -83,7 +83,8 @@ Sub-GHz, Archive, Settings і системні служби вкомпільов
 | Snake Game | Games | «Змійка», див. [Snake](/ua/apps/snake) | OFW |
 
 Прошивка також містить **стилі головного меню** — невеликі плагіни, які перемикаються в
-`Settings → Desktop → Menu Style`, див. [Стилі головного меню](/ua/apps/menu-styles), і рушій JavaScript для
+`Settings → Main Menu → Style` (див. [Налаштування Main Menu](/ua/start/main-menu-settings) і
+[Стилі головного меню](/ua/apps/menu-styles)), і рушій JavaScript для
 скриптів `.js` (див. [JavaScript](/ua/dev/js-about)).
 
 ::: info Нещодавні зміни

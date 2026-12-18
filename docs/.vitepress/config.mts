@@ -70,7 +70,7 @@ export default defineConfig({
   },
   // Set UL_SKIP_LINKCHECK=1 to build while a translation is still in progress.
   ignoreDeadLinks: !!process.env.UL_SKIP_LINKCHECK,
-  lastUpdated: false,
+  lastUpdated: true,
   appearance: 'force-dark',
   head: [
     ['link', { rel: 'icon', href: '/favicon.ico', sizes: 'any' }],

@@ -84,8 +84,9 @@ Il s'agit de fichiers `.fap` accessibles via `Main Menu → Apps`, répartis dan
 | Snake Game | Games | Snake, voir [Snake](/fr/apps/snake) | OFW |
 
 Le firmware embarque également les **styles du menu principal**, de petits plugins que l'on change dans
-`Settings → Desktop → Menu Style`, voir [Styles du menu principal](/fr/apps/menu-styles), ainsi que le moteur
-d'exécution JavaScript utilisé pour les scripts `.js` (voir [JavaScript](/fr/dev/js-about)).
+`Settings → Main Menu → Style` (voir [Réglages du menu principal](/fr/start/main-menu-settings) et
+[Styles du menu principal](/fr/apps/menu-styles)), ainsi que le moteur d'exécution JavaScript utilisé pour les
+scripts `.js` (voir [JavaScript](/fr/dev/js-about)).
 
 ::: info Changements récents
 Depuis le build du 20 novembre 2026, Sub-GHz RAW Edit est fourni avec le firmware et ne fait plus partie du pack

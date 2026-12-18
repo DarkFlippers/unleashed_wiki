@@ -9,7 +9,7 @@ sources: [unleashed-src, flipper-docs, unleashed-docs]
 **Main Menu → Settings** містить такі пункти в тому порядку, у якому вони з'являються на пристрої:
 
 **About** · **Bluetooth** · **Clock & Alarm** · **Desktop** · **Expansion Modules** · **Input** ·
-**LCD and Notifications** · **Passport** · **Power** · **Storage** · **System**
+**LCD and Notifications** · **Main Menu** · **Passport** · **Power** · **Storage** · **System**
 
 У таких списках переміщайтеся клавішами <kbd>↑</kbd>/<kbd>↓</kbd>, змінюйте значення клавішами
 <kbd>←</kbd>/<kbd>→</kbd>, а пункт із власним екраном відкривайте клавішею <kbd>OK</kbd>.
@@ -23,7 +23,7 @@ Archive (або зняти звідти). Це дає швидкий досту�
 
 ::: info
 Більшість застосунків налаштувань (About, Bluetooth, Clock & Alarm, Desktop, Expansion Modules, Input,
-LCD and Notifications, Passport) — це файли `.fap`, які оновлення прошивки встановлює в `/ext/apps/assets/`.
+LCD and Notifications, Main Menu, Passport) — це файли `.fap`, які оновлення прошивки встановлює в `/ext/apps/assets/`.
 **Power**, **Storage** і **System** вбудовані у прошивку й працюють навіть без SD-картки.
 :::
 
@@ -71,7 +71,6 @@ LCD and Notifications, Passport) — це файли `.fap`, які оновле
 | **Auto Lock disarm by active USB session** | `OFF` / `ON` | Без автоблокування, поки підключений USB |
 | **Battery View** | `Bar`, `%`, `Inv. %`, `Retro 3`, `Retro 5`, `Bar %` | Стиль піктограми акумулятора |
 | **Show Clock** | `OFF` / `ON` | Годинник на робочому столі |
-| **Menu Style** | `Default` + встановлені стилі | Вигляд головного меню. Стилі — це плагіни `menu_style_*` у `/ext/apps_data/loader/plugins/`. Показує `Missing`, якщо файл вибраного стилю видалено |
 | **Change Flipper Name** | текст | [Власне ім'я Фліппера](/ua/start/custom-name) |
 | **Happy Mode** | Enable / Disable | Дельфін ніколи не сердиться ([Дельфін](/ua/start/dolphin)) |
 | **Favorite App - Left Short / Left Long / Right Short / Right Long / Ok Long** | застосунок | Застосунки швидкого доступу з робочого стола |
@@ -134,6 +133,16 @@ Flipper підсвітка перестане працювати. Якщо та�
 [FAQ](/ua/start/faq#backlight-does-not-work)).
 :::
 
+## Main Menu
+
+Налаштовує головне меню: перемикає візуальний **Style** (перенесено сюди з налаштувань Desktop), вибирає
+масштабування **Ext Icon** для піктограм закріплених `.fap`, змінює порядок чи приховує вбудовані застосунки та
+закріплює до 30 зовнішніх застосунків `.fap` із `/ext/apps/`.
+
+![Налаштування Main Menu: Style, Ext Icon, Add external app та 1. Apps](/screens/settings/main_menu.png)
+
+Повний посібник з керуванням і зберіганням конфігурації меню: [Налаштування Main Menu](/ua/start/main-menu-settings).
+
 ## Passport
 
 Профіль дельфіна: ім'я, настрій і рівень. Також відкривається клавішею <kbd>→</kbd> з робочого стола. Див.
@@ -193,5 +202,6 @@ Flipper підсвітка перестане працювати. Якщо та�
 ## Пов'язані сторінки
 
 - [Робочий стіл](/ua/start/desktop): що налаштування робочого стола роблять на практиці
+- [Налаштування Main Menu](/ua/start/main-menu-settings): стиль меню, зміна порядку / приховування застосунків і закріплення зовнішніх `.fap`
 - [Власне ім'я Фліппера](/ua/start/custom-name)
 - [Налаштування Sub-GHz](/ua/subghz/settings): налаштування радіо всередині застосунку Sub-GHz

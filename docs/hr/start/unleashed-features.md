@@ -69,6 +69,7 @@ Unleashed se temelji na službenom firmveru (OFW) i ostaje **potpuno kompatibila
 ## Radna površina, postavke i poboljšanja korisničkog iskustva
 
 - **Prilagođeni naziv Flippera** u **Settings → Desktop → Change Flipper Name**: [Prilagođeni naziv](/hr/start/custom-name).
+- **Prilagodba glavnog izbornika** u **Settings → Main Menu**: promjena stila izbornika, promjena redoslijeda ili skrivanje ugrađenih stavki te prikvačivanje do 30 vanjskih `.fap` aplikacija: [Postavke glavnog izbornika](/hr/start/main-menu-settings).
 - **Sat na radnoj površini** (`Settings → Desktop → Show Clock`) i **stilovi baterije** (`Battery View`: Bar, %, Inv. %, Retro 3, Retro 5, Bar %): [Radna površina](/hr/start/desktop).
 - **Ploča Quick Settings (<kbd>↑</kbd> na radnoj površini)**: jedan zaslon s izravnim klizačima za Brightness i Volume te prekidačima `BT`, `Dummy`, `Vibro`, `Mute`, `Left`/`Right` ruka i `Stealth`: [Radna površina](/hr/start/desktop#lock-menu).
 - **Zaključavanje držanjem <kbd>↑</kbd>** na radnoj površini: uz PIN ako je postavljen, inače obično zaključavanje.

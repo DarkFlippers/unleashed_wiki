@@ -99,6 +99,8 @@ con i link alle pagine della wiki che trattano ogni funzione in dettaglio.
 
 - **Nome personalizzato del Flipper** in **Settings → Desktop → Change Flipper Name**:
   [Nome personalizzato](/it/start/custom-name).
+- **Personalizzazione del Main Menu** in **Settings → Main Menu**: cambia stile del menu, riordina o nascondi le voci
+  integrate e fissa fino a 30 app `.fap` esterne: [Impostazioni del Main Menu](/it/start/main-menu-settings).
 - **Orologio sul desktop** (`Settings → Desktop → Show Clock`) e **stili della batteria** (`Battery View`: Bar, %,
   Inv. %, Retro 3, Retro 5, Bar %): [Desktop](/it/start/desktop).
 - **Pannello Quick Settings (<kbd>↑</kbd> sul desktop)**: schermata singola con cursori diretti di Brightness e Volume più i selettori `BT`, `Dummy`, `Vibro`, `Mute`, mano `Left`/`Right` e `Stealth`: [Desktop](/it/start/desktop#lock-menu).

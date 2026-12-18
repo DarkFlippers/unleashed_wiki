@@ -98,6 +98,9 @@ Unleashed побудований на офіційній прошивці (OFW) 
 
 - **Власне ім'я Фліппера** у **Settings → Desktop → Change Flipper Name**:
   [Власне ім'я](/ua/start/custom-name).
+- **Налаштування Main Menu** у **Settings → Main Menu**: перемикання стилю меню, зміна порядку або приховування
+  вбудованих пунктів і закріплення до 30 зовнішніх застосунків `.fap`:
+  [Налаштування Main Menu](/ua/start/main-menu-settings).
 - **Годинник на робочому столі** (`Settings → Desktop → Show Clock`) і **стилі індикатора акумулятора**
   (`Battery View`: Bar, %, Inv. %, Retro 3, Retro 5, Bar %): [Робочий стіл](/ua/start/desktop).
 - **Панель Quick Settings (<kbd>↑</kbd> на робочому столі)**: єдиний екран із прямими повзунками Brightness і Volume та перемикачами `BT`, `Dummy`, `Vibro`, `Mute`, `Left`/`Right` і `Stealth`: [Робочий стіл](/ua/start/desktop#lock-menu).

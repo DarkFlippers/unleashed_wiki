@@ -9,7 +9,7 @@ sources: [unleashed-src, flipper-docs, unleashed-docs]
 **Main Menu → Settings** contiene estos elementos, en el orden en el que aparecen en el dispositivo:
 
 **About** · **Bluetooth** · **Clock & Alarm** · **Desktop** · **Expansion Modules** · **Input** ·
-**LCD and Notifications** · **Passport** · **Power** · **Storage** · **System**
+**LCD and Notifications** · **Main Menu** · **Passport** · **Power** · **Storage** · **System**
 
 En listas como estas, muévete con <kbd>↑</kbd>/<kbd>↓</kbd>, cambia un valor con <kbd>←</kbd>/<kbd>→</kbd> y abre con
 <kbd>OK</kbd> los elementos que tienen una subpantalla.
@@ -23,7 +23,7 @@ Archive (o quitarlo de ella). Así lo tienes a mano desde el escritorio con <kbd
 
 ::: info
 La mayoría de las aplicaciones de ajustes (About, Bluetooth, Clock & Alarm, Desktop, Expansion Modules, Input, LCD
-and Notifications, Passport) son archivos `.fap` que la actualización del firmware instala en
+and Notifications, Main Menu, Passport) son archivos `.fap` que la actualización del firmware instala en
 `/ext/apps/assets/`. **Power**, **Storage** y **System** están integrados en el firmware y funcionan incluso sin
 tarjeta SD.
 :::
@@ -72,7 +72,6 @@ grande y tiene controles de brillo, la alarma y un temporizador.
 | **Auto Lock disarm by active USB session** | `OFF` / `ON` | Sin bloqueo automático mientras esté conectado por USB |
 | **Battery View** | `Bar`, `%`, `Inv. %`, `Retro 3`, `Retro 5`, `Bar %` | Estilo del icono de la batería |
 | **Show Clock** | `OFF` / `ON` | Reloj en el escritorio |
-| **Menu Style** | `Default` + los estilos instalados | Aspecto del menú principal. Los estilos son plugins `menu_style_*` de `/ext/apps_data/loader/plugins/`. Muestra `Missing` si el archivo del estilo seleccionado se ha borrado |
 | **Change Flipper Name** | texto | [Nombre personalizado del Flipper](/es/start/custom-name) |
 | **Happy Mode** | Enable / Disable | El delfín no se enfada nunca ([El delfín mascota](/es/start/dolphin)) |
 | **Favorite App - Left Short / Left Long / Right Short / Right Long / Ok Long** | aplicación | Aplicaciones de acceso rápido del escritorio |
@@ -135,6 +134,16 @@ de serie, la retroiluminación deja de funcionar. Si te ha pasado, vuelve aquí 
 [preguntas frecuentes](/es/start/faq#backlight-does-not-work)).
 :::
 
+## Main Menu
+
+Personaliza el menú principal: cambia el **Style** visual (movido aquí desde los ajustes de Desktop), elige el escalado
+**Ext Icon** para los iconos de `.fap` fijados, reordena u oculta aplicaciones integradas y fija hasta 30 aplicaciones
+`.fap` externas desde `/ext/apps/`.
+
+![Ajustes de Main Menu mostrando Style, Ext Icon, Add external app y 1. Apps](/screens/settings/main_menu.png)
+
+Guía completa con controles y almacenamiento del diseño: [Ajustes del menú principal](/es/start/main-menu-settings).
+
 ## Passport
 
 El perfil del delfín: nombre, humor y nivel. También se abre con <kbd>→</kbd> en el escritorio. Véase
@@ -194,5 +203,6 @@ ajustes de depuración ralentizan el dispositivo y le impiden dormir.
 ## Relacionado
 
 - [Escritorio](/es/start/desktop): qué hacen en la práctica los ajustes del escritorio
+- [Ajustes del menú principal](/es/start/main-menu-settings): estilo del menú, reordenar/ocultar aplicaciones y fijar aplicaciones `.fap` externas
 - [Nombre personalizado del Flipper](/es/start/custom-name)
 - [Ajustes de Sub-GHz](/es/subghz/settings): los ajustes de radio dentro de la aplicación Sub-GHz

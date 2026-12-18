@@ -1,7 +1,7 @@
 ---
 title: Main menu styles
 order: 80
-original: [https://github.com/DarkFlippers/unleashed-firmware/tree/dev/applications/system/menu_styles, https://github.com/DarkFlippers/unleashed-firmware/tree/dev/applications/settings/desktop_settings]
+original: [https://github.com/DarkFlippers/unleashed-firmware/tree/dev/applications/system/menu_styles, https://github.com/DarkFlippers/unleashed-firmware/tree/dev/applications/settings/main_menu_settings]
 sources: [unleashed-src]
 ---
 # Main menu styles
@@ -13,9 +13,9 @@ Each look is a small plugin that ships with the firmware; the stock firmware has
 
 ## Choosing a style
 
-1. Open `Main Menu → Settings → Desktop`.
-2. Scroll to **Menu Style**.
-3. Press <kbd>←</kbd> / <kbd>→</kbd> to pick a style. **Default** is the standard menu.
+1. Open `Main Menu → Settings → Main Menu`.
+2. Select **Style** (the first row).
+3. Press <kbd>←</kbd> / <kbd>→</kbd> (or <kbd>OK</kbd>) to pick a style. **Default** is the standard menu.
 4. Leave Settings and press <kbd>OK</kbd> on the desktop: the menu opens in the new style.
 
 ## Available styles
@@ -40,7 +40,7 @@ app and <kbd>Back</kbd> returns to the desktop.
 ## Where the styles live
 
 Styles are loader plugins: `.fal` files named `menu_style_<name>.fal` in `/ext/apps_data/loader/plugins/`. The
-**Menu Style** list is built from the files found there, so:
+**Style** list is built from the files found there, so:
 
 - styles need the **SD card**;
 - a style shows as **Missing** if the selected file was deleted (reinstall the firmware to restore it), and
@@ -55,6 +55,7 @@ prefix is what Settings uses to tell menu styles from other loader plugins in th
 
 ## Related pages
 
+- [Main Menu settings](/start/main-menu-settings)
 - [Desktop](/start/desktop)
 - [Settings](/start/settings)
 - [Unleashed features](/start/unleashed-features)

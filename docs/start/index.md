@@ -78,6 +78,7 @@ See [Installing Unleashed](/start/install#which-file-to-download) for details.
 - [Power and battery](/start/power): charging, power off, Auto PowerOff, Limit Charge
 - [microSD card](/start/sd-card): choosing, formatting, folder layout
 - [Settings](/start/settings): every Settings menu item, one by one
+- [Main Menu settings](/start/main-menu-settings): menu style, reordering/hiding apps, and pinning external `.fap` apps
 - [Custom Flipper name](/start/custom-name)
 
 **When something goes wrong**

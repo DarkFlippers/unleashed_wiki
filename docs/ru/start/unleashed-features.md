@@ -87,6 +87,7 @@ Unleashed построен на официальной прошивке (OFW) и
 ## Рабочий стол, настройки и удобства
 
 - **Своё имя Флиппера** в **Settings → Desktop → Change Flipper Name**: [Своё имя](/ru/start/custom-name).
+- **Настройка главного меню** в **Settings → Main Menu**: смена стиля меню, сортировка или скрытие встроенных пунктов и закрепление до 30 внешних `.fap`-приложений: [Настройки главного меню](/ru/start/main-menu-settings).
 - **Часы на рабочем столе** (`Settings → Desktop → Show Clock`) и **стили батареи** (`Battery View`: Bar, %, Inv. %,
   Retro 3, Retro 5, Bar %): [Рабочий стол](/ru/start/desktop).
 - **Панель Quick Settings (<kbd>↑</kbd> на рабочем столе)**: один экран с прямыми ползунками яркости и громкости, а также переключателями `BT`, `Dummy`, `Vibro`, `Mute`, `Left`/`Right` (рука) и `Stealth`: [Рабочий стол](/ru/start/desktop#lock-menu).

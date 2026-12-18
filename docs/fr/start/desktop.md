@@ -70,9 +70,11 @@ regroupées par catégorie), suivi de **Sub-GHz**, **125 kHz RFID**, **NFC**, **
 
 ![Menu principal avec Apps sélectionné, Settings au-dessus et Sub-GHz en dessous](/screens/mainmenu/main.png)
 
-::: tip Styles de menu
-**Settings → Desktop → Menu Style** change l'apparence du menu principal. Les styles sont des plugins dans
-`/ext/apps_data/loader/plugins/` (fichiers commençant par `menu_style_`). `Default` correspond à la liste intégrée.
+::: tip Personnaliser le Main Menu
+**Settings → Main Menu** permet de changer le **Style** du menu (plugins dans `/ext/apps_data/loader/plugins/`
+commençant par `menu_style_` ; `Default` correspond à la liste intégrée), de réorganiser ou masquer les entrées
+intégrées et d'épingler des applications `.fap` externes. Voir
+[Réglages du menu principal](/fr/start/main-menu-settings) et [Styles du menu principal](/fr/apps/menu-styles).
 :::
 
 ## Quick Settings {#lock-menu}

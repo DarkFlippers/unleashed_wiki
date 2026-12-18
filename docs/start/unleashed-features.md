@@ -84,6 +84,7 @@ stock firmware does still works. Below are the changes and additions compared to
 ## Desktop, settings and quality of life
 
 - **Custom Flipper name** in **Settings → Desktop → Change Flipper Name**: [Custom name](/start/custom-name).
+- **Main Menu customisation** in **Settings → Main Menu**: switch menu style, reorder or hide built-in items, and pin up to 30 external `.fap` apps: [Main Menu settings](/start/main-menu-settings).
 - **Clock on the desktop** (`Settings → Desktop → Show Clock`) and **battery styles** (`Battery View`: Bar, %, Inv. %,
   Retro 3, Retro 5, Bar %): [Desktop](/start/desktop).
 - **Quick Settings panel (<kbd>↑</kbd> on the desktop)**: single screen with direct Brightness & Volume sliders plus `BT`, `Dummy`, `Vibro`, `Mute`, `Left`/`Right` hand and `Stealth` toggles: [Desktop](/start/desktop#lock-menu).

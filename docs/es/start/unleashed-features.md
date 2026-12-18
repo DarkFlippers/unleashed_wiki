@@ -101,6 +101,9 @@ con enlaces a las páginas de la wiki que cubren cada función en detalle.
 
 - **Nombre personalizado del Flipper** en **Settings → Desktop → Change Flipper Name**:
   [Nombre personalizado](/es/start/custom-name).
+- **Personalización de Main Menu** en **Settings → Main Menu**: cambia el estilo del menú, reordena u oculta elementos
+  integrados y fija hasta 30 aplicaciones `.fap` externas:
+  [Ajustes del menú principal](/es/start/main-menu-settings).
 - **Reloj en el escritorio** (`Settings → Desktop → Show Clock`) y **estilos de batería** (`Battery View`: Bar, %,
   Inv. %, Retro 3, Retro 5, Bar %): [Escritorio](/es/start/desktop).
 - **Panel Quick Settings (<kbd>↑</kbd> en el escritorio)**: pantalla única con deslizadores directos de brillo y

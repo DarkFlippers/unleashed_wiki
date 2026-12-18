@@ -80,8 +80,9 @@ Ovo su `.fap` datoteke pod `Main Menu → Apps`, razvrstane u mape po kategorija
 | Bluetooth Remote | Bluetooth | HID daljinski upravljač preko Bluetootha, pogledajte [HID daljinski upravljač](/hr/apps/hid-remote) | OFW |
 | Snake Game | Games | Igra Zmija, pogledajte [Snake](/hr/apps/snake) | OFW |
 
-Firmver također sadrži **stilove glavnog izbornika** — male dodatke koje birate u `Settings → Desktop → Menu Style`,
-pogledajte [Stilovi glavnog izbornika](/hr/apps/menu-styles), te JavaScript pokretač za `.js` skripte (pogledajte [JavaScript](/hr/dev/js-about)).
+Firmver također sadrži **stilove glavnog izbornika**, male dodatke koje mijenjate u `Settings → Main Menu → Style`
+(pogledajte [Postavke glavnog izbornika](/hr/start/main-menu-settings) i [Stilovi glavnog izbornika](/hr/apps/menu-styles)), te JavaScript
+pokretač za `.js` skripte (pogledajte [JavaScript](/hr/dev/js-about)).
 
 ::: info Nedavne promjene
 Od izdanja od 20. studenoga 2026., Sub-GHz RAW Edit isporučuje se s firmverom i više nije dio paketa Extra, a

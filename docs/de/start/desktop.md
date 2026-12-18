@@ -69,9 +69,11 @@ auf **Settings**.
 
 ![Hauptmenü mit markiertem Apps, darüber Settings und darunter Sub-GHz](/screens/mainmenu/main.png)
 
-::: tip Menüstile
-**Settings → Desktop → Menu Style** ändert das Aussehen des Hauptmenüs. Die Stile sind Plugins in
-`/ext/apps_data/loader/plugins/` (Dateien, die mit `menu_style_` beginnen). `Default` ist die eingebaute Liste.
+::: tip Hauptmenü anpassen
+**Settings → Main Menu** lässt dich den **Style** des Menüs wechseln (Plugins in `/ext/apps_data/loader/plugins/`,
+die mit `menu_style_` beginnen; `Default` ist die eingebaute Liste), eingebaute Einträge neu anordnen oder ausblenden
+und externe `.fap`-Apps anpinnen. Siehe [Hauptmenü-Einstellungen](/de/start/main-menu-settings) und
+[Hauptmenü-Stile](/de/apps/menu-styles).
 :::
 
 ## Quick Settings {#lock-menu}

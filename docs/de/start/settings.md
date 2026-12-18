@@ -9,7 +9,7 @@ sources: [unleashed-src, flipper-docs, unleashed-docs]
 **Main Menu → Settings** enthält diese Punkte, in der Reihenfolge, in der sie auf dem Gerät erscheinen:
 
 **About** · **Bluetooth** · **Clock & Alarm** · **Desktop** · **Expansion Modules** · **Input** ·
-**LCD and Notifications** · **Passport** · **Power** · **Storage** · **System**
+**LCD and Notifications** · **Main Menu** · **Passport** · **Power** · **Storage** · **System**
 
 In solchen Listen bewegst du dich mit <kbd>↑</kbd>/<kbd>↓</kbd>, änderst einen Wert mit <kbd>←</kbd>/<kbd>→</kbd> und
 öffnest einen Punkt mit Unterbildschirm mit <kbd>OK</kbd>.
@@ -23,7 +23,7 @@ verankern (oder von dort zu entfernen). So erreichst du ihn vom Desktop aus schn
 
 ::: info
 Die meisten Einstellungs-Apps (About, Bluetooth, Clock & Alarm, Desktop, Expansion Modules, Input,
-LCD and Notifications, Passport) sind `.fap`-Dateien, die das Firmware-Update nach `/ext/apps/assets/` installiert.
+LCD and Notifications, Main Menu, Passport) sind `.fap`-Dateien, die das Firmware-Update nach `/ext/apps/assets/` installiert.
 **Power**, **Storage** und **System** sind fest in die Firmware eingebaut und funktionieren auch ohne SD-Karte.
 :::
 
@@ -70,7 +70,6 @@ Helligkeitsregler, den Alarm und einen Timer.
 | **Auto Lock disarm by active USB session** | `OFF` / `ON` | Keine automatische Sperre, solange USB verbunden ist |
 | **Battery View** | `Bar`, `%`, `Inv. %`, `Retro 3`, `Retro 5`, `Bar %` | Darstellung des Akkusymbols |
 | **Show Clock** | `OFF` / `ON` | Uhr auf dem Desktop |
-| **Menu Style** | `Default` + installierte Styles | Aussehen des Hauptmenüs. Styles sind `menu_style_*`-Plugins in `/ext/apps_data/loader/plugins/`. Zeigt `Missing`, wenn die gewählte Style-Datei gelöscht wurde |
 | **Change Flipper Name** | Text | [Eigener Flipper-Name](/de/start/custom-name) |
 | **Happy Mode** | Enable / Disable | Der Delfin wird nie wütend ([Delfin](/de/start/dolphin)) |
 | **Favorite App - Left Short / Left Long / Right Short / Right Long / Ok Long** | App | Apps für den Schnellzugriff vom Desktop |
@@ -133,6 +132,16 @@ unveränderten Flipper hört die Beleuchtung sonst auf zu funktionieren. Falls d
 setz den Wert auf `OFF` (siehe [FAQ](/de/start/faq#backlight-does-not-work)).
 :::
 
+## Main Menu
+
+Passt das Hauptmenü an: visuellen **Style** wechseln (aus den Desktop-Einstellungen hierher verschoben), die
+**Ext Icon**-Skalierung für angepinnte `.fap`-Icons wählen, eingebaute Apps neu anordnen oder ausblenden und bis zu
+30 externe `.fap`-Apps aus `/ext/apps/` anpinnen.
+
+![Main Menu-Einstellungen mit Style, Ext Icon, Add external app und 1. Apps](/screens/settings/main_menu.png)
+
+Vollständige Anleitung mit Bedienung und Layout-Speicherung: [Hauptmenü-Einstellungen](/de/start/main-menu-settings).
+
 ## Passport
 
 Das Profil des Delfins: Name, Laune und Level. Lässt sich auch mit <kbd>→</kbd> vom Desktop aus öffnen. Siehe
@@ -192,5 +201,6 @@ Debug-Einstellungen bremsen das Gerät und verhindern, dass es einschläft.
 ## Siehe auch
 
 - [Desktop](/de/start/desktop) — was die Desktop-Einstellungen in der Praxis bewirken
+- [Hauptmenü-Einstellungen](/de/start/main-menu-settings) — Menüstil, Apps neu anordnen/ausblenden und externe `.fap`-Apps anpinnen
 - [Eigener Flipper-Name](/de/start/custom-name)
 - [Sub-GHz-Einstellungen](/de/subghz/settings) — die Funkeinstellungen in der Sub-GHz-App

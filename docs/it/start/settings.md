@@ -9,7 +9,7 @@ sources: [unleashed-src, flipper-docs, unleashed-docs]
 **Main Menu → Settings** contiene queste voci, nell'ordine in cui compaiono sul dispositivo:
 
 **About** · **Bluetooth** · **Clock & Alarm** · **Desktop** · **Expansion Modules** · **Input** ·
-**LCD and Notifications** · **Passport** · **Power** · **Storage** · **System**
+**LCD and Notifications** · **Main Menu** · **Passport** · **Power** · **Storage** · **System**
 
 In elenchi come questi ti muovi con <kbd>↑</kbd>/<kbd>↓</kbd>, cambi un valore con <kbd>←</kbd>/<kbd>→</kbd> e apri
 con <kbd>OK</kbd> una voce che ha una schermata propria.
@@ -23,7 +23,7 @@ per rimuoverla). Così avrai accesso rapido dal desktop con <kbd>↓</kbd>.
 
 ::: info
 La maggior parte delle app di impostazioni (About, Bluetooth, Clock & Alarm, Desktop, Expansion Modules, Input,
-LCD and Notifications, Passport) sono file `.fap` installati in `/ext/apps/assets/` dall'aggiornamento del firmware.
+LCD and Notifications, Main Menu, Passport) sono file `.fap` installati in `/ext/apps/assets/` dall'aggiornamento del firmware.
 **Power**, **Storage** e **System** sono integrati nel firmware e funzionano anche senza scheda SD.
 :::
 
@@ -71,7 +71,6 @@ grande e offre i controlli della luminosità, la sveglia e un timer.
 | **Auto Lock disarm by active USB session** | `OFF` / `ON` | Nessun blocco automatico mentre il dispositivo è collegato via USB |
 | **Battery View** | `Bar`, `%`, `Inv. %`, `Retro 3`, `Retro 5`, `Bar %` | Stile dell'icona della batteria |
 | **Show Clock** | `OFF` / `ON` | Orologio sul desktop |
-| **Menu Style** | `Default` + gli stili installati | Aspetto del menu principale. Gli stili sono plugin `menu_style_*` in `/ext/apps_data/loader/plugins/`. Mostra `Missing` se il file dello stile selezionato è stato eliminato |
 | **Change Flipper Name** | testo | [Nome personalizzato del Flipper](/it/start/custom-name) |
 | **Happy Mode** | Enable / Disable | Il delfino non si arrabbia mai ([Il delfino](/it/start/dolphin)) |
 | **Favorite App - Left Short / Left Long / Right Short / Right Long / Ok Long** | app | App ad accesso rapido dal desktop |
@@ -134,6 +133,16 @@ stock la retroilluminazione smette di funzionare. Se è successo, torna qui e im
 [FAQ](/it/start/faq#backlight-does-not-work)).
 :::
 
+## Main Menu
+
+Personalizza il menu principale: cambia lo **Style** visivo (spostato qui dalle impostazioni del Desktop), scegli la
+modalità di ridimensionamento **Ext Icon** per le icone delle `.fap` fissate, riordina o nascondi le app integrate e
+fissa fino a 30 app `.fap` esterne da `/ext/apps/`.
+
+![Impostazioni di Main Menu con Style, Ext Icon, Add external app e 1. Apps](/screens/settings/main_menu.png)
+
+Guida completa con comandi e salvataggio del layout: [Impostazioni del Main Menu](/it/start/main-menu-settings).
+
 ## Passport
 
 Il profilo del delfino: nome, umore e livello. Si apre anche con <kbd>→</kbd> dal desktop. Vedi
@@ -193,5 +202,6 @@ impostazioni di debug rallentano il dispositivo e gli impediscono di andare in s
 ## Argomenti correlati
 
 - [Desktop](/it/start/desktop): cosa fanno in pratica le impostazioni del desktop
+- [Impostazioni del Main Menu](/it/start/main-menu-settings): stile del menu, riordino/occultamento delle app e fissaggio delle app `.fap` esterne
 - [Nome personalizzato del Flipper](/it/start/custom-name)
 - [Impostazioni Sub-GHz](/it/subghz/settings): le impostazioni radio all'interno dell'app Sub-GHz

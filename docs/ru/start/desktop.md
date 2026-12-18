@@ -67,9 +67,9 @@ Debug = `ON` добавляет пункты, которые иначе скры
 
 ![Главное меню: выбран Apps, выше — Settings, ниже — Sub-GHz](/screens/mainmenu/main.png)
 
-::: tip Стили меню
-**Settings → Desktop → Menu Style** меняет вид главного меню. Стили — это плагины в `/ext/apps_data/loader/plugins/`
-(файлы, начинающиеся с `menu_style_`). `Default` — встроенный список.
+::: tip Настройка главного меню
+**Settings → Main Menu** позволяет переключить **Style** меню (плагины в `/ext/apps_data/loader/plugins/`, начинающиеся с `menu_style_`; `Default` — встроенный список), переставить или скрыть встроенные пункты и закрепить внешние `.fap`-приложения.
+См. [Настройки главного меню](/ru/start/main-menu-settings) и [Стили главного меню](/ru/apps/menu-styles).
 :::
 
 ## Quick Settings {#lock-menu}

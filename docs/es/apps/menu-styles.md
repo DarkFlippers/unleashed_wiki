@@ -1,7 +1,7 @@
 ---
 title: Estilos del menú principal
 order: 80
-original: [https://github.com/DarkFlippers/unleashed-firmware/tree/dev/applications/system/menu_styles, https://github.com/DarkFlippers/unleashed-firmware/tree/dev/applications/settings/desktop_settings]
+original: [https://github.com/DarkFlippers/unleashed-firmware/tree/dev/applications/system/menu_styles, https://github.com/DarkFlippers/unleashed-firmware/tree/dev/applications/settings/main_menu_settings]
 sources: [unleashed-src]
 ---
 # Estilos del menú principal
@@ -14,9 +14,9 @@ por defecto.
 
 ## Elegir un estilo
 
-1. Abre `Main Menu → Settings → Desktop`.
-2. Baja hasta **Menu Style**.
-3. Pulsa <kbd>←</kbd> / <kbd>→</kbd> para elegir un estilo. **Default** es el menú estándar.
+1. Abre `Main Menu → Settings → Main Menu`.
+2. Selecciona **Style** (la primera fila).
+3. Pulsa <kbd>←</kbd> / <kbd>→</kbd> (o <kbd>OK</kbd>) para elegir un estilo. **Default** es el menú estándar.
 4. Sal de Settings y pulsa <kbd>OK</kbd> en el escritorio: el menú se abre con el nuevo estilo.
 
 ## Estilos disponibles
@@ -41,7 +41,7 @@ app seleccionada y <kbd>Back</kbd> vuelve al escritorio.
 ## Dónde residen los estilos
 
 Los estilos son plugins del cargador: archivos `.fal` llamados `menu_style_<name>.fal` en
-`/ext/apps_data/loader/plugins/`. La lista **Menu Style** se construye con los archivos que se encuentran ahí, así
+`/ext/apps_data/loader/plugins/`. La lista **Style** se construye con los archivos que se encuentran ahí, así
 que:
 
 - los estilos necesitan la **tarjeta SD**;
@@ -58,6 +58,7 @@ carpeta. Consulta `applications/system/menu_styles/` en el código fuente del fi
 
 ## Páginas relacionadas
 
+- [Ajustes del menú principal](/es/start/main-menu-settings)
 - [Escritorio](/es/start/desktop)
 - [Ajustes](/es/start/settings)
 - [Funciones de Unleashed](/es/start/unleashed-features)

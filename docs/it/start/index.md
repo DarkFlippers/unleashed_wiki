@@ -79,6 +79,7 @@ community). I dettagli sono in [Installare Unleashed](/it/start/install#which-fi
 - [Alimentazione e batteria](/it/start/power): ricarica, spegnimento, Auto PowerOff, Limit Charge
 - [Scheda microSD](/it/start/sd-card): scelta, formattazione, struttura delle cartelle
 - [Impostazioni](/it/start/settings): tutte le voci del menu `Settings`, una per una
+- [Impostazioni del Main Menu](/it/start/main-menu-settings): stile del menu, riordino/occultamento delle app e fissaggio delle app `.fap` esterne
 - [Nome personalizzato del Flipper](/it/start/custom-name)
 
 **Quando qualcosa va storto**

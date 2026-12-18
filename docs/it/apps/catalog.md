@@ -82,7 +82,8 @@ Sono file `.fap` sotto `Main Menu → Apps`, ordinati in cartelle per categoria.
 | Snake Game | Games | Snake, vedi [Snake](/it/apps/snake) | OFW |
 
 Il firmware comprende anche gli **stili del menu principale**, piccoli plugin che si selezionano in
-`Settings → Desktop → Menu Style`, vedi [Stili del menu principale](/it/apps/menu-styles), e il runner JavaScript
+`Settings → Main Menu → Style` (vedi [Impostazioni del Main Menu](/it/start/main-menu-settings) e
+[Stili del menu principale](/it/apps/menu-styles)), e il runner JavaScript
 usato per gli script `.js` (vedi [JavaScript](/it/dev/js-about)).
 
 ::: info Modifiche recenti

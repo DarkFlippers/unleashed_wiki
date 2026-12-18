@@ -1,7 +1,7 @@
 ---
 title: Stilovi glavnog izbornika
 order: 80
-original: [https://github.com/DarkFlippers/unleashed-firmware/tree/dev/applications/system/menu_styles, https://github.com/DarkFlippers/unleashed-firmware/tree/dev/applications/settings/desktop_settings]
+original: [https://github.com/DarkFlippers/unleashed-firmware/tree/dev/applications/system/menu_styles, https://github.com/DarkFlippers/unleashed-firmware/tree/dev/applications/settings/main_menu_settings]
 sources: [unleashed-src]
 ---
 # Stilovi glavnog izbornika
@@ -13,9 +13,9 @@ Svaki izgled je mali dodatak koji dolazi uz firmver; tvornički firmver ima samo
 
 ## Odabir stila
 
-1. Otvorite `Main Menu → Settings → Desktop`.
-2. Pomaknite se do **Menu Style**.
-3. Pritisnite <kbd>←</kbd> / <kbd>→</kbd> za odabir stila. **Default** je standardni izbornik.
+1. Otvorite `Main Menu → Settings → Main Menu`.
+2. Odaberite **Style** (prvi redak).
+3. Pritisnite <kbd>←</kbd> / <kbd>→</kbd> (ili <kbd>OK</kbd>) za odabir stila. **Default** je standardni izbornik.
 4. Napustite Settings i pritisnite <kbd>OK</kbd> na radnoj površini: izbornik se otvara u novom stilu.
 
 ## Dostupni stilovi
@@ -40,7 +40,7 @@ aplikaciju, a <kbd>Back</kbd> vraća na radnu površinu.
 ## Gdje se stilovi nalaze
 
 Stilovi su dodaci učitavača (loader plugins): `.fal` datoteke pod nazivom `menu_style_<name>.fal` u `/ext/apps_data/loader/plugins/`.
-Popis **Menu Style** gradi se od datoteka pronađenih na toj lokaciji, pa stoga:
+Popis **Style** gradi se od datoteka pronađenih na toj lokaciji, pa stoga:
 
 - stilovi zahtijevaju **SD karticu**;
 - stil se prikazuje kao **Missing** ako je odabrana datoteka izbrisana (ponovno instalirajte firmver da biste ga vratili), a
@@ -55,6 +55,7 @@ prefiks Settings koristi za razlikovanje stilova izbornika od ostalih dodataka u
 
 ## Povezane stranice
 
+- [Postavke glavnog izbornika](/hr/start/main-menu-settings)
 - [Radna površina](/hr/start/desktop)
 - [Postavke](/hr/start/settings)
 - [Značajke Unleasheda](/hr/start/unleashed-features)

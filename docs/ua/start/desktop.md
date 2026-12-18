@@ -68,9 +68,11 @@ Debug `ON` показує пункти, які інакше сховані: вк
 
 ![Головне меню: вибрано Apps, вище Settings, нижче Sub-GHz](/screens/mainmenu/main.png)
 
-::: tip Стилі меню
-**Settings → Desktop → Menu Style** змінює вигляд головного меню. Стилі — це плагіни в
-`/ext/apps_data/loader/plugins/` (файли, що починаються з `menu_style_`). `Default` — вбудований список.
+::: tip Налаштування Main Menu
+**Settings → Main Menu** дозволяє перемикати **Style** меню (плагіни в `/ext/apps_data/loader/plugins/`, що
+починаються з `menu_style_`; `Default` — вбудований список), змінювати порядок або приховувати вбудовані пункти й
+закріплювати зовнішні застосунки `.fap`. Див. [Налаштування Main Menu](/ua/start/main-menu-settings) і
+[Стилі головного меню](/ua/apps/menu-styles).
 :::
 
 ## Quick Settings {#lock-menu}

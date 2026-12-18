@@ -9,7 +9,7 @@ sources: [unleashed-src, flipper-docs, unleashed-docs]
 В **Main Menu → Settings** такие пункты (в том порядке, в каком они идут на устройстве):
 
 **About** · **Bluetooth** · **Clock & Alarm** · **Desktop** · **Expansion Modules** · **Input** ·
-**LCD and Notifications** · **Passport** · **Power** · **Storage** · **System**
+**LCD and Notifications** · **Main Menu** · **Passport** · **Power** · **Storage** · **System**
 
 В таких списках <kbd>↑</kbd>/<kbd>↓</kbd> перемещают по пунктам, <kbd>←</kbd>/<kbd>→</kbd> меняют значение,
 <kbd>OK</kbd> открывает пункт с подменю.
@@ -23,7 +23,7 @@ sources: [unleashed-src, flipper-docs, unleashed-docs]
 
 ::: info
 Большинство приложений настроек (About, Bluetooth, Clock & Alarm, Desktop, Expansion Modules, Input,
-LCD and Notifications, Passport) — это файлы `.fap`, которые обновление прошивки ставит в `/ext/apps/assets/`.
+LCD and Notifications, Main Menu, Passport) — это файлы `.fap`, которые обновление прошивки ставит в `/ext/apps/assets/`.
 **Power**, **Storage** и **System** встроены в прошивку и работают даже без SD-карты.
 :::
 
@@ -71,7 +71,6 @@ LCD and Notifications, Passport) — это файлы `.fap`, которые о
 | **Auto Lock disarm by active USB session** | `OFF` / `ON` | Не блокировать, пока подключён USB |
 | **Battery View** | `Bar`, `%`, `Inv. %`, `Retro 3`, `Retro 5`, `Bar %` | Вид значка батареи |
 | **Show Clock** | `OFF` / `ON` | Часы на рабочем столе |
-| **Menu Style** | `Default` + установленные стили | Вид главного меню. Стили — плагины `menu_style_*` в `/ext/apps_data/loader/plugins/`. `Missing` — выбранный файл стиля удалён |
 | **Change Flipper Name** | текст | [Своё имя Флиппера](/ru/start/custom-name) |
 | **Happy Mode** | Enable / Disable | Дельфин никогда не злится ([Дельфин](/ru/start/dolphin)) |
 | **Favorite App - Left Short / Left Long / Right Short / Right Long / Ok Long** | приложение | Быстрый запуск с рабочего стола |
@@ -131,6 +130,16 @@ Change Flipper Name, Battery View, Show Clock и 9 слотов Dummy Mode — �
 (см. [FAQ](/ru/start/faq#backlight-does-not-work)).
 :::
 
+## Main Menu
+
+Настройка главного меню: переключение визуального стиля (**Style**, перенесено сюда из настроек Desktop), выбор
+масштабирования **Ext Icon** для иконок закреплённых `.fap`, сортировка и скрытие встроенных приложений, а также
+закрепление до 30 внешних `.fap`-приложений из `/ext/apps/`.
+
+![Настройки Main Menu: пункты Style, Ext Icon, Add external app и 1. Apps](/screens/settings/main_menu.png)
+
+Подробное руководство по управлению и хранению раскладки: [Настройки главного меню](/ru/start/main-menu-settings).
+
 ## Passport
 
 Профиль дельфина: имя, настроение и уровень. Также открывается <kbd>→</kbd> на рабочем столе. См. [Дельфин](/ru/start/dolphin).
@@ -189,5 +198,6 @@ Change Flipper Name, Battery View, Show Clock и 9 слотов Dummy Mode — �
 ## См. также
 
 - [Рабочий стол](/ru/start/desktop) — как настройки рабочего стола работают на практике
+- [Настройки главного меню](/ru/start/main-menu-settings) — стиль меню, сортировка/скрытие приложений и закрепление внешних `.fap`
 - [Своё имя Флиппера](/ru/start/custom-name)
 - [Настройки Sub-GHz](/ru/subghz/settings) — радионастройки внутри приложения Sub-GHz

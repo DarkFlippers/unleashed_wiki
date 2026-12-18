@@ -66,9 +66,10 @@ odmah skače na **Settings**.
 
 ![Glavni izbornik s odabranom stavkom Apps, Settings iznad i Sub-GHz ispod](/screens/mainmenu/main.png)
 
-::: tip Stilovi izbornika
-**Settings → Desktop → Menu Style** mijenja izgled glavnog izbornika. Stilovi su dodaci u mapi
-`/ext/apps_data/loader/plugins/` (datoteke koje počinju s `menu_style_`). `Default` je ugrađeni popis.
+::: tip Prilagodba glavnog izbornika (Main Menu)
+**Settings → Main Menu** omogućuje vam promjenu stila izbornika **Style** (dodaci u `/ext/apps_data/loader/plugins/` koji počinju s
+`menu_style_`; `Default` je ugrađeni popis), promjenu redoslijeda ili skrivanje ugrađenih stavki te prikvačivanje vanjskih `.fap` aplikacija.
+Pogledajte [Postavke glavnog izbornika](/hr/start/main-menu-settings) i [Stilovi glavnog izbornika](/hr/apps/menu-styles).
 :::
 
 ## Quick Settings {#lock-menu}

@@ -83,8 +83,9 @@ Das sind `.fap`-Dateien unter `Main Menu → Apps`, nach Kategorie-Ordnern sorti
 | Snake Game | Games | Snake, siehe [Snake](/de/apps/snake) | OFW |
 
 Die Firmware bringt außerdem **Stile für das Hauptmenü** mit, kleine Plugins, die du unter
-`Settings → Desktop → Menu Style` umschaltest, siehe [Hauptmenü-Stile](/de/apps/menu-styles), sowie die
-JavaScript-Laufzeitumgebung für `.js`-Skripte (siehe [JavaScript](/de/dev/js-about)).
+`Settings → Main Menu → Style` umschaltest (siehe [Hauptmenü-Einstellungen](/de/start/main-menu-settings) und
+[Hauptmenü-Stile](/de/apps/menu-styles)), sowie die JavaScript-Laufzeitumgebung für `.js`-Skripte (siehe
+[JavaScript](/de/dev/js-about)).
 
 ::: info Neuere Änderungen
 Ab dem Build vom 20. Nov. 2026 ist Sub-GHz RAW Edit Teil der Firmware und nicht mehr des Extra-Packs, und SIM800 ist

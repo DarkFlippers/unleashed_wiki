@@ -81,8 +81,8 @@ Sub-GHz, Archive, Settings и системные сервисы вкомпили
 | Snake Game | Games | змейка, см. [Snake](/ru/apps/snake) | OFW |
 
 Также в прошивке есть **стили главного меню** — небольшие плагины, которые переключаются в
-`Settings → Desktop → Menu Style`, см. [Стили главного меню](/ru/apps/menu-styles), и JavaScript-раннер для скриптов
-`.js` (см. [JavaScript](/ru/dev/js-about)).
+`Settings → Main Menu → Style` (см. [Настройки главного меню](/ru/start/main-menu-settings) и
+[Стили главного меню](/ru/apps/menu-styles)), и JavaScript-раннер для скриптов `.js` (см. [JavaScript](/ru/dev/js-about)).
 
 ::: info Последние изменения
 Начиная со сборки от 20 ноября 2026, Sub-GHz RAW Edit поставляется вместе с прошивкой и больше не входит в пак Extra,

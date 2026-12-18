@@ -9,7 +9,7 @@ sources: [unleashed-src, flipper-docs, unleashed-docs]
 **Main Menu → Settings** sadrži ove stavke, redoslijedom kojim se pojavljuju na uređaju:
 
 **About** · **Bluetooth** · **Clock & Alarm** · **Desktop** · **Expansion Modules** · **Input** ·
-**LCD and Notifications** · **Passport** · **Power** · **Storage** · **System**
+**LCD and Notifications** · **Main Menu** · **Passport** · **Power** · **Storage** · **System**
 
 Na ovakvim popisima krećete se pomoću <kbd>↑</kbd>/<kbd>↓</kbd>, mijenjate vrijednost pomoću <kbd>←</kbd>/<kbd>→</kbd> i otvarate
 stavku koja ima podzaslon pomoću <kbd>OK</kbd>.
@@ -22,7 +22,7 @@ To vam omogućuje brzi pristup s radne površine pomoću <kbd>↓</kbd>.
 :::
 
 ::: info
-Većina aplikacija postavki (About, Bluetooth, Clock & Alarm, Desktop, Expansion Modules, Input, LCD and Notifications, Passport)
+Većina aplikacija postavki (About, Bluetooth, Clock & Alarm, Desktop, Expansion Modules, Input, LCD and Notifications, Main Menu, Passport)
 su `.fap` datoteke koje ažuriranje firmvera instalira u `/ext/apps/assets/`. **Power**, **Storage** i **System**
 ugrađeni su u firmver i rade čak i bez SD kartice.
 :::
@@ -69,7 +69,6 @@ svjetline, alarm i odbrojavanje (timer).
 | **Auto Lock disarm by active USB session** | `OFF` / `ON` | Bez automatskog zaključavanja dok je spojen putem USB-a |
 | **Battery View** | `Bar`, `%`, `Inv. %`, `Retro 3`, `Retro 5`, `Bar %` | Stil ikone baterije |
 | **Show Clock** | `OFF` / `ON` | Sat na radnoj površini |
-| **Menu Style** | `Default` + instalirani stilovi | Izgled glavnog izbornika. Stilovi su dodaci `menu_style_*` u `/ext/apps_data/loader/plugins/`. Prikazuje `Missing` ako je odabrana datoteka stila obrisana |
 | **Change Flipper Name** | tekst | [Prilagođeni naziv Flippera](/hr/start/custom-name) |
 | **Happy Mode** | Enable / Disable | Dupin se nikada ne ljuti ([Ljubimac dupin](/hr/start/dolphin)) |
 | **Favorite App - Left Short / Left Long / Right Short / Right Long / Ok Long** | aplikacija | Aplikacije za brzi pristup s radne površine |
@@ -127,6 +126,15 @@ Uključite **RGB backlight installed** **samo** ako vaš Flipper ima
 [hardversku preinaku RGB pozadinskog osvjetljenja](https://github.com/quen0n/flipperzero-firmware-rgb#readme). Na tvorničkom Flipperu
 pozadinsko osvjetljenje prestaje raditi. Ako se to dogodilo, vratite se ovamo i postavite ga na `OFF` (pogledajte [FAQ](/hr/start/faq#backlight-does-not-work)).
 :::
+
+## Main Menu
+
+Prilagođava glavni izbornik: promjena vizualnog stila **Style** (premješteno ovamo iz postavki Desktop), odabir skaliranja **Ext Icon**
+za prikvačene `.fap` ikone, promjena redoslijeda ili skrivanje ugrađenih aplikacija te prikvačivanje do 30 vanjskih `.fap` aplikacija iz `/ext/apps/`.
+
+![Postavke glavnog izbornika s prikazanim stavkama Style, Ext Icon, Add external app i 1. Apps](/screens/settings/main_menu.png)
+
+Potpuni vodič s kontrolama i pohranom rasporeda: [Postavke glavnog izbornika](/hr/start/main-menu-settings).
 
 ## Passport
 
@@ -186,5 +194,6 @@ postavke usporavaju uređaj i sprječavaju odlazak u stanje mirovanja.
 ## Povezano
 
 - [Radna površina](/hr/start/desktop): što postavke radne površine čine u praksi
+- [Postavke glavnog izbornika](/hr/start/main-menu-settings): stil izbornika, promjena redoslijeda/skrivanje aplikacija i prikvačivanje vanjskih `.fap` aplikacija
 - [Prilagođeni naziv Flippera](/hr/start/custom-name)
 - [Postavke za Sub-GHz](/hr/subghz/settings): radijske postavke unutar aplikacije Sub-GHz

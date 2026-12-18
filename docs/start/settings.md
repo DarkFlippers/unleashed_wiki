@@ -9,7 +9,7 @@ sources: [unleashed-src, flipper-docs, unleashed-docs]
 **Main Menu → Settings** contains these items, in the order they appear on the device:
 
 **About** · **Bluetooth** · **Clock & Alarm** · **Desktop** · **Expansion Modules** · **Input** ·
-**LCD and Notifications** · **Passport** · **Power** · **Storage** · **System**
+**LCD and Notifications** · **Main Menu** · **Passport** · **Power** · **Storage** · **System**
 
 In lists like these, move with <kbd>↑</kbd>/<kbd>↓</kbd>, change a value with <kbd>←</kbd>/<kbd>→</kbd>, and open an
 item that has a sub-screen with <kbd>OK</kbd>.
@@ -22,7 +22,7 @@ That gives you quick access from the desktop with <kbd>↓</kbd>.
 :::
 
 ::: info
-Most settings apps (About, Bluetooth, Clock & Alarm, Desktop, Expansion Modules, Input, LCD and Notifications, Passport)
+Most settings apps (About, Bluetooth, Clock & Alarm, Desktop, Expansion Modules, Input, LCD and Notifications, Main Menu, Passport)
 are `.fap` files installed to `/ext/apps/assets/` by the firmware update. **Power**, **Storage** and **System** are
 built into the firmware and work even without an SD card.
 :::
@@ -69,7 +69,6 @@ controls, the alarm and a timer.
 | **Auto Lock disarm by active USB session** | `OFF` / `ON` | No auto lock while connected over USB |
 | **Battery View** | `Bar`, `%`, `Inv. %`, `Retro 3`, `Retro 5`, `Bar %` | Battery icon style |
 | **Show Clock** | `OFF` / `ON` | Clock on the desktop |
-| **Menu Style** | `Default` + installed styles | Main-menu look. Styles are `menu_style_*` plugins in `/ext/apps_data/loader/plugins/`. Shows `Missing` if the selected style file was deleted |
 | **Change Flipper Name** | text | [Custom Flipper name](/start/custom-name) |
 | **Happy Mode** | Enable / Disable | The dolphin never gets angry ([Pet dolphin](/start/dolphin)) |
 | **Favorite App - Left Short / Left Long / Right Short / Right Long / Ok Long** | app | Desktop quick-access apps |
@@ -127,6 +126,15 @@ Turn **RGB backlight installed** on **only** if your Flipper has the
 [RGB backlight hardware mod](https://github.com/quen0n/flipperzero-firmware-rgb#readme). On a stock Flipper the
 backlight stops working. If that happened, go back here and set it to `OFF` (see [FAQ](/start/faq#backlight-does-not-work)).
 :::
+
+## Main Menu
+
+Customises the main menu: switch the visual **Style** (moved here from Desktop settings), pick **Ext Icon** scaling
+for pinned `.fap` icons, reorder or hide built-in apps, and pin up to 30 external `.fap` apps from `/ext/apps/`.
+
+![Main Menu settings showing Style, Ext Icon, Add external app, and 1. Apps](/screens/settings/main_menu.png)
+
+Full guide with controls and layout storage: [Main Menu settings](/start/main-menu-settings).
 
 ## Passport
 
@@ -186,5 +194,6 @@ settings slow the device down and stop it from sleeping.
 ## Related
 
 - [Desktop](/start/desktop): what the desktop settings do in practice
+- [Main Menu settings](/start/main-menu-settings): menu style, reordering/hiding apps, and pinning external `.fap` apps
 - [Custom Flipper name](/start/custom-name)
 - [Sub-GHz settings](/subghz/settings): radio settings inside the Sub-GHz app

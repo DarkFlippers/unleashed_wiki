@@ -80,8 +80,9 @@ These are `.fap` files under `Main Menu → Apps`, sorted into category folders.
 | Bluetooth Remote | Bluetooth | the HID remote over Bluetooth, see [HID remote](/apps/hid-remote) | OFW |
 | Snake Game | Games | Snake, see [Snake](/apps/snake) | OFW |
 
-The firmware also carries **main menu styles**, small plugins you switch in `Settings → Desktop → Menu Style`,
-see [Main menu styles](/apps/menu-styles), and the JavaScript runner used for `.js` scripts (see [JavaScript](/dev/js-about)).
+The firmware also carries **main menu styles**, small plugins you switch in `Settings → Main Menu → Style`
+(see [Main Menu settings](/start/main-menu-settings) and [Main menu styles](/apps/menu-styles)), and the JavaScript
+runner used for `.js` scripts (see [JavaScript](/dev/js-about)).
 
 ::: info Recent changes
 As of the 20 Nov 2026 build, Sub-GHz RAW Edit ships with the firmware and is no longer part of the Extra pack, and

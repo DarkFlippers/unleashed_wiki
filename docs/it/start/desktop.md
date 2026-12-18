@@ -69,9 +69,11 @@ direttamente a **Settings**.
 
 ![Menu principale con Apps selezionato, Settings sopra e Sub-GHz sotto](/screens/mainmenu/main.png)
 
-::: tip Stili del menu
-**Settings → Desktop → Menu Style** cambia l'aspetto del menu principale. Gli stili sono plugin in
-`/ext/apps_data/loader/plugins/` (file che iniziano con `menu_style_`). `Default` è l'elenco integrato.
+::: tip Personalizzare il Main Menu
+**Settings → Main Menu** ti permette di cambiare lo **Style** del menu (plugin in `/ext/apps_data/loader/plugins/` che
+iniziano con `menu_style_`; `Default` è l'elenco integrato), riordinare o nascondere le voci integrate e fissare app
+`.fap` esterne. Vedi [Impostazioni del Main Menu](/it/start/main-menu-settings) e
+[Stili del menu principale](/it/apps/menu-styles).
 :::
 
 ## Quick Settings {#lock-menu}

@@ -83,6 +83,7 @@ aplicaciones de la comunidad). Los detalles están en
 - [Energía y batería](/es/start/power): carga, apagado, Auto PowerOff, Limit Charge
 - [Tarjeta microSD](/es/start/sd-card): elección, formateo, estructura de carpetas
 - [Ajustes](/es/start/settings): todos los elementos del menú Settings, uno por uno
+- [Ajustes del menú principal](/es/start/main-menu-settings): estilo del menú, reordenar/ocultar aplicaciones y fijar aplicaciones `.fap` externas
 - [Nombre personalizado del Flipper](/es/start/custom-name)
 
 **Cuando algo va mal**

@@ -89,6 +89,7 @@ base) et `C` (sans applications communautaires). Les détails figurent dans
 - [Alimentation et batterie](/fr/start/power) : recharge, extinction, Auto PowerOff, Limit Charge
 - [Carte microSD](/fr/start/sd-card) : choix, formatage, structure des dossiers
 - [Réglages](/fr/start/settings) : chaque entrée du menu Settings, une par une
+- [Réglages du menu principal](/fr/start/main-menu-settings) : style du menu, réorganisation/masquage d'applications et épinglage de `.fap` externes
 - [Nom personnalisé du Flipper](/fr/start/custom-name)
 
 **Quand quelque chose ne va pas**
