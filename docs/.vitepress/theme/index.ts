@@ -4,6 +4,7 @@ import type { EnhanceAppContext } from 'vitepress'
 import Credits from './components/Credits.vue'
 import MachineTranslated from './components/MachineTranslated.vue'
 import NotFoundRedirect from './components/NotFoundRedirect.vue'
+import PackBrowser from './components/PackBrowser.vue'
 import { LOCALES } from '../i18n'
 import './style.css'
 
@@ -38,12 +39,14 @@ export default {
       'not-found': () => h(NotFoundRedirect)
     })
   },
-  enhanceApp({ router }: EnhanceAppContext) {
+  enhanceApp({ app, router }: EnhanceAppContext) {
+    app.component('PackBrowser', PackBrowser)
     if (typeof window === 'undefined') return
     rememberLanguage()
     const onChange = router.onAfterRouteChanged
     router.onAfterRouteChanged = (to) => {
       rememberLanguage()
+      window.dispatchEvent(new CustomEvent('ul-route-change'))
       onChange?.(to)
     }
   }

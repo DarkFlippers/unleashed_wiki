@@ -1,0 +1,41 @@
+---
+title: "HID File Transfer"
+description: "Consigue la aplicación cliente en el repositorio original."
+pack: extra
+category: "USB"
+appid: "hidtransfer"
+lastUpdated: false
+original: ["https://github.com/Kavakuo/HID-File-Transfer", "https://github.com/xMasterX/all-the-plugins/tree/dev/non_catalog_apps/hid_file_transfer"]
+---
+# HID File Transfer
+
+<div class="ul-pack-app-meta">
+  <span class="ul-pack-icon-chip"><img src="/pack/icons/hidtransfer.png" alt="" width="10" height="10" /></span>
+  <span class="ul-pack-badge extra">Paquete Extra</span>
+  <span class="ul-pack-cat-pill">USB</span>
+</div>
+
+Consigue la aplicación cliente en el repositorio original.
+
+| | |
+|---|---|
+| **Paquete** | Paquete Extra |
+| **Categoría** | USB |
+| **Ruta en SD** | `/ext/apps/USB/hidtransfer.fap` |
+| **Autor** | Kavakuo |
+| **Catálogo oficial** | No está en el catálogo oficial |
+
+## Cómo usarla
+
+- Conecta por USB, obtén el cliente complementario del repositorio original (o usa `Send Client`) y abre `Apps → USB → HID File Transfer`.
+- Elige `Send File` o `Receive File` para transferir archivos por USB HID, o usa `Debug Send` / `Debug Receive` para pruebas.
+
+## Cómo conseguirla
+
+Preinstalada en la compilación e de Unleashed. Para añadirla a una compilación estándar o c, descarga el paquete Extra desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+
+## Enlaces
+
+- [Repositorio original](https://github.com/Kavakuo/HID-File-Transfer)
+- [Código del paquete (all-the-plugins)](https://github.com/xMasterX/all-the-plugins/tree/dev/non_catalog_apps/hid_file_transfer)
+- [← Todas las aplicaciones del paquete](/es/apps/pack/)

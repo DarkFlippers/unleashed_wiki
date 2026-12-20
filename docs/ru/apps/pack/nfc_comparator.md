@@ -1,0 +1,43 @@
+---
+title: "NFC Comparator"
+description: "Инструмент для проверки совпадения физической NFC-карты с сохранённым цифровым дампом."
+pack: extra
+category: "NFC"
+appid: "nfc_comparator"
+lastUpdated: false
+original: ["https://github.com/acegoal07/FlipperZero_NFC_Comparator", "https://github.com/xMasterX/all-the-plugins/tree/dev/non_catalog_apps/nfc_comparator"]
+---
+# NFC Comparator
+
+<div class="ul-pack-app-meta">
+  <span class="ul-pack-icon-chip"><img src="/pack/icons/nfc_comparator.png" alt="" width="10" height="10" /></span>
+  <span class="ul-pack-badge extra">Extra-пак</span>
+  <span class="ul-pack-cat-pill">NFC</span>
+</div>
+
+Инструмент для проверки совпадения физической NFC-карты с сохранённым цифровым дампом.
+
+| | |
+|---|---|
+| **Пак** | Extra-пак |
+| **Категория** | NFC |
+| **Путь на SD** | `/ext/apps/NFC/nfc_comparator.fap` |
+| **Автор** | acegoal07 |
+| **Версия** | `2.3` |
+| **Официальный каталог** | Нет в официальном каталоге |
+
+## Как пользоваться
+
+- Откройте `Apps → NFC → NFC Comparator` и выберите `Compare Tools` или `Finder Tools`.
+- Через `Select NFC Card` укажите сохранённый `.nfc`-файл из `/ext/nfc`, затем запустите `Start Physical` или `Start Digital` для поиска совпадений.
+- Включите `Recursive Search` и настройте параметры в `Settings` при сканировании подпапок в `/ext/nfc`.
+
+## Как установить
+
+Предустановлено в сборке Unleashed e. Чтобы добавить в стандартную сборку или сборку c, скачайте Extra-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+
+## Ссылки
+
+- [Репозиторий автора](https://github.com/acegoal07/FlipperZero_NFC_Comparator)
+- [Исходники пака (all-the-plugins)](https://github.com/xMasterX/all-the-plugins/tree/dev/non_catalog_apps/nfc_comparator)
+- [← Все приложения паков](/ru/apps/pack/)

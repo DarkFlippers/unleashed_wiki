@@ -1,0 +1,47 @@
+---
+title: "BadUSB MSC"
+description: "Scripts BadUSB et stockage de masse USB isolé."
+pack: extra
+category: "USB"
+appid: "badusb_msc"
+lastUpdated: false
+original: ["https://github.com/ZombieDolphin/BadUSB_MSC", "https://github.com/xMasterX/all-the-plugins/tree/dev/non_catalog_apps/badusb_msc"]
+---
+# BadUSB MSC
+
+<div class="ul-pack-app-meta">
+  <span class="ul-pack-icon-chip"><img src="/pack/icons/badusb_msc.png" alt="" width="10" height="10" /></span>
+  <span class="ul-pack-badge extra">Pack Extra</span>
+  <span class="ul-pack-cat-pill">USB</span>
+</div>
+
+Scripts BadUSB et stockage de masse USB isolé.
+
+| | |
+|---|---|
+| **Pack** | Pack Extra |
+| **Catégorie** | USB |
+| **Chemin SD** | `/ext/apps/USB/badusb_msc.fap` |
+| **Auteur** | ZombieDolphin |
+| **Version** | `0.1` |
+| **Catalogue officiel** | Absent du catalogue officiel |
+
+## Utilisation
+
+- Placez des scripts Ducky `.txt` dans `/ext/badusb` et ouvrez `Apps → USB → BadUSB MSC` pour exécuter BadUSB conjointement avec un lecteur de stockage de masse USB FAT16 isolé.
+- Définissez `Connection`, `Keyboard Layout (global)` (`.kl`), `Storage Name`, les descripteurs USB (`Set Manufacturer/Product Name`) ou les options BLE dans les paramètres.
+- Gérez les fichiers du lecteur FAT16 isolé via le gestionnaire de fichiers intégré ; les données se trouvent dans `/ext/apps_data/badusb_msc`.
+
+## Notes du pack
+
+Périphérique composite USB HID BadUSB + lecteur de stockage de masse USB FAT16 isolé avec gestionnaire de fichiers intégré. Correctifs RAM/OOM, stabilité USB HID/MSC, remontage FAT16, `assets/layouts` et nom de stockage configurable par @xMasterX.
+
+## Comment l'obtenir
+
+Préinstallée dans le build Unleashed e. Pour l'ajouter à un build par défaut ou c, téléchargez le pack Extra depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+
+## Liens
+
+- [Dépôt d'origine](https://github.com/ZombieDolphin/BadUSB_MSC)
+- [Source du pack (all-the-plugins)](https://github.com/xMasterX/all-the-plugins/tree/dev/non_catalog_apps/badusb_msc)
+- [← Toutes les applications des packs](/fr/apps/pack/)

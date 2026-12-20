@@ -1,0 +1,1793 @@
+{
+  "ble_spam": [
+    "Otvorite `Apps → Bluetooth → BLE Spam` i odaberite način oglašavanja (`Random`, `Custom`, `Bruteforce` ili `Automatic`).",
+    "Prilagodite polja paketa kao što su `Model Code`, `Device Color`, `Prefix`, `Action Type` i `Flags` prije odašiljanja.",
+    "Uredite `/ext/apps_data/ble_spam/nameflood.txt` ili `/ext/apps_data/ble_spam/swiftpair.txt` kako biste prilagodili nizove za oglašavanje."
+  ],
+  "camera_suite": [
+    "Spojite modul ESP32-CAM putem UART-a (`TX 13` / `RX 14`), zatim otvorite `Apps → GPIO → ESP32 → [ESP32] Camera Suite`.",
+    "Odaberite `Stream Camera to Screen` za prikaz uživo ili otvorite `Camera Settings` za podešavanje opcija `Orientation`, `Dithering Type` i `Flash`.",
+    "Konfigurirajte povratne signale u `Application Settings` ili provjerite `Camera Suite Guide`; snimljene `.bmp` fotografije spremaju se u `/ext/DCIM`."
+  ],
+  "esp32_wifi_marauder": [
+    "Povežite ESP32 ploču s firmverom Marauder putem UART-a (`TX 13` / `RX 14`) i `5V` GPIO (pin 1).",
+    "Otvorite `Apps → GPIO → ESP32 → [ESP32] WiFi Marauder`, pokrenite `Scan` i `Select`, zatim započnite zadatke `Sniff`, `Deauth`, `Probe` ili `Beacon`.",
+    "Spremajte zapise konzole ili `.pcap` snimke izravno na SD karticu kada koristite Marauder inačicu prevedenu s opcijom `WRITE_PACKETS_SERIAL`."
+  ],
+  "esp8266_deauther": [
+    "Spojite DSTIKE ESP8266 Deauther ploču na Flipper UART (`TX 13` / `RX 14`) i `5V` GPIO (pin 1).",
+    "Otvorite `Apps → GPIO → ESP8266 → [ESP8266] Deauther` za upravljanje povezanim modulom te pokretanje skeniranja mreža ili deauth naredbi."
+  ],
+  "i2ctools": [
+    "Spojite svoj 3.3V I2C uređaj na `C0` (`SCL`, pin 16), `C1` (`SDA`, pin 15) i `GND`; upotrijebite I2C izolator ako niste sigurni u naponske razine.",
+    "Otvorite `Apps → GPIO → [GPIO] i2c Tools` za skeniranje adresa, prisluškivanje prometa sabirnice ili pregled povezanih I2C uređaja."
+  ],
+  "gpio_sentry_safe": [
+    "Otvorite `Apps → GPIO → [GPIO] Sentry Safe` i dugo pritisnite `OK` za otvaranje vodiča za ožičenje (pomičite se tipkama `Up`/`Down`).",
+    "Spojite UART linije sefa na Flipper GPIO kako je prikazano u izborniku pomoći unutar aplikacije.",
+    "Odaberite 5-znamenkasti kod (ili `00000` za brisanje), odaberite `P` (Primary) ili `S` (Secondary) i pritisnite `OK` za slanje paketa za otključavanje."
+  ],
+  "hc_sr04": [
+    "Spojite ultrazvučni senzor HC-SR04 na `5V` (pin 1), `GND`, `TX` (pin 13) i `RX` (pin 14).",
+    "Otvorite `Apps → GPIO → Sensors → [HC-SR] Dist. Sensor` za očitanje mjerenja udaljenosti uživo na zaslonu."
+  ],
+  "gps_nmea": [
+    "Spojite NMEA 0183 GPS modul na `3.3V` (pin 9), `GND` (pin 11), `TX` (pin 13) i `RX` (pin 14), zatim otvorite `Apps → GPIO → GPS → [NMEA] GPS`.",
+    "Dugo pritisnite `Up` za izmjenu brzine prijenosa (`4800`–`115200`, zadano `9600`) i dugo pritisnite `Right` za prebacivanje brzine između čvorova i km/h.",
+    "Pritisnite `OK` za uključivanje ili isključivanje stalnog pozadinskog osvjetljenja te dugo pritisnite `Back` za izlaz."
+  ],
+  "nrf24_mouse_jacker": [
+    "Povežite NRF24 modul putem SPI-a (`A7` MOSI, `A6` MISO, `B3` SCK, `A4` CS) uz `B2` (pin 6) i napajanje.",
+    "Najprije uhvatite ciljne adrese pomoću `[NRF24] Sniffer` u `/ext/apps_data/nrf24_sniffer/addresses.txt`.",
+    "Otvorite `Apps → GPIO → NRF24 → [NRF24] Mouse Jacker`, odaberite ciljnu adresu i izaberite `.txt` skriptu iz `/ext/badusb`."
+  ],
+  "nrf24_sniffer": [
+    "Povežite NRF24 modul putem SPI-a (`A7` MOSI, `A6` MISO, `B3` SCK, `A4` CS) uz `B2` (pin 6) i napajanje.",
+    "Otvorite `Apps → GPIO → NRF24 → [NRF24] Sniffer` za hvatanje adresa obližnjih bežičnih perifernih uređaja za `[NRF24] Mouse Jacker`.",
+    "Provjerite `/ext/nrfsniff` za podatke koje je aplikacija snimila na SD karticu."
+  ],
+  "vgm_air_mouse": [
+    "Spojite Video Game Module na GPIO konektor Flippera Zero, zatim otvorite `Apps → GPIO → VGM → [VGM] Air Mouse`.",
+    "Odaberite `USB Remote` ili `Bluetooth Remote`, uparite ili spojite s računalom i naginjite Flipper za pomicanje pokazivača.",
+    "Odaberite `Remove Pairing` iz glavnog izbornika kako biste obrisali spremljene Bluetooth veze."
+  ],
+  "video_game_module_tool": [
+    "Spojite Video Game Module na GPIO konektor i otvorite `Apps → GPIO → VGM → [VGM] Video Game Module Tool`.",
+    "Odaberite `Install Official Firmware` za ugrađenu inačicu ili `Install Firmware from File` za učitavanje slike firmvera sa SD kartice."
+  ],
+  "wifi_scanner": [
+    "Spojite kompatibilan ESP8266 WiFi skener modul putem UART-a (`TX 13` / `RX 14`) i `5V` GPIO (pin 1).",
+    "Otvorite `Apps → GPIO → ESP32 → [WiFi] Scanner` za skeniranje i prikaz obližnjih bežičnih mreža."
+  ],
+  "avr_isp": [
+    "Otvorite `Apps → GPIO → Programmers → AVR Flasher` i provjerite `Wiring` za točan ISP raspored pinova prije spajanja AVR čipa.",
+    "Koristite `Dump AVR` za sigurnosnu kopiju memorije čipa, `Flash AVR` za zapis firmvera sa SD kartice ili `ISP Programmer` za programiranje putem računala."
+  ],
+  "dap_link": [
+    "Otvorite `Apps → GPIO → Programmers → DAP Link` i pregledajte `Help and Pinout` za spajanje ARM uređaja putem SWD/JTAG i opcijskog UART-a.",
+    "Konfigurirajte `SWC SWD Pins`, `UART Pins` ili `Swap TX RX` u skladu s vezama vaše ploče.",
+    "Spojite Flipper na računalo putem USB-a kako biste ga koristili kao CMSIS-DAP v1/v2 debug sondu i USB-UART most."
+  ],
+  "flip_tdi": [
+    "Spojite Flipper na računalo putem USB-a i otvorite `Apps → GPIO → Programmers → FlipTDI` kako biste izložili sučelje kompatibilno s FT232H.",
+    "Provjerite `Wiring UART`, `Wiring SPI` ili `Wiring GPIO` u izborniku kako biste spojili ciljni uređaj na odgovarajuće GPIO pinove."
+  ],
+  "lightmeter": [
+    "Spojite I2C senzor svjetla BH1750 ili MAX44009 na `3.3V`, `GND`, `C0` (`SCL`) i `C1` (`SDA`) (provjerite putem `Help and Pinout`).",
+    "Otvorite `Apps → GPIO → Sensors → Lightmeter` i odaberite `Sensor`, `I2C address` i `Resolution`.",
+    "Prilagodite `ISO`, `ND factor` i `Diffusion dome` za očitanja ekspozicije ili uključite `Lux meter only` za sirovi prikaz luksa."
+  ],
+  "nearby_files": [
+    "Otvorite `Apps → GPIO → GPS → Nearby Files` i odaberite `UART module (NMEA)` ili `Companion app (RPC)` uz odgovarajuću brzinu prijenosa.",
+    "Za UART GPS spojite `3.3V` (pin 9), `GND` (pin 11), `TX 13` na GPS RX i `RX 14` na GPS TX (postavite `Listen UART` na `None` ako je nestabilno).",
+    "Pregledavajte geolocirane `.sub`, `.nfc`, `.rfid` i `.ibtn` datoteke poredane po udaljenosti i kliknite bilo koju stavku za pokretanje njezine izvorne aplikacije."
+  ],
+  "signal_generator": [
+    "Otvorite `Apps → GPIO → Signal Generator` i odaberite `PWM Generator` ili `Clock Generator`.",
+    "Izaberite ciljni `GPIO Pin`, zatim postavite `Frequency` i `Freq. divider` za generiranje željenog digitalnog signala."
+  ],
+  "spi_mem_manager": [
+    "Otvorite `Apps → GPIO → Programmers → SPI Mem Manager` i provjerite `Wiring` za spajanje flash čipa serije 25 putem SPI-a (`A7`/`A6`/`B3`/`A4`).",
+    "Pokrenite `Read` za spremanje `.bin` kopija u `/ext/spimem` ili odaberite `Erase` za brisanje čipa.",
+    "Otvorite `Saved` kako biste pokrenuli `Write`, `Compare`, pregledali `Info` ili koristili `Delete` na spremljenim `.bin` datotekama."
+  ],
+  "swd_probe": [
+    "Spojite Flipper `GND` na ciljnu ploču i pričvrstite dvije ispitne sonde na bilo koja dva pina Flipper GPIO konektora.",
+    "Otvorite `Apps → GPIO → Programmers → SWD Probe` i dodirujte ispitne točke ploče dok Flipper ne zapisti na valjan SWD odziv.",
+    "Pročitajte otkriveni SWD raspored pinova i ID registar čipa izravno sa zaslona."
+  ],
+  "unitemp": [
+    "Povežite podržani digitalni senzor (DHT11/22, DS18B20, BMP280, HTU21x itd.) putem I2C, SPI, 1-Wire ili podesivog GPIO pina.",
+    "Otvorite `Apps → GPIO → Sensors → Temp sensors reader`, odaberite `Add a new sensor`, postavite `Model`, `Name` i pin ili `I2C address`, zatim `Save`.",
+    "Promijenite mjerne jedinice temperature i tlaka u `Settings`; definicije senzora spremaju se u `/ext/unitemp/sensors.cfg`."
+  ],
+  "uart_terminal": [
+    "Spojite svoj serijski uređaj na Flipper UART (`TX 13` / `RX 14` ili zamjenski par UART pinova) i `GND`.",
+    "Otvorite `Apps → GPIO → UART → UART Terminal`, odaberite brzinu prijenosa i UART pinove te čitajte podatke uživo u tekstualnom ili heksadecimalnom načinu.",
+    "Šaljite tekstualne naredbe, AT naredbe, brze naredbe ili sirove heksadecimalne binarne pakete izravno iz terminala."
+  ],
+  "game_2048": [
+    "Otvorite `Apps → Games → Puzzle → 2048` i koristite D-pad za pomicanje i spajanje istih pločica prema 2048 (i sve do 65K).",
+    "Pritisnite `Back` za izlaz; trenutačno stanje ploče sprema se automatski."
+  ],
+  "air_arkanoid": [
+    "Spojite Video Game Module ako koristite upravljanje nagibom, zatim otvorite `Apps → Games → Arcade → Air Arkanoid`.",
+    "Naginjite Flipper ili koristite D-pad za pomicanje palice i razbijte sve cigle; pritisnite `Back` za izlaz."
+  ],
+  "arkanoid": [
+    "Otvorite `Apps → Games → Arcade → Arkanoid` i pritisnite `OK` za lansiranje loptice.",
+    "Pomičite palicu tipkama `Left`/`Right` kako biste odbijali lopticu dok ne očistite sve blokove; pritisnite `Back` za izlaz."
+  ],
+  "blackjack": [
+    "Otvorite `Apps → Games → Board → Blackjack` za dijeljenje karata protiv djelitelja.",
+    "Koristite D-pad i `OK` za ulaganje i igranje ruke prema 21 bez premašivanja; pritisnite `Back` za izlaz."
+  ],
+  "bomberduck": [
+    "Otvorite `Apps → Games → Arcade → Bomberduck` za pokretanje igre u stilu Bombermana.",
+    "Krećite se labirintom pomoću D-pada, pritisnite `OK` za postavljanje bombi i uništavanje blokova ili neprijatelja te pritisnite `Back` za izlaz."
+  ],
+  "doom": [
+    "Otvorite `Apps → Games → Arcade → DOOM` za pokretanje raycasting pucačine.",
+    "Koristite D-pad za kretanje i okretanje, `OK` za pucanje ili interakciju i `Back` za izlaz."
+  ],
+  "flappy_bird": [
+    "Otvorite `Apps → Games → Arcade → Flappy Bird` za početak igre.",
+    "Pritišćite `OK` ili `Up` kako biste proletjeli kroz otvore između cijevi bez sudara te pritisnite `Back` za izlaz."
+  ],
+  "game15": [
+    "Otvorite `Apps → Games → Puzzle → Game 15` za početak izmiješane klizne slagalice 4×4.",
+    "Koristite D-pad za pomicanje pločica u prazno polje dok brojevi 1–15 ne budu posloženi po redu; pritisnite `Back` za izlaz."
+  ],
+  "heap_defence": [
+    "Otvorite `Apps → Games → Arcade → Heap Defence` za pokretanje igre u stilu Stack Attacka.",
+    "Koristite D-pad i `OK` za trčanje, guranje padajućih blokova u pune redove i izbjegavanje zgnječenja; pritisnite `Back` za izlaz."
+  ],
+  "jetpack_joyride": [
+    "Otvorite `Apps → Games → Arcade → Jetpack Joyride` za pokretanje beskonačne trkaće igre.",
+    "Pritisnite ili držite `OK`/`Up` za let iznad prepreka i skupljanje novčića te pritisnite `Back` za izlaz."
+  ],
+  "minesweeper_redux": [
+    "Otvorite `Apps → Games → Puzzle → Mine Sweeper` za pokretanje ploče ili otvaranje postavki igre.",
+    "Konfigurirajte `Difficulty`, `Board Width`, `Board Height`, `Ensure Solvable`, `Wrap`, `Feedback` i `Right For Info`.",
+    "Pomičite se po poljima pomoću D-pada, koristite `OK` za otkrivanje ili označavanje mina i pritisnite `Back` za izbornik ili izlaz."
+  ],
+  "solitaire": [
+    "Otvorite `Apps → Games → Board → Solitaire` za dijeljenje partije Klondike pasijansa.",
+    "Pomičite se između hrpa pomoću D-pada i pritisnite `OK` za podizanje ili polaganje karata u izmjenične stupce i temeljne hrpe po bojama.",
+    "Pokrenite Auto-Solve kada sve karte na stolu budu okrenute licem prema gore kako biste dovršili špil i vidjeli vrijeme rješavanja."
+  ],
+  "tetris": [
+    "Otvorite `Apps → Games → Puzzle → Tetris` za početak slaganja blokova.",
+    "Pomičite dijelove tipkama `Left`/`Right`, rotirajte pomoću `Up` ili `OK`, ubrzajte padanje tipkom `Down` i pritisnite `Back` za pauzu ili izlaz."
+  ],
+  "tictactoe": [
+    "Otvorite `Apps → Games → Board → Tic Tac Toe` za partiju u dvoje na jednom Flipperu.",
+    "Naizmjenično birajte polja pomoću D-pada i pritišćite `OK` za postavljanje X ili O; pritisnite `Back` za izlaz."
+  ],
+  "zombiez": [
+    "Otvorite `Apps → Games → Arcade → Zombiez` kako biste branili zidove od nadolazećih valova.",
+    "Koristite D-pad za kretanje i ciljanje, `OK` za napad ili radnje te `Back` za izlaz."
+  ],
+  "flipper_share_ir": [
+    "Na Flipperu koji prima otvorite `Apps → Infrared → Flipper Share IR` i odaberite `Receive via IR`.",
+    "Na Flipperu koji šalje odaberite `Send via IR`, izaberite datoteku i pritisnite `OK`.",
+    "Držite oba gornja IR prozora usmjerena jedan prema drugome dok ne završi MD5 provjera; primljene datoteke spremaju se u `/ext/inbox/`."
+  ],
+  "ir_scope": [
+    "Otvorite `Apps → Infrared → IR Scope` za početak osluškivanja infracrvenih impulsa.",
+    "Usmjerite IR daljinski upravljač prema IR prijemniku Flippera i pritišćite tipke za pregled dolaznih valnih oblika signala na zaslonu."
+  ],
+  "metronome": [
+    "Otvorite `Apps → Media → Instruments → Metronome` za pokretanje brojača ritma.",
+    "Koristite D-pad za podešavanje BPM-a (kratki pritisak za fine korake, držanje za veće korake), broja doba u taktu i trajanja note.",
+    "Pritisnite `Down` za prebacivanje između načina Beep, Vibrate i Silent prateći traku napretka i LED diodu."
+  ],
+  "morse_code": [
+    "Otvorite `Apps → Media → Morse Code` za pokretanje ugrađenog dekodera Morseove abecede.",
+    "Unosite točke i crtice tipkama Flippera za dekodiranje Morseovih nizova u tekst na zaslonu; pritisnite `Back` za izlaz."
+  ],
+  "music_player": [
+    "Kopirajte `.fmf` chiptune datoteke u `/ext/music_player` na svojoj microSD kartici.",
+    "Otvorite `Apps → Media → Players → Music Player`, odaberite `.fmf` melodiju i reproducirajte je putem zvučnika."
+  ],
+  "wav_player": [
+    "Spremite 8-bitne ili 16-bitne mono/stereo `.wav` datoteke u `/ext/wav_player` na svojoj microSD kartici.",
+    "Otvorite `Apps → Media → Players → WAV Player` i odaberite `.wav` datoteku za reprodukciju putem ugrađenog zvučnika.",
+    "Po želji preuzmite vanjski audio izlaz izravno s GPIO pina `A6` (pin 3)."
+  ],
+  "filter_scout": [
+    "Otvorite `Apps → NFC → Access → Filter Scout` i odaberite `Scan reader` (ugrađeni ključ) ili `Advanced scan` (vlastiti `.nfc` dump iz `/ext/nfc`).",
+    "Prislonite Flipper na čitač Vizit (Ultralight EV1) ili Iron Logic (MIFARE Classic) kako biste vidjeli koji su filtri protiv kloniranja aktivni.",
+    "Pritisnite `OK` za pojedinosti provjere ili `Right` za kompatibilne prazne medije; koristite `Test tag` za testiranje filtara čitača na fizičkoj oznaci."
+  ],
+  "flipper_share_nfc": [
+    "Na Flipperu koji prima otvorite `Apps → NFC → Flipper Share NFC` i odaberite `Receive via NFC`.",
+    "Na Flipperu koji šalje odaberite `Send via NFC`, izaberite datoteku i pritisnite `OK`.",
+    "Držite NFC antene obaju Flippera (gornji/stražnji rub) jednu uz drugu dok ne završi MD5 provjera; datoteke se spremaju u `/ext/inbox/`."
+  ],
+  "picopass": [
+    "Otvorite `Apps → NFC → Access → HID iClass (PicoPass)` i prislonite PicoPass/iClass oznaku na stražnju stranu Flippera za čitanje ili analizu.",
+    "Dodajte prilagođene elite ključeve u `/ext/apps_data/picopass/assets/iclass_elite_dict_user.txt` za autentifikaciju pomoću rječnika."
+  ],
+  "mfc_editor": [
+    "Otvorite `Apps → NFC → MIFARE → MIFARE Classic Editor` i učitajte spremljeni MIFARE Classic `.nfc` dump.",
+    "Uredite `UID`, `BCC`, `Manufacturer Bytes`, `Key A`, `Key B`, `Access Bits` ili `User Byte`, zatim spremite izmijenjeni dump."
+  ],
+  "nfc_eink": [
+    "Otvorite `Apps → NFC → NFC Eink Tags` kako biste pokrenuli `Emulate` za e-ink oznaku ili odabrali sliku iz `Saved`.",
+    "Odaberite `Write` i prislonite podržanu NFC e-ink zaslonsku oznaku uz Flipper za osvježavanje njezina prikaza.",
+    "Prilagodite `Write mode` i `Invert image` u `Settings`, ili koristite `Show`, `Info`, `Save` i `Delete` za upravljanje spremljenim slikama."
+  ],
+  "nfc_magic": [
+    "Otvorite `Apps → NFC → MIFARE → NFC Magic` i prislonite magic oznaku (s upisivim sektorom 0) uz Flipper kako biste je prepoznali.",
+    "Koristite `Write` (s `.nfc` datotekom), `Write UID`, `Dump` ili `Wipe` za programiranje ili brisanje oznake.",
+    "Prema potrebi pokrenite opcije specifične za čip poput `Auth With Password`, `Change password`, `Set Shadow Mode` i prekidača za Direct Write Mode."
+  ],
+  "nfc_maker": [
+    "Otvorite `Apps → NFC → NFC Maker` i odaberite predložak (`HTTPS Link`, `Plain URL`, `WiFi Login`, `Contact Vcard`, `Bluetooth MAC`, `Text Note` itd.).",
+    "Ispunite polja (odabirom `Open`, `WPA 2 Personal` ili `WPA 2 Enterprise` za Wi-Fi) i spremite `.nfc` datoteku u `/ext/nfc`.",
+    "Emulirajte ili zapišite generiranu `.nfc` datoteku pomoću ugrađene NFC aplikacije Flippera."
+  ],
+  "sniffer_card": [
+    "Otvorite `Apps → NFC → Sniffer Card`, odaberite `Set Sniffer UID` i kopirajte ciljni 4- ili 7-bajtni UID (s oznake, iz `.nfc` dumpa ili ručnim unosom) na odgovarajuću Super Sniffer karticu.",
+    "Prislonite sniffer karticu na ciljni čitač najmanje dvaput po sektoru za snimanje tragova MIFARE Classic autentifikacije.",
+    "Odaberite `Read Sniffer Card` kako biste zapisali nonce vrijednosti u `/ext/nfc/.mfkey32.log` za oporavak ključeva aplikacijom MFKey."
+  ],
+  "fuzzer_rfid": [
+    "Otvorite `Apps → RFID → RFID Fuzzer` i odaberite 125 kHz protokol te ugrađeni popis UID-ova ili prilagođeni `.txt` rječnik iz `/ext/rfidfuzzer`.",
+    "Prislonite Flipper na svoj RFID čitač za testiranje zadanih/čestih UID-ova i provjeru ponašanja čitača."
+  ],
+  "varta": [
+    "Otvorite `Apps → RFID → Varta` i očitajte Varta-M privjesak na stražnjoj strani Flippera ili unesite otisnuti broj privjeska za rekonstrukciju ispravnog ključa.",
+    "Odaberite `Emulate` za otvaranje kompatibilnih portafona, `Info` za pregled pojedinosti ili `Save T5577 Dump` za spremanje `.rfid` dumpa u `/ext/lfrfid`."
+  ],
+  "flipper_share": [
+    "Na Flipperu koji prima otvorite `Apps → Sub-GHz → Flipper Share` i odaberite `Receive`.",
+    "Na Flipperu koji šalje odaberite `Send`, izaberite datoteku i pritisnite `OK` za pokretanje Sub-GHz prijenosa.",
+    "Pričekajte da završi MD5 provjera; primljene datoteke spremaju se u `/ext/inbox/`."
+  ],
+  "pocsag_pager": [
+    "Otvorite `Apps → Sub-GHz → POCSAG Pager` za prijem POCSAG prometa (zadano `439.9875 MHz`) ili podesite `Frequency` i `Hopping`.",
+    "Za odašiljanje postavite `Freq (OK:edit)`, `RIC`, `Speed (baud)` (`512`/`1200`/`2400`), `Type`, `Polarity` i `Text`, zatim odaberite `>> Send Message <<`.",
+    "Spremite ili učitajte `.txt` predloške u `/ext/apps_data/pocsag_pager/presets` putem `Presets (SD)` i `[+] Save Current` (ugrađeni ili vanjski CC1101)."
+  ],
+  "proto_pirate": [
+    "Otvorite `Apps → Sub-GHz → ProtoPirate` i odaberite AM ili FM postavku prijemnika koja odgovara ciljnom daljinskom ključu automobila.",
+    "Pritisnite tipku ključa blizu Flippera (ugrađeni ili vanjski CC1101) za dekodiranje i dekriptiranje podataka ključa (samo analiza, bez emulacije).",
+    "Spremljene snimke nalaze se u `/ext/apps_data/proto_pirate/saved`."
+  ],
+  "protoview": [
+    "Otvorite `Apps → Sub-GHz → Analyzers → ProtoView` za hvatanje i vizualizaciju dolaznih Sub-GHz nizova impulsa.",
+    "Pritisnite `Left` i `Right` za prebacivanje između prikaza valnog oblika, postavki modulacije/frekvencije te zaslona za uređivanje ili ponovnu reprodukciju.",
+    "Pritisnite `Back` za povratak na glavni prikaz koji pokazuje najdulji otkriveni koherentni signal."
+  ],
+  "radio_scanner": [
+    "Otvorite `Apps → Sub-GHz → Analyzers → Radio Scanner` za pretraživanje frekvencija koje podržava CC1101 primopredajnik.",
+    "Slušajte aktivne RF prijenose putem zvučnika Flippera (komercijalni FM radio pojasevi nisu podržani)."
+  ],
+  "spectrum_analyzer": [
+    "Otvorite `Apps → Sub-GHz → Analyzers → Spectrum Analyzer` za prikaz amplitude Sub-GHz signala uživo po frekvencijama.",
+    "Koristite `Left`/`Right` za promjenu pojasa, `Up`/`Down` za zumiranje, `OK` za podešavanje širine raspona i dugi pritisak na `OK` za prebacivanje načina `DEFAULT`/`NARROW` (58 kHz).",
+    "Čitajte kratke impulse sa stalne oznake vrha `Last:`; postavke prikaza spremaju se automatski pri izlazu."
+  ],
+  "subghz_bruteforcer": [
+    "Otvorite `Apps → Sub-GHz → Sub-GHz Bruteforcer`, odaberite protokol tipkama `Up`/`Down` i prilagodite ponavljanja tipkama `Left`/`Right`.",
+    "Pritisnite `OK` za pokretanje pretrage odabranog protokola ili podesite `TimeDelay`, `Repeats`, `Te`, `PT2262Code` i `Show Extra`.",
+    "Spremite pronađene kodove kao `.sub` datoteke u `/ext/subghz`; pritisnite `Back` za zatvaranje aplikacije."
+  ],
+  "subghz_playlist": [
+    "Izradite `.txt` popis za reprodukciju u `/ext/subplaylist` s po jednom putanjom do ciljne `.sub` datoteke u svakom retku.",
+    "Otvorite `Apps → Sub-GHz → Sub-GHz Playlist`, odaberite svoj `.txt` popis i redom odašaljite navedene signale."
+  ],
+  "subghz_scheduler": [
+    "Otvorite `Apps → Sub-GHz → Sub-GHz Scheduler` i odaberite `New Schedule` (ili `Load Schedule` za `.sch` datoteke u `/ext/subghz_scheduler`).",
+    "Izaberite `.sub` datoteku ili `.txt` popis i postavite interval `H:M:S` (`Left`/`Right` polje, `Up`/`Down` vrijednost, `OK` spremi).",
+    "Konfigurirajte tempiranje (`Relative`/`Precise`), način rada (`Normal`/`Immediate`/`One-Shot`), broj TX ponavljanja (`x1`–`x6`) i kašnjenje prije pokretanja."
+  ],
+  "subghz_wardriving": [
+    "Povežite NMEA GPS modul putem UART-a (`TX 13` / `RX 14` ili LPUART `C0`/`C1`), zatim otvorite `Apps → Sub-GHz → Sub-GHz WarDriving`.",
+    "Konfigurirajte `GPS source`, `GPS Baudrate`, `GPS Pins`, `Module`, `Frequency` i `Modulation` (te `Bin RAW` ili `Remove Duplicates`).",
+    "Pokrenite skeniranje za automatsko spremanje geolociranih Sub-GHz snimki u `/ext/subghz/wardriving`."
+  ],
+  "rolling_flaws": [
+    "Otvorite `Apps → Sub-GHz → Subghz Rolling Flaws` i u `Config` postavite `Frequency`, `Protocol`, `Replay attack` i `Window [next]`/`Window [future]`.",
+    "Odaberite `Sync Remote` za uparivanje testnog daljinskog upravljača, zatim otvorite `Receive Signals` i promatrajte kako simulirani prijemnik reagira na svaki napad.",
+    "Koristite `Transmit Signal` ili `Reset count to 0` između pojedinih scenarija učenja."
+  ],
+  "weather_station": [
+    "Otvorite `Apps → Sub-GHz → Sensors → Weather Station` i odaberite `Read Weather Station` za prijem obližnjih Sub-GHz meteoroloških senzora.",
+    "Prilagodite `Frequency`, `Hopping` i `Modulation` (ugrađeni ili vanjski CC1101) ili koristite `Lock Keyboard` tijekom nenadziranog osluškivanja.",
+    "Odaberite `Read RAW File` za dekodiranje meteoroloških paketa iz spremljene `.sub` RAW snimke u `/ext/subghz`."
+  ],
+  "totp": [
+    "Otvorite `Apps → Tools → Crypto → Authenticator` za prikaz TOTP i HOTP kodova za provjeru na svom Flipperu.",
+    "Dodajte ili konfigurirajte tokene u aplikaciji ili putem Flipper CLI-ja (za CLI naredbe pogledajte `/ext/apps_assets/totp/cli/cli_help.txt`)."
+  ],
+  "barcode_app": [
+    "Otvorite `Apps → Tools → Barcode App` i odaberite `Create Barcode` za generiranje UPC-A, EAN-8/13, Code 39/128/128C, Codabar ili QR kodova.",
+    "Koristite `Load Barcode` ili `Edit Barcode` za otvaranje i uređivanje spremljenih `.txt` datoteka barkodova u `/ext/apps_data/barcodes`.",
+    "Provjerite `Error Codes Info` ako barkod ne prođe provjeru unosa."
+  ],
+  "dtmf_dolphin": [
+    "Otvorite `Apps → Tools → DTMF Dolphin` i odaberite `Dialer`, `Bluebox`, `Redbox (US)`/`(UK)`/`(CA)` ili `Misc`.",
+    "Koristite D-pad i `OK` za reprodukciju odabranih tonskih nizova preko zvučnika Flippera ili GPIO pina `A6` (pin 3)."
+  ],
+  "flipnote": [
+    "Otvorite `Apps → Tools → Editors → FlipNote` i koristite `Open`, `Save` ili `Save As` za rad s tekstualnim datotekama na SD kartici.",
+    "Uređujte tekst tipkovnicom s proširenim simbolima, pomičite se vodoravno tipkama `Left`/`Right` i prilagodite zum (`0.25×`–`2.00×`) ili brojeve redaka.",
+    "Koristite `Find`, `Find & Replace`, `Copy`/`Paste line`, `Delete row` i `Goto Row` za lako kretanje i uređivanje velikih datoteka."
+  ],
+  "hex_viewer": [
+    "Otvorite `Apps → Tools → Editors → HEX Viewer` i odaberite `Open file ...` za pregled bilo koje datoteke sa SD kartice (do 16 MB) kao heksadecimalni i tekstualni prikaz.",
+    "Odaberite `Scroll to ...` za skok na postotni pomak ili `Show info ...` za metapodatke datoteke.",
+    "Uključite ili isključite `Vibro/Haptic`, `Sound` i `LED FX` u `Settings`, zatim odaberite `Save Settings`."
+  ],
+  "multi_converter": [
+    "Otvorite `Apps → Tools → Calculators → Multi Converter` i izaberite kategoriju mjernih jedinica te ulaznu i izlaznu jedinicu.",
+    "Unesite broj pomoću D-pada i `OK` za izračun pretvorbe na zaslonu; pritisnite `Back` za izlaz."
+  ],
+  "pocketlab": [
+    "Otvorite `Apps → Tools → PocketLab` i birajte između 36 vođenih vježbi u 11 Flipper tema (Sub-GHz, NFC, RFID, IR, GPIO, BadUSB i više).",
+    "Rješavajte lekcije, nasumične kvizove i `Quiz mode` za osvajanje XP-a, razina, nizova i znački (spremljeno u `/ext/apps_data/pocketlab`).",
+    "Prebacite jezik sučelja i vježbi između engleskog i ruskog u `Settings`."
+  ],
+  "quac": [
+    "Otvorite `Apps → Tools → Quac!` kako biste organizirali i pokretali Sub-GHz, IR, NFC, RFID, iButton, Picopass i playlist radnje iz jednog izbornika.",
+    "Držite `Right` za upravljanje stavkama putem `* IMPORT ALL *`, `Import Here`, `Import Link Here`, `Create Group`, `Rename` ili `Delete`.",
+    "Kliknite bilo koju `.sub`, `.ir`, `.nfc`, `.rfid` ili `.ibtn` stavku za odašiljanje ili emulaciju, a raspored prilagodite u `Settings`."
+  ],
+  "nfc_rfid_detector": [
+    "Otvorite `Apps → Tools → RFID detector` kako biste uključili otkrivanje polja.",
+    "Prislonite stražnju stranu Flippera uz čitač kako biste provjerili radi li na 13 MHz NFC, 125 kHz RFID ili na oba pojasa."
+  ],
+  "text_viewer": [
+    "Otvorite `Apps → Tools → Editors → Text Viewer` i odaberite datoteku običnog teksta s microSD kartice.",
+    "Listajte kroz datoteku pomoću D-pada i pritisnite `Back` za povratak u preglednik ili izlaz."
+  ],
+  "mass_storage": [
+    "Otvorite `Apps → USB → Mass Storage` i odaberite `New image` (do 64 MB) ili `Select disk image` za odabir postojeće `.img` datoteke.",
+    "Spojite Flipper na računalo putem USB-a kako biste formatirali, montirali i pristupili odabranoj `.img` slici kao USB pogonu."
+  ],
+  "usb_i2s": [
+    "Otvorite `Apps → USB → USB I2S Audio` i provjerite `Wiring` za spajanje vanjskog I2S DAC-a (i opcijskog MCLK-a) na GPIO konektor.",
+    "Konfigurirajte `Clock` i `Settings`, zatim spojite Flipper na računalo putem USB-a za prijenos 16-bit/96 kHz ili 24-bit/48 kHz zvuka.",
+    "Pratite aktivnu brzinu uzorkovanja, glasnoću računala i stanje utišavanja u prikazu `Status`."
+  ],
+  "dallas_tester": [
+    "Otvorite `Apps → iButton → Dallas Tester` i odaberite `Test` (mjerni alat samo za čitanje; nikada ne zapisuje na ključeve).",
+    "Prislonite Dallas iButton ključ ili prazni medij (DS1990A, RW1990, TM1990) na iButton kontakte Flippera.",
+    "Provjerite `FAM` (`01` za DS1990), `CRC ok` i medijan `tPDL` (~100–160 µs označava pouzdan prazni medij za stroge portafone)."
+  ],
+  "ibutton_converter": [
+    "Otvorite `Apps → iButton → iButton Converter` i odaberite spremljenu Metakom ili Cyfral `.ibtn` datoteku iz `/ext/ibutton`.",
+    "Izaberite način pretvorbe: `Direct` ili `Reversed` za Metakom, ili `C1`–`C7` (uključujući `C2 (Alt)`) za Cyfral.",
+    "Po potrebi provjerite `Info`, zatim odaberite `Save` i unesite naziv datoteke za izvoz Dallas `.ibtn` ključa."
+  ],
+  "fuzzer_ibtn": [
+    "Otvorite `Apps → iButton → iButton Fuzzer` i odaberite protokol (`DS1990` Dallas, `Metakom` ili `Cyfral`) te ugrađeni popis ili `.txt` rječnik u `/ext/ibtnfuzzer`.",
+    "Prislonite iButton kontakte Flippera na svoj čitač za testiranje zadanih/čestih UID-ova i provjeru odziva čitača."
+  ],
+  "claude_remote_ble": [
+    "Otvorite `Apps → Bluetooth → Agentic Remote` i uparite Flipper putem Bluetootha s računalom na kojem radi Claude Code.",
+    "Koristite 5-smjerni D-pad za jednoručno upravljanje svojim AI agentom za kodiranje ili pregledajte ugrađeni izvanmrežni priručnik i kviz.",
+    "Prilagodite makronaredbe uređivanjem datoteke `/ext/apps_data/claude_remote_ble/macros.txt`."
+  ],
+  "btremote_kodi": [
+    "Otvorite `Apps → Bluetooth → BT Remote for Kodi` i uparite Flipper sa svojim Kodi uređajem putem Bluetootha.",
+    "Krećite se izbornicima pomoću D-pada i `OK`; dugo pritisnite `OK` za prebacivanje između `Space` i `Return`."
+  ],
+  "bt_trigger": [
+    "Otvorite `Apps → Bluetooth → BT Trigger`, uparite Flipper (`Control`) sa svojim pametnim telefonom i otvorite aplikaciju Kamera na telefonu (tipka za pojačavanje zvuka kao okidač).",
+    "Pritisnite `Right` za snimanje jedne fotografije ili `OK` za serijsko snimanje te podesite kašnjenje između snimaka tipkama `Up`/`Down`.",
+    "Pritisnite `Left` za poništavanje brojača snimaka."
+  ],
+  "droidbeacon": [
+    "Otvorite `Apps → Bluetooth → Droid Beacon` i odaberite lokacijski beacon parka Galaxy's Edge koji želite emulirati.",
+    "Držite uključeni Droid Depot droid u blizini kako biste pokrenuli BLE reakcije specifične za lokaciju."
+  ],
+  "pc_monitor": [
+    "Instalirajte i pokrenite prateću pozadinsku aplikaciju PC Monitor na svom računalu, zatim je uparite s Flipperom putem Bluetootha.",
+    "Otvorite `Apps → Bluetooth → PC monitor` za prikaz statistike resursa računala uživo na zaslonu."
+  ],
+  "24cxxprog": [
+    "Spojite I2C EEPROM čip serije 24Cxx na Flipper `C0` (`SCL`), `C1` (`SDA`), `3.3V` i `GND`.",
+    "Otvorite `Apps → GPIO → Programmers → 24Cxx Programmer` za čitanje, zapisivanje, brisanje, izradu kopije ili vraćanje `.bin` i `.rom` datoteka u `/ext/24cxxprog`."
+  ],
+  "gpio_7segment_output": [
+    "Spojite 7-segmentni zaslon na Flipper GPIO izlaze `A7`, `A6`, `A4`, `B3`, `B2`, `C3` i `C1` te `GND`.",
+    "Otvorite `Apps → GPIO → Displays → 7-Segment Output` za upravljanje znamenkama na zaslonu pomoću push-pull GPIO signala."
+  ],
+  "vario": [
+    "Povežite senzor tlaka BME280 putem I2C-a (`C0` SCL, `C1` SDA, `3.3V`, `GND`).",
+    "Otvorite `Apps → GPIO → Sensors → [BME280] Vario` za praćenje brzine penjanja/poniranja i visine; zapisi sesije spremaju se u `/ext/VarioLog.csv`."
+  ],
+  "air_mouse": [
+    "Spojite vanjski IMU senzor BMI160 ili LSM6DS3 na I2C (`C0` SCL, `C1` SDA, `3.3V`, `GND`), zatim otvorite `Apps → GPIO → VGM → [BMI/LSM] Air Mouse`.",
+    "Najprije pokrenite `Calibration` (sprema se u `/ext/apps_data/air_mouse/calibration.data`), zatim odaberite `Bluetooth` ili `USB` za upravljanje pokazivačem naginjanjem.",
+    "Koristite `Clear Bluetooth Pairings` pri uparivanju s novim računalom."
+  ],
+  "gpio_reader": [
+    "Spojite 3.3V logičke ispitne signale i `GND` na pinove GPIO konektora Flippera (`A7`, `A6`, `A4`, `B3`, `B2`, `C3`, `C1`, `C0`).",
+    "Otvorite `Apps → GPIO → [GPIO] Reader` za praćenje visokih/niskih logičkih stanja uživo za svaki GPIO pin na zaslonu."
+  ],
+  "gpio_timelapse": [
+    "Spojite 3-pinski okidač fotoaparata (putem optokaplera poput EL817C) na Flipper GPIO, zatim otvorite `Apps → GPIO → [GPIO] Timelapse`.",
+    "Postavite interval tipkama `Up`/`Down` i broj kadrova tipkama `Left`/`Right` (`0` beskonačno, `-1` `BULB`; držite strelice za korake ±10).",
+    "Pritisnite `OK` za pokretanje/pauzu (kašnjenje 3 sekunde), dugo pritisnite `OK` za pozadinsko osvjetljenje, `Back` za resetiranje i dugo pritisnite `Back` za izlaz."
+  ],
+  "wire_tester": [
+    "Otvorite `Apps → GPIO → Testers → [GPIO] Wire Tester`.",
+    "Spojite žicu koju ispitujete između GPIO pinova `6` (`B2`) i `8`; neprekinuta veza pali zelenu LED diodu i oglašava zvučni signal."
+  ],
+  "ina_meter": [
+    "Otvorite `Apps → GPIO → Sensors → [INA2xx] INA Meter` i provjerite `Wiring info` za spajanje TI INA2xx senzora putem I2C-a (`C0` SCL / `C1` SDA).",
+    "Konfigurirajte `Sensor Type`, `I2C Address`, `Shunt Resistor`, `V Precision`, `I Precision` i `Averaging` (spremljeno u `/ext/apps_data/ina_meter/config.ini`).",
+    "Pratite mjerenja napona, struje i snage uživo na zaslonu."
+  ],
+  "flipper_atomicdiceroller": [
+    "Spojite vanjski modul s J305 Geigerovom cijevi na `5V` (pin 1), `GND` i signalni pin `A7` (pin 2).",
+    "Otvorite `Apps → GPIO → [J305] Atomic Dice Roller` za bacanje istinski nasumičnih kockica pokretanih dolaznim impulsima zračenja."
+  ],
+  "flipper_geiger": [
+    "Spojite vanjsku ploču Geigerovog brojača J305 na `5V` (pin 1), `GND` i impulsni ulaz `A7` (pin 2).",
+    "Otvorite `Apps → GPIO → Sensors → [J305] Geiger Counter` za prikaz očitanja uživo; vremenski označeni zapisi spremaju se kao `/ext/geiger-*.csv`."
+  ],
+  "mh_z19": [
+    "Spojite CO2 senzor MH-Z19 ili MH-Z19B na `5V` (pin 1), `GND` i podatkovni pin `A6` (pin 3).",
+    "Otvorite `Apps → GPIO → Sensors → [MH-Z19] CO2 sensor` za očitanje koncentracije CO2 u ppm u stvarnom vremenu na zaslonu."
+  ],
+  "memsic_2125": [
+    "Spojite termalni akcelerometar Memsic Mx2125 na GPIO pinove `C0` (pin 16) i `C1` (pin 15) uz napajanje i `GND`.",
+    "Otvorite `Apps → GPIO → Sensors → [Mx2125] Accelerometer` za praćenje dvoosnog nagiba i ubrzanja uživo."
+  ],
+  "stepcounter": [
+    "Spojite modul akcelerometra Memsic Mx2125 na GPIO pin `C0` (pin 16) uz napajanje i `GND`.",
+    "Otvorite `Apps → GPIO → Sensors → [Mx2125] Step Counter` i hodajte s Flipperom kako biste brojali korake na zaslonu."
+  ],
+  "airmon": [
+    "Spojite senzor Plantower PMS5003/PMS7003/PMS9003: Flipper pin 1 (5V) → 5V, pin 11 → GND, pin 13 (TX) → senzor RX, pin 14 (RX) → senzor TX.",
+    "Otvorite `Apps → GPIO → Sensors → [PMSx003] Airmon` za uključivanje 5V GPIO napajanja i praćenje očitanja kvalitete zraka uživo putem UART-a."
+  ],
+  "rcwl_0516": [
+    "Spojite vanjski mikrovalni Dopplerov radarski modul RCWL-0516 na Flipper GPIO (`A7` pin 2 i `A6` pin 3).",
+    "Otvorite `Apps → GPIO → Sensors → [RCWL-0516] Motion Sensor` za praćenje događaja detekcije pokreta uživo na zaslonu."
+  ],
+  "flipper_spi_terminal": [
+    "Spojite svoj SPI uređaj na Flipper GPIO: `A7` (MOSI), `A6` (MISO), `B3` (SCK) i `A4` (CS).",
+    "Otvorite `Apps → GPIO → [SPI] Terminal` za slanje i pregled SPI prometa; pritisnite `OK` za prikaz pomoći na zaslonu.",
+    "Zadnje korištene postavke terminala automatski se spremaju u `/ext/apps_data/flipper_spi_terminal`."
+  ],
+  "fmradio_controller": [
+    "Spojite vanjski FM radio modul TEA5767 na Flipper I2C pinove (`C0` SCL / `C1` SDA).",
+    "Otvorite `Apps → GPIO → [TEA5767] FM Radio`, podesite `Freq (MHz)` i `Volume` u `Config`, zatim odaberite `Listen Now`.",
+    "Koristite `Left`/`Right` za traženje stanica nadolje/nagore, `Up`/`Down` za promjenu predložaka i `OK` za utišavanje."
+  ],
+  "usping": [
+    "Spojite 3-pinski ultrazvučni senzor Parallax PING))) (SKU 28015) na Flipper 5V (pin 1), GND i signal na `TX` (pin 13).",
+    "Otvorite `Apps → GPIO → [USPING] Dist. Sensor` za napajanje modula i pregled mjerenja udaljenosti uživo."
+  ],
+  "eth_troubleshooter": [
+    "Spojite modul W5500 Lite na GPIO: MOSI→`A7`(2), MISO→`A6`(3), CS→`A4`(4), SCK→`B3`(5), RST→`C3`(7), 3V3→pin 9, GND→pin 8/11.",
+    "Priključite RJ45 kabel i otvorite `Apps → GPIO → Testers → [W5500] Ethernet` za postavljanje MAC adrese, traženje DHCP IP adrese i pinganje računala.",
+    "Konfiguracija i zapisi spremaju se kao `.txt` datoteke u `/ext/apps_data/eth_troubleshooter/`."
+  ],
+  "lan_tester": [
+    "Spojite Ethernet modul W5500 putem SPI-a (`A7` MOSI, `A6` MISO, `B3` SCK, `A4` CS) i priključite mrežni RJ45 kabel.",
+    "Otvorite `Apps → GPIO → Testers → [W5500] LAN Tester` za pokretanje alata `Host Info`, `Ping`, `Traceroute`, `Port Scan`, `SNMP GET`, `IPMI Query` ili `Wake-on-LAN`.",
+    "Zapisi skeniranja (`.txt`), snimke (`/ext/apps_data/lan_tester/pcap`) i postavke spremaju se u `/ext/apps_data/lan_tester/`."
+  ],
+  "ws2812b_tester_app": [
+    "Spojite podatkovnu liniju WS2812B na podržani GPIO pin (`A4`, `A6`, `A7`, `B2`, `B3` ili `C3`); poštujte ograničenja napajanja (3V3 maks. 1200mA, 5V pin 1 maks. 1000mA).",
+    "Otvorite `Apps → GPIO → Testers → [WS2812B] LED Tester` i odaberite `Test WS2812B`.",
+    "Postavite `LED Pin`, `LED Count`, `LED Pattern`, `LED Brightness` i uključite `+5V pin` samo ako LED diode napajate s pina 1."
+  ],
+  "uhf_rfid": [
+    "Spojite UHF RFID modul YRM100 na Flipper UART (`TX` 13 / `RX` 14), 5V (pin 1) i `A7` (pin 2).",
+    "Otvorite `Apps → GPIO → UHF → [YRM100] UHF RFID` i odaberite `Read Tag` ili `Saved` za pregled EPC, TID i USER memorijskih banaka.",
+    "Koristite `Write` (`Write EPC`, `Write User` itd.) i podesite `Baudrate`, `Power(DBM)` i `Region` u postavkama modula."
+  ],
+  "camera": [
+    "Spojite modul ESP32-CAM na Flipper UART (`TX` 13 / `RX` 14).",
+    "Otvorite `Apps → GPIO → ESP32 → Camera` za pregled slike uživo i snimanje fotografija.",
+    "Snimljene `.bmp` slike spremaju se u `/ext/DCIM`."
+  ],
+  "can_commander": [
+    "Spojite vanjski MCP2515/CAN modul na Flipper UART (`TX` 13 / `RX` 14) i po potrebi na 5V (pin 1).",
+    "Otvorite `Apps → GPIO → CAN Commander` za podešavanje postavki i filtara `CAN0`/`CAN1`, praćenje prometa ili ubacivanje prilagođenih bajtova.",
+    "Upravljajte `.cfg` profilima, DBC konfiguracijama i skupovima utora u `/ext/apps_data/can_commander/`."
+  ],
+  "nrf24channelscanner": [
+    "Spojite modul nRF24L01+ na Flipper SPI (`A7` MOSI, `A6` MISO, `B3` SCK, `A4` CS), `B2` (pin 6) i 5V (pin 1) ako je potrebno.",
+    "Otvorite `Apps → GPIO → NRF24 → Channel Scanner` za pregled zauzetosti 2.4 GHz kanala uživo duž spektra."
+  ],
+  "coffee_eeprom": [
+    "Spojite ciljni EEPROM čip aparata za kavu na Flipper I2C pinove (`C0` SCL / `C1` SDA).",
+    "Otvorite `Apps → GPIO → Programmers → Coffee EEPROM` za čitanje, izmjenu i zapisivanje sadržaja čipa.",
+    "EEPROM `.bin` kopije spremaju se u `/ext/apps_data/coffee_eeprom/Dump`."
+  ],
+  "esp8266_wifi_deauther_v2": [
+    "Spojite ESP8266 s firmverom SpacehuhnTech Deauther v2 na Flipper UART (`TX` 13 / `RX` 14) i 5V (pin 1).",
+    "Otvorite `Apps → GPIO → ESP8266 → Deauther v2` za skeniranje Wi-Fi ciljeva i upravljanje deauther radnjama s Flippera."
+  ],
+  "esp_flasher": [
+    "Spojite svoju ESP ploču na Flipper UART (`TX` 13 / `RX` 14), 5V (pin 1) i opcijske boot/reset GPIO pinove.",
+    "Otvorite `Apps → GPIO → ESP32 → ESP Flasher` za zapisivanje firmvera (kao što su Marauder ili BlackMagic) u standardnom ili QuickFlash načinu."
+  ],
+  "evil_portal": [
+    "Spojite ESP32 ploču s firmverom za Evil Portal putem UART-a (`TX` 13 / `RX` 14) i 5V (pin 1).",
+    "Spremite HTML i konfiguracijske datoteke portala u `/ext/apps_data/evil_portal`.",
+    "Otvorite `Apps → GPIO → ESP32 → Evil Portal` za pokretanje pristupne točke s captive portalom i praćenje prikupljenih unosa."
+  ],
+  "fake_chip_detector": [
+    "Spojite I2C senzor (prvo masu, isključivo 3.3V): pin 8 → GND, pin 9 → 3V3, pin 15 → SDA, pin 16 → SCL.",
+    "Otvorite `Apps → GPIO → Programmers → Fake Chip Detector` i odaberite `Scan I2C bus` ili `Scan 1-Wire` (upute pogledajte u `How to wire`).",
+    "Koristite `Live tests`, `UART self-test` i `Settings` za podešavanje brzine ispitivanja, obavijesti i automatskog spremanja zapisa."
+  ],
+  "flashlight": [
+    "Spojite vanjsku LED diodu između Flipper pina 7 (`C3`) za `+` i `GND` pina.",
+    "Otvorite `Apps → GPIO → Flashlight` i pritisnite `OK` za izlaz od 3.3V na pinu 7 (`C3`); napajanje ostaje uključeno i nakon izlaska iz aplikacije."
+  ],
+  "flipagotchi": [
+    "Spojite Pwnagotchi uređaj na Flipper UART (`TX` 13 / `RX` 14).",
+    "Otvorite `Apps → GPIO → Flipagotchi` za prikaz lica, statusa i Wi-Fi handshake aktivnosti Pwnagotchija."
+  ],
+  "fn_test": [
+    "Otvorite `Apps → GPIO → Testers → FN Tester` i slijedite shemu spajanja na zaslonu za povezivanje fiskalnog pogona FN/FN-M putem UART-a (`TX` 13 / `RX` 14) ili LPUART-a (`C0`/`C1`).",
+    "Pregledajte identitet uređaja, fiskalni status i brojače životnog vijeka na zaslonu; postavke se spremaju u `/ext/apps_data/fn_test/settings.txt`."
+  ],
+  "ghost_esp": [
+    "Spojite ESP32 ploču s firmverom Ghost ESP na UART (`TX` 13 / `RX` 14) ili LPUART (`C0`/`C1`), uz 5V (pin 1) po potrebi.",
+    "Otvorite `Apps → GPIO → ESP32 → Ghost ESP` za korištenje opcija `Network Scan`, `Evil Portal`, `WiFi Connection`, `AirTag`, `Flipper & Skimmer` i `IoT Control`.",
+    "Spremite HTML portala u `/ext/apps_data/ghost/html`; zapisi, snimke i `settings.ini` nalaze se u `/ext/apps_data/ghost_esp/`."
+  ],
+  "gpio_controller": [
+    "Otvorite `Apps → GPIO → GPIO Controller` za prikaz vizualnog sučelja Flipper GPIO pinova.",
+    "Koristite D-pad i `OK` za odabir pojedinih GPIO pinova i prebacivanje njihovih izlaznih stanja."
+  ],
+  "gps_track": [
+    "Spojite vanjski NMEA GPS prijemnik na Flipper UART (`TX` 13 / `RX` 14) i 5V (pin 1).",
+    "Otvorite `Apps → GPIO → GPS → GPS Track` za pregled GPS pozicije uživo i praćenje rute; podaci se spremaju u `/ext/apps_data`."
+  ],
+  "hotspot_arcade": [
+    "Spojite podržanu ESP32 ploču (Official Dev Board, WROOM ili C5) putem UART-a (`TX` 13 / `RX` 14) i 5V (pin 1).",
+    "Otvorite `Apps → GPIO → ESP32 → Hotspot Arcade`, odaberite model ploče i pokrenite izvanmrežni Wi-Fi hotspot za igre za više igrača.",
+    "Pokrenite društvene igre uključujući `Trivia`, `Would You Rather`, `Word Scramble`, `Spectrum`, `Kiss Marry Kill` i `Secrets`."
+  ],
+  "battery_reader": [
+    "Spojite SMBus/I2C sučelje pametne baterije TI BQ30/BQ40 na Flipper `C0` (pin 16, SCL), `C1` (pin 15, SDA) i GND.",
+    "Otvorite `Apps → GPIO → I2C BMS Reader` za čitanje SBS pokazatelja baterije i pokretanje servisnih radnji."
+  ],
+  "esp8266_ifttt_virtual_button": [
+    "Spojite ESP8266 ploču na Flipper UART (`TX` 13 / `RX` 14) i postavite vjerodajnice u `/ext/apps_data/ifttt/config/config.settings`.",
+    "Otvorite `Apps → GPIO → ESP8266 → IFTTT Btn` i odaberite `Send IFTTT command` za pokretanje svog webhooka."
+  ],
+  "gpioreader2": [
+    "Otvorite `Apps → GPIO → Input Reader 2` za praćenje visokih/niskih logičkih razina uživo na Flipper GPIO pinovima.",
+    "Odaberite `GPIO Manual Read`, `GPIO Manual Control` ili `USB-UART Bridge` te prilagodite `5V on GPIO`, `Baudrate`, `USB Channel`, `UART Pins` i `RTS/DTR Pins`."
+  ],
+  "logic_analyzer": [
+    "Spojite do 8 digitalnih kanala (`C0` kao kanal 0, `C1` kao kanal 1, sve do `A7` kao kanala 7) i povežite Flipper s računalom putem USB-a.",
+    "Otvorite `Apps → GPIO → Testers → Logic Analyzer`, zatim dodajte uređaj `Openbench Logic Sniffer (ols)` u programu PulseView na drugom serijskom portu Flippera.",
+    "Pokrenite jednokratno snimanje (do 16.384 uzorka) u PulseViewu; po potrebi ponovno otvorite prozor za snimanje između mjerenja."
+  ],
+  "longwave_clock": [
+    "Spojite izlaz dugovalnog prijemnika vremenskog signala na podesivi GPIO podatkovni pin (`A4`, `A7`, `B2`, `C0` ili `C1`).",
+    "Otvorite `Apps → GPIO → Longwave Clock` i konfigurirajte `Data pin`, `GPIO data` i `Run mode` za dekodiranje ili demonstraciju signala.",
+    "Konfiguracije za DCF77 i MSF spremaju se u `/ext/apps_data/longwave_clock/`."
+  ],
+  "lora_terminal": [
+    "Spojite vanjski LoRa UART primopredajnik na Flipper UART (`TX` 13 / `RX` 14).",
+    "Otvorite `Apps → GPIO → UART → LoRA_Terminal` za slanje i primanje LoRa tekstualnih poruka na zaslonu."
+  ],
+  "magspoof": [
+    "Spojite MagSpoof odašiljačku zavojnicu/upravljački sklop (ili čitač) na podesive Flipper GPIO pinove i po potrebi 5V (pin 1).",
+    "Spremite datoteke magnetskih zapisa u `/ext/mag` ili `/ext/magspoof`, zatim otvorite `Apps → GPIO → MagSpoof`.",
+    "Konfigurirajte `Input pin`, `Output pin`, `TX via`, `Clock`, `Track`, `Reverse`, `Repeat` i `Interpacket`, zatim odaberite `Emulate`."
+  ],
+  "marauder_gui": [
+    "Spojite ESP32 ploču s firmverom Marauder putem UART-a (`TX` 13 / `RX` 14) i 5V (pin 1).",
+    "Otvorite `Apps → GPIO → ESP32 → Marauder GUI` za pristup izbornicima Wi-Fi/BT napada, detektora, PMKID, Recon, GPS i Tools.",
+    "Spremajte `.pcap` snimke na SD karticu i pregledavajte ih u ugrađenom `.pcap` pregledniku; podaci aplikacije nalaze se u `/ext/apps_data/marauder_gui`."
+  ],
+  "nrf24_mouse_jacker_ms": [
+    "Spojite modul nRF24L01+ na Flipper SPI (`A7` MOSI, `A6` MISO, `B3` SCK, `A4` CS) i `B2` (pin 6).",
+    "Spremite `.txt` skripte ili ciljne datoteke u `/ext/mousejacker` (ili zapise prisluškivanja u `/ext/apps_data/nrf24_sniffer_ms`).",
+    "Otvorite `Apps → GPIO → NRF24 → Mouse Jacker MS` za odabir cilja i pokretanje skripti."
+  ],
+  "alcohol_sensor": [
+    "Spojite vanjski modul senzora alkohola MQ-3 na Flipper 5V (pin 1), GND i GPIO (`A7` pin 2 / `C3` pin 7).",
+    "Otvorite `Apps → GPIO → Sensors → MQ-3 Alcometer`, pričekajte da se stabilizira dinamička kalibracija nule i testirajte očitanja daha prema ljestvici.",
+    "Očitanja se zapisuju u `/ext/apps_data/alcohol_sensor/measuring.log`."
+  ],
+  "nrf24_batch": [
+    "Spojite modul nRF24L01+ na Flipper SPI (`A7` MOSI, `A6` MISO, `B3` SCK, `A4` CS), `B2` (pin 6) i 5V (pin 1) ako je potrebno.",
+    "Spremite `.txt` skupne skripte naredbi u `/ext/nrf24batch`.",
+    "Otvorite `Apps → GPIO → NRF24 → NRF24 Batch` i odaberite skriptu za izvršavanje automatiziranih koraka skeniranja, prisluškivanja ili ubacivanja."
+  ],
+  "nrf24_scanner": [
+    "Spojite radijski modul nRF24L01+ na Flipper SPI (`A7` MOSI, `A6` MISO, `B3` SCK, `A4` CS), `B2` (pin 6) i po potrebi 5V (pin 1).",
+    "Otvorite `Apps → GPIO → NRF24 → NRF24 Scanner` za pretraživanje 2.4 GHz kanala u potrazi za aktivnim nRF24 odašiljačima.",
+    "Otkrivene adrese spremaju se kao `.txt` datoteke u `/ext/nrf24scan`."
+  ],
+  "nrf24tool": [
+    "Spojite modul nRF24L01+ na Flipper SPI (`A7` MOSI, `A6` MISO, `B3` SCK, `A4` CS) i `B2` (pin 6).",
+    "Otvorite `Apps → GPIO → NRF24 → NRF24 Tool` i odaberite `Reception`, `Emission`, `Sniffer` ili `Bad Mouse`.",
+    "Popisi adresa, postavke i RX/TX zapisi nalaze se u `/ext/apps_data/nrf24tool/`; `Bad Mouse` koristi `.txt` skripte i `.kl` rasporede iz `/ext/badusb`."
+  ],
+  "pokemon": [
+    "Spojite Game Boy link kabel na podesive Flipper GPIO pinove i dodijelite `SI`/`SO` pod `Select EXT Pinout`.",
+    "Otvorite `Apps → GPIO → Pokemon Trade Tool`, odaberite `Gen I (R/B/Y non-JPN)` ili `Gen II (G/S/C non-JPN)` te postavite `Select Types`, `Select Moves` i spol.",
+    "Odaberite `Trade PKMN` za razmjenu s Game Boyem ili `Reset Connection` ako je vezu potrebno ponovno pokrenuti."
+  ],
+  "gbhobbytech_pot_tester": [
+    "Spojite pasivni potenciometar na Flipper `B2` (pin 6, pull-up), `C3` (pin 7, ADC) i GND.",
+    "Otvorite `Apps → GPIO → Testers → Pot Tester` za prikaz položaja uživo, pokretanje analize u 3 prolaza te prepoznavanje otpora i karakteristike.",
+    "Kalibrirajte pomoću referentnog otpornika; podaci kalibracije spremaju se u `/ext/apps_data/gbhobbytech_pot_tester/calibration.bin`."
+  ],
+  "pwnpal": [
+    "Spojite kompatibilnu ESP32 ploču putem UART-a (`TX` 13 / `RX` 14) i 5V (pin 1).",
+    "Otvorite `Apps → GPIO → ESP32 → Pwnpal` za skeniranje pristupnih točaka, komunikaciju s pwngrid čvorovima i snimanje GPS wardriving sesija.",
+    "Hvatanje handshake/PMKID paketa i deauth ostaju onemogućeni iza potvrde suglasnosti (samo za ovlaštenu upotrebu); `.pcap` i CSV zapisi spremaju se u `/ext/apps_data/pwnpal/`."
+  ],
+  "rad_sens": [
+    "Spojite vanjski modul senzora zračenja RadSens na Flipper I2C pinove (`C0` SCL / `C1` SDA).",
+    "Otvorite `Apps → GPIO → Sensors → Radiation Sensor` za praćenje razine zračenja uživo."
+  ],
+  "coleco": [
+    "Spojite svoje sučelje RC2014 ColecoVision na GPIO konektor Flippera Zero (koristi podesive GPIO pinove i 5V na pinu 1).",
+    "Otvorite `Apps → GPIO → RC2014 ColecoVision` za povezivanje s priključenim retro računalom."
+  ],
+  "flipperscope": [
+    "Dovedite ulazni signal (0V do maks. 2.5V) na pin 16 (`PC0`) i spojite masu na pin 18 (`GND`).",
+    "Otvorite `Apps → GPIO → Testers → Scope`, podesite `Time period`, `Scale`, `FFT window` i `Measurement` u `Setup`, zatim odaberite `Run`."
+  ],
+  "sd_spi_app": [
+    "Spojite vanjski SD čitač na Flipper SPI (`A7` MOSI, `A6` MISO, `B3` SCK, `A4` CS).",
+    "Otvorite `Apps → GPIO → SD SPI` i pokrenite `SD Init` ili `SD Status` za provjeru priključene kartice.",
+    "Postavite `Password` i pokrenite `SD Lock`, `SD Unlock` ili `SD Force Erase`; podaci aplikacije spremaju se u `/ext/apps_data/sdspi`."
+  ],
+  "servotester2": [
+    "Spojite PWM signalnu žicu serva na Flipper pin `A7` (uz odgovarajuće napajanje serva i zajednički GND).",
+    "Otvorite `Apps → GPIO → Testers → Servo Tester 2` i koristite kontrole na zaslonu za pomicanje i testiranje serva."
+  ],
+  "servotester": [
+    "Spojite PWM signalnu žicu serva na Flipper pin `A7` (te 5V na pinu 1 / GND ako servo male potrošnje napajate s Flippera).",
+    "Otvorite `Apps → GPIO → Testers → ServoTester` i prebacujte između načina `Manual`, `Center` i `Auto` za testiranje serva."
+  ],
+  "gbhobbytech_sh1106_test": [
+    "Spojite I2C OLED zaslon SH1106 128x64 na Flipper I2C pinove (`C0` SCL / `C1` SDA).",
+    "Otvorite `Apps → GPIO → Displays → SH1106 Test` za pokretanje I2C skenera, ispitnih uzoraka, FPS mjerila, ploče sa satom/statusom i demonstracija pomicanja.",
+    "Spremljeno stanje čuva se u `/ext/apps_data/gbhobbytech_sh1106_test`."
+  ],
+  "simultaneous_rfid_reader": [
+    "Spojite UHF čitač ThingMagic M6E Nano, M7E Hecto ili YRM1000 na Flipper UART (`TX` 13 / `RX` 14) i 5V (pin 1).",
+    "Otvorite `Apps → GPIO → UHF → Simultaneous UHF RFID Reader`, prilagodite postavke u `Configure` i odaberite `Read` za popisivanje oznaka.",
+    "Koristite `Saved` za pregled `Tag Data`, `Write`, `Lock`, `Kill`, `Rename` ili `Delete` oznaka; spremljeni EPC-ovi čuvaju se u `/ext/apps_data/simultaneous_rfid_reader/`."
+  ],
+  "nrf24_sniffer_ms": [
+    "Spojite modul nRF24L01+ na Flipper SPI (`A7` MOSI, `A6` MISO, `B3` SCK, `A4` CS) i `B2` (pin 6).",
+    "Otvorite `Apps → GPIO → NRF24 → Sniffer MS` za hvatanje paketa 2.4 GHz bežičnih tipkovnica i miševa."
+  ],
+  "ssd1306_test": [
+    "Spojite I2C OLED zaslon SSD1306 128x64 (jednobojni ili sa žutom trakom) na Flipper I2C pinove (`C0` SCL / `C1` SDA).",
+    "Otvorite `Apps → GPIO → Displays → SSD1306 Test` za pokretanje dijagnostičkih zaslona i provjeru OLED prikaza.",
+    "Stanje aplikacije sprema se u `/ext/apps_data/ssd1306_test`."
+  ],
+  "ssh_runner": [
+    "Spojite dodatnu ploču ESP32-S3 + W5500 (LAN/Wi-Fi) putem UART-a (`TX` 13 / `RX` 14).",
+    "Otvorite `Apps → GPIO → ESP32 → SSH Runner`, postavite `Transport`, `Protocol`, `Auth` i `Host Key` / `Trusted Keys`, zatim odaberite `Connect`.",
+    "Spremite `.conf` profile poslužitelja i skripte sa SD kartice u `/ext/apps_data/ssh_runner` ili pokrenite `Link Test 1 MiB` za testiranje propusnosti."
+  ],
+  "telink_sws": [
+    "Spojite Telink TLSR SWS linije na Flipper GPIO `C0` (pin 16), `C1` (pin 15) i `C3` (pin 7) te GND.",
+    "Otvorite `Apps → GPIO → Programmers → Telink SWS` i koristite CLI naredbu `sws` za ispitivanje čipova, čitanje RAM-a/registara i izradu kopije SPI flash memorije."
+  ],
+  "tesla_mod": [
+    "Spojite CAN Add-On ploču na Flipper GPIO (`A4`, `A6`, `A7`, `B3`) i povežite se na CAN sabirnicu vozila.",
+    "Otvorite `Apps → GPIO → Tesla Mod`, odaberite `HW3` ili `HW4 (FSD V14)` i koristite BMS nadzornu ploču ili prekidače vozila (`Hazard Lights`, `Auto Wipers Off` itd.).",
+    "Snimke (`.bin`, `.json`) spremaju se u `/ext/apps_data/tesla_mod/captures`."
+  ],
+  "ublox": [
+    "Otvorite `Apps → GPIO → GPS → u-blox GPS` i provjerite `Wiring` za spajanje u-blox GPS modula na I2C (`C0` SCL / `C1` SDA).",
+    "Odaberite `Data Display` za telemetriju uživo, `Sync Time to GPS` za usklađivanje sata Flippera ili podesite `Refresh Rate`, `Display Mode`, `Platform Model` i `Odo Mode`.",
+    "Snimljeni GPS tragovi spremaju se u `.kml` formatu."
+  ],
+  "uart_logger": [
+    "Spojite svoj serijski uređaj na Flipper UART (`TX` 13 / `RX` 14) ili LPUART (`C0`/`C1`).",
+    "Otvorite `Apps → GPIO → UART → UART Logger`, odaberite tekstualno ili heksadecimalno zapisivanje i pokrenite `Start` za snimanje dolaznih podataka u `apps_data`."
+  ],
+  "uhf_expansion": [
+    "Spojite MTools UHF proširnu ploču na Flipper UART (`TX` 13 / `RX` 14) te upravljačke pinove `A7` (pin 2) i `C0` (pin 16).",
+    "Otvorite `Apps → GPIO → UHF → UHF Expansion` za inventurno skeniranje, filtriranje EPC-ova, čitanje/pisanje memorije oznaka i odabir regionalnih postavki (FCC, ETSI, CHN, prilagođeno).",
+    "Spremljene biblioteke oznaka čuvaju se u `/ext/apps_data/uhf_expansion/`."
+  ],
+  "video_game_module_console": [
+    "Učitajte prateći firmver na svoj Video Game Module i spojite ga na Flipper putem GPIO UART-a (`TX` 13 / `RX` 14).",
+    "Otvorite `Apps → GPIO → VGM → Video Game Module Console` i odaberite `Run` za prikaz VGM izlaza i prosljeđivanje kontrola Flippera."
+  ],
+  "volt_probe": [
+    "Otvorite `Apps → GPIO → Testers → Volt Probe` i najprije pročitajte `Wiring & Safety` (ADC izravno podržava 0–2.048V, ili x6/x11 uz vanjsko naponsko djelilo).",
+    "Odaberite `Voltmeter` za mjerenje napona, `Fuse Tester` za provjeru prisutnosti napona (ne oma) ili `Power Probe` za 5V/3.3V/PB2 izlaz."
+  ],
+  "wch_swio_flasher": [
+    "Otvorite `Apps → GPIO → Programmers → WHC SWIO Flasher` i provjerite `Wiring` za spajanje WCH CH32V003 čipa na `C0` (pin 16) i `C1` (pin 15).",
+    "Koristite `Get chip info`, `Erase chip`, `Write chip`, `Flash CH32Vxx` s `.bin` datotekama firmvera ili `Start debugger`."
+  ],
+  "wiegand_reader": [
+    "Otvorite `Apps → GPIO → Wiegand Reader` i pregledajte `Instructions` prije spajanja Wiegand čitača/tipkovnice na GPIO (`A4`, `A6`, `A7`, `B3`) i 5V (pin 1).",
+    "Odaberite `Read` ili `Scan w/AutoSave` za hvatanje signala te `Load` za pregled spremljenih snimki iz `/ext/apps_data` (koristite samo na vlastitim uređajima)."
+  ],
+  "wifi_map": [
+    "Spojite vanjsku ESP32 ploču na Flipper UART (`TX` 13 / `RX` 14).",
+    "Otvorite `Apps → GPIO → ESP32 → WIFI Mapping` za skeniranje obližnjih Wi-Fi mreža i zapisivanje rezultata za wardriving i mapiranje."
+  ],
+  "wii_ec_anal": [
+    "Spojite adapter za Wii Extension Controller na GPIO konektor Flippera Zero.",
+    "Otvorite `Apps → GPIO → Testers → Wii EC Analyser` za pregled očitanja tipki, palice i senzora uživo."
+  ],
+  "yrm100x_pro": [
+    "Spojite UHF RFID modul YRM100X na Flipper UART (`TX` 13 / `RX` 14) i 5V (pin 1).",
+    "Otvorite `Apps → GPIO → UHF → YRM100X_PRO`, podesite `Configure`, zatim pokrenite `Read (Single)`, `Read (Multi)`, `Read Full` ili `Read Forever`.",
+    "Koristite `Get Info Bank on Tag`, `Check TAG Rewritable` i `Saved Dumps` za pisanje, kloniranje, zaključavanje ili uništavanje oznaka; podaci se spremaju u `/ext/apps_data/yrm100x_pro/`."
+  ],
+  "z5flip": [
+    "Spojite I2C EEPROM IronLogic Z-5R (24C64/24C32) na Flipper `C0` (pin 16, SCL) i `C1` (pin 15, SDA).",
+    "Otvorite `Apps → GPIO → Programmers → Z5Flip` za čitanje, uređivanje, označavanje, brisanje i zapisivanje unosa baze ključeva.",
+    "Uvozite ili izvozite BaseZ5R `.bin` datoteke u `/ext/apps_data/z5flip`, ili izvezite ključeve kao `.ibtn` (`/ext/ibutton`) i `.rfid` (`/ext/lfrfid`)."
+  ],
+  "4inrow": [
+    "Otvorite `Apps → Games → Board → 4 in row`.",
+    "Koristite `Left`/`Right` za odabir stupca i `OK` za ubacivanje žetona s ciljem povezivanja četiri u nizu; pritisnite `Back` za izlaz."
+  ],
+  "air_labyrinth": [
+    "Spojite Video Game Module kako biste omogućili upravljanje nagibom putem senzora pokreta.",
+    "Otvorite `Apps → Games → Arcade → Air Labyrinth` i naginjite Flipper za kretanje kroz labirint; pritisnite `Back` za izlaz."
+  ],
+  "arddrivin": [
+    "Otvorite `Apps → Games → Arcade → Ardudrivin`.",
+    "Koristite D-pad i `OK` za upravljanje i utrkivanje u ovoj Arduboy arkadnoj igri iz ptičje perspektive; pritisnite `Back` za izlaz."
+  ],
+  "ardugolf": [
+    "Otvorite `Apps → Games → Arcade → ArduGolf` (koristi `/ext/apps_data/golf/fxdata.bin` za FX podatke ako postoji).",
+    "Koristite D-pad i `OK` za igranje te `Back` za izlaz; spremljene igre čuvaju se u `/ext/apps_data/golf/` i `/ext/apps_data/ardugolf/`."
+  ],
+  "arduventure": [
+    "Otvorite `Apps → Games → Arcade → Arduventure`.",
+    "Koristite D-pad za istraživanje, `OK` za interakciju ili borbu i `Back` za izbornik/izlaz; spremljene igre čuvaju se u `/ext/apps_data/arduventure/`."
+  ],
+  "asteroids": [
+    "Otvorite `Apps → Games → Arcade → Asteroids`.",
+    "Pritisnite `Left`/`Right` za rotaciju, `Up`/`Down` za ubrzavanje/usporavanje, kratki `OK` za pojedinačnu paljbu i dugi `OK` za automatsku paljbu.",
+    "Kratko pritisnite `Back` za pauzu ili dugo `Back` za izlaz; najbolji rezultati automatski se spremaju u `/ext/apps/Games/game_asteroids.save`."
+  ],
+  "bounce": [
+    "Otvorite `Apps → Games → Arcade → Bounce`.",
+    "Koristite D-pad i `OK` za kotrljanje i skakanje kroz razine, skupljajući sve prstenove prije odlaska na izlaz; pritisnite `Back` za izlaz.",
+    "Napredak se sprema u `/ext/apps_data/bounce/bounce.save`."
+  ],
+  "catacombs": [
+    "Otvorite `Apps → Games → Arcade → Catacombs Of The Damned!`.",
+    "Koristite D-pad za istraživanje 3D tamnice, `OK` za borbu protiv čudovišta i `Back` za izlaz; napredak se sprema u `/ext/apps_data/catacombs/eeprom.bin`."
+  ],
+  "chess": [
+    "Otvorite `Apps → Games → Board → Chess`, podesite `White`, `Black` i `Vibro/Haptic` u `Settings`, zatim odaberite `New Game` ili `Resume Game`.",
+    "Koristite D-pad za pomicanje pokazivača po ploči, `OK` za odabir i postavljanje figura te `Back` za povratak korak unatrag; stanje se sprema u `/ext/apps_data/flipchess`."
+  ],
+  "chess_clock": [
+    "Otvorite `Apps → Games → Chess Clock`.",
+    "Postavite sat za partiju pomoću D-pada i `OK`, zatim pritisnite za prebacivanje aktivnog mjerača vremena između igrača; pritisnite `Back` za izlaz."
+  ],
+  "citybloxx": [
+    "Otvorite `Apps → Games → Arcade → City Bloxx`.",
+    "Pritisnite `OK` u pravom trenutku kako biste precizno spustili ljuljajuće blokove na svoj neboder; pritisnite `Back` za izlaz."
+  ],
+  "color_guess": [
+    "Otvorite `Apps → Games → Puzzle → Color Guess`, uključite ili isključite `Vibro/Haptic`, `Sound` i `LED FX` u `Settings`, zatim odaberite `Play Game` ili `Set Color`.",
+    "Pogodite boju prikazanu na LED diodi podešavanjem HEX vrijednosti pomoću D-pada i `OK` kroz tri razine težine uz vibracijske naznake.",
+    "Podaci aplikacije spremaju se u `/ext/apps_data/color_guess`."
+  ],
+  "dice_app": [
+    "Otvorite `Apps → Games → Board → Dice D&D`.",
+    "Odaberite `Coin`, `d4`, `d6`, `d8`, `d10`, `d12`, `d20` ili `d100` pomoću D-pada i pritisnite `OK` za bacanje; pritisnite `Back` za izlaz."
+  ],
+  "drifter": [
+    "Otvorite `Apps → Games → Arcade → Drifter`.",
+    "Koristite D-pad za upravljanje čamcem niz vijugavu rijeku i izbjegavanje prepreka; pritisnite `Back` za izlaz.",
+    "Najbolji rezultati spremaju se u `/ext/apps_data/drifter/highscore`."
+  ],
+  "dvd_bounce": [
+    "Otvorite `Apps → Games → Arcade → DVD Bouncer` za pokretanje čuvara zaslona s odbijajućim DVD logotipom.",
+    "Pritisnite `Back` kad god se želite vratiti u izbornik."
+  ],
+  "etch": [
+    "Otvorite `Apps → Games → Arcade → Etch A Sketch`.",
+    "Koristite D-pad za crtanje neprekidnih linija na zaslonu, `OK` za radnje i `Back` za izlaz."
+  ],
+  "fighterjet": [
+    "Otvorite `Apps → Games → Arcade → Fighter Jet`.",
+    "Koristite D-pad za upravljanje borbenim zrakoplovom i izbjegavanje neprijateljske vatre, `OK` za pucanje i `Back` za izlaz."
+  ],
+  "flipcraft": [
+    "Otvorite `Apps → Games → Simulation → Flipcraft` i uđite u `Worlds` za `Create` novog svijeta (postavite `Name`, `Seed`, `Gamemode` ili `Templates`) ili odaberite postojeći.",
+    "Odaberite `Play` za istraživanje i gradnju pomoću D-pada i `OK`, ili upravljajte svjetovima putem `Info`, `Settings`, `Rename` i `Delete`."
+  ],
+  "flipjump": [
+    "Otvorite `Apps → Games → Arcade → FlipJump`.",
+    "Koristite `Left`/`Right` za skakanje između platformi, izbjegavajte neprijatelje i otključajte do 10 izgleda; pritisnite `Back` za izlaz.",
+    "Napredak i otključani izgledi spremaju se u `/ext/apps_data/flipjump/save.txt`."
+  ],
+  "flipper_hero": [
+    "Otvorite `Apps → Games → Arcade → Flipper Hero` (prilagođene `.fmf` skladbe možete spremiti u `/ext/apps_data/flipper_hero`).",
+    "Pritišćite odgovarajuće strelice D-pada u ritmu dok prolaze zaslonom; pritisnite `Back` za izlaz.",
+    "Rezultati i konfiguracija spremaju se u `/ext/apps/Games/game_flipper_hero.save` i `game_flipper_hero_config.save`."
+  ],
+  "furious_birds": [
+    "Otvorite `Apps → Games → Arcade → Furious Birds`.",
+    "Koristite D-pad za ciljanje i `OK` za ispaljivanje ptica na svinje kako biste ih sve uklonili u tri pokušaja; pritisnite `Back` za izlaz."
+  ],
+  "gameoflife": [
+    "Otvorite `Apps → Games → Simulation → Game of Life`.",
+    "Koristite D-pad i `OK` za uređivanje ćelija ili pokretanje Conwayeve simulacije staničnog automata; pritisnite `Back` za izlaz."
+  ],
+  "gta_vi_companion": [
+    "Otvorite `Apps → Games → GTA VI Companion` za pregled vodiča, PS5/Xbox šifri, kodova za sefove/vrata, tajnih misija i pozadinskih zaslona.",
+    "Označavajte vozila i kolekcionarske predmete (spremljeno u `/ext/apps_data/gta_vi_cheats`) ili dijelite stavke putem NFC URL oznaka."
+  ],
+  "guess_the_number": [
+    "Otvorite `Apps → Games → Puzzle → Guess The Number` i odaberite želite li pogađati broj računala ili pustiti da ono pogađa vaš.",
+    "Postavite prilagođene raspone i igrajte pomoću D-pada i `OK`; statistika i Kuća slavnih spremaju se u `/ext/apps_data/guess_the_number/stats.bin`."
+  ],
+  "hangman": [
+    "Otvorite `Apps → Games → Puzzle → Hangman` i odaberite engleski ili ruski popis riječi.",
+    "Koristite D-pad i `OK` za pogađanje slova prije nego što potrošite pokušaje; pritisnite `Back` za izlaz."
+  ],
+  "laser_tag": [
+    "Otvorite `Apps → Games → Arcade → Laser Tag` na Flipper Zero uređajima koji sudjeluju (koristi IR; podržava opcijski vanjski GPIO hardver na 5V pin 1 / `A7` pin 2).",
+    "Usmjerite IR primopredajnik prema protivnicima i pritisnite `OK` za pucanje; pritisnite `Back` za izlaz."
+  ],
+  "mandelbrotset": [
+    "Otvorite `Apps → Games → Simulation → Mandelbrot Set`.",
+    "Koristite D-pad i `OK` za pomicanje i zumiranje po fraktalu; pritisnite `Back` za izlaz."
+  ],
+  "matagotchi": [
+    "Otvorite `Apps → Games → Simulation → Matagotchi` i koristite D-pad i `OK` za brigu o svom virtualnom ljubimcu.",
+    "Uključite ili isključite `Sound` i `Vibration` u izborniku ili odaberite `Reset game` za ponovni početak."
+  ],
+  "doom2": [
+    "Otvorite `Apps → Games → Arcade → Maze of doom`.",
+    "Koristite D-pad za kretanje kroz 3D labirint, `OK` za pucanje ili interakciju i `Back` za izlaz; spremljene igre zapisuju se u `/ext/apps_data/doom2/eeprom.bin`."
+  ],
+  "microcity": [
+    "Otvorite `Apps → Games → Simulation → MicroCity`.",
+    "Koristite D-pad i `OK` za postavljanje zona, izgradnju infrastrukture i upravljanje gradom; pritisnite `Back` za izlaz.",
+    "Napredak grada sprema se u `/ext/apps_data/microcity/eeprom.bin`."
+  ],
+  "montyhall": [
+    "Otvorite `Apps → Games → Puzzle → Monty Hall`.",
+    "Koristite D-pad i `OK` za odabir zatvorenih vrata, zatim odlučite hoćete li ostati pri izboru ili ga promijeniti nakon otvaranja praznih vrata; pritisnite `Back` za izlaz."
+  ],
+  "morse_trainer": [
+    "Otvorite `Apps → Games → Puzzle → Morse Trainer` i odaberite `Encoding`, `Decoding`, `Mixed` ili `Practice` za vježbanje kroz progresivne razine.",
+    "Pregledajte `Progress` ili otvorite `Settings` za uključivanje opcija `Sound`, `Vibration`, `Letter gaps`, `Visuals` i `LED`; podaci se spremaju u `/ext/apps_data/morse_trainer`."
+  ],
+  "myblab": [
+    "Otvorite `Apps → Games → Mystic Balloon`.",
+    "Koristite D-pad i `OK` za igranje kroz razine ove Arduboy platformerske igre; pritisnite `Back` za izlaz.",
+    "Napredak se sprema u `/ext/apps_data/myblab/eeprom.bin`."
+  ],
+  "nupogodi": [
+    "Otvorite `Apps → Games → Arcade → Nu pogodi`.",
+    "Koristite D-pad za pomicanje košare između četiri žlijeba i hvatanje padajućih jaja prije nego što se razbiju; pritisnite `Back` za izlaz."
+  ],
+  "oregon_trail": [
+    "Otvorite `Apps → Games → Simulation → Oregon Trail`.",
+    "Koristite D-pad i `OK` za donošenje odluka, upravljanje zalihama i preživljavanje pionirskog putovanja; pritisnite `Back` za izlaz."
+  ],
+  "paint": [
+    "Otvorite `Apps → Games → Paint` i pomičite pokazivač po platnu pomoću D-pada.",
+    "Pritisnite `OK` za postavljanje točke ili podizanje olovke; držite `OK` za izmjenu načina Move, Draw i Erase.",
+    "Držite `Back` za brisanje ili pritisnite `Back` za spremanje u `/ext/apps_data/paint/canvas.bin` i izlaz."
+  ],
+  "paper_plane": [
+    "Otvorite `Apps → Games → Arcade → Paper Plane` za početak leta.",
+    "Koristite D-pad i `OK` za upravljanje papirnatim avionom kroz prepreke i postizanje najboljeg rezultata.",
+    "Pritisnite `Back` za izlaz iz igre."
+  ],
+  "pinball0": [
+    "Otvorite `Apps → Games → Arcade → Pinball0` za pokretanje stolnog flipera.",
+    "Koristite D-pad i `OK` za ispaljivanje kuglice, pokretanje ručica i pogađanje odbojnika za bodove.",
+    "Nadmašite svoj najbolji rezultat kroz runde i pritisnite `Back` za izlaz."
+  ],
+  "flipper_pong": [
+    "Otvorite `Apps → Games → Arcade → Pong` i držite Flipper u okomitom položaju.",
+    "Pritisnite `Up` ili `Down` za pomicanje palice i vraćanje loptice.",
+    "Pritisnite `Back` za izlaz iz igre."
+  ],
+  "princeofarabia": [
+    "Otvorite `Apps → Games → Arcade → Prince Of Arabia` za početak avanture u tamnici.",
+    "Koristite D-pad i `OK` za prolazak kroz prostorije, izbjegavanje zamki i napredovanje prema princezi.",
+    "Spremljene igre pohranjuju se na SD kartici u `/ext/apps_data/princeofarabia`."
+  ],
+  "quadrastic": [
+    "Otvorite `Apps → Games → Arcade → Quadrastic` za pokretanje arkadne igre nadahnute Arduboyem.",
+    "Igrajte pomoću D-pada i `OK`, ili otvorite `Menu` za `Resume`, promjenu opcije `Difficulty` ili `Quit`.",
+    "Uključite ili isključite opcije `Sound`, `Vibro` i `LED` u izborniku postavki."
+  ],
+  "racegame": [
+    "Otvorite `Apps → Games → Arcade → Race` za pokretanje trkaće igre u stilu BrickGamea.",
+    "Koristite D-pad i `OK` za prestrojavanje po trakama i izbjegavanje nadolazećeg prometa.",
+    "Pritisnite `Back` za izlaz."
+  ],
+  "race_game": [
+    "Otvorite `Apps → Games → Arcade → Race Game` za početak utrke u 3 trake.",
+    "Koristite D-pad i `OK` za promjenu traka, skupljanje pojačanja, nizanje kombinacija i vožnju u noćnom načinu.",
+    "Najbolji rezultati automatski se spremaju u `/ext/apps_data/race_game/highscore.dat`."
+  ],
+  "reaction": [
+    "Otvorite `Apps → Games → Arcade → Reaction test` za početak testa refleksa.",
+    "Pričekajte znak na zaslonu i pritisnite `OK` što brže kako biste zabilježili svoje vrijeme.",
+    "Pritisnite `Back` za izlaz kada završite."
+  ],
+  "reversi": [
+    "Otvorite `Apps → Games → Board → Reversi` i koristite D-pad i `OK` za postavljanje figura.",
+    "Dugo pritisnite `OK` za otvaranje izbornika i pokretanje nove partije.",
+    "Napredak partije sprema se u `/ext/apps_data/reversi/reversi.save`."
+  ],
+  "roots_of_life": [
+    "Otvorite `Apps → Games → Simulation → Roots of Life` za početak opuštajuće slagalice rasta korijenja.",
+    "Koristite D-pad i `OK` za interakciju s pločicama i rješavanje svake razine vlastitim tempom.",
+    "Pritisnite `Back` za izlaz."
+  ],
+  "rubiks_cube_scrambler": [
+    "Otvorite `Apps → Games → Puzzle → Rubik's Cube Scrambler` za generiranje poteza miješanja kocke.",
+    "Odaberite `New` za novo miješanje i `On/Off` za uključivanje ili isključivanje vibracijskih obavijesti.",
+    "Slijedite standardnu notaciju stranica (`R`/`L`/`U`/`D`/`F`/`B`, `2` za dvostruki okret, `'` za okret suprotno od kazaljke na satu)."
+  ],
+  "scorched_tanks": [
+    "Otvorite `Apps → Games → Arcade → Scorched Tanks` za pokretanje topničke borbe.",
+    "Koristite D-pad i `OK` za ciljanje tenkom preko središnjeg brda i paljbu.",
+    "Pritisnite `Back` za izlaz iz igre."
+  ],
+  "secret_toggle": [
+    "Otvorite `Apps → Games → Secret Toggle` za početak slagalice prebacivanja kvadrata.",
+    "Pomičite se po mreži pomoću D-pada i pritisnite `OK` za prebacivanje stanja kvadrata.",
+    "Pritisnite `Back` za izlaz."
+  ],
+  "simon_says": [
+    "Otvorite `Apps → Games → Puzzle → Simon Says` i pratite svaki niz smjerova.",
+    "Ponavljajte niz pomoću D-pada dok svakom rundom postaje sve dulji.",
+    "Pritisnite `Back` za izlaz."
+  ],
+  "slotmachine": [
+    "Otvorite `Apps → Games → Board → Slot Machine` za vrtnju bubnjeva.",
+    "Koristite D-pad i `OK` za pokretanje vrtnji i lov na dobitne kombinacije.",
+    "Najbolji rezultati spremaju se u `/ext/apps_data/slotmachine/slotmachine.save`."
+  ],
+  "snake20": [
+    "Otvorite `Apps → Games → Arcade → Snake 2.0` i vodite zmiju pomoću D-pada prema jabukama.",
+    "Držite strelicu smjera za ubrzanje, po potrebi pauzirajte usred igre i pratite traku dovršenosti.",
+    "Podaci spremanja čuvaju se u `/ext/apps_data/snake20/snake2.save`."
+  ],
+  "racso_sokoban": [
+    "Otvorite `Apps → Games → Puzzle → Sokoban` za učitavanje razina slagalice guranja kutija.",
+    "Koristite D-pad za guranje kutija na odredišta te `OK`/`Back` za izbornike i upravljanje.",
+    "Napredak se automatski sprema u `/ext/apps_data/racso_sokoban/sokoban.save`."
+  ],
+  "spaceimpactii985e": [
+    "Otvorite `Apps → Games → Arcade → Space Impact II` za pokretanje vodoravne pucačine.",
+    "Upravljajte brodom pomoću D-pada kako biste izbjegli prepreke i pritisnite `OK` za pucanje na neprijatelje.",
+    "Pritisnite `Back` za izlaz."
+  ],
+  "stack_game": [
+    "Otvorite `Apps → Games → Arcade → Stack` za početak refleksne igre slaganja tornja.",
+    "Pravovremeno pritišćite `OK` kako biste poravnali padajuće blokove u najviši toranj uz zvučne, vibracijske i LED signale.",
+    "Rezultati se spremaju u `/ext/apps_data/stack/stack.save`."
+  ],
+  "stack_attack": [
+    "Otvorite `Apps → Games → Arcade → Stack Attack` za igranje igre sa sanducima u stilu Siemensa.",
+    "Koristite D-pad i `OK` za kretanje, skakanje i guranje sanduka radi čišćenja punih redova bez zgnječenja.",
+    "Najbolji rezultati spremaju se u `/ext/apps_data/stack_attack/hiscore.bin`."
+  ],
+  "sudoku": [
+    "Otvorite `Apps → Games → Puzzle → Sudoku` i odaberite razinu težine za početak 9x9 mreže.",
+    "Krećite se po poljima pomoću D-pada i koristite `OK` za upisivanje brojeva.",
+    "Nedovršene igre spremaju se u `/ext/apps_data/sudoku/save.dat`."
+  ],
+  "schip": [
+    "Kopirajte CHIP-8 ili SUPER-CHIP `.ch8` ROM datoteke u `/ext/schip` na SD kartici.",
+    "Otvorite `Apps → Games → Simulation → SUPER-CHIP` i odaberite `.ch8` ROM za pokretanje.",
+    "Igrajte pomoću D-pada i `OK` te pritisnite `Back` za izlaz."
+  ],
+  "t_rex_runner": [
+    "Otvorite `Apps → Games → Arcade → T-Rex runner` za pokretanje beskonačne trkaće igre.",
+    "Preskačite nadolazeće kaktuse dok se brzina povećava kako biste postigli što bolji rezultat.",
+    "Pritisnite `Back` za izlaz."
+  ],
+  "tama_p1": [
+    "Kopirajte kompatibilan P1 ROM u `/ext/tama_p1/rom.bin` na SD kartici prije pokretanja.",
+    "Otvorite `Apps → Games → Simulation → TAMA P1` i koristite D-pad i `OK` za brigu o ljubimcu.",
+    "Prilagodite utišavanje i postavke unutar aplikacije; stanje se sprema u `/ext/tama_p1/save.bin`."
+  ],
+  "tanks": [
+    "Otvorite `Apps → Games → Arcade → Tanks` i odaberite igru za jednog igrača ili Sub-GHz igru za dva igrača.",
+    "Koristite D-pad i `OK` za vožnju, ciljanje i pucanje na neprijateljske tenkove.",
+    "Podržava 5V GPIO (`pin 1`) napajanje kada je spojen vanjski Sub-GHz modul."
+  ],
+  "tarot": [
+    "Otvorite `Apps → Games → Board → Tarot` i odaberite `Run` za izvlačenje i čitanje Tarot otvaranja.",
+    "Koristite `Browse Deck` za pregled pojedinačnih karata ili otvorite `Settings` za podešavanje opcija.",
+    "Pritisnite `Back` za povratak u izbornik ili izlaz."
+  ],
+  "microtd": [
+    "Otvorite `Apps → Games → Arcade → Tower Defense` za pokretanje obrambene igre prenesene s Arduboya.",
+    "Koristite D-pad i `OK` za postavljanje i upravljanje tornjevima protiv nadolazećih valova.",
+    "Spremljene igre pohranjuju se u `/ext/apps_data/microtd` na SD kartici."
+  ],
+  "racso_ultimate_tic_tac_toe": [
+    "Otvorite `Apps → Games → Board → Ultimate Tic-Tac-Toe` za igranje na ugniježđenim 3x3 pločama.",
+    "Pomičite se pomoću D-pada i pritisnite `OK` za zauzimanje polja unutar aktivne podploče.",
+    "Osvojite tri podploče u nizu za pobjedu u partiji; pritisnite `Back` za izlaz."
+  ],
+  "game_vexed": [
+    "Otvorite `Apps → Games → Puzzle → Vexed` za igranje klasične Palm OS slagalice spajanja blokova.",
+    "Koristite D-pad i `OK` za pomicanje istih blokova jednog uz drugi dok se ploča ne isprazni.",
+    "Dodajte prilagođene razine u `/ext/apps_data/game_vexed/extra_levels`; rezultati se spremaju u `/ext/apps_data/game_vexed/scores`."
+  ],
+  "videopoker": [
+    "Otvorite `Apps → Games → Board → Video Poker` za dijeljenje ruke od pet karata.",
+    "Koristite D-pad i `OK` za zadržavanje odabranih karata i zamjenu ostalih radi što jače kombinacije.",
+    "Pritisnite `Back` za izlaz."
+  ],
+  "wave": [
+    "Otvorite `Apps → Games → Arcade → Wave` i odaberite težinu Easy, Medium ili Hard.",
+    "Vodite val kroz prepreke kako biste ostvarili najbolji rezultat.",
+    "Najbolji rezultati po težinama i jezične postavke spremaju se u `/ext/wave_game`."
+  ],
+  "wolfenduino": [
+    "Otvorite `Apps → Games → Arcade → Wolfenduino` za početak 3D pucačine u hodnicima.",
+    "Koristite D-pad i `OK` za kretanje labirintima, ciljanje i borbu protiv neprijatelja.",
+    "Podaci spremanja pohranjuju se na SD kartici u `/ext/apps_data/wolfenduino`."
+  ],
+  "yatzee": [
+    "Otvorite `Apps → Games → Board → Yatzee` i pritisnite `Up` za bacanje (do 3 bacanja po rundi).",
+    "Pomičite se tipkama `Left`/`Right` i pritisnite `OK` za zadržavanje kockica između bacanja.",
+    "Pomaknite se pokraj kockica na bodovnu tablicu za pregled bodova, zatim pritisnite `Down` za potvrdu upisa."
+  ],
+  "racso_zero": [
+    "Otvorite `Apps → Games → Puzzle → ZERO!` za početak kartaške runde protiv protivnika.",
+    "Pregledavajte svoje karte pomoću D-pada i pritisnite `OK` za odigravanje dok prvi ne ostanete bez karata.",
+    "Pritisnite `Back` za izlaz."
+  ],
+  "ac_detector": [
+    "Otvorite `Apps → Infrared → ACs → AC Detector` za osluškivanje IR signala klima-uređaja.",
+    "Usmjerite daljinski upravljač klima-uređaja prema IR prijemniku Flippera i pritisnite tipku za prepoznavanje protokola.",
+    "Prema prepoznatom protokolu odaberite odgovarajući daljinski upravljač u `Apps → Infrared → ACs`."
+  ],
+  "ballu_ac_remote": [
+    "Otvorite `Apps → Infrared → ACs → Ballu` i usmjerite IR LED Flippera prema klima-uređaju s protokolom Ballu.",
+    "Koristite D-pad i `OK` za podešavanje postavki i slanje IR naredbi.",
+    "Stanje daljinskog upravljača automatski se sprema u `/ext/apps_data/ballu_ac_remote/state.txt`."
+  ],
+  "carrier_ac_remote": [
+    "Otvorite `Apps → Infrared → ACs → Carrier` i usmjerite IR LED Flippera prema klima-uređaju s protokolom Carrier.",
+    "Koristite D-pad i `OK` za podešavanje postavki i slanje IR naredbi.",
+    "Stanje daljinskog upravljača automatski se sprema u `/ext/apps_data/carrier_ac_remote/state.txt`."
+  ],
+  "coolix_ac_remote": [
+    "Otvorite `Apps → Infrared → ACs → Coolix` i usmjerite IR LED Flippera prema klima-uređaju s protokolom Coolix.",
+    "Koristite D-pad i `OK` za podešavanje postavki i slanje IR naredbi.",
+    "Stanje daljinskog upravljača automatski se sprema u `/ext/apps_data/coolix_ac_remote/state.txt`."
+  ],
+  "xremote": [
+    "Otvorite `Apps → Infrared → Cross Remote` i odaberite `New Command Chain` za izradu višestupanjske makronaredbe.",
+    "Dodajte korake `Infrared` (`.ir` iz `/ext/infrared`), `SubGhz` (`.sub`) i `Pause`, podesite `Set Timing` i kliknite `Save`.",
+    "Koristite `Run Saved Command` ili `Edit / Delete Command` za pokretanje ili upravljanje makronaredbama u `/ext/apps_data/xremote`.",
+    "Podržava 5V GPIO (`pin 1`) napajanje pri odašiljanju putem vanjskih IR ili Sub-GHz modula."
+  ],
+  "daikin_ac_remote": [
+    "Otvorite `Apps → Infrared → ACs → Daikin` i usmjerite IR LED Flippera prema klima-uređaju s protokolom Daikin.",
+    "Koristite D-pad i `OK` za podešavanje postavki i slanje IR naredbi.",
+    "Stanje daljinskog upravljača automatski se sprema u `/ext/apps_data/daikin_ac_remote/state.txt`."
+  ],
+  "delonghi_ac_remote": [
+    "Otvorite `Apps → Infrared → ACs → Delonghi` i usmjerite IR LED Flippera prema klima-uređaju s protokolom Delonghi.",
+    "Koristite D-pad i `OK` za podešavanje postavki i slanje IR naredbi.",
+    "Stanje daljinskog upravljača automatski se sprema u `/ext/apps_data/delonghi_ac_remote/state.txt`."
+  ],
+  "flame_rng": [
+    "Otvorite `Apps → Infrared → Flame RNG` i usmjerite IR prijemnik Flippera prema plamenu ili promjenjivom IR izvoru.",
+    "Uzorkujte IR kolebanja pomoću kontrola na zaslonu za generiranje nasumičnih vrijednosti.",
+    "Izlazni podaci zapisuju se u `/ext/random_gen` na SD kartici."
+  ],
+  "flipirfreq": [
+    "Otvorite `Apps → Infrared → FlipIRFreq` i odaberite način nosivog signala ili niskofrekventnih impulsa.",
+    "Postavite frekvenciju, radni ciklus te impulsni ili neprekidni izlaz, zatim odašiljite putem ugrađenog IR-a ili GPIO pina `A7` (pin 2).",
+    "Postavke se spremaju u `/ext/apps_data/flipirfreq/flipirfreq.settings`."
+  ],
+  "fujitsu_ac_remote": [
+    "Otvorite `Apps → Infrared → ACs → Fujitsu` i usmjerite IR LED Flippera prema klima-uređaju s protokolom Fujitsu.",
+    "Koristite D-pad i `OK` za podešavanje postavki i slanje IR naredbi.",
+    "Stanje daljinskog upravljača automatski se sprema u `/ext/apps_data/fujitsu_ac_remote/state.txt`."
+  ],
+  "goodweather_ac_remote": [
+    "Otvorite `Apps → Infrared → ACs → Goodweather` i usmjerite IR LED Flippera prema klima-uređaju s protokolom Goodweather.",
+    "Koristite D-pad i `OK` za podešavanje postavki i slanje IR naredbi.",
+    "Stanje daljinskog upravljača automatski se sprema u `/ext/apps_data/goodweather_ac_remote/state.txt`."
+  ],
+  "gree_ac_remote": [
+    "Otvorite `Apps → Infrared → ACs → Gree` i usmjerite IR LED Flippera prema klima-uređaju s protokolom Gree.",
+    "Koristite D-pad i `OK` za podešavanje postavki i slanje IR naredbi.",
+    "Stanje daljinskog upravljača automatski se sprema u `/ext/apps_data/gree_ac_remote/state.txt`."
+  ],
+  "haier_ac_remote": [
+    "Otvorite `Apps → Infrared → ACs → Haier` i usmjerite IR LED Flippera prema klima-uređaju s protokolom Haier.",
+    "Koristite D-pad i `OK` za podešavanje postavki i slanje IR naredbi.",
+    "Stanje daljinskog upravljača automatski se sprema u `/ext/apps_data/haier_ac_remote/state.txt`."
+  ],
+  "hitachi_ac_remote": [
+    "Otvorite `Apps → Infrared → ACs → Hitachi` i usmjerite IR LED Flippera prema klima-uređaju Hitachi.",
+    "Koristite D-pad i `OK` za slanje naredbi ili podesite `Side`, `Timer step`, `Allow auto` i `Reset settings`.",
+    "Postavke se spremaju u `/ext/apps_data/hitachi_ac_remote/settings.txt`."
+  ],
+  "htw_ac_remote": [
+    "Otvorite `Apps → Infrared → ACs → HTW` i usmjerite IR LED Flippera prema klima-uređaju HTW.",
+    "Koristite D-pad i `OK` za podešavanje postavki i slanje IR naredbi.",
+    "Stanje daljinskog upravljača automatski se sprema u `/ext/apps_data/htw_ac_remote/state.txt`."
+  ],
+  "ir_intervalometer": [
+    "Otvorite `Apps → Infrared → IR Intervalometer` i odaberite način fotoaparata Pentax, Canon, Nikon ili Sony.",
+    "Usmjerite IR LED Flippera prema fotoaparatu; zadano radi 2-sekundni tajmer, ili listajte postavke za intervale ubrzanog snimanja i serije.",
+    "Podržava 5V GPIO (`pin 1`) napajanje pri korištenju vanjskog IR odašiljača."
+  ],
+  "ir_raw_edit": [
+    "Otvorite `Apps → Infrared → IR RAW Edit` i odaberite `Select .ir file` iz `/ext/infrared` ili `Merge .ir signals`.",
+    "Pregledajte valni oblik, označite početnu i završnu točku tipkama sa strelicama za obrezivanje ili rezanje te dekodirajte ili spremite kao sirovu ili parsiranu `.ir` datoteku.",
+    "Prilagodite `Normalize jitter`, `Merge gap` i `Repeat` unutar `Config`."
+  ],
+  "ir_remote": [
+    "Spremite `.txt` datoteke mapiranja tipki u `/ext/infrared/remote` na SD kartici.",
+    "Otvorite `Apps → Infrared → IR Remote`, odaberite mapiranje i pritisnite ili držite tipke D-pada za slanje dodijeljenih IR/RAW signala.",
+    "Podržava 5V GPIO (`pin 1`) napajanje pri korištenju vanjskog IR odašiljača."
+  ],
+  "kelon_ac_remote": [
+    "Otvorite `Apps → Infrared → ACs → Kelon` i usmjerite IR LED Flippera prema klima-uređaju s protokolom Kelon.",
+    "Koristite D-pad i `OK` za podešavanje postavki i slanje IR naredbi.",
+    "Stanje daljinskog upravljača automatski se sprema u `/ext/apps_data/kelon_ac_remote/state.txt`."
+  ],
+  "kelvinator_ac_remote": [
+    "Otvorite `Apps → Infrared → ACs → Kelvinator` i usmjerite IR LED Flippera prema klima-uređaju s protokolom Kelvinator.",
+    "Koristite D-pad i `OK` za podešavanje postavki i slanje IR naredbi.",
+    "Stanje daljinskog upravljača automatski se sprema u `/ext/apps_data/kelvinator_ac_remote/state.txt`."
+  ],
+  "lg_ac_remote": [
+    "Otvorite `Apps → Infrared → ACs → LG` i usmjerite IR LED Flippera prema klima-uređaju s protokolom LG.",
+    "Koristite D-pad i `OK` za podešavanje postavki i slanje IR naredbi.",
+    "Stanje daljinskog upravljača automatski se sprema u `/ext/apps_data/lg_ac_remote/state.txt`."
+  ],
+  "lidar_emulator": [
+    "Otvorite `Apps → Infrared → LIDAR Emulator` i odaberite uzorak pod `Predefined GUNs`.",
+    "Otvorite `Settings` za odabir opcije `IR Output` (ugrađena IR LED ili vanjski GPIO `A7`, pin 2) i uključivanje `5V on GPIO`.",
+    "Usmjerite IR odašiljač prema ispitnom cilju i pritisnite `OK` za emitiranje impulsa."
+  ],
+  "midea_ac_remote": [
+    "Otvorite `Apps → Infrared → ACs → Midea` i usmjerite IR LED Flippera prema klima-uređaju s protokolom Midea.",
+    "Koristite D-pad i `OK` za podešavanje postavki i slanje IR naredbi.",
+    "Stanje daljinskog upravljača automatski se sprema u `/ext/apps_data/midea_ac_remote/state.txt`."
+  ],
+  "mitsubishi_ac_remote": [
+    "Otvorite `Apps → Infrared → ACs → Mitsubishi (Full)` i usmjerite IR LED Flippera prema klima-uređaju Mitsubishi.",
+    "Koristite D-pad i `OK` za podešavanje postavki i slanje IR naredbi.",
+    "Stanje daljinskog upravljača automatski se sprema u `/ext/apps_data/mitsubishi_ac_remote/state.txt`."
+  ],
+  "mitsubishi_ac_remote_new_protocol": [
+    "Otvorite `Apps → Infrared → ACs → Mitsubishi (New)` i usmjerite IR LED Flippera prema kompatibilnom klima-uređaju Mitsubishi.",
+    "Koristite D-pad i `OK` za podešavanje postavki i slanje IR naredbi.",
+    "Postavke se spremaju u `/ext/apps_data/mitsubishi_ac_remote_new_protocol/settings.txt`."
+  ],
+  "mitsubishi_ac_remote_old": [
+    "Otvorite `Apps → Infrared → ACs → Mitsubishi (Old)` i usmjerite IR LED Flippera prema kompatibilnom klima-uređaju Mitsubishi Electric.",
+    "Koristite D-pad i `OK` za podešavanje postavki i slanje IR naredbi.",
+    "Postavke se spremaju u `/ext/apps_data/mitsubishi_ac_remote_old/settings.txt`."
+  ],
+  "mitsubishi_heavy_ac_remote": [
+    "Otvorite `Apps → Infrared → ACs → MitsuHeavy` i usmjerite IR LED Flippera prema klima-uređaju s protokolom MitsuHeavy.",
+    "Koristite D-pad i `OK` za podešavanje postavki i slanje IR naredbi.",
+    "Stanje daljinskog upravljača automatski se sprema u `/ext/apps_data/mitsubishi_heavy_ac_remote/state.txt`."
+  ],
+  "neoclima_ac_remote": [
+    "Otvorite `Apps → Infrared → ACs → Neoclima` i usmjerite IR LED Flippera prema klima-uređaju s protokolom Neoclima.",
+    "Koristite D-pad i `OK` za podešavanje postavki i slanje IR naredbi.",
+    "Stanje daljinskog upravljača automatski se sprema u `/ext/apps_data/neoclima_ac_remote/state.txt`."
+  ],
+  "panasonic_ac_remote": [
+    "Otvorite `Apps → Infrared → ACs → Panasonic` i usmjerite IR LED Flippera prema klima-uređaju s protokolom Panasonic.",
+    "Koristite D-pad i `OK` za podešavanje postavki i slanje IR naredbi.",
+    "Stanje daljinskog upravljača automatski se sprema u `/ext/apps_data/panasonic_ac_remote/state.txt`."
+  ],
+  "pause_timer": [
+    "Otvorite `Apps → Infrared → Pause Timer` i podesite trajanje odbrojavanja za reklamnu stanku.",
+    "Usmjerite IR LED Flippera prema TV-u ili medijskom uređaju kako bi poslao naredbu za pauzu kada tajmer istekne.",
+    "Podržava 5V GPIO (`pin 1`) napajanje kada je spojen vanjski IR odašiljač."
+  ],
+  "flip_rob": [
+    "Otvorite `Apps → Infrared → R.O.B. Control` i usmjerite IR LED Flippera prema svom robotu Nintendo R.O.B. / Famicom Robot.",
+    "Koristite D-pad i `OK` za odabir i slanje naredbi kretanja robotu.",
+    "Pritisnite `Back` za izlaz."
+  ],
+  "samsung_ac_remote": [
+    "Otvorite `Apps → Infrared → ACs → Samsung (Full)` i usmjerite IR LED Flippera prema klima-uređaju s protokolom Samsung.",
+    "Koristite D-pad i `OK` za podešavanje postavki i slanje IR naredbi.",
+    "Stanje daljinskog upravljača automatski se sprema u `/ext/apps_data/samsung_ac_remote/state.txt`."
+  ],
+  "samsung_ac_remote_old": [
+    "Otvorite `Apps → Infrared → ACs → Samsung (Old)` i usmjerite IR LED Flippera prema klima-uređaju Samsung Electric.",
+    "Koristite D-pad i `OK` za podešavanje postavki i slanje IR naredbi.",
+    "Postavke se spremaju u `/ext/apps_data/samsung_ac_remote_old/settings.txt`."
+  ],
+  "tagtinker": [
+    "Otvorite `Apps → Infrared → TagTinker` za eksperimentiranje s IR naredbama na vlastitom ESL hardveru.",
+    "Odaberite `Change Page` ili `Diagnostic Page`, postavite `Page`, `Duration`/`Forever` i `Repeats`, zatim izaberite `>> Transmit <<`.",
+    "Konfigurirajte `Width`, `Height` i `Color` pomoću `>> Save <<`; datoteke aplikacije spremaju se u `/ext/apps_data/tagtinker`.",
+    "Po želji spojite prateći UART modul na `TX` (pin 13) / `RX` (pin 14)."
+  ],
+  "tcl_ac_remote": [
+    "Otvorite `Apps → Infrared → ACs → TCL` i usmjerite IR LED Flippera prema klima-uređaju s protokolom TCL.",
+    "Koristite D-pad i `OK` za podešavanje postavki i slanje IR naredbi.",
+    "Stanje daljinskog upravljača automatski se sprema u `/ext/apps_data/tcl_ac_remote/state.txt`."
+  ],
+  "timed_remote": [
+    "Otvorite `Apps → Infrared → Timed Remote` i odaberite `.ir` datoteku i naredbu iz `/ext/infrared`.",
+    "Postavite `Mode`, trajanje tajmera i `Repeat`, zatim odaberite `>> Start Timer <<`.",
+    "Držite Flipper usmjeren prema ciljnom uređaju dok odbrojavanje ne pokrene odašiljanje."
+  ],
+  "toshiba_ac_remote": [
+    "Otvorite `Apps → Infrared → ACs → Toshiba` i usmjerite IR LED Flippera prema klima-uređaju s protokolom Toshiba.",
+    "Koristite D-pad i `OK` za podešavanje postavki i slanje IR naredbi.",
+    "Stanje daljinskog upravljača automatski se sprema u `/ext/apps_data/toshiba_ac_remote/state.txt`."
+  ],
+  "xbox_controller": [
+    "Otvorite `Apps → Infrared → Xbox Controller` i usmjerite IR LED Flippera prema svojoj konzoli Xbox One.",
+    "Odaberite `Xbox One`, `Media` ili `Power` za slanje naredbi navigacije, reprodukcije ili napajanja konzole.",
+    "Pritisnite `Back` za povratak u izbornik ili izlaz."
+  ],
+  "flipper_xremote": [
+    "Otvorite `Apps → Infrared → XRemote` i odaberite spremljene `.ir` daljinske upravljače iz `/ext/infrared`.",
+    "Šaljite naredbe tipkama Flippera; konfiguracija i zamjenski nazivi nalaze se u `/ext/apps_data/flipper_xremote`.",
+    "Podržava 5V GPIO (`pin 1`) napajanje kada je spojen vanjski IR modul."
+  ],
+  "ai_composer": [
+    "Otvorite `Apps → Media → AI Composer` za generiranje novih melodija na uređaju pomoću neuronske mreže.",
+    "Odaberite ili kombinirajte osam ugrađenih stilova i pratite note na klavirskom prikazu uživo.",
+    "Spremite generirane melodije kao `.fmf` datoteke u `/ext/apps_data/ai_composer`."
+  ],
+  "atm": [
+    "Otvorite `Apps → Media → Players → ATM player` za reprodukciju Arduventure ATM chiptune glazbe.",
+    "Koristite D-pad i `OK` za upravljanje reprodukcijom te pritisnite `Back` za izlaz."
+  ],
+  "bpm_tapper": [
+    "Otvorite `Apps → Media → Instruments → BPM Tapper` za mjerenje tempa.",
+    "Pritišćite bilo koju tipku osim `Back` u ritmu; BPM se izračunava kao prosjek zadnjih 8 pritisaka.",
+    "Pritisnite `Back` za izlaz."
+  ],
+  "crypto_dict": [
+    "Otvorite `Apps → Media → Crypto Dictionary` za izvanmrežno pregledavanje pojmova kriptografije.",
+    "Koristite D-pad i `OK` za odabir stavki i čitanje definicija te pritisnite `Back` za povratak."
+  ],
+  "executor_keychain": [
+    "Otvorite `Apps → Media → Flipper Keyller` za pokretanje aplikacije Echo Keyller / Executor Keychain.",
+    "Koristite D-pad i `OK` za pokretanje interakcija na zaslonu te pritisnite `Back` za izlaz."
+  ],
+  "flizzer_tracker": [
+    "Otvorite `Apps → Media → Players → Flizzer Tracker` za skladanje ili reprodukciju 4-kanalnih chiptune melodija.",
+    "Koristite izbornik za `Load song`, `Save song`, `Load instrument`/`Save instrument`, `Copy`/`Paste`/`Cut`/`Clear` i `Help`.",
+    "Odaberite ugrađeni zvučnik ili vanjski GPIO `A6` (pin 3) putem `Settings` → `Audio output`.",
+    "Skladbe i instrumenti spremaju se u `/ext/apps_data/flizzer_tracker` i njegovu podmapu `instruments`."
+  ],
+  "morse_master": [
+    "Otvorite `Apps → Media → Morse Master` za pokretanje alata za učenje Morseove abecede.",
+    "Koristite D-pad i `OK` za odabir načina rada i vježbanje Morseovih nizova.",
+    "Pritisnite `Back` za povratak u izbornik ili izlaz."
+  ],
+  "mp3_player": [
+    "Kopirajte MP3 datoteke u `/ext/music` na SD kartici, zatim otvorite `Apps → Media → Players → MP3 Player`.",
+    "Reproducirajte zapise putem ugrađenog zvučnika, I2S pojačala MAX98357A ili filtriranog PAM8403.",
+    "Spojite vanjski audio hardver na GPIO `A4`/`A6`/`A7`/`B3` i 5V (`pin 1`); postavke se spremaju u `/ext/apps_data/mp3_player`."
+  ],
+  "music_beeper": [
+    "Otvorite `Apps → Media → Players → Music Beeper` za reprodukciju nota i `.fmf` melodija na ugrađenom zvučniku.",
+    "Koristite D-pad i `OK` za pokretanje nota ili melodija te pritisnite `Back` za izlaz."
+  ],
+  "ocarina": [
+    "Otvorite `Apps → Media → Instruments → Ocarina` za sviranje melodija putem zvučnika Flippera.",
+    "Koristite D-pad kao N64 C-tipke i `OK` umjesto tipke `A`.",
+    "Pritisnite `Back` za izlaz."
+  ],
+  "text2sam": [
+    "Otvorite `Apps → Media → Text to SAM` i unesite rečenicu na zaslonskoj tipkovnici.",
+    "Pritisnite `Back` (ili odaberite Save, zatim pritisnite `Back` na pregledu) kako bi SAM izgovorio tekst i zatvorio aplikaciju.",
+    "Kao ulazni tekst može poslužiti i `/ext/sam.txt` na SD kartici."
+  ],
+  "c_book": [
+    "Otvorite `Apps → Media → The C Prog. Language` za čitanje priručnika K&R C Programming Language.",
+    "Koristite D-pad i `OK` za pregled poglavlja i listanje stranica te pritisnite `Back` za povratak ili izlaz."
+  ],
+  "tuning_fork": [
+    "Otvorite `Apps → Media → Instruments → Tuning Fork` za reprodukciju referentnih tonova ugađanja na zvučniku.",
+    "Odaberite frekvencije glazbene vilice (`440Hz`, `432Hz`), znanstvene tonove (`256Hz`/`512Hz`/`1024Hz`) ili predloške za gitaru i bas.",
+    "Koristite `OK` za pokretanje ili zaustavljanje tona i `Back` za povratak."
+  ],
+  "usb_midi": [
+    "Spojite Flipper Zero na računalo putem USB-a i otvorite `Apps → Media → Instruments → USB Midi`.",
+    "Odaberite Flipper kao USB MIDI izlaz u svom DAW programu ili MIDI alatu za sviranje nota na zvučniku Flippera.",
+    "Pritisnite `Back` za izlaz iz USB MIDI načina."
+  ],
+  "video_player": [
+    "Spremite pretvorene video datoteke u `/ext/apps_data/video_player` na SD kartici.",
+    "Otvorite `Apps → Media → Players → Video Player`, odaberite datoteku i pokrenite video sa zvukom.",
+    "Podržava vanjski audio izlaz na GPIO pinu `A6` (pin 3)."
+  ],
+  "zero_tracker": [
+    "Otvorite `Apps → Media → Players → Zero Tracker` za reprodukciju ugrađene demo tracker skladbe.",
+    "Podržava GPIO izlaz na `C3` (pin 7); pritisnite `Back` za zaustavljanje reprodukcije i izlaz."
+  ],
+  "ami_tool": [
+    "Otvorite `Apps → NFC → Gaming → AmiTool` i odaberite `Read`, `Generate` (`Select by Name` ili `Select by Games`) ili `Blank Tag Emulation`.",
+    "Za odabranu stavku izaberite `Emulate`, `Write to Tag` (NTAG215), `Change UID`, `Usage Info` ili `Save to Storage` kao `.nfc`.",
+    "Držite stražnju stranu Flippera uz čitač konzole ili fizičku oznaku tijekom emulacije ili pisanja."
+  ],
+  "cfs_tag_writer_plus": [
+    "Otvorite `Apps → NFC → CFS Tag Writer+` i prislonite NFC oznaku CFS špule filamenta na stražnju stranu Flippera.",
+    "Koristite `Reading tags`, `Writing tags` (marka/materijal/boja/težina), `Clone & Edit`, `Dual tag (x2)` ili `Erasing`.",
+    "Upravljajte spremljenim `.nfc` oznakama i predlošcima špula u `Saved Tags` i `Template` unutar `/ext/apps_data/cfs_tag_writer_plus`."
+  ],
+  "iso15693_nfc_writer": [
+    "Otvorite `Apps → NFC → ISO 15693-3 NFC Writer` i prislonite ISO 15693-3 (NFC-V) oznaku na stražnju stranu Flippera.",
+    "Koristite `Read Single Block`, `Read Dump`, `Write Single Block`, `Write Dump` ili `FF to All Block` (`.txt` datoteke u `/ext/apps_data/ISO15693-3_Writer`).",
+    "Konfigurirajte `AFI`/`DSFID` ili zaključajte blokove putem `Lock Block`, `Lock All Blocks` i `Lock AFI` (zaključavanje je nepovratno)."
+  ],
+  "metroflip": [
+    "Otvorite `Apps → NFC → Metroflip` i prislonite podržanu karticu javnog prijevoza na stražnju stranu Flippera.",
+    "Odaberite podržani sustav (kao što su `Navigo`, `Opus`, `Rav-Kav`, `Troika`, `Charliecard` ili `RENFE`) ili obradite spremljenu `.nfc` datoteku.",
+    "Pregledajte dekodirane podatke kartice na zaslonu i pritisnite `Back` za povratak."
+  ],
+  "mfp_reader": [
+    "Otvorite `Apps → NFC → MIFARE → MFP Reader` i odaberite `Read card` dok držite MIFARE Plus SL3 karticu uz Flipper.",
+    "Pregledajte `Card Info` ili `View dump`, odaberite `Save` u `/ext/apps_data/mfp_reader` ili otvorite `Saved cards` za `Emulate` ili `Delete`.",
+    "Odaberite emulaciju `Writable` ili `Read-only (discard)`; kopije samo za emulaciju mogu se spremiti i u `/ext/mfp_emuonly`."
+  ],
+  "mifare_fuzzer": [
+    "Otvorite `Apps → NFC → MIFARE → Mifare Fuzzer` i odaberite `Classic 1k`, `Classic 4k`, `Ultralight` ili `From file` (`.nfc` u `/ext/nfc`).",
+    "Izaberite `Test Values`, `Random Values` ili `Load UIDs from file` (`.txt` popisi u `/ext/mifare_fuzzer`).",
+    "Prislonite Flipper na čitač za izmjenu emuliranih UID-ova i provjeru kako čitač reagira."
+  ],
+  "mtools": [
+    "Otvorite `Apps → NFC → MIFARE → MTools` i stavite MIFARE Classic, Ultralight ili ISO15693 magic oznaku na stražnju stranu Flippera.",
+    "Odaberite radnju za magic oznaku i učitajte `.nfc` kopije iz `/ext/nfc` pri zapisivanju ili kloniranju.",
+    "Držite oznaku mirno do završetka, zatim pritisnite `Back` za izlaz."
+  ],
+  "nfc_apdu_runner": [
+    "Spremite APDU skripte u `/ext/apps_data/nfc_apdu_runner` na SD kartici.",
+    "Otvorite `Apps → NFC → NFC APDU Runner` i odaberite `Load Script` za izbor skripte.",
+    "Prislonite ciljnu NFC karticu na stražnju stranu Flippera za izvođenje APDU naredbi i prikaz odgovora."
+  ],
+  "nfc_apdu_spy": [
+    "Otvorite `Apps → NFC → NFC Apdu Spy` za emulaciju ISO14443-4A / ISO-DEP kartice.",
+    "Odaberite ili uredite `.txt` profil u `/ext/apps_data/nfc_apdu_spy/profiles`, zatim prislonite Flipper uz telefon ili čitač.",
+    "Pratite APDU naredbe i odgovore uživo na zaslonu te pregledajte spremljene `.txt` zapise u `/ext/apps_data/nfc_apdu_spy`."
+  ],
+  "nfc_canary": [
+    "Otvorite `Apps → NFC → NFC Canary` i ostavite Flipper Zero na mjestu gdje želite pratiti aktivne NFC čitače.",
+    "Pričekajte alarm čim vanjski čitač pokuša očitati uređaj; događaji se zapisuju u `/ext/apps_data/nfc_canary/events.csv`."
+  ],
+  "nfc_comparator": [
+    "Otvorite `Apps → NFC → NFC Comparator` i odaberite `Compare Tools` ili `Finder Tools`.",
+    "Koristite `Select NFC Card` za odabir spremljene `.nfc` datoteke iz `/ext/nfc`, zatim pokrenite `Start Physical` ili `Start Digital` za provjeru podudaranja.",
+    "Omogućite `Recursive Search` i prilagodite opcije u `Settings` pri pretraživanju podmapa unutar `/ext/nfc`."
+  ],
+  "nfc_login": [
+    "Spojite Flipper Zero na računalo putem USB HID-a ili BLE HID-a, zatim otvorite `Apps → NFC → NFC Login`.",
+    "Koristite `Add NFC Card` za registraciju oznake, pregledajte unose u `List Cards` i odaberite `Start Scan` za prijavu prislanjanjem registrirane oznake.",
+    "Podesite ponašanje u `Settings`; `.kl` rasporedi tipkovnice učitavaju se iz `/ext/badusb/assets/layouts`, a podaci aplikacije nalaze se u `/ext/apps_data/nfc_login`."
+  ],
+  "nfc_playlist": [
+    "Otvorite `Apps → NFC → NFC Playlist`, odaberite `Create Playlist` ili `Edit playlist` i dodajte `.nfc` kopije iz `/ext/nfc/` na `.txt` popis.",
+    "Koristite `Move Item` i `Remove Line` za uređivanje stavki, zatim odaberite `Select playlist` za automatski prolazak kroz svaku karticu.",
+    "Prilagodite `Emulate time`, `Delay time` i `LED Indicator` u `Settings`; popisi se spremaju u `/ext/apps_data/nfc_playlist/playlists`."
+  ],
+  "nfc_stock_manager": [
+    "Otvorite `Apps → NFC → NFC Stock Manager` i odaberite `Scan tag` za dodavanje ili ažuriranje stavki zalihe prislanjanjem njihovih NFC oznaka.",
+    "Pregledajte `Inventory` za `Edit` ili `Delete` zapisa, ili upravljajte `.bin` bazama u `/ext/apps_data/nfc_stock_manager` putem `New database` i `Switch existing`.",
+    "Koristite `Select warehouse` za organizaciju zaliha, `Export CSV` za izvoz izvještaja ili `Reset stock to 0` / `Clear all inventory` za početak ispočetka."
+  ],
+  "passy": [
+    "Otvorite `Apps → NFC → Passport Reader` i unesite potrebne BAC podatke za autentifikaciju svoje putne isprave.",
+    "Prislonite stražnju stranu Flippera Zero ravno na elektroničku putovnicu ili eMRTD čip za autentifikaciju i čitanje putem NFC-a."
+  ],
+  "saflip": [
+    "Otvorite `Apps → NFC → Access → SaFlip` i odaberite `Read Card` za skeniranje kartice ključa, `Create` za izradu nove ili `Saved` za otvaranje `.nfc` datoteke.",
+    "Koristite `Edit`, `Change UID` ili `Info` za pregled i izmjenu polja, zatim odaberite `Emulate` ili `Write`.",
+    "Spremite rezultate u `/ext/nfc` pomoću `Save` ili `Save as NFC`."
+  ],
+  "seader": [
+    "Spojite kompatibilan SAM modul na Flipper Zero putem UART-a, zatim otvorite `Apps → NFC → Access → Seader`.",
+    "Komunicirajte sa SAM modulom putem sučelja aplikacije; opcijske APDU skripte mogu se spremiti u `/ext/apps_data/seader/script.apdu`."
+  ],
+  "seos": [
+    "Otvorite `Apps → NFC → Access → Seos Compatible` i odaberite `Read NFC`, `Start BLE Reader`, `Saved` ili `Saved (Seader)`.",
+    "Pokrenite `NFC Emulate`, `BLE Emulate Central`, `BLE Emulate Peripheral`, `Write` ili `Inspect` na učitanoj vjerodajnici.",
+    "Za vanjski hardver spojite `UART (TX 13 / RX 14)` ili `LPUART (C0 / C1)` s `5V GPIO (pin 1)`; Seader `.txt` datoteke učitavaju se iz `/ext/apps_data/seader`."
+  ],
+  "uk_mbirth_sonicare": [
+    "Otvorite `Apps → NFC → Sonicare Head ID`, odaberite `Read Brush Head` i prislonite glavu četkice Philips Sonicare na NFC antenu.",
+    "Odaberite `Write Brush Head` za ažuriranje ili poništavanje podataka o korištenju, ili `Add Manually` za ručni unos ID podataka glave četkice."
+  ],
+  "specter": [
+    "Otvorite `Apps → NFC → Specter` i pokrenite `Sweep - find it` za pasivno otkrivanje aktivnih 13.56 MHz polja ili `Fingerprint - type` za klasifikaciju čitača.",
+    "Podesite `Sensitivity`, `Survey time`, `Meter scale` i načine upozorenja (`Sound`, `Vibrate`, `LED`, `Stealth`) za skeniranje.",
+    "Omogućite `Save findings` za spremanje otkrića u `/ext/apps_data/specter/logbook.csv` i `logbook.txt`, ili obrišite povijest putem `Clear logbook...`."
+  ],
+  "ulc_brute": [
+    "Otvorite `Apps → NFC → MIFARE → UL-C Bruteforce` za pokretanje brute-force napada na autentifikacijski ključ krivotvorene MIFARE Ultralight C oznake.",
+    "Držite ciljnu Ultralight C karticu mirno na stražnjoj strani Flippera Zero dok skeniranje ne završi."
+  ],
+  "ulc_relay": [
+    "Otvorite `Apps → NFC → MIFARE → UL-C Relay` i na upit odaberite spremljenu `.nfc` datoteku iz `/ext/nfc`.",
+    "Slijedite korake na zaslonu za prosljeđivanje (relay) MIFARE Ultralight C autentifikacijske razmjene između kartice i čitača."
+  ],
+  "ulcfkey": [
+    "Otvorite `Apps → NFC → MIFARE → ULCFKey` i prislonite krivotvorenu MIFARE Ultralight C oznaku na NFC antenu Flippera Zero.",
+    "Radite s `.nfc` kopijama u `/ext/nfc`; korisnički ključevi i zapisi spremaju se u `/ext/nfc/assets/mf_ultralight_c_dict_user.nfc` i `/ext/nfc/.ulcfkey.log`."
+  ],
+  "ulcfkey_next": [
+    "Otvorite `Apps → NFC → MIFARE → ULCFKey (Next)` i prislonite krivotvorenu MIFARE Ultralight C oznaku na NFC antenu Flippera Zero.",
+    "Koristite `.nfc` datoteke u `/ext/nfc`; oporavljeni ključevi i zapisi spremaju se u `/ext/nfc/assets/mf_ultralight_c_dict_user.nfc` i `/ext/nfc/.ulcfkey.log`."
+  ],
+  "vb_migrate": [
+    "Otvorite `Apps → NFC → Gaming → VB Migration Assistant` i odaberite `Register Vital Bracelet` za spremanje svog uređaja putem NFC-a.",
+    "Odaberite spremljeni `.nfc` profil putem `Select Vital Bracelet` i slijedite upute za pojednostavljeni prijenos likova u VB Labu."
+  ],
+  "vk_thermo": [
+    "Otvorite `Apps → NFC → VK Thermo` i držite NFC antenu iznad svog VivoKey Thermo ili Temptress ISO15693 implantata (TMP112/117/119) za očitanje temperature.",
+    "Prebacujte se između praćenja više uređaja, povijesti i prikaza grafikona; `.csv` zapisi spremaju se u `/ext/apps_data/vk_thermo`.",
+    "Prilagodite `Temp Unit:`, `EH Timeout:`, `Vibro/Haptic:`, `Sound:` i `LED FX:` u izborniku postavki."
+  ],
+  "weebo": [
+    "Spremite NTAG215 `.bin` ili `.nfc` datoteke u `/ext/nfc` (ili `/ext/nfc/amiibo`), zatim otvorite `Apps → NFC → Gaming → Weebo`.",
+    "Odaberite `Saved` za izbor dumpa, zatim koristite `Emulate`, `Write`, `Duplicate` ili `Info` za pregled, izmjenu ili kloniranje oznake."
+  ],
+  "xiaomi_filter_reset": [
+    "Otvorite `Apps → NFC → Xiaomi Filter Reset` i odaberite `Check filter life` ili `Reset filter life`.",
+    "Prislonite stražnju stranu Flippera Zero na NFC oznaku filtra Xiaomi pročišćivača zraka dok postupak ne završi."
+  ],
+  "key_generator": [
+    "Otvorite `Apps → RFID → EM4100 Key generator` i odaberite postojeću EM4100 `.rfid` datoteku ključa iz `/ext/lfrfid`.",
+    "Generirajte izvedeni popis ključeva koji se sprema u `/ext/rfidfuzzer/generated.txt` za korištenje s aplikacijom RFID Fuzzer."
+  ],
+  "fdxb_maker": [
+    "Otvorite `Apps → RFID → FDX-B Maker` i odaberite `New` za izradu datoteke životinjskog mikročipa ili `Edit` za učitavanje postojeće `.rfid` datoteke.",
+    "Konfigurirajte `Animal bit`, `Retagging`, `RUDI bit`, `Data block`, `Visual start digit` i `Set user info`, zatim slijedite `Next` za spremanje u `/ext/lfrfid`."
+  ],
+  "kyberwrite": [
+    "Otvorite `Apps → RFID → KyberWrite` i prislonite EM4x05 kapsulu uz 125 kHz RFID antenu Flippera Zero.",
+    "Odaberite `Read Crystal` za pregled kristala, `Quick Change (color)` za promjenu koda boje ili `Full Init (new chip)` za inicijalizaciju novog čipa."
+  ],
+  "rfid_metal_detector": [
+    "Otvorite `Apps → RFID → RFID Metal Detector` za pokretanje detekcije metala kratkog dometa pomoću ugrađene 125 kHz RFID zavojnice.",
+    "Polako pomičite stražnju stranu Flippera Zero blizu površina i pratite reakciju na zaslonu kada metal uđe u polje zavojnice."
+  ],
+  "t5577_multiwriter": [
+    "Otvorite `Apps → RFID → T5577 MultiWriter` i koristite `Write first key`, `Write second key` i `Write third key` za zapis do tri EM4100 `.rfid` ključa na jedan T5577.",
+    "Pokrenite `Check tag` za provjeru zapisanih blokova i `Test tag` za brojanje 50 okvira te potvrdu da se svi programirani ključevi emitiraju.",
+    "Upravljajte zaštitom lozinkom putem `Password`, `Lock tag` i `Unlock tag` (napomena: čitači koji zahtijevaju uzastopne identične okvire odbit će oznake s više ključeva)."
+  ],
+  "t5577_writer": [
+    "Otvorite `Apps → RFID → T5577 Raw Writer` i odaberite `Config` za postavljanje sirovih konfiguracijskih i podatkovnih blokova T5577 ili `Load` za spremljeni predložak.",
+    "Prislonite T5577 125 kHz oznaku na stražnju stranu Flippera Zero i odaberite `Write`, ili `Save` za spremanje rasporeda blokova."
+  ],
+  "allstar_firefly": [
+    "Otvorite `Apps → Sub-GHz → Allstar Firefly` za dekodiranje ili emulaciju 9-bitnih ternarnih OOK signala za daljinske upravljače vrata Allstar Firefly 318ALD31K.",
+    "Snimite prijenos postojećeg daljinskog upravljača ili postavite 9-bitne ternarne sklopke na zaslonu za odašiljanje."
+  ],
+  "chief_cooker": [
+    "Otvorite `Apps → Sub-GHz → Chief Cooker` za komunikaciju s kompatibilnim bežičnim sous-vide i kuhinjskim RF uređajima.",
+    "Podaci postaja i postavke spremaju se u `/ext/apps_data/chief_cooker/stations` i `config.fff`; podržan je `5V GPIO (pin 1)` za vanjske RF module."
+  ],
+  "esubghz_chat": [
+    "Otvorite `Apps → Sub-GHz → Enhanced Sub-Ghz Chat`, odaberite način ključa (`No encryption`, `Password`, `Hex Key`, `Generate Key` ili `Read Key from NFC`) i unesite frekvenciju u Hz.",
+    "Unesite poruku (ili ostavite prazno za izravan ulaz u razgovor); pritisnite `Back` za novi unos i `Right` za prikaz heksadecimalnog ključa za uparivanje drugog Flippera.",
+    "U prikazu razgovora držite `OK` za zaključavanje tipkovnice i brzo triput pritisnite `Back` za otključavanje (`5V GPIO (pin 1)` je podržan za vanjske RF ploče)."
+  ],
+  "fmtx": [
+    "Kopirajte `.mp3` audio datoteke na SD karticu, zatim otvorite `Apps → Sub-GHz → FM TX`.",
+    "Odaberite zapis putem `Choose file`, podesite `Transmit frequency` u `Settings` i odaberite `Start` za emitiranje putem CC1101 FM-a."
+  ],
+  "freq_analyzer_ext": [
+    "Otvorite `Apps → Sub-GHz → Analyzers → Frequency Analyzer` i pritisnite tipku obližnjeg Sub-GHz odašiljača za mjerenje njegove frekvencije i jačine signala.",
+    "Po želji spojite vanjski CC1101 putem `SPI (A7 MOSI / A6 MISO / B3 SCK / A4 CS)` i `5V GPIO (pin 1)`; prilagođeni popisi učitavaju se iz `/ext/subghz/assets/setting_user`."
+  ],
+  "genie_record": [
+    "Otvorite `Apps → Sub-GHz → Genie Door Recorder` i podesite `Frequency` i `Genie File` u `Config`.",
+    "Odaberite `Learn` za izdvajanje kodova garažnog daljinskog upravljača Genie u `.GNE` datoteku, zatim `Send` za reprodukciju prema pogonu vrata.",
+    "Datoteke se spremaju u `/ext/apps_data` (`.txt` / `.GNE`), uz podršku GPIO `A7 (pin 2)` za signalni I/O."
+  ],
+  "fmf_to_sub": [
+    "Otvorite `Apps → Sub-GHz → Music to Sub-GHz Radio` i odaberite `Configure` za izbor `.fmf` (ili `.txt`) glazbenog izvora i postavki pretvorbe.",
+    "Pokrenite `Convert` za izvoz `.sub` radijske datoteke spremne za reprodukciju u `/ext/subghz/`."
+  ],
+  "meal_pager": [
+    "Otvorite `Apps → Sub-GHz → Restaurant Pager Trigger` i podesite `Pager Type:`, `Signal Repeat`, `Set First/Last Station` i `Set First/Last Pager` u `Settings`.",
+    "Odaberite `Send Data` za slanje ispitnih signala u odabranom rasponu (`5V GPIO (pin 1)` je podržan za vanjske RF ploče).",
+    "Podaci aplikacije i `.sub` datoteke spremaju se u `/ext/apps_data/meal_pager` i `/ext/subghz`."
+  ],
+  "shapshup": [
+    "Otvorite `Apps → Sub-GHz → Files → ShapShup` i odaberite RAW `.sub` snimku iz `/ext/subghz`.",
+    "Pregledajte snimljeni valni oblik signala na zaslonu radi analize impulsa prije odašiljanja ili uređivanja."
+  ],
+  "sub_analyzer": [
+    "Otvorite `Apps → Sub-GHz → Analyzers → Sub Analyzer` i odaberite `Select .sub file` za otvaranje spremljene Sub-GHz snimke.",
+    "Pregledajte izdvojena svojstva signala; pretraga KeeLoq ključeva čita `/ext/subghz/assets/keeloq_mfcodes` i `keeloq_mfcodes_user`."
+  ],
+  "sub_dup_finder": [
+    "Otvorite `Apps → Sub-GHz → Files → Sub Duplicate Finder`, odaberite mapu (zadano `/ext/subghz`) i izaberite `[Use this folder]`.",
+    "Odaberite `Find Duplicates` za pronalaženje i čišćenje dupliciranih `.sub` datoteka u toj mapi."
+  ],
+  "subghz_editor": [
+    "Otvorite `Apps → Sub-GHz → Files → Sub-GHz Editor` i odaberite `Open .sub File` za učitavanje spremljene snimke iz `/ext/subghz`.",
+    "Pregledajte `Proto:` i uredite `Freq:` (unaprijed postavljena ili prilagođena frekvencija) ili heksadecimalni `Key:` kod.",
+    "Odaberite `Save (Overwrite)` za izmjenu `.sub` datoteke na mjestu ili `Save As Copy` kako biste izvornik sačuvali netaknutim."
+  ],
+  "subghz_playlist_creator": [
+    "Otvorite `Apps → Sub-GHz → Files → Sub-GHz Playlist Creator` i odaberite `Create` za novi popis ili `Edit` za ažuriranje postojeće `.txt` liste.",
+    "Koristite `[+] Add file` za dodavanje `.sub` snimki iz `/ext/subghz`, zatim odaberite `[s] Save playlist` za spremanje u `/ext/subghz/playlist`."
+  ],
+  "subghz_signal_gen": [
+    "Otvorite `Apps → Sub-GHz → SubGHz Signal Generator` za podešavanje parametara ispitnog RF signala na zaslonu.",
+    "Pokrenite ili zaustavite odašiljanje prema potrebi (`5V GPIO (pin 1)` je podržan za vanjske RF module)."
+  ],
+  "crane_remote": [
+    "Otvorite `Apps → Sub-GHz → Telecrane Control` i odaberite `Sniff RC` za snimanje daljinskog upravljača ili `New RC from Serial` za ručnu izradu.",
+    "Odaberite spremljeni profil pod `My RCs` za slanje 2FSK okvira (848.93/850.92 MHz); profili se spremaju u `/ext/apps_data/crane_remote` (`5V GPIO (pin 1)` podržan)."
+  ],
+  "tpms_bridge": [
+    "Otvorite `Apps → Sub-GHz → Sensors → TPMS Bridge` za osluškivanje automobilskih signala tlaka u gumama kroz 39 podržanih protokola.",
+    "Pratite dolazna očitanja senzora za tlak u gumama, temperaturu i jačinu signala."
+  ],
+  "tpms": [
+    "Otvorite `Apps → Sub-GHz → Sensors → TPMS Reader`, odaberite `Read TPMS` i postavite `Frequency:`, `Hopping:` ili `Modulation:` (FSK/OOK) za prijem paketa senzora.",
+    "Za mirujuće senzore odaberite `Relearn` (ili `Relearn 125kHz`), prislonite stražnju stranu Flippera Zero uz ventil i pritisnite `Right` za 1-sekundni 125 kHz impuls buđenja.",
+    "Koristite `Lock Keyboard` tijekom praćenja (`5V GPIO (pin 1)` je podržan za vanjske Sub-GHz module)."
+  ],
+  "wmbuster": [
+    "Otvorite `Apps → Sub-GHz → Sensors → wM-Buster`, podesite `Mode` (T1/C1/T+C/S1), `Filter`, `Sort by` i `Module` u `Settings`, zatim pokrenite `Scan` (samo prijem).",
+    "Dodajte AES-128 mode 5 ključeve u `Keys` i omogućite `Log to SD` za spremanje snimki u `/ext/apps_data/wmbuster`.",
+    "Po želji spojite vanjski radio putem `SPI (A7 MOSI / A6 MISO / B3 SCK / A4 CS)` uz `5V GPIO (pin 1)`."
+  ],
+  "gps_rpc": [
+    "Povežite Flipper Zero s pratećim uređajem koji šalje lokaciju putem RPC-a, zatim otvorite `Apps → Tools → [RPC] GPS`.",
+    "Pratite GPS koordinate i ažuriranja lokacije uživo s povezanog uređaja."
+  ],
+  "analog_clock": [
+    "Otvorite `Apps → Tools → Clocks → Analog Clock` za prikaz točnog vremena na analognom brojčaniku.",
+    "Provjerite je li sistemski sat Flippera Zero točno podešen u postavkama i pritisnite `Back` za izlaz."
+  ],
+  "brainfuck": [
+    "Otvorite `Apps → Tools → Brainfuck` i odaberite `New` za pisanje koda ili `Open` za učitavanje skripte iz `/ext/brainfuck`.",
+    "Odaberite `Learn` za brzi podsjetnik na 8 Brainfuck naredbi i traku od 128 ćelija."
+  ],
+  "caesar_cipher": [
+    "Otvorite `Apps → Tools → Crypto → Caesar Cipher` i unesite tekst na zaslonskoj tipkovnici koristeći podvlake (`_`) umjesto razmaka.",
+    "Odaberite `Save`, zatim listajte kroz pomaknute rezultate za šifriranje ili dešifriranje poruke."
+  ],
+  "calculator": [
+    "Otvorite `Apps → Tools → Calculators → Calculator` i koristite zaslonsku tipkovnicu za izračun aritmetičkih izraza.",
+    "Dugo pritisnite `X` za `^` (potencija), `/` za `sqrt(` i `(` za `)` pri unosu potencija, korijena ili zagrada."
+  ],
+  "calendar": [
+    "Otvorite `Apps → Tools → Calendar` za pregled tekućeg mjeseca putem sata stvarnog vremena Flippera Zero.",
+    "Krećite se kroz datume i mjesece pomoću D-pada te pritisnite `Back` kada završite."
+  ],
+  "can_tools": [
+    "Otvorite `Apps → Tools → CAN Tools` i izradite signale u `DBC Maker` (`Create DBC` → `Generate & Save`), ili otvorite spremljene definicije u `DBC Files`.",
+    "Pregledajte ili izmijenite definicije pod `View DBC` (`View details`, `Edit`, `Delete`), pohranjene u `/ext/apps_data/can_tools`.",
+    "Odaberite `Decode Data` i izaberite `Manual frame` ili `Decode log` za dekodiranje CAN paketa pomoću spremljenih DBC signala."
+  ],
+  "flipper_chronometer": [
+    "Otvorite `Apps → Tools → Timers → Chronometer` za korištenje štoperice i mjerača krugova.",
+    "Pokrećite, pauzirajte, bilježite prolazna vremena i poništavajte mjerač putem kontrola na zaslonu."
+  ],
+  "combo_cracker": [
+    "Otvorite `Apps → Tools → Combo Cracker` i pročitajte `Tutorial` kako biste naučili pronaći točke zapinjanja brave.",
+    "Odaberite `Crack Lock` i unesite svoja mjerenja kako biste kombinaciju sveli na 8 ili manje pokušaja."
+  ],
+  "cntdown_tim": [
+    "Otvorite `Apps → Tools → Timers → Count Down Timer`, pritisnite `Left`/`Right` za odabir sati, minuta ili sekundi i `Up`/`Down` za podešavanje vrijednosti.",
+    "Pritisnite `OK` za pokretanje ili pauziranje odbrojavanja te dugo pritisnite `OK` za zaustavljanje i poništavanje."
+  ],
+  "counter": [
+    "Otvorite `Apps → Tools → Timers → Counter` za pokretanje brojanja na zaslonu.",
+    "Pritisnite `Up` za povećanje brojača i `Down` za smanjenje."
+  ],
+  "dcf77_clock_spoof": [
+    "Otvorite `Apps → Tools → Clocks → DCF77 Clock Spoof` i postavite vrijeme koje želite odašiljati.",
+    "Postavite DCF77 radijski sat blizu RFID antene Flippera Zero ili preuzmite lažirani izlaz na GPIO `A4 (pin 4)`."
+  ],
+  "dcf77": [
+    "Otvorite `Apps → Tools → Clocks → DCF77 Transmitter`, odaberite vremenski signal (`DCF77`, `WWVB`, `MSF`, `JJY`, `BPC`, `BSF` ili `HBG`) u `Signal & LF` i pritisnite `Start`.",
+    "Koristite `Advanced` za podešavanje opcija `Time warp` (pauza, unatrag ili promjena brzine vremena), `Tx Ratio` ili prilagođene LF frekvencije (`20–200 kHz`).",
+    "Omogućite `SubGHz` ili `Debug` izlaze (podesivi GPIO baseband/RF, LED, zujalica); postavke se spremaju u `/ext/apps_data/dcf77`."
+  ],
+  "flipbip": [
+    "Otvorite `Apps → Tools → Crypto → FlipBIP Crypto Wallet` za izradu ili uvoz BIP kripto novčanika na uređaju.",
+    "Upravljajte stavkama novčanika putem izbornika; datoteke novčanika spremaju se u `/ext/apps_data/flipbip`."
+  ],
+  "flip_crypt": [
+    "Otvorite `Apps → Tools → Crypto → FlipCrypt` i odaberite `Ciphers`, `Hashes`, `Other` ili `Decode Text`.",
+    "Unesite tekst za obradu, provjerite `Learn` za objašnjenja algoritama i pristupite spremljenim stavkama u `/ext/apps_data/flip_crypt/saved`."
+  ],
+  "flipp_pomodoro": [
+    "Otvorite `Apps → Tools → Timers → Flipp Pomodoro` za pokretanje vremenski ograničenih intervala rada i odmora.",
+    "Slijedite kontrole na zaslonu za pokretanje ili prijelaz na sljedeću fazu; postavke se spremaju u `/ext/apps_data/flipp_pomodoro/flipp_pomodoro.conf`."
+  ],
+  "trackerflipx": [
+    "Otvorite `Apps → Tools → Timers → Flipper Time Tracker` i odaberite `Create a new task` (`Name`, `Description`, `Price per Hour`) ili `Continue last task`.",
+    "Koristite `View tasks` za `Start`, `Stop`, `Edit`, `Mark as done` ili pregled `Stats` za istodobne zadatke.",
+    "Zapisi zadataka i trajanja spremaju se u `/ext/apps_data/trackerflipx/data.csv`."
+  ],
+  "flipper_wedge": [
+    "Otvorite `Apps → Tools → Flipper Wedge`, uđite u `Settings` i odaberite `Output:` (USB ili Bluetooth putem `Pair Bluetooth...`) te `KB Layout:`.",
+    "Odaberite jedan od 5 načina skeniranja (`Start Mode:`) i prislonite NFC ili RFID oznaku kako biste upisali njezin UID ili NDEF tekst kao HID unos tipkovnice.",
+    "Prilagodite `Byte Delimiter:`, `Append Enter:`, `NDEF Max Len:` i `Log to SD:` (zapisi se spremaju u `/ext/apps_data/flipper_wedge/scan_log.txt`; rasporedi u `layouts/`)."
+  ],
+  "fordradiocode": [
+    "Kopirajte `radiocodes.bin` iz izvornog repozitorija u `apps_data/fordradiocodes/radiocodes.bin` (ili `/ext/apps_data/fordradiocode` ako je potrebno).",
+    "Otvorite `Apps → Tools → Calculators → Ford Radio Codes` i unesite serijski broj `M` ili `V` vašeg Ford radija za generiranje koda za otključavanje."
+  ],
+  "fzreader": [
+    "Spremite `.epub` knjige na SD karticu, zatim otvorite `Apps → Tools → FZReader` i odaberite knjigu (podržava latinicu i ćirilicu).",
+    "Prilagodite veličinu fonta ili skačite po poglavljima/stranicama tijekom čitanja; vaš položaj sprema se automatski u `/ext/apps_data/fzreader/state.txt`."
+  ],
+  "hex_editor": [
+    "Otvorite `Apps → Tools → Editors → HEX Editor` i odaberite datoteku na SD kartici za pregled redak po redak.",
+    "Odaberite znak i pritisnite `OK` za izravnu izmjenu na uređaju (praktično za uređivanje `.nfc` kopija bez računala ili telefona)."
+  ],
+  "iconedit": [
+    "Otvorite `Apps → Tools → Editors → IconEdit` za izradu nove 1-bitne pikselne ikone ili uređivanje postojeće.",
+    "Crtajte piksele tipkama Flippera i spremite gotovu ikonu izravno na SD karticu."
+  ],
+  "key_copier": [
+    "Otvorite `Apps → Tools → Key Copier`, po potrebi pregledajte `Help` ili `Video Instruction` i odaberite profil ključa putem `Select Key Format`.",
+    "Odaberite `Measure` za snimanje i prikaz dubina zubaca cilindra, zatim koristite `Save` ili `Load` za spremanje i ponovno otvaranje profila ključeva."
+  ],
+  "flipper_letterbeacon": [
+    "Otvorite `Apps → Tools → Letter Beacon` i podesite slova ili brojeve te frekvencijski pojas (`125 kHz` ili `13.56 MHz`).",
+    "Pokrenite odašiljanje za emitiranje Morseova signala putem RFID ili NFC antene Flippera Zero."
+  ],
+  "morse_flipper": [
+    "Otvorite `Apps → Tools → Morse Flipper` i odaberite `Training` (`Listening`, `Straight key trainer`, `ICR`, `RX Callsigns`), `Free Practice`, `Flipper Radio` ili `Ham Keyer`.",
+    "Pratite učenje u `Progress`, provjerite `Help` ili dodajte prilagođene skupove u `/ext/apps_data/morse_flipper/flipper-cw-custom-characters.txt`.",
+    "Odaberite podesivi GPIO pin u `Settings` pri spajanju vanjskog hardvera za telegrafski ključ."
+  ],
+  "multi_counter": [
+    "Otvorite `Apps → Tools → Timers → Multi Counter` za upravljanje do 4 zasebna brojača za društvene igre.",
+    "Prebacujte se između 4 utora i povećavajte ili smanjujte svaki brojač izravno na zaslonu."
+  ],
+  "net_calculator": [
+    "Otvorite `Apps → Tools → Net Calculator` i koristite `Add host request` za unos potrebnog broja uređaja u svakoj podmreži.",
+    "Odaberite `Calculate` za izračun IPv4 VLSM podmreža ili `Reset` za brisanje svih zahtjeva."
+  ],
+  "nickname_generator": [
+    "Otvorite `Apps → Tools → NickName Generator` za generiranje nasumičnih nadimaka i korisničkih imena izravno na uređaju.",
+    "Generirajte nove prijedloge prema potrebi i pritisnite `Back` kada završite."
+  ],
+  "passgen": [
+    "Otvorite `Apps → Tools → Crypto → Password Generator` za izradu nasumične lozinke izravno na Flipperu Zero.",
+    "Prilagodite opcije na zaslonu ako su dostupne i generirajte novu lozinku dok ne dobijete željenu."
+  ],
+  "pomodoro_timer": [
+    "Otvorite `Apps → Tools → Timers → Pomodoro Timer` i odaberite `Classic: 25 work 5 rest`, `Long: 50 work 10 rest` ili `Sprint: 10 work 2 rest`.",
+    "Pratite vremenske cikluse rada i odmora uz zvučna upozorenja, ugrađeni prikaz sata i brojač rajčica."
+  ],
+  "programmercalc": [
+    "Otvorite `Apps → Tools → Calculators → Programmer Calculator` za programerske izračune na Flipperu Zero.",
+    "Unesite operande i odaberite operatore na zaslonu za izračun i pregled rezultata."
+  ],
+  "pulse_bpm": [
+    "Otvorite `Apps → Tools → Timers → Pulse BPM` dok mjerite puls.",
+    "Pritišćite u ritmu svakog otkucaja srca za prikaz BPM-a uživo; očitanje se automatski zaključava nakon 20 sekundi."
+  ],
+  "qrcode": [
+    "Spremite tekstualne datoteke sa sadržajem koji želite kodirati u `/ext/qrcodes` na svojoj SD kartici.",
+    "Otvorite `Apps → Tools → QR Code` i odaberite datoteku za prikaz njezina QR koda na zaslonu Flippera Zero."
+  ],
+  "resistors": [
+    "Otvorite `Apps → Tools → Calculators → Resistance calculator` i odaberite `3-bar`, `4-bar`, `5-bar` ili `6-bar resistor`.",
+    "Pritisnite `Left`/`Right` za pomicanje između prstenova i `Up`/`Down` za odabir boja; otpor, tolerancija i temperaturni koeficijent ažuriraju se uživo."
+  ],
+  "sd_info": [
+    "Otvorite `Apps → Tools → SD Info` za pregled kapaciteta, datotečnog sustava i hardverskih pojedinosti umetnute microSD kartice.",
+    "Pregledajte prikazane podatke i pritisnite `Back` za izlaz."
+  ],
+  "segment_clock": [
+    "Otvorite `Apps → Tools → Clocks → Segment Clock` za prikaz 7-segmentnog sata (12/24-satni format prati sistemske postavke).",
+    "Pritisnite `Up`/`Down` za svjetlinu; na najnižoj razini ponovno pritisnite `Down` za uključivanje prigušenog crvenog noćnog svjetla.",
+    "Pritisnite `Right` za postavljanje dnevnog alarma (bilo koja tipka ga utišava dok ostaje aktivan); postavke se spremaju u `/ext/apps_data/segment_clock/settings.save`."
+  ],
+  "telemetro": [
+    "Otvorite `Apps → Tools → Calculators → Telemeter` i pokrenite mjerenje kada ugledate bljesak munje ili pucnja.",
+    "Zaustavite mjerenje kada čujete grmljavinu ili prasak kako biste izračunali procijenjenu udaljenost na temelju vremenskog kašnjenja."
+  ],
+  "theme_manager": [
+    "Spremite tematske pakete animacija dupina u `/ext/animation_packs` ili `/ext/my_anims`, zatim otvorite `Apps → Tools → Theme Manager`.",
+    "Odaberite temu za instalaciju u `/ext/dolphin` ili `>> Restore Previous <<` za vraćanje iz `/ext/dolphin_backup`."
+  ],
+  "tone_gen": [
+    "Otvorite `Apps → Tools → Tone Generator` i odaberite `Adjust Tone` za podešavanje `Frequency` i `Volume`.",
+    "Odaberite `Play Tone` za reprodukciju zvuka i pregled njegova valnog oblika u `Wave Display`."
+  ],
+  "upython": [
+    "Kopirajte svoje MicroPython skripte na SD karticu, zatim otvorite `Apps → Tools → uPython`.",
+    "Odaberite datoteku skripte kako biste je preveli i izvršili izravno na Flipperu Zero."
+  ],
+  "vin_decoder": [
+    "Otvorite `Apps → Tools → Calculators → VIN decoder` i odaberite `Enter VIN`.",
+    "Unesite identifikacijski broj vozila (VIN) putem zaslonske tipkovnice za pregled dekodiranih podataka o vozilu."
+  ],
+  "zerofido": [
+    "Spojite Flipper Zero na računalo putem USB-a, zatim otvorite `Apps → Tools → ZeroFIDO`.",
+    "Registrirajte se ili prijavite na FIDO2 / WebAuthn stranici i potvrdite prisutnost korisnika na Flipperu Zero kada se to zatraži."
+  ],
+  "badusb_msc": [
+    "Spremite Ducky `.txt` skripte u `/ext/badusb` i otvorite `Apps → USB → BadUSB MSC` za pokretanje BadUSB-a uz izolirani FAT16 USB Mass Storage pogon.",
+    "Postavite `Connection`, `Keyboard Layout (global)` (`.kl`), `Storage Name`, USB deskriptore (`Set Manufacturer/Product Name`) ili BLE opcije u postavkama.",
+    "Upravljajte datotekama na izoliranom FAT16 pogonu pomoću ugrađenog upravitelja datoteka; podaci aplikacije nalaze se u `/ext/apps_data/badusb_msc`."
+  ],
+  "bc_scanner": [
+    "Spojite Flipper Zero na blagajnu ili računalo putem USB-a (ili `UART (TX 13 / RX 14)`), zatim otvorite `Apps → USB → BarCode ScannerE`.",
+    "Odaberite ili unesite vrijednosti barkoda na zaslonu za slanje emuliranih očitanja skenera radi POS testiranja."
+  ],
+  "bettermouse": [
+    "Spojite Flipper Zero putem USB-a, otvorite `Apps → USB → Better Mouse` i provjerite `Controls` za raspored tipki.",
+    "Otvorite `Mouse` za glatko ubrzanje, dijagonale i način pomicanja; prilagodite inerciju u `Settings` (sprema se u `/ext/apps_data/bettermouse/bettermouse.settings`)."
+  ],
+  "ccid_test": [
+    "Spojite Flipper Zero na računalo putem USB-a i otvorite `Apps → USB → CCID Emu` za emulaciju USB CCID čitača pametnih kartica.",
+    "Odaberite `Insert smartcard` za simulaciju umetanja ISO7816 T=0 kartice i `Remove smartcard` za izbacivanje."
+  ],
+  "controller_ducky": [
+    "Spremite `.txt` Ducky skripte za igre u `/ext/apps_data/controller_ducky/scripts`, spojite putem USB-a i otvorite `Apps → USB → Controller Ducky`.",
+    "Odaberite način kontrolera (Switch Pro, DualSense ili Xbox/XInput) za slanje kontrola uživo ili pokretanje automatiziranih skripti."
+  ],
+  "hidtransfer": [
+    "Spojite se putem USB-a, preuzmite prateći klijent iz izvornog repozitorija (ili koristite `Send Client`) i otvorite `Apps → USB → HID File Transfer`.",
+    "Odaberite `Send File` ili `Receive File` za prijenos datoteka putem USB HID-a, ili koristite `Debug Send` / `Debug Receive` za testiranje."
+  ],
+  "ldtoypad": [
+    "Spojite Flipper Zero putem USB-a na svoju LEGO Dimensions konzolu ili računalo, zatim otvorite `Apps → USB → LEGO Dimensions Toy Pad`.",
+    "Konfigurirajte `Skip vehicle selection / Minifig only mode` ili `Quick minifig switching` u `Config`, zatim odaberite `Emulate`."
+  ],
+  "usb_cdrom": [
+    "Spremite `.iso` slike diskova na SD karticu, spojite Flipper Zero putem USB-a i otvorite `Apps → USB → USB CD-ROM`.",
+    "Prema potrebi odaberite `Disc type` i izaberite `Insert disc` za montiranje `.iso` slike kao USB CD/DVD-ROM pogona."
+  ],
+  "usb_ccb": [
+    "Spojite Flipper Zero na računalo putem USB-a i otvorite `Apps → USB → USB Consumer Control`.",
+    "Provjerite `Help` za raspored kontrola, zatim odaberite `Start` za slanje USB HID potrošačkih/medijskih naredbi."
+  ],
+  "usb_floppy": [
+    "Spremite `.img` slike disketa od 720K ili 1.44M na SD karticu, spojite putem USB-a i otvorite `Apps → USB → USB Floppy`.",
+    "Postavite `Transport` i `Write protect`, zatim odaberite `Select disk image` za montiranje `.img` datoteke kao USB UFI disketnog pogona."
+  ],
+  "xinput_controller": [
+    "Spojite Flipper Zero na računalo ili kompatibilan uređaj putem USB-a i otvorite `Apps → USB → USB Game Controller`.",
+    "Koristite tipke Flippera za slanje emuliranih unosa XInput kontrolera računalu."
+  ],
+  "usb_hid_autofire": [
+    "Spojite Flipper Zero na računalo putem USB-a i otvorite `Apps → USB → USB HID Autofire`.",
+    "Pregledajte zaslon Help unutar aplikacije, podesite interval ponavljanja i uključite autofire za ponavljano slanje USB HID klikova ili pritisaka tipki."
+  ],
+  "zero_buster": [
+    "Spojite Flipper Zero putem USB-a i otvorite `Apps → USB → Zero Buster` za pokretanje ugrađenih HID tipkovničkih i serijskih predložaka.",
+    "Spremite prilagođene skripte u `/ext/apps_data/zero_buster/payloads` ili uredite `custom_hid.txt`; snimljeni izlazi spremaju se u `loot/`.",
+    "Datoteke rasporeda tipkovnice (`.kl`) učitavaju se iz `/ext/badusb/assets/layouts`."
+  ]
+}

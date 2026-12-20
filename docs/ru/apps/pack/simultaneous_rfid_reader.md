@@ -1,0 +1,45 @@
+---
+title: "Simultaneous UHF RFID Reader"
+description: "Многопоточный считыватель UHF RFID с поддержкой модулей M6E Nano, M7E Hecto и серии YRM1000. Считывание до 150 UHF-меток в секунду (со считывателями ThingMagic)."
+pack: extra
+category: "GPIO"
+appid: "simultaneous_rfid_reader"
+lastUpdated: false
+original: ["https://github.com/haffnerriley/Simultaneous-UHF-RFID-FlipperZero", "https://github.com/xMasterX/all-the-plugins/tree/dev/non_catalog_apps/simultaneous_rfid_reader"]
+---
+# Simultaneous UHF RFID Reader
+
+<div class="ul-pack-app-meta">
+  <span class="ul-pack-icon-chip"><img src="/pack/icons/simultaneous_rfid_reader.png" alt="" width="10" height="10" /></span>
+  <span class="ul-pack-badge extra">Extra-пак</span>
+  <span class="ul-pack-cat-pill">GPIO / UHF</span>
+</div>
+
+Многопоточный считыватель UHF RFID с поддержкой модулей M6E Nano, M7E Hecto и серии YRM1000. Считывание до 150 UHF-меток в секунду (со считывателями ThingMagic).
+
+| | |
+|---|---|
+| **Пак** | Extra-пак |
+| **Категория** | GPIO |
+| **Подпапка** | `UHF` |
+| **Путь на SD** | `/ext/apps/GPIO/UHF/simultaneous_rfid_reader.fap` |
+| **Автор** | @RileyHaffner |
+| **Версия** | `1.1.2` |
+| **Официальный каталог** | [Опубликовано автором](https://lab.flipper.net/apps/simultaneous_rfid_reader) |
+
+## Как пользоваться
+
+- Подключите UHF-считыватель ThingMagic M6E Nano, M7E Hecto или YRM1000 к UART Flipper (`TX` 13 / `RX` 14) и 5V (контакт 1).
+- Откройте `Apps → GPIO → UHF → Simultaneous UHF RFID Reader`, задайте параметры в `Configure` и выберите `Read` для инвентаризации меток.
+- Через `Saved` можно просматривать `Tag Data`, выполнять `Write`, `Lock`, `Kill`, `Rename` или `Delete`; сохранённые EPC хранятся в `/ext/apps_data/simultaneous_rfid_reader/`.
+
+## Как установить
+
+Предустановлено в сборке Unleashed e. Чтобы добавить в стандартную сборку или сборку c, скачайте Extra-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+
+## Ссылки
+
+- [Репозиторий автора](https://github.com/haffnerriley/Simultaneous-UHF-RFID-FlipperZero)
+- [Исходники пака (all-the-plugins)](https://github.com/xMasterX/all-the-plugins/tree/dev/non_catalog_apps/simultaneous_rfid_reader)
+- [Каталог Flipper Lab](https://lab.flipper.net/apps/simultaneous_rfid_reader)
+- [← Все приложения паков](/ru/apps/pack/)

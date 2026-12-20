@@ -1,0 +1,45 @@
+---
+title: "Stack Attack"
+description: "Spingi le casse, completa le file e non farti schiacciare. Remake del leggendario gioco per cellulari Siemens."
+pack: extra
+category: "Games"
+appid: "stack_attack"
+lastUpdated: false
+original: ["https://github.com/Negenii/flipper-stack-attack", "https://github.com/xMasterX/all-the-plugins/tree/dev/non_catalog_apps/stack_attack"]
+---
+# Stack Attack
+
+<div class="ul-pack-app-meta">
+  <span class="ul-pack-icon-chip"><img src="/pack/icons/stack_attack.png" alt="" width="10" height="10" /></span>
+  <span class="ul-pack-badge extra">Pacchetto Extra</span>
+  <span class="ul-pack-cat-pill">Giochi / Arcade</span>
+</div>
+
+Spingi le casse, completa le file e non farti schiacciare. Remake del leggendario gioco per cellulari Siemens.
+
+| | |
+|---|---|
+| **Pacchetto** | Pacchetto Extra |
+| **Categoria** | Giochi |
+| **Sottocartella** | `Arcade` |
+| **Percorso SD** | `/ext/apps/Games/Arcade/stack_attack.fap` |
+| **Autore** | @Negenii |
+| **Versione** | `1.0` |
+| **Catalogo ufficiale** | [Pubblicata dall'autore](https://lab.flipper.net/apps/stack_attack) |
+
+## Come usarla
+
+- Apri `Apps → Games → Arcade → Stack Attack` per giocare al gioco di casse in stile Siemens.
+- Usa il D-pad e `OK` per muoverti, saltare e spingere le casse formando righe complete senza farti schiacciare.
+- I record vengono salvati in `/ext/apps_data/stack_attack/hiscore.bin`.
+
+## Come ottenerla
+
+Preinstallata nella build e di Unleashed. Per aggiungerla a una build predefinita o c, scarica il pacchetto Extra dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+
+## Link
+
+- [Repository upstream](https://github.com/Negenii/flipper-stack-attack)
+- [Sorgente del pacchetto (all-the-plugins)](https://github.com/xMasterX/all-the-plugins/tree/dev/non_catalog_apps/stack_attack)
+- [Catalogo Flipper Lab](https://lab.flipper.net/apps/stack_attack)
+- [← Tutte le app dei pacchetti](/it/apps/pack/)

@@ -1,0 +1,43 @@
+---
+title: "LEGO Dimensions Toy Pad"
+description: "USB Toy Pad emulator za igru Lego Dimensions."
+pack: extra
+category: "USB"
+appid: "ldtoypad"
+lastUpdated: false
+original: ["https://github.com/SegerEnd/Flipper-Zero-LD-Toypad-Emulator", "https://github.com/xMasterX/all-the-plugins/tree/dev/non_catalog_apps/ld_toypad_emulator"]
+---
+# LEGO Dimensions Toy Pad
+
+<div class="ul-pack-app-meta">
+  <span class="ul-pack-icon-chip"><img src="/pack/icons/ldtoypad.png" alt="" width="10" height="10" /></span>
+  <span class="ul-pack-badge extra">Paket Extra</span>
+  <span class="ul-pack-cat-pill">USB</span>
+</div>
+
+USB Toy Pad emulator za igru Lego Dimensions.
+
+| | |
+|---|---|
+| **Paket** | Paket Extra |
+| **Kategorija** | USB |
+| **Putanja na SD kartici** | `/ext/apps/USB/ldtoypad.fap` |
+| **Autor** | Seger |
+| **Verzija** | `0.5` |
+| **Službeni katalog** | [Objavio autor](https://lab.flipper.net/apps/ldtoypad) |
+
+## Kako koristiti
+
+- Spojite Flipper Zero putem USB-a na svoju LEGO Dimensions konzolu ili računalo, zatim otvorite `Apps → USB → LEGO Dimensions Toy Pad`.
+- Konfigurirajte `Skip vehicle selection / Minifig only mode` ili `Quick minifig switching` u `Config`, zatim odaberite `Emulate`.
+
+## Kako preuzeti
+
+Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+
+## Poveznice
+
+- [Izvorni repozitorij](https://github.com/SegerEnd/Flipper-Zero-LD-Toypad-Emulator)
+- [Izvor paketa (all-the-plugins)](https://github.com/xMasterX/all-the-plugins/tree/dev/non_catalog_apps/ld_toypad_emulator)
+- [Flipper Lab katalog](https://lab.flipper.net/apps/ldtoypad)
+- [← Sve aplikacije iz paketa](/hr/apps/pack/)

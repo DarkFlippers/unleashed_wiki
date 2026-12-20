@@ -1,0 +1,233 @@
+{
+  "total": 395,
+  "base": 81,
+  "extra": 314,
+  "screens": 108,
+  "categories": [
+    {
+      "name": "Sub-GHz",
+      "slug": "subghz",
+      "count": 30
+    },
+    {
+      "name": "NFC",
+      "slug": "nfc",
+      "count": 36
+    },
+    {
+      "name": "RFID",
+      "slug": "rfid",
+      "count": 8
+    },
+    {
+      "name": "Infrared",
+      "slug": "infrared",
+      "count": 41
+    },
+    {
+      "name": "iButton",
+      "slug": "ibutton",
+      "count": 3
+    },
+    {
+      "name": "GPIO",
+      "slug": "gpio",
+      "count": 99
+    },
+    {
+      "name": "Bluetooth",
+      "slug": "bluetooth",
+      "count": 6
+    },
+    {
+      "name": "USB",
+      "slug": "usb",
+      "count": 15
+    },
+    {
+      "name": "Tools",
+      "slug": "tools",
+      "count": 52
+    },
+    {
+      "name": "Media",
+      "slug": "media",
+      "count": 20
+    },
+    {
+      "name": "Games",
+      "slug": "games",
+      "count": 85
+    }
+  ],
+  "ui": {
+    "en": {
+      "packSection": "App Packs",
+      "allPacks": "All Packs",
+      "basePack": "Base Pack",
+      "extraPack": "Extra Pack",
+      "backToApps": "← Back to Apps",
+      "categoriesTitle": "Categories",
+      "categories": {
+        "Sub-GHz": "Sub-GHz",
+        "NFC": "NFC",
+        "RFID": "RFID",
+        "Infrared": "Infrared",
+        "iButton": "iButton",
+        "GPIO": "GPIO",
+        "Bluetooth": "Bluetooth",
+        "USB": "USB",
+        "Tools": "Tools",
+        "Media": "Media",
+        "Games": "Games"
+      }
+    },
+    "ru": {
+      "packSection": "Паки приложений",
+      "allPacks": "Все паки",
+      "basePack": "Base-пак",
+      "extraPack": "Extra-пак",
+      "backToApps": "← Назад к приложениям",
+      "categoriesTitle": "Категории",
+      "categories": {
+        "Sub-GHz": "Sub-GHz",
+        "NFC": "NFC",
+        "RFID": "RFID",
+        "Infrared": "Инфракрасный порт",
+        "iButton": "iButton",
+        "GPIO": "GPIO",
+        "Bluetooth": "Bluetooth",
+        "USB": "USB",
+        "Tools": "Инструменты",
+        "Media": "Медиа",
+        "Games": "Игры"
+      }
+    },
+    "ua": {
+      "packSection": "Пакети застосунків",
+      "allPacks": "Усі пакети",
+      "basePack": "Base Pack",
+      "extraPack": "Extra Pack",
+      "backToApps": "← Назад до застосунків",
+      "categoriesTitle": "Категорії",
+      "categories": {
+        "Sub-GHz": "Sub-GHz",
+        "NFC": "NFC",
+        "RFID": "RFID",
+        "Infrared": "Інфрачервоний",
+        "iButton": "iButton",
+        "GPIO": "GPIO",
+        "Bluetooth": "Bluetooth",
+        "USB": "USB",
+        "Tools": "Інструменти",
+        "Media": "Медіа",
+        "Games": "Ігри"
+      }
+    },
+    "de": {
+      "packSection": "App-Packs",
+      "allPacks": "Alle Packs",
+      "basePack": "Base-Pack",
+      "extraPack": "Extra-Pack",
+      "backToApps": "← Zurück zu Apps",
+      "categoriesTitle": "Kategorien",
+      "categories": {
+        "Sub-GHz": "Sub-GHz",
+        "NFC": "NFC",
+        "RFID": "RFID",
+        "Infrared": "Infrarot",
+        "iButton": "iButton",
+        "GPIO": "GPIO",
+        "Bluetooth": "Bluetooth",
+        "USB": "USB",
+        "Tools": "Werkzeuge",
+        "Media": "Medien",
+        "Games": "Spiele"
+      }
+    },
+    "fr": {
+      "packSection": "Packs d'applications",
+      "allPacks": "Tous les packs",
+      "basePack": "Pack Base",
+      "extraPack": "Pack Extra",
+      "backToApps": "← Retour aux applications",
+      "categoriesTitle": "Catégories",
+      "categories": {
+        "Sub-GHz": "Sub-GHz",
+        "NFC": "NFC",
+        "RFID": "RFID",
+        "Infrared": "Infrarouge",
+        "iButton": "iButton",
+        "GPIO": "GPIO",
+        "Bluetooth": "Bluetooth",
+        "USB": "USB",
+        "Tools": "Outils",
+        "Media": "Médias",
+        "Games": "Jeux"
+      }
+    },
+    "es": {
+      "packSection": "Paquetes de aplicaciones",
+      "allPacks": "Todos los paquetes",
+      "basePack": "Paquete Base",
+      "extraPack": "Paquete Extra",
+      "backToApps": "← Volver a Aplicaciones",
+      "categoriesTitle": "Categorías",
+      "categories": {
+        "Sub-GHz": "Sub-GHz",
+        "NFC": "NFC",
+        "RFID": "RFID",
+        "Infrared": "Infrarrojos",
+        "iButton": "iButton",
+        "GPIO": "GPIO",
+        "Bluetooth": "Bluetooth",
+        "USB": "USB",
+        "Tools": "Herramientas",
+        "Media": "Multimedia",
+        "Games": "Juegos"
+      }
+    },
+    "it": {
+      "packSection": "Pacchetti app",
+      "allPacks": "Tutti i pacchetti",
+      "basePack": "Pacchetto Base",
+      "extraPack": "Pacchetto Extra",
+      "backToApps": "← Torna alle App",
+      "categoriesTitle": "Categorie",
+      "categories": {
+        "Sub-GHz": "Sub-GHz",
+        "NFC": "NFC",
+        "RFID": "RFID",
+        "Infrared": "Infrarossi",
+        "iButton": "iButton",
+        "GPIO": "GPIO",
+        "Bluetooth": "Bluetooth",
+        "USB": "USB",
+        "Tools": "Strumenti",
+        "Media": "Media",
+        "Games": "Giochi"
+      }
+    },
+    "hr": {
+      "packSection": "Paketi aplikacija",
+      "allPacks": "Svi paketi",
+      "basePack": "Paket Base",
+      "extraPack": "Paket Extra",
+      "backToApps": "← Natrag na Aplikacije",
+      "categoriesTitle": "Kategorije",
+      "categories": {
+        "Sub-GHz": "Sub-GHz",
+        "NFC": "NFC",
+        "RFID": "RFID",
+        "Infrared": "Infracrveno",
+        "iButton": "iButton",
+        "GPIO": "GPIO",
+        "Bluetooth": "Bluetooth",
+        "USB": "USB",
+        "Tools": "Alati",
+        "Media": "Mediji",
+        "Games": "Igre"
+      }
+    }
+  }
+}

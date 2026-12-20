@@ -1,0 +1,46 @@
+---
+title: "NFC APDU Runner"
+description: "Führt APDU-Befehle aus Skriptdateien aus."
+pack: extra
+category: "NFC"
+appid: "nfc_apdu_runner"
+lastUpdated: false
+original: ["https://github.com/SpenserCai/nfc_apdu_runner", "https://github.com/xMasterX/all-the-plugins/tree/dev/apps_source_code/nfc_apdu_runner"]
+---
+# NFC APDU Runner
+
+<div class="ul-pack-app-meta">
+  <span class="ul-pack-icon-chip"><img src="/pack/icons/nfc_apdu_runner.png" alt="" width="10" height="10" /></span>
+  <span class="ul-pack-badge extra">Extra-Pack</span>
+  <span class="ul-pack-cat-pill">NFC</span>
+</div>
+
+Führt APDU-Befehle aus Skriptdateien aus.
+
+![NFC APDU Runner-Screenshot auf dem Flipper Zero](/pack/screens/nfc_apdu_runner.png)
+
+| | |
+|---|---|
+| **Pack** | Extra-Pack |
+| **Kategorie** | NFC |
+| **SD-Pfad** | `/ext/apps/NFC/nfc_apdu_runner.fap` |
+| **Autor** | SpenserCai |
+| **Version** | `0.3` |
+| **Offizieller Katalog** | [Veröffentlicht von UFW](https://lab.flipper.net/apps/nfc_apdu_runner) |
+
+## Verwendung
+
+- Lege APDU-Skriptdateien in `/ext/apps_data/nfc_apdu_runner` auf der SD-Karte ab.
+- Öffne `Apps → NFC → NFC APDU Runner` und wähle über `Load Script` ein Skript aus.
+- Halte die Ziel-NFC-Karte an die Rückseite des Flippers, um die APDU-Befehle auszuführen und die Antworten anzuzeigen.
+
+## Bezug & Installation
+
+Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+
+## Links
+
+- [Upstream-Repository](https://github.com/SpenserCai/nfc_apdu_runner)
+- [Pack-Quelle (all-the-plugins)](https://github.com/xMasterX/all-the-plugins/tree/dev/apps_source_code/nfc_apdu_runner)
+- [Flipper Lab Katalog](https://lab.flipper.net/apps/nfc_apdu_runner)
+- [← Alle Pack-Apps](/de/apps/pack/)

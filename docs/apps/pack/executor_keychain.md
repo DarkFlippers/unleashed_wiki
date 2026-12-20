@@ -1,0 +1,43 @@
+---
+title: "Flipper Keyller"
+description: "Echo Keyller/Executor Keychain."
+pack: extra
+category: "Media"
+appid: "executor_keychain"
+lastUpdated: false
+original: ["https://github.com/EstebanFuentealba/Flipper-Keyller.git", "https://github.com/xMasterX/all-the-plugins/tree/dev/non_catalog_apps/flipper-keyller"]
+---
+# Flipper Keyller
+
+<div class="ul-pack-app-meta">
+  <span class="ul-pack-icon-chip"><img src="/pack/icons/executor_keychain.png" alt="" width="10" height="10" /></span>
+  <span class="ul-pack-badge extra">Extra Pack</span>
+  <span class="ul-pack-cat-pill">Media</span>
+</div>
+
+Echo Keyller/Executor Keychain.
+
+| | |
+|---|---|
+| **Pack** | Extra Pack |
+| **Category** | Media |
+| **SD path** | `/ext/apps/Media/executor_keychain.fap` |
+| **Author** | Esteban Fuentealba |
+| **Version** | `0.1` |
+| **Official Catalog** | [Published by Author](https://lab.flipper.net/apps/executor_keychain) |
+
+## How to use
+
+- Open `Apps → Media → Flipper Keyller` to launch the Echo Keyller / Executor Keychain app.
+- Use the D-pad and `OK` to trigger on-screen interactions and press `Back` to exit.
+
+## How to get it
+
+Preinstalled in the Unleashed e build. To add it to a default or c build, download the Extra pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+
+## Links
+
+- [Upstream repository](https://github.com/EstebanFuentealba/Flipper-Keyller.git)
+- [Pack source (all-the-plugins)](https://github.com/xMasterX/all-the-plugins/tree/dev/non_catalog_apps/flipper-keyller)
+- [Flipper Lab Catalog](https://lab.flipper.net/apps/executor_keychain)
+- [← All Pack Apps](/apps/pack/)

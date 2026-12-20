@@ -1,0 +1,43 @@
+---
+title: "CCID Emu"
+description: "Emulates a USB smart card reader (CCID) with an ISO7816 T=0 card."
+pack: extra
+category: "USB"
+appid: "ccid_test"
+lastUpdated: false
+original: ["https://github.com/kidbomb/flipper-ccid-app", "https://github.com/xMasterX/all-the-plugins/tree/dev/non_catalog_apps/flipper_ccid_app"]
+---
+# CCID Emu
+
+<div class="ul-pack-app-meta">
+  <span class="ul-pack-icon-chip"><img src="/pack/icons/ccid_test.png" alt="" width="10" height="10" /></span>
+  <span class="ul-pack-badge extra">Extra Pack</span>
+  <span class="ul-pack-cat-pill">USB</span>
+</div>
+
+Emulates a USB smart card reader (CCID) with an ISO7816 T=0 card.
+
+| | |
+|---|---|
+| **Pack** | Extra Pack |
+| **Category** | USB |
+| **SD path** | `/ext/apps/USB/ccid_test.fap` |
+| **Author** | Filipe Rodrigues |
+| **Version** | `1.0` |
+| **Official Catalog** | [Published by Author](https://lab.flipper.net/apps/ccid_test) |
+
+## How to use
+
+- Plug the Flipper Zero into a host over USB and open `Apps → USB → CCID Emu` to emulate a USB CCID smart card reader.
+- Choose `Insert smartcard` to simulate inserting an ISO7816 T=0 card and `Remove smartcard` to eject it.
+
+## How to get it
+
+Preinstalled in the Unleashed e build. To add it to a default or c build, download the Extra pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+
+## Links
+
+- [Upstream repository](https://github.com/kidbomb/flipper-ccid-app)
+- [Pack source (all-the-plugins)](https://github.com/xMasterX/all-the-plugins/tree/dev/non_catalog_apps/flipper_ccid_app)
+- [Flipper Lab Catalog](https://lab.flipper.net/apps/ccid_test)
+- [← All Pack Apps](/apps/pack/)

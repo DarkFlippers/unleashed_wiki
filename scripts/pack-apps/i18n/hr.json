@@ -1,0 +1,1639 @@
+{
+  "ui": {
+    "packSection": "Paketi aplikacija",
+    "allPacks": "Svi paketi",
+    "basePack": "Paket Base",
+    "extraPack": "Paket Extra",
+    "backToApps": "← Natrag na Aplikacije",
+    "backToPack": "← Sve aplikacije iz paketa",
+    "browserTitle": "Katalog paketa aplikacija",
+    "browserIntro": "Pregledajte svih {total} aplikacija zajednice uključenih u Unleashed pakete Base ({base}) i Extra ({extra}).",
+    "searchPlaceholder": "Filtriraj po nazivu, opisu, autoru ili ID-u aplikacije…",
+    "showingCount": "Prikazano {shown} od {total} aplikacija",
+    "noResults": "Nijedna aplikacija ne odgovara filtru.",
+    "resetFilters": "Poništi filtre",
+    "onlyWithScreenshots": "Samo sa snimkom zaslona",
+    "categoriesTitle": "Kategorije",
+    "allCategories": "Sve",
+    "baseNote": "Uključeno u zadanu Unleashed inačicu i e inačicu.",
+    "extraNote": "Uključeno u e inačicu ili ručna instalacija iz all-the-plugins.",
+    "fieldPack": "Paket",
+    "fieldCategory": "Kategorija",
+    "fieldSubcategory": "Podmapa",
+    "fieldAuthor": "Autor",
+    "fieldVersion": "Verzija",
+    "fieldPath": "Putanja na SD kartici",
+    "fieldCatalog": "Službeni katalog",
+    "catalogOfficial": "Službeni (OFW)",
+    "catalogUfw": "Objavio UFW",
+    "catalogAuthor": "Objavio autor",
+    "catalogNone": "Nije u službenom katalogu",
+    "notesHeading": "Napomene paketa",
+    "guideHeading": "Detaljan vodič",
+    "guideLinkText": "Pročitajte potpuni wiki vodič za ovu aplikaciju",
+    "installHeading": "Kako preuzeti",
+    "installBase": "Predinstalirano u zadanoj Unleashed inačici i e inačici. Za zasebnu instalaciju preuzmite paket Base iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.",
+    "installExtra": "Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.",
+    "linksHeading": "Poveznice",
+    "linkUpstream": "Izvorni repozitorij",
+    "linkPackSource": "Izvor paketa (all-the-plugins)",
+    "linkCatalog": "Flipper Lab katalog",
+    "screenHeading": "Snimka zaslona",
+    "screenAlt": "Snimka zaslona aplikacije {name} na Flipper Zero",
+    "categories": {
+      "Sub-GHz": "Sub-GHz",
+      "NFC": "NFC",
+      "RFID": "RFID",
+      "Infrared": "Infracrveno",
+      "iButton": "iButton",
+      "GPIO": "GPIO",
+      "Bluetooth": "Bluetooth",
+      "USB": "USB",
+      "Tools": "Alati",
+      "Media": "Mediji",
+      "Games": "Igre"
+    }
+  },
+  "apps": {
+    "ble_spam": {
+      "desc": "Preplavljuje BLE oglasne pakete kako bi izazvao neželjene i naporne skočne prozore i obavijesti.",
+      "notes": ""
+    },
+    "camera_suite": {
+      "desc": "Aplikacija za upravljanje kamerom za modul Flipper Zero ESP32-CAM.",
+      "notes": ""
+    },
+    "esp32_wifi_marauder": {
+      "desc": "Zahtijeva povezanu razvojnu ploču s firmverom Marauder. Pogledajte upute za instalaciju autora UberGuidoZ.",
+      "notes": "Spremanje .pcap datoteka na microSD karticu Flippera (tcpassos) -> Samo s prilagođenim Marauder firmverom (potrebno je odkomentirati \"#define WRITE_PACKETS_SERIAL\" u configs.h u Marauder firmveru i prevesti firmver za Wi-Fi ploču) ili preuzmite unaprijed prevedenu inačicu -> esp32_marauder_ver_flipper_sd_serial.bin."
+    },
+    "esp8266_deauther": {
+      "desc": "Sučelje za modul DSTIKE Deauther temeljeno na ESP8266.",
+      "notes": ""
+    },
+    "i2ctools": {
+      "desc": "Skup I2C alata za Flipper Zero.",
+      "notes": "C0 -> SCL / C1 -> SDA / GND -> GND."
+    },
+    "gpio_sentry_safe": {
+      "desc": "Aplikacija koja iskorištava ranjivost za otvaranje elektroničkih sefova Sentry Safe i Master Lock bez PIN koda putem UART pinova.",
+      "notes": ""
+    },
+    "hc_sr04": {
+      "desc": "Čitač ultrazvučnog senzora udaljenosti HC-SR(04).",
+      "notes": "(izvorni autor Sanqui) - Povezivanje -> (5V -> VCC) / (GND -> GND) / (13\\."
+    },
+    "gps_nmea": {
+      "desc": "Radi s GPS modulima putem UART sučelja koristeći NMEA protokol.",
+      "notes": "radi s modulom `NMEA 0183` putem UART-a (pinovi 13TX, 14RX, GND na Flipperu)."
+    },
+    "nrf24_mouse_jacker": {
+      "desc": "Radi zajedno s aplikacijom NRF24 Sniffer za izvođenje MouseJack napada.",
+      "notes": ""
+    },
+    "nrf24_sniffer": {
+      "desc": "Hvata adrese za korištenje s aplikacijom NRF24 Mouse Jacker pri izvođenju MouseJack napada.",
+      "notes": ""
+    },
+    "vgm_air_mouse": {
+      "desc": "Koristite Flipper Zero s IMU senzorom modula Video Game Module kao bežični USB ili Bluetooth zračni miš.",
+      "notes": ""
+    },
+    "video_game_module_tool": {
+      "desc": "Samostalni alat za instalaciju i ažuriranje firmvera modula Video Game Module.",
+      "notes": "autor gsurkov."
+    },
+    "wifi_scanner": {
+      "desc": "Sučelje za Wi-Fi skener modul temeljeno na ESP8266.",
+      "notes": ""
+    },
+    "avr_isp": {
+      "desc": "Aplikacija za programiranje (flashing) AVR mikrokontrolera.",
+      "notes": ""
+    },
+    "dap_link": {
+      "desc": "Omogućuje korištenje Flippera kao debug sonde za ARM uređaje, implementira CMSIS-DAP protokol.",
+      "notes": ""
+    },
+    "flip_tdi": {
+      "desc": "Emulator FTDI232H za Flipper Zero.",
+      "notes": "autor Skorpionm."
+    },
+    "lightmeter": {
+      "desc": "Svjetlomjer za fotografiju.",
+      "notes": ""
+    },
+    "nearby_files": {
+      "desc": "Preglednik datoteka s GPS podrškom koji prikazuje datoteke poredane po udaljenosti od vaše trenutne lokacije.",
+      "notes": "S opcijom dodavanja u datoteku i postavkama GPS brzine prijenosa (baudrate)."
+    },
+    "signal_generator": {
+      "desc": "Upravljajte GPIO pinovima za generiranje digitalnih signala.",
+      "notes": ""
+    },
+    "spi_mem_manager": {
+      "desc": "Aplikacija za čitanje i pisanje SPI memorijskih čipova serije 25.",
+      "notes": ""
+    },
+    "swd_probe": {
+      "desc": "ARM SWD (Single Wire Debug) sonda.",
+      "notes": ""
+    },
+    "unitemp": {
+      "desc": "Univerzalni čitač senzora temperature.",
+      "notes": "DHT11/22, DS18B20, BMP280, HTU21x i drugi."
+    },
+    "uart_terminal": {
+      "desc": "Upravljajte raznim uređajima putem Flipper Zero UART sučelja.",
+      "notes": "Novi način rada i druga poboljšanja autora @rnadyrshin."
+    },
+    "game_2048": {
+      "desc": "Igrajte inačicu igre 2048 na uređaju Flipper Zero.",
+      "notes": ""
+    },
+    "air_arkanoid": {
+      "desc": "Igra Arkanoid koja podržava senzor pokreta modula Video Game Module.",
+      "notes": "autor DrZlo13."
+    },
+    "arkanoid": {
+      "desc": "Klasična arkadna igra razbijanja cigli: odbijajte lopticu palicom kako biste očistili sve blokove.",
+      "notes": "refaktorirao xMasterX, izvorni autor gotnull."
+    },
+    "blackjack": {
+      "desc": "Igrajte Blackjack (21) izravno na zaslonu Flipper Zero protiv djelitelja.",
+      "notes": ""
+    },
+    "bomberduck": {
+      "desc": "Igra Bomberduck (Bomberman).",
+      "notes": ""
+    },
+    "doom": {
+      "desc": "Kako tradicija nalaže, Doom se prenosi na gotovo svaki mogući ugradbeni elektronički uređaj.",
+      "notes": "izvorni autor p4nic4ttack."
+    },
+    "flappy_bird": {
+      "desc": "Arkadna igra Flappy Bird: pritiskajte tipku kako biste letjeli kroz prolaze između cijevi.",
+      "notes": ""
+    },
+    "game15": {
+      "desc": "Klasična klizna slagalica 15: posložite numerirane pločice po redu.",
+      "notes": ""
+    },
+    "heap_defence": {
+      "desc": "Igra Heap Defence s hackathona (poznata i kao Stack Attack).",
+      "notes": "prilagodio za najnoviji firmver xMasterX, izvorni autori wquinoa i Vedmein."
+    },
+    "jetpack_joyride": {
+      "desc": "Beskrajna bočna trkaća igra nadahnuta igrom Jetpack Joyride: izbjegavajte prepreke i skupljajte novčiće.",
+      "notes": ""
+    },
+    "minesweeper_redux": {
+      "desc": "Implementacija igre Minesweeper za Flipper Zero.",
+      "notes": "Stara verzija autora @panki27 objavljena je u službenom katalogu i bit će zamijenjena redux verzijom autora @squee72564."
+    },
+    "solitaire": {
+      "desc": "Kartaška igra pasijans (Klondike Solitaire).",
+      "notes": ""
+    },
+    "tetris": {
+      "desc": "Klasična slagalica padajućih blokova s rotacijom, čišćenjem redaka i praćenjem rezultata.",
+      "notes": ""
+    },
+    "tictactoe": {
+      "desc": "Igra Križić-kružić za 2 igrača na jednom uređaju.",
+      "notes": "refaktorirao xMasterX, izvorni autor gotnull."
+    },
+    "zombiez": {
+      "desc": "Obranite svoje zidine od zombija.",
+      "notes": "izvorni autor Dooskington."
+    },
+    "flipper_share_ir": {
+      "desc": "Izravan prijenos datoteka između Flipper uređaja putem infracrvene veze.",
+      "notes": ""
+    },
+    "ir_scope": {
+      "desc": "Aplikacija koja omogućuje pregled dolaznih infracrvenih (IR) signala.",
+      "notes": ""
+    },
+    "metronome": {
+      "desc": "Vizualni i zvučni metronom s podesivim BPM tempom i mjerama takta.",
+      "notes": ""
+    },
+    "morse_code": {
+      "desc": "Jednostavan tumač Morseove abecede.",
+      "notes": ""
+    },
+    "music_player": {
+      "desc": "Reproducirajte chiptune melodije u Flipper Music Format (.fmf) sa SD kartice putem zvučnika.",
+      "notes": ""
+    },
+    "wav_player": {
+      "desc": "Audio reproduktor za WAV datoteke; preporučuje se pretvorba u neoznačeni 8-bitni PCM stereo, ali može raditi i s drugim formatima.",
+      "notes": "Ispravio i poboljšao LTVA1 -> Također šalje zvuk na pin `PA6` `3(A6)`."
+    },
+    "filter_scout": {
+      "desc": "Emulira ključ iz .nfc zapisa i prikazuje koje filtre protiv kloniranja čitač pokreće te koje oznake prolaze kroz njih. Čitači Vizit (Ultralight EV1) i Iron Logic (MIFARE Classic). Test tag pokreće filtre Vizit ili Iron Logic čitača na oznaci.",
+      "notes": "Emulirajte ključ iz .nfc zapisa i vidite koje filtre protiv kloniranja pokreće čitač Vizit ili Iron Logic te koje oznake prolaze. Test tag pokreće filtre Vizit ili Iron Logic čitača na oznaci."
+    },
+    "flipper_share_nfc": {
+      "desc": "Izravan prijenos datoteka između Flipper uređaja putem NFC-a.",
+      "notes": ""
+    },
+    "picopass": {
+      "desc": "Aplikacija za komunikaciju s PicoPass (iClass) oznakama.",
+      "notes": ""
+    },
+    "mfc_editor": {
+      "desc": "Aplikacija za pregledavanje i uređivanje MIFARE Classic .nfc datoteka.",
+      "notes": "uređivanje zapisa izravno na Flipperu."
+    },
+    "nfc_eink": {
+      "desc": "Aplikacija za emulaciju i pisanje na NFC E-Ink zaslone i oznake.",
+      "notes": "autor RebornedBrain."
+    },
+    "nfc_magic": {
+      "desc": "Aplikacija za pisanje na NFC oznake s promjenjivim sektorom 0.",
+      "notes": ""
+    },
+    "nfc_maker": {
+      "desc": "Izrađujte NFC datoteke za Bluetooth MAC adrese, kontakte, poveznice, e-poštu, telefonske brojeve, tekst i Wi-Fi mreže.",
+      "notes": "izrada oznaka s URL-ovima, Wi-Fi podacima i drugim sadržajem."
+    },
+    "sniffer_card": {
+      "desc": "Čita tragove MIFARE Classic provjere autentičnosti koje je kartica Super Sniffer prikupila s čitača i sprema ih kao MFKey32 nonce vrijednosti za oporavak ključeva u aplikaciji MFKey.",
+      "notes": "Čita MIFARE Classic provjere autentičnosti koje je Super Sniffer kartica uhvatila s čitača, prosljeđuje ih aplikaciji MFKey kao nonce vrijednosti i omogućuje postavljanje UID-a kartice."
+    },
+    "fuzzer_rfid": {
+      "desc": "Fuzzer alat za LF RFID čitače.",
+      "notes": "izvorni autori Ganapati i xMasterX."
+    },
+    "varta": {
+      "desc": "Aplikacija za rad s ključevima i čitačima Varta-M.",
+      "notes": "Čitanje, prepoznavanje i emulacija portafonskih ključeva Варта-М (Varta-M), rekonstrukcija ispravnog ključa iz broja na privjesku i provjera što čitač zahtijeva."
+    },
+    "flipper_share": {
+      "desc": "Izravan prijenos datoteka između Flipper uređaja putem Sub-GHz veze.",
+      "notes": ""
+    },
+    "pocsag_pager": {
+      "desc": "Primanje i slanje POCSAG 512/1200/2400 poruka na frekvencijama koje podržava CC1101.",
+      "notes": "Poboljšani dekoder autora htotoo."
+    },
+    "proto_pirate": {
+      "desc": "Dekodiranje Sub-GHz signala daljinskih ključeva automobila.",
+      "notes": "Alat za analizu privjesaka koji može dekodirati i dekriptirati ključeve (bez emulacije)."
+    },
+    "protoview": {
+      "desc": "Alat za otkrivanje, vizualizaciju, uređivanje i ponovnu reprodukciju digitalnih signala.",
+      "notes": ""
+    },
+    "radio_scanner": {
+      "desc": "Skenira frekvencije dostupne čipu CC1101 i reproducira ih putem zvučnika kako biste ih mogli čuti.",
+      "notes": ""
+    },
+    "spectrum_analyzer": {
+      "desc": "Prikazuje spektrogram za vizualni prikaz RF signala u vašoj okolini.",
+      "notes": "Ultra Narrow način rada, neuzastopno skeniranje kanala i brojna poboljšanja autora @ALEEF02 i @LittleHelper00."
+    },
+    "subghz_bruteforcer": {
+      "desc": "Sub-GHz BruteForcer iz Unleashed firmvera.",
+      "notes": "izvorni autori Ganapati i xMasterX."
+    },
+    "subghz_playlist": {
+      "desc": "Radi s popisom Sub-GHz datoteka iz .txt datoteke koja sadrži putanje do ciljnih datoteka.",
+      "notes": "Prerada za podršku svim vrstama ključeva autora @xMasterX."
+    },
+    "subghz_scheduler": {
+      "desc": "Šalje pojedinačni ili ponavljajući Sub-GHz signal u zadanom vremenskom intervalu.",
+      "notes": "Prerada za podršku svim vrstama ključeva autora @xMasterX."
+    },
+    "subghz_wardriving": {
+      "desc": "Prikuplja i automatski sprema Sub-GHz signale pomoću GPS (NMEA-UART) modula, temeljeno na značajkama iz Momentum FW (autor @WillyJL).",
+      "notes": ""
+    },
+    "rolling_flaws": {
+      "desc": "Prijamnik promjenjivih kodova (verzija 1.5), namijenjen učenju o ranjivostima rolling code sustava.",
+      "notes": ""
+    },
+    "weather_station": {
+      "desc": "Prima meteorološke podatke sa širokog raspona podržanih daljinskih Sub-1GHz senzora.",
+      "notes": "dodana podrška za vanjski radio modul + Read RAW File (dekodiranje senzora iz spremljene Sub-GHz RAW snimke), autor @Lechnio."
+    },
+    "totp": {
+      "desc": "Softverski TOTP/HOTP autentifikator za Flipper Zero.",
+      "notes": ""
+    },
+    "barcode_app": {
+      "desc": "Omogućuje prikaz različitih crtičnih kodova na zaslonu Flippera.",
+      "notes": ""
+    },
+    "dtmf_dolphin": {
+      "desc": "DTMF (Dual-Tone Multi-Frequency) birač, Bluebox i Redbox.",
+      "notes": ""
+    },
+    "flipnote": {
+      "desc": "Pravi uređivač teksta za Flipper Zero. Otvarajte, uređujte i spremajte datoteke izravno na uređaju.",
+      "notes": "+ dodana prilagođena tipkovnica s dodatnim simbolima."
+    },
+    "hex_viewer": {
+      "desc": "Omogućuje pregledavanje raznih datoteka u HEX formatu.",
+      "notes": ""
+    },
+    "multi_converter": {
+      "desc": "Pretvarač različitih mjernih jedinica napisan s jednostavnim i proširivim sustavom za dodavanje novih jedinica i metoda pretvorbe.",
+      "notes": ""
+    },
+    "pocketlab": {
+      "desc": "Upoznajte svoj Flipper kroz kratke, gamificirane praktične vježbe.",
+      "notes": "Naučite koristiti Flipper — izravno na Flipperu!"
+    },
+    "quac": {
+      "desc": "Univerzalni daljinski za brze radnje: organizirajte i pokrećite Sub-GHz, infracrvene, NFC, RFID i playlist radnje iz jednog izbornika.",
+      "notes": "Razni ispravci autora @WillyJL, ispravci za Last SubGHz i Link datoteke autora @xMasterX te početni Sub-GHz ispravci autora Dmitry."
+    },
+    "nfc_rfid_detector": {
+      "desc": "Prepoznaje vrstu čitača: NFC (13 MHz) i/ili RFID (125 kHz).",
+      "notes": ""
+    },
+    "text_viewer": {
+      "desc": "Preglednik tekstualnih datoteka (izvorni autori kowalski7cc i kyhwana).",
+      "notes": ""
+    },
+    "mass_storage": {
+      "desc": "Implementira USB uređaj za masovnu pohranu za slike diskova.",
+      "notes": "autori hedger i nminaylov."
+    },
+    "usb_i2s": {
+      "desc": "USB Audio Class 1 zvučna kartica: stereo 16-bit do 96 kHz / 24-bit do 48 kHz, I2S (SAI1) na GPIO konektoru, opcionalni MCLK.",
+      "notes": "USB Audio Class 1 zvučna kartica za I2S DAC na GPIO konektoru — stereo 16-bit do 96 kHz / 24-bit do 48 kHz, asinkroni takt s kontrolom glasnoće i utišavanja s računala, odabir MCLK signala i ugrađeni vodič za spajanje."
+    },
+    "dallas_tester": {
+      "desc": "Tester samo za čitanje za Dallas iButton ključeve i prazne ključeve: mjeri vrijeme niskog stanja detekcije prisutnosti na 1-Wire sabirnici (tPDL) pomoću DWT brojača ciklusa, uz raspon/jitter, tPDH i family code. Nikada ne piše na ključ.",
+      "notes": "Mjerni instrument samo za čitanje za tPDL i family code za iButton / Dallas ključeve i blankove (DS1990A, RW1990, TM1990 …)."
+    },
+    "ibutton_converter": {
+      "desc": "Pretvarač Cyfral i Metakom ključeva u Dallas format.",
+      "notes": ""
+    },
+    "fuzzer_ibtn": {
+      "desc": "Fuzzer alat za iButton čitače.",
+      "notes": "izvorni autor xMasterX."
+    },
+    "claude_remote_ble": {
+      "desc": "Jednoručni Bluetooth daljinski upravljač za AI agente za programiranje (Claude Code). Upravljanje D-padom s 5 tipki, makroi, izvanmrežni priručnik i kviz.",
+      "notes": ""
+    },
+    "btremote_kodi": {
+      "desc": "Bluetooth daljinski upravljač Keynote za Kodi (izvorna aplikacija + značajka: dugi pritisak na OK prebacuje između Space i Return za lakšu navigaciju izbornicima u Kodiju).",
+      "notes": ""
+    },
+    "bt_trigger": {
+      "desc": "Upravljajte kamerom pametnog telefona putem Flipper Zero.",
+      "notes": ""
+    },
+    "droidbeacon": {
+      "desc": "Emulira BLE lokacijske signale tematskog parka Galaxy's Edge za droide iz Droid Depota.",
+      "notes": ""
+    },
+    "pc_monitor": {
+      "desc": "Aplikacija za praćenje resursa računala.",
+      "notes": "(+ ispravci za novi API autora @WillyJL) - Potrebna je aplikacija na računalu (pozadinski servis)!"
+    },
+    "24cxxprog": {
+      "desc": "Programator EEPROM čipova 24Cxx putem I2C sučelja s opcijama čitanja, pisanja, brisanja te spremanja i vraćanja zapisa.",
+      "notes": ""
+    },
+    "gpio_7segment_output": {
+      "desc": "Upravljanje 7-segmentnim zaslonom pomoću GPIO pinova.",
+      "notes": ""
+    },
+    "vario": {
+      "desc": "Variometar za paragliding i planinarenje pomoću senzora tlaka BME280.",
+      "notes": ""
+    },
+    "air_mouse": {
+      "desc": "Upravljajte pokazivačem miša naginjanjem Flipper Zero pomoću vanjskog IMU senzora BMI160 ili LSM6DS3 spojenog preko GPIO-a.",
+      "notes": ""
+    },
+    "gpio_reader": {
+      "desc": "Čita stanja GPIO pinova i prikazuje ih na zaslonu.",
+      "notes": ""
+    },
+    "gpio_timelapse": {
+      "desc": "Intervalometar i upravljač okidača za fotoaparate spojene na GPIO Flipper Zero.",
+      "notes": ""
+    },
+    "wire_tester": {
+      "desc": "Oglašava se zvučnim signalom kada je žica u spoju (ispitivač kontinuiteta).",
+      "notes": ""
+    },
+    "ina_meter": {
+      "desc": "Aplikacija za očitavanje senzora TI INAxxx.",
+      "notes": ""
+    },
+    "flipper_atomicdiceroller": {
+      "desc": "Hardverski generator istinski nasumičnih bacanja kockica pogonjen impulsima zračenja iz vanjskog modula s Geigerovom cijevi J305.",
+      "notes": ""
+    },
+    "flipper_geiger": {
+      "desc": "Radi s Geigerovom cijevi J305 na vanjskoj ploči.",
+      "notes": "radi s vanjskim modulom!"
+    },
+    "mh_z19": {
+      "desc": "Očitava koncentraciju CO2 u stvarnom vremenu (u ppm) s infracrvenog senzora plina MH-Z19 / MH-Z19B putem UART-a.",
+      "notes": ""
+    },
+    "memsic_2125": {
+      "desc": "Očitava dvoosni nagib i ubrzanje s termičkog akcelerometra Memsic Mx2125 spojenog na GPIO.",
+      "notes": ""
+    },
+    "stepcounter": {
+      "desc": "Brojač koraka (pedometar) pomoću modula Memsic2125.",
+      "notes": ""
+    },
+    "airmon": {
+      "desc": "Čitač senzora kvalitete zraka Plantower PMSx003.",
+      "notes": ""
+    },
+    "rcwl_0516": {
+      "desc": "Otkriva pokret pomoću vanjskog mikrovalnog Doppler radarskog senzora RCWL-0516 spojenog na GPIO.",
+      "notes": ""
+    },
+    "flipper_spi_terminal": {
+      "desc": "Terminalska aplikacija za SPI sučelje.",
+      "notes": ""
+    },
+    "fmradio_controller": {
+      "desc": "Ugađanje i upravljanje vanjskim I2C FM radio prijamnikom TEA5767 s Flipper Zero.",
+      "notes": ""
+    },
+    "usping": {
+      "desc": "Ultrazvučno mjerenje udaljenosti senzorom PING))) Parallax SKU 28015 (3 žice).",
+      "notes": ""
+    },
+    "eth_troubleshooter": {
+      "desc": "Testirajte Ethernet vezu pomoću modula W5500 i Flippera.",
+      "notes": "s ispravcima autora arag0re (detalji u ReadMe) + SPI i UI ispravci autora @xMasterX."
+    },
+    "lan_tester": {
+      "desc": "Prijenosni LAN tester i sigurnosni analizator: ARP, ping, TCP ping, DHCP, LLDP/CDP, skeniranje portova, SNMP, NTP sinkronizacija, IPMI, TFTP, PXE boot/preuzimanje, 802.1X, VLAN, otkrivanje lažnog DHCP/RA putem W5500.",
+      "notes": ""
+    },
+    "ws2812b_tester_app": {
+      "desc": "Tester WS2812B LED dioda namijenjen provjeri njihove ispravnosti.",
+      "notes": ""
+    },
+    "uhf_rfid": {
+      "desc": "Koristi modul YRM100 za omogućavanje UHF RFID funkcionalnosti.",
+      "notes": "U razvoju (WIP) -> (+ dodao ikonu @xMasterX)."
+    },
+    "camera": {
+      "desc": "Prikaz slike uživo i snimanje fotografija putem ESP32-CAM modula.",
+      "notes": ""
+    },
+    "can_commander": {
+      "desc": "Dijagnostički i analitički alat za CAN sabirnicu s vanjskim MCP2515/CAN modulima: osluškivanje okvira, slanje poruka i nadzor prometa na sabirnici.",
+      "notes": ""
+    },
+    "nrf24channelscanner": {
+      "desc": "Skenira zauzetost 2,4 GHz frekvencijskog pojasa.",
+      "notes": ""
+    },
+    "coffee_eeprom": {
+      "desc": "Čitanje i uređivanje EEPROM memorijskih čipova iz kompatibilnih aparata za espresso i kavu putem GPIO-a.",
+      "notes": ""
+    },
+    "esp8266_wifi_deauther_v2": {
+      "desc": "Radi s firmverom ESP8266 Deauther v2 autora @SpacehuhnTech (GitHub).",
+      "notes": ""
+    },
+    "esp_flasher": {
+      "desc": "Način rada QuickFlash i druge izmjene autora @WillyJL, izvori za Marauder i BlackMagic firmver.",
+      "notes": ""
+    },
+    "evil_portal": {
+      "desc": "Stvara lažnu Wi-Fi pristupnu točku sa zarobljenim portalom (captive portal).",
+      "notes": ""
+    },
+    "fake_chip_detector": {
+      "desc": "Provjerite je li I2C senzor doista čip pod kojim je prodan prije nego što ga zalemite.",
+      "notes": "Čita tvornički ID registar I2C senzora kako bi utvrdio je li čip originalan."
+    },
+    "flashlight": {
+      "desc": "Uključuje 3,3 V na pinu 7/C3 pritiskom na OK i ostavlja ga uključenim nakon izlaska iz aplikacije.",
+      "notes": ""
+    },
+    "flipagotchi": {
+      "desc": "Povežite Flipper Zero putem UART-a s Pwnagotchi uređajem za prikaz njegovog lica, statusa i aktivnosti hvatanja Wi-Fi rukovanja na zaslonu.",
+      "notes": ""
+    },
+    "fn_test": {
+      "desc": "Tester fiskalnih memorija (FN/FN-M) ruskih registar-blagajni.",
+      "notes": "Stolni tester fiskalnih memorija (FN/FN-M) ruskih blagajni putem UART-a — identitet, fiskalni status, brojači životnog vijeka i shema spajanja na zaslonu."
+    },
+    "ghost_esp": {
+      "desc": "Popratna aplikacija za Ghost ESP firmver na vanjskoj ESP32 ploči: skeniranje Wi-Fi i BLE mreža, napadi i paketni alati.",
+      "notes": ""
+    },
+    "gpio_controller": {
+      "desc": "Vizualni alat za upravljanje GPIO pinovima opće namjene na Flipper Zero.",
+      "notes": "`Vizualni alat za upravljanje GPIO pinovima opće namjene na Flipper Zero`."
+    },
+    "gps_track": {
+      "desc": "GPS NMEA tragač s navigacijom po tragovima (breadcrumb).",
+      "notes": ""
+    },
+    "hotspot_arcade": {
+      "desc": "Pokrenite izvanmrežnu Wi-Fi pristupnu točku za igre više igrača na ESP32 ploči (službena S2 razvojna ploča, WROOM ili C5).",
+      "notes": ""
+    },
+    "battery_reader": {
+      "desc": "Čitač SBS baterija i servisni alat za kontrolere TI BQ30/BQ40.",
+      "notes": "Čitač i servisni alat za SBS baterije s kontrolerima TI BQ30/BQ40 (putem I2C)."
+    },
+    "esp8266_ifttt_virtual_button": {
+      "desc": "Pokreće IFTTT webhookove putem Wi-Fi mreže pomoću vanjske ESP8266 ploče spojene na GPIO.",
+      "notes": ""
+    },
+    "gpioreader2": {
+      "desc": "Prati i uživo prikazuje logičke razine (visoko/nisko) na ulaznim GPIO pinovima Flipper Zero.",
+      "notes": ""
+    },
+    "logic_analyzer": {
+      "desc": "Koristite Flipper kao Openbench Logic Sniffer (OLS) logički analizator u programu PulseView.",
+      "notes": "Upute za korištenje."
+    },
+    "longwave_clock": {
+      "desc": "Dekodira ili demonstrira dugovalne vremenske signale.",
+      "notes": ""
+    },
+    "lora_terminal": {
+      "desc": "Šaljite i primajte poruke putem vanjskog LoRa UART primopredajnika izravno s Flipper Zero.",
+      "notes": ""
+    },
+    "magspoof": {
+      "desc": "Omogućuje bežični prijenos podataka magnetne trake.",
+      "notes": "Način čitanja autora hummusec + ispravci GPIO-a i napajanja."
+    },
+    "marauder_gui": {
+      "desc": "Popratna aplikacija za ESP32 Marauder — Wi-Fi/BT napadi, detektori i mrežni alati putem UART-a.",
+      "notes": "Popratna aplikacija za ESP32 Marauder s izbornicima — hvatanje PCAP zapisa na SD karticu uz preglednik spremljenih .pcap datoteka, PMKID opcije, GPS, izbornici Recon i Tools."
+    },
+    "nrf24_mouse_jacker_ms": {
+      "desc": "Aplikacija Mouse Jacker MS za Flipper Zero (GPIO).",
+      "notes": ""
+    },
+    "alcohol_sensor": {
+      "desc": "Alkotest pomoću senzora MQ-3 s dinamičkom kalibracijom nule i ljestvicom razine alkoholiziranosti.",
+      "notes": "Alkotest, radi s vanjskim MQ-3 modulom senzora alkohola."
+    },
+    "nrf24_batch": {
+      "desc": "Skupno izvršavanje nRF24L01+ naredbi za skeniranje, osluškivanje i ubacivanje paketa iz skripti pohranjenih na SD kartici.",
+      "notes": ""
+    },
+    "nrf24_scanner": {
+      "desc": "Skenira 2,4 GHz nRF24L01+ kanale radi otkrivanja aktivnih bežičnih uređaja i zapisivanja njihovih adresa.",
+      "notes": ""
+    },
+    "nrf24tool": {
+      "desc": "Pomoćna aplikacija za nRF24L01+.",
+      "notes": ""
+    },
+    "pokemon": {
+      "desc": "Razmjena Pokemona između Flipper Zero i Game Boya; podržava nejapanske igre I. i II. generacije.",
+      "notes": "Ažuriranja autora R4g3D."
+    },
+    "gbhobbytech_pot_tester": {
+      "desc": "Ispituje pasivne potenciometre i analizira njihov električni odziv.",
+      "notes": "Tester pasivnih potenciometara (PB2 pull-up + PC3 ADC) — prikaz položaja uživo, analiza u 3 prolaza, prepoznavanje otpora i karakteristike (taper) te kalibracija referentnog otpornika."
+    },
+    "pwnpal": {
+      "desc": "Potpuni Pwnagotchi na Flipperu + ESP32: sprijateljuje se s drugim Pwnagotchijima putem pwngrida, hvata WPA/WPA2 rukovanja i PMKID-ove, otkriva skrivene SSID-ove, provodi GPS wardriving i razvija vlastitu osobnost. Samo za ovlaštenu upotrebu; hvatanje i deauth isključeni su iza suglasnosti.",
+      "notes": "Potpuni Pwnagotchi na Flipperu + ESP32 — sprijateljuje se s drugim Pwnagotchijima preko pwngrida, hvata WPA/WPA2 rukovanja i PMKID-ove, otkriva skrivene SSID-ove i provodi GPS wardriving."
+    },
+    "rad_sens": {
+      "desc": "Radi s vanjskim modulom RadSens.",
+      "notes": "radi s modulom RadSens."
+    },
+    "coleco": {
+      "desc": "Povezivanje s retro računalnim sustavom RC2014 ColecoVision putem GPIO konektora Flipper Zero.",
+      "notes": ""
+    },
+    "flipperscope": {
+      "desc": "Osciloskop — dovedite signal na pin 16/PC0 napona od 0 V do 2,5 V i masu na pin 18/GND.",
+      "notes": "Ispravke problema s furi_bus autora @xMasterX."
+    },
+    "sd_spi_app": {
+      "desc": "Upravljanje zaključavanjem SD kartica putem SPI sučelja.",
+      "notes": ""
+    },
+    "servotester2": {
+      "desc": "Koristi pin A7 za PWM izlaz za upravljanje servo motorima.",
+      "notes": ""
+    },
+    "servotester": {
+      "desc": "Koristi pin A7 za PWM izlaz servo motora. Podržava različite načine rada: Manual, Center, Auto.",
+      "notes": ""
+    },
+    "gbhobbytech_sh1106_test": {
+      "desc": "Dijagnostički alat za I2C OLED zaslone SH1106 128x64.",
+      "notes": "Dijagnostika za SH1106 128x64 I2C OLED zaslone — sat/statusna ploča, testni uzorci, I2C skener, FPS benchmark i softversko pomicanje (port alata SSD1306 Test autora martin bogomolni)."
+    },
+    "simultaneous_rfid_reader": {
+      "desc": "Istodobni UHF RFID čitač koji podržava serije čitača M6E Nano, M7E Hecto i YRM1000. Čita do 150 UHF oznaka u sekundi [uz ThingMagic čitače]!",
+      "notes": ""
+    },
+    "nrf24_sniffer_ms": {
+      "desc": "Osluškuje pakete bežičnih tipkovnica i miševa na 2,4 GHz pomoću vanjskog radio modula nRF24L01+.",
+      "notes": ""
+    },
+    "ssd1306_test": {
+      "desc": "Dijagnostički alat za I2C OLED zaslone SSD1306 (128x64, dvobojne i jednobojne inačice).",
+      "notes": ""
+    },
+    "ssh_runner": {
+      "desc": "Pokreće SSH naredbe i skripte sa SD kartice putem dodatne ploče ESP32-S3 + W5500 (LAN/Wi-Fi).",
+      "notes": "SSH klijent putem LAN-a ili 2,4 GHz Wi-Fi veze preko dodatne ploče ESP32-S3 + W5500 — spremljeni poslužitelji, autentifikacija ključem/lozinkom, prikvačivanje ključa poslužitelja i skripte sa SD kartice."
+    },
+    "telink_sws": {
+      "desc": "Telink SWire (SWS) master: detekcija, čitanje RAM-a i registara te ispis SPI flash memorije.",
+      "notes": "SWire (SWS) master za čipove Telink TLSR — detekcija, čitanje RAM-a/registara i dump SPI flasha putem bitbanga, upravljano CLI naredbom `sws`."
+    },
+    "tesla_mod": {
+      "desc": "Alat za Tesla CAN sabirnicu — zaobilaženje regionalnog ograničenja za FSD, uklanjanje upozorenja za volan (nag killer), BMS nadzorna ploča i više. Zahtijeva CAN dodatak.",
+      "notes": ""
+    },
+    "ublox": {
+      "desc": "Aplikacija za prikaz i zapisivanje podataka s u-blox GPS modula putem I2C sučelja.",
+      "notes": ""
+    },
+    "uart_logger": {
+      "desc": "Zapisuje UART (USART/LPUART) podatke na SD karticu u tekstualnom ili HEX formatu.",
+      "notes": "Zapisuje UART (USART/LPUART) podatke u `apps_data` u tekstualnom ili HEX formatu."
+    },
+    "uhf_expansion": {
+      "desc": "Čitač za inventuru UHF RFID oznaka putem GPIO UART sučelja.",
+      "notes": "Inventura UHF RFID oznaka, čitanje/pisanje memorije oznake, EPC filtriranje, regionalne/frekvencijske postavke (FCC, ETSI, CHN, prilagođeno) i biblioteka spremljenih oznaka za MTools UHF proširenu ploču."
+    },
+    "video_game_module_console": {
+      "desc": "Konzola za Flipper Zero koja obrađuje prikaz igara i prosljeđivanje unosa.",
+      "notes": "Instalirajte ovaj firmver na VGM."
+    },
+    "volt_probe": {
+      "desc": "Voltmetar, ispitivač osigurača i naponska sonda za Flipper Zero GPIO. ADC 0–2,048 V izravno, x6/x11 s vanjskim djeliteljem. Ispitivanje osigurača provjerava samo prisutnost napona, ne otpor u ohmima. Testirano na stvarnom hardveru.",
+      "notes": "GPIO voltmetar (0–2,048 V izravno, djelitelj x6/x11), ispitivač osigurača i naponska sonda 5 V / 3,3 V / PB2 + ispravci izlaza, ADC/GPIO i korisničkog sučelja."
+    },
+    "wch_swio_flasher": {
+      "desc": "Alat za otklanjanje pogrešaka i programiranje WCH CH32V003 mikrokontrolera.",
+      "notes": ""
+    },
+    "wiegand_reader": {
+      "desc": "Aplikacija za testiranje Wiegand čitača i tipkovnica.",
+      "notes": ""
+    },
+    "wifi_map": {
+      "desc": "Skenira obližnje Wi-Fi mreže vanjskim ESP32 modulom i bilježi ih za mapiranje i wardriving.",
+      "notes": ""
+    },
+    "wii_ec_anal": {
+      "desc": "Aplikacija za testiranje dodataka Wii Extension Controllers.",
+      "notes": ""
+    },
+    "yrm100x_pro": {
+      "desc": "Alat za čitanje, pisanje, kloniranje i obradu UHF RFID oznaka.",
+      "notes": "Alat za čitanje, pisanje, kloniranje, zaključavanje i trajno onemogućavanje (kill) UHF RFID oznaka za modul YRM100X."
+    },
+    "z5flip": {
+      "desc": "Z5Flip: uređivač baze ključeva za IronLogic Z-5R.",
+      "notes": "Čitanje, uređivanje i pisanje baza ključeva kontrolera pristupa IronLogic Z-5R izravno putem I2C EEPROM-a (24C64/24C32), uvoz/izvoz BaseZ5R `.bin` datoteka te izvoz `.ibtn`/`.rfid` ključeva."
+    },
+    "4inrow": {
+      "desc": "Igra Četiri u nizu za Flipper Zero!",
+      "notes": ""
+    },
+    "air_labyrinth": {
+      "desc": "Igra Labirint v0.1 s podrškom za senzor pokreta modula Video Game Module.",
+      "notes": ""
+    },
+    "arddrivin": {
+      "desc": "Retro arkadna utrkivačka igra iz ptičje perspektive prenesena s Arduboya na Flipper Zero.",
+      "notes": ""
+    },
+    "ardugolf": {
+      "desc": "Igrajte inačicu igre ArduGolf (Wolfenduino port) na svom Flipper Zero.",
+      "notes": ""
+    },
+    "arduventure": {
+      "desc": "Retro RPG avantura na vašem Flipper Zero!",
+      "notes": ""
+    },
+    "asteroids": {
+      "desc": "Implementacija klasične igre Asteroids za Flipper Zero. Sadrži jednostavan 2D engine koji se može ponovno iskoristiti za druge igre. Napomena: ovo je SimplyMinimalov fork Antirezove verzije s nekoliko izmjena.",
+      "notes": "Izmijenio SimplyMinimal; sve promjene dostupne su na poveznici izvornog repozitorija."
+    },
+    "bounce": {
+      "desc": "Bounce u stilu Nokije: kotrljajte se, skačite, skupite sve prstenove i dođite do izlaza.",
+      "notes": "Bounce u stilu Nokije — kotrljajte se, skačite, skupite sve prstenove i dođite do izlaza."
+    },
+    "catacombs": {
+      "desc": "3D igra istraživanja tamnica iz prvog lica prenesena s Arduboya: istražujte katakombe i borite se protiv čudovišta.",
+      "notes": ""
+    },
+    "chess": {
+      "desc": "Igrajte punu partiju šaha na Flipper Zero protiv ugrađene umjetne inteligencije ili drugog igrača.",
+      "notes": ""
+    },
+    "chess_clock": {
+      "desc": "Jednostavan šahovski sat.",
+      "notes": ""
+    },
+    "citybloxx": {
+      "desc": "Arkadna igra slaganja tornjeva: precizno spuštajte viseće katove kako biste sagradili najviši neboder.",
+      "notes": ""
+    },
+    "color_guess": {
+      "desc": "Igra pogađanja boja prema HEX kodu, namijenjena web programerima i grafičkim dizajnerima.",
+      "notes": ""
+    },
+    "dice_app": {
+      "desc": "Bacajte poliedarske RPG kockice za stolne igre (d4, d6, d8, d10, d12, d20, d100) s nasumičnim rezultatima.",
+      "notes": ""
+    },
+    "drifter": {
+      "desc": "Upravljajte čamcem niz vijugavu rijeku i izbjegavajte prepreke u ovoj arkadnoj igri.",
+      "notes": ""
+    },
+    "dvd_bounce": {
+      "desc": "Klasični čuvar zaslona s odbijajućim DVD logotipom za zaslon Flipper Zero.",
+      "notes": ""
+    },
+    "etch": {
+      "desc": "Pretvorite Flipper Zero u igračku za crtanje Etch A Sketch.",
+      "notes": ""
+    },
+    "fighterjet": {
+      "desc": "Arkadna pucačina u kojoj upravljate borbenim zrakoplovom, izbjegavate neprijateljsku vatru i rušite protivnike.",
+      "notes": ""
+    },
+    "flipcraft": {
+      "desc": "Mini-igra preživljavanja i izrade nadahnuta vokselskim igrama za Flipper Zero.",
+      "notes": ""
+    },
+    "flipjump": {
+      "desc": "Prilagodba igre Doodle Jump za Flipper Zero.",
+      "notes": "Okomita prilagodba igre Doodle Jump s rastućom težinom, neprijateljima, 10 skinova za otključavanje i spremanjem na SD karticu."
+    },
+    "flipper_hero": {
+      "desc": "Arkadna igra ritma i refleksa: pritiskajte odgovarajuće smjerne strelice u ritmu dok prolaze zaslonom.",
+      "notes": ""
+    },
+    "furious_birds": {
+      "desc": "Fizikalna arkadna igra praćkom nadahnuta igrom Angry Birds: naciljajte i ispalite ptice kako biste srušili građevine.",
+      "notes": ""
+    },
+    "gameoflife": {
+      "desc": "Igra života (Life) je stanični automat koji je 1970. godine osmislio britanski matematičar John Horton Conway.",
+      "notes": ""
+    },
+    "gta_vi_companion": {
+      "desc": "GTA VI vodiči, tajne, vozila i popisi za prikupljanje.",
+      "notes": "GTA VI vodiči, šifre za PS5/Xbox, kodovi za sefove/vrata, tajne misije, popisi vozila i kolekcija sa spremanjem napretka na SD karticu, dijeljenje putem NFC URL oznaka i početni zasloni."
+    },
+    "guess_the_number": {
+      "desc": "Pogodite broj koji je računalo zamislilo ili dopustite računalu da pogodi vaš.",
+      "notes": "Pogodite broj računala ili neka računalo pogodi vaš, uz prilagođene raspone, statistiku i Dvoranu slavnih."
+    },
+    "hangman": {
+      "desc": "Klasična igra pogađanja riječi Vješala (podržava ruski i engleski popis riječi) na Flipper Zero.",
+      "notes": ""
+    },
+    "laser_tag": {
+      "desc": "Igra Laser Tag za Flipper Zero.",
+      "notes": "Radi putem infracrvene (IR) veze."
+    },
+    "mandelbrotset": {
+      "desc": "Mandelbrotov skup je skup svih kompleksnih brojeva koji zadovoljavaju Mandelbrotov jednostavni aritmetički kriterij.",
+      "notes": ""
+    },
+    "matagotchi": {
+      "desc": "Igra nalik Tamagotchiju.",
+      "notes": ""
+    },
+    "doom2": {
+      "desc": "Igrajte inačicu igre arduboy3d na svom Flipper Zero.",
+      "notes": ""
+    },
+    "microcity": {
+      "desc": "Simulacija gradnje grada prenesena s Arduboya.",
+      "notes": ""
+    },
+    "montyhall": {
+      "desc": "Igra problema Montyja Halla u kojoj pogađate iza kojih se zatvorenih vrata nalazi nagrada.",
+      "notes": ""
+    },
+    "morse_trainer": {
+      "desc": "Naučite Morseovu abecedu od nule kroz postupne razine.",
+      "notes": ""
+    },
+    "myblab": {
+      "desc": "Igra Mystic Balloon prenesena s Arduboya.",
+      "notes": ""
+    },
+    "nupogodi": {
+      "desc": "Elektronika IM-02 — Nu, Pogodi! / (Game & Watch — Egg) — sovjetska retro igra.",
+      "notes": ""
+    },
+    "oregon_trail": {
+      "desc": "Tekstualna avantura prenesena iz klasične igre preživljavanja pionira Oregon Trail.",
+      "notes": ""
+    },
+    "paint": {
+      "desc": "Osnovna aplikacija za crtanje Paint. OK: postavi točku ili podigni olovku, zadrži OK: mijenjaj način Pomicanje/Crtanje/Brisanje, zadrži Back: očisti, Back: spremi i izađi. Platno se vraća pri sljedećem pokretanju.",
+      "notes": ""
+    },
+    "paper_plane": {
+      "desc": "Vodite papirnati avion kroz prepreke za postizanje najvišeg rezultata.",
+      "notes": ""
+    },
+    "pinball0": {
+      "desc": "Igrivi stolni fliper s ručicama, odbojnicima i praćenjem najboljeg rezultata.",
+      "notes": ""
+    },
+    "flipper_pong": {
+      "desc": "Igra Pong za Flipper Zero.",
+      "notes": "Izmijenio SimplyMinimal."
+    },
+    "princeofarabia": {
+      "desc": "Pobjegnite iz tamnica i oslobodite princezu!",
+      "notes": ""
+    },
+    "quadrastic": {
+      "desc": "Jednostavna i zarazna igra nadahnuta istoimenom Arduboy igrom.",
+      "notes": ""
+    },
+    "racegame": {
+      "desc": "Utrkivačka igra nadahnuta utrkom s konzole BrickGame 9999 in 1.",
+      "notes": ""
+    },
+    "race_game": {
+      "desc": "Utrkivačka igra s 3 trake, pojačanjima, kombinacijama i noćnim načinom rada.",
+      "notes": ""
+    },
+    "reaction": {
+      "desc": "Jednostavna igra za testiranje brzine reakcije.",
+      "notes": ""
+    },
+    "reversi": {
+      "desc": "Igra Reversi s intuitivnim kontrolama. Dugi pritisak na OK otvara izbornik za pokretanje nove partije.",
+      "notes": ""
+    },
+    "roots_of_life": {
+      "desc": "Zen-slagalica za Flipper Zero nastala na GlobalGameJam23 (tema: Korijeni).",
+      "notes": ""
+    },
+    "rubiks_cube_scrambler": {
+      "desc": "Generira nasumične poteze za miješanje Rubikove kocke.",
+      "notes": ""
+    },
+    "scorched_tanks": {
+      "desc": "Igra za Flipper Zero nadahnuta klasikom Scorched Earth.",
+      "notes": ""
+    },
+    "secret_toggle": {
+      "desc": "Igra prebacivanja stanja kvadratića.",
+      "notes": ""
+    },
+    "simon_says": {
+      "desc": "Igra pamćenja nizova: pratite obrazac smjerova i ponavljajte sve dulje nizove.",
+      "notes": ""
+    },
+    "slotmachine": {
+      "desc": "Jednostavni simulator automata za igre na sreću (slot machine).",
+      "notes": ""
+    },
+    "snake20": {
+      "desc": "Napredna igra Zmija (prerada izvorne igre Snake).",
+      "notes": ""
+    },
+    "racso_sokoban": {
+      "desc": "Sokoban na Flipper Zero. Pronađite put do pobjede!",
+      "notes": ""
+    },
+    "spaceimpactii985e": {
+      "desc": "Klon igre Space Impact II.",
+      "notes": ""
+    },
+    "stack_game": {
+      "desc": "Igra slaganja tornja temeljena na refleksima i ritmu.",
+      "notes": "slažite padajuće blokove u najviši toranj — efekti vibracije, zvuka i LED-a."
+    },
+    "stack_attack": {
+      "desc": "Gurajte sanduke, popunjavajte redove i ne dopustite da vas zdrobe. Prerada legendarne Siemensove mobilne igre.",
+      "notes": ""
+    },
+    "sudoku": {
+      "desc": "Igrajte klasične 9x9 Sudoku slagalice s više razina težine i spremanjem napretka.",
+      "notes": ""
+    },
+    "schip": {
+      "desc": "Emulator SUPER-CHIP (CHIP-8) za Flipper Zero.",
+      "notes": "U razvoju (WIP), pronađene pogreške prijavite u izvornom repozitoriju."
+    },
+    "t_rex_runner": {
+      "desc": "Igrajte inačicu igre T-Rex iz preglednika Chrome na svom Flipper Zero.",
+      "notes": ""
+    },
+    "tama_p1": {
+      "desc": "Za rad zahtijeva ROM datoteku u mapi `tama_p1` na SD kartici preimenovanu u `rom.bin`. Izmijenio DroomOne radi spremanja stanja igre; način bez zvuka i postavke dodao Round-Pi.",
+      "notes": ""
+    },
+    "tanks": {
+      "desc": "Tenkovska bitka za jednog ili dva igrača na Flipper Zero, s podrškom za Sub-GHz igru više igrača.",
+      "notes": ""
+    },
+    "tarot": {
+      "desc": "Izvlačite i tumačite rasporede Tarot karata izravno na zaslonu Flipper Zero.",
+      "notes": ""
+    },
+    "microtd": {
+      "desc": "Igra obrane tornjeva (tower defense) prenesena s Arduboya.",
+      "notes": ""
+    },
+    "racso_ultimate_tic_tac_toe": {
+      "desc": "Ultimate Križić-kružić: igrajte na velikoj ploči na kojoj je svako polje vlastita ploča za Križić-kružić!",
+      "notes": ""
+    },
+    "game_vexed": {
+      "desc": "Vexed — klasična slagalica s platforme Palm OS.",
+      "notes": ""
+    },
+    "videopoker": {
+      "desc": "Video poker je kazino igra temeljena na pokeru s pet karata.",
+      "notes": ""
+    },
+    "wave": {
+      "desc": "Igra o valu koji izbjegava prepreke.",
+      "notes": ""
+    },
+    "wolfenduino": {
+      "desc": "Igrajte inačicu igre Wolfenduino na svom Flipper Zero.",
+      "notes": "poput pravog Wolf3D-a!"
+    },
+    "yatzee": {
+      "desc": "Igra Yahtzee za Flipper Zero.",
+      "notes": ""
+    },
+    "racso_zero": {
+      "desc": "ZERO! Riješite se svih svojih karata prije protivnika!",
+      "notes": ""
+    },
+    "ac_detector": {
+      "desc": "Prepoznaje infracrveni (IR) protokol kojim komunicira daljinski upravljač klima-uređaja.",
+      "notes": "Prepoznaje koji protokol klima-uređaja koristi daljinski upravljač."
+    },
+    "ballu_ac_remote": {
+      "desc": "Infracrveni daljinski upravljač za klima-uređaje s Ballu protokolom.",
+      "notes": ""
+    },
+    "carrier_ac_remote": {
+      "desc": "Infracrveni daljinski upravljač za klima-uređaje s Carrier protokolom.",
+      "notes": ""
+    },
+    "coolix_ac_remote": {
+      "desc": "Infracrveni daljinski upravljač za klima-uređaje s Coolix protokolom.",
+      "notes": ""
+    },
+    "xremote": {
+      "desc": "Jednim pritiskom šalje više naredbi.",
+      "notes": "Makro daljinski s jednim klikom: šalje više IR/Sub-GHz naredbi."
+    },
+    "daikin_ac_remote": {
+      "desc": "Infracrveni daljinski upravljač za klima-uređaje s Daikin protokolom.",
+      "notes": ""
+    },
+    "delonghi_ac_remote": {
+      "desc": "Infracrveni daljinski upravljač za klima-uređaje s Delonghi protokolom.",
+      "notes": ""
+    },
+    "flame_rng": {
+      "desc": "Generator nasumičnih brojeva (RNG) namijenjen radu s plamenom i drugim infracrvenim izvorima.",
+      "notes": ""
+    },
+    "flipirfreq": {
+      "desc": "Odašilje IR signale u nosivom ili niskofrekventnom impulsnom načinu s isprekidanim ili neprekidnim izlazom.",
+      "notes": "Šalje IR u nosivom ili niskofrekventnom impulsnom načinu s podesivom frekvencijom, radnim ciklusom i izlazom."
+    },
+    "fujitsu_ac_remote": {
+      "desc": "Infracrveni daljinski upravljač za klima-uređaje s Fujitsu protokolom.",
+      "notes": ""
+    },
+    "goodweather_ac_remote": {
+      "desc": "Infracrveni daljinski upravljač za klima-uređaje s Goodweather protokolom.",
+      "notes": ""
+    },
+    "gree_ac_remote": {
+      "desc": "Infracrveni daljinski upravljač za klima-uređaje s Gree protokolom.",
+      "notes": ""
+    },
+    "haier_ac_remote": {
+      "desc": "Infracrveni daljinski upravljač za klima-uređaje s Haier protokolom.",
+      "notes": ""
+    },
+    "hitachi_ac_remote": {
+      "desc": "Infracrveni daljinski upravljač za klima-uređaje Hitachi.",
+      "notes": ""
+    },
+    "htw_ac_remote": {
+      "desc": "Infracrveni daljinski upravljač za klima-uređaje HTW.",
+      "notes": ""
+    },
+    "ir_intervalometer": {
+      "desc": "Intervalometar za fotoaparate Pentax, Canon, Nikon i Sony putem infracrvenog okidača.",
+      "notes": ""
+    },
+    "ir_raw_edit": {
+      "desc": "Otvorite infracrveni .ir signal, pregledajte njegov valni oblik, strelicama odaberite početak i kraj te spremite izrezani dio kao RAW signal.",
+      "notes": "Skraćujte, izrezujte, poništavajte izmjene i spajajte spremljene .ir signale, normalizirajte jitter, dekodirajte odabir i spremite kao RAW ili parsirani signal."
+    },
+    "ir_remote": {
+      "desc": "Dodijelite bilo koju tipku IR daljinskog upravljača svakoj tipki D-pada na Flipperu za praktičnije upravljanje.",
+      "notes": "poboljšanja autora friebel — opcija zadržavanja tipke (Hold) i RAW podrška autora d4ve10."
+    },
+    "kelon_ac_remote": {
+      "desc": "Infracrveni daljinski upravljač za klima-uređaje s Kelon protokolom.",
+      "notes": ""
+    },
+    "kelvinator_ac_remote": {
+      "desc": "Infracrveni daljinski upravljač za klima-uređaje s Kelvinator protokolom.",
+      "notes": ""
+    },
+    "lg_ac_remote": {
+      "desc": "Infracrveni daljinski upravljač za klima-uređaje s LG protokolom.",
+      "notes": ""
+    },
+    "lidar_emulator": {
+      "desc": "Emitira infracrvene impulsne uzorke koji emuliraju signale LIDAR / laserskih mjerača brzine putem IR odašiljača.",
+      "notes": ""
+    },
+    "midea_ac_remote": {
+      "desc": "Infracrveni daljinski upravljač za klima-uređaje s Midea protokolom.",
+      "notes": ""
+    },
+    "mitsubishi_ac_remote": {
+      "desc": "Infracrveni daljinski upravljač za klima-uređaje s Mitsubishi (Full) protokolom.",
+      "notes": ""
+    },
+    "mitsubishi_ac_remote_new_protocol": {
+      "desc": "Infracrveni daljinski upravljač za klima-uređaje Mitsubishi (novi protokol).",
+      "notes": ""
+    },
+    "mitsubishi_ac_remote_old": {
+      "desc": "Infracrveni daljinski upravljač za klima-uređaje Mitsubishi Electric.",
+      "notes": ""
+    },
+    "mitsubishi_heavy_ac_remote": {
+      "desc": "Infracrveni daljinski upravljač za klima-uređaje s MitsuHeavy protokolom.",
+      "notes": ""
+    },
+    "neoclima_ac_remote": {
+      "desc": "Infracrveni daljinski upravljač za klima-uređaje s Neoclima protokolom.",
+      "notes": ""
+    },
+    "panasonic_ac_remote": {
+      "desc": "Infracrveni daljinski upravljač za klima-uređaje s Panasonic protokolom.",
+      "notes": ""
+    },
+    "pause_timer": {
+      "desc": "Pauzirajte emisiju kada završi blok reklama.",
+      "notes": ""
+    },
+    "flip_rob": {
+      "desc": "Flipper aplikacija za upravljanje robotom Nintendo R.O.B. / Family Computer Robot.",
+      "notes": ""
+    },
+    "samsung_ac_remote": {
+      "desc": "Infracrveni daljinski upravljač za klima-uređaje sa Samsung protokolom.",
+      "notes": ""
+    },
+    "samsung_ac_remote_old": {
+      "desc": "Infracrveni daljinski upravljač za klima-uređaje Samsung Electric.",
+      "notes": ""
+    },
+    "tagtinker": {
+      "desc": "Edukativni alat za proučavanje elektroničkih oznaka cijena (ESL) na vlastitom hardveru.",
+      "notes": ""
+    },
+    "tcl_ac_remote": {
+      "desc": "Infracrveni daljinski upravljač za klima-uređaje s TCL protokolom.",
+      "notes": ""
+    },
+    "timed_remote": {
+      "desc": "Šalje infracrvene naredbe nakon zadanog vremenskog odbrojavanja.",
+      "notes": ""
+    },
+    "toshiba_ac_remote": {
+      "desc": "Infracrveni daljinski upravljač za klima-uređaje s Toshiba protokolom.",
+      "notes": ""
+    },
+    "xbox_controller": {
+      "desc": "Infracrveni daljinski upravljač za Xbox One.",
+      "notes": ""
+    },
+    "flipper_xremote": {
+      "desc": "Napredna aplikacija za infracrveni daljinski upravljač.",
+      "notes": ""
+    },
+    "ai_composer": {
+      "desc": "Sićušna neuronska mreža koja sklada nove melodije na Flipperu.",
+      "notes": "Sićušna neuronska mreža koja sklada nove melodije izravno na uređaju — osam stilova s miješanjem, prikaz nota uživo (piano roll), spremanje u .fmf."
+    },
+    "atm": {
+      "desc": "ATM glazbeni reproduktor iz igre Arduventure.",
+      "notes": ""
+    },
+    "bpm_tapper": {
+      "desc": "Tapnite središnju tipku za mjerenje tempa (BPM).",
+      "notes": ""
+    },
+    "crypto_dict": {
+      "desc": "Kriptografski rječnik (izdanje za Flipper Zero).",
+      "notes": ""
+    },
+    "executor_keychain": {
+      "desc": "Echo Keyller / Executor Keychain.",
+      "notes": ""
+    },
+    "flizzer_tracker": {
+      "desc": "Napredni 4-kanalni chiptune tracker za Flipper Zero.",
+      "notes": ""
+    },
+    "morse_master": {
+      "desc": "Naučite Morseovu abecedu pomoću ovog skupa alata.",
+      "notes": ""
+    },
+    "mp3_player": {
+      "desc": "Reproducirajte MP3 datoteke putem ugrađenog zvučnika, I2S pojačala MAX98357A ili filtriranog pojačala PAM8403.",
+      "notes": ""
+    },
+    "music_beeper": {
+      "desc": "Reproducirajte glazbene note i jednostavne melodije putem ugrađenog piezo zvučnika na Flipper Zero.",
+      "notes": ""
+    },
+    "ocarina": {
+      "desc": "Jednostavna okarina s kontrolama jednakima N64 verziji igre Ocarina of Time.",
+      "notes": ""
+    },
+    "text2sam": {
+      "desc": "Pretvorite tekst u govor na svom Flipper Zero pomoću SAM-a (Software Automatic Mouth).",
+      "notes": "Ispravci autora WillyJL."
+    },
+    "c_book": {
+      "desc": "Knjiga The C Programming Language, izdanje za Flipper Zero (Brian W. Kernighan, Dennis M. Ritchie).",
+      "notes": ""
+    },
+    "tuning_fork": {
+      "desc": "Generira precizne referentne tonove na zvučniku Flipper Zero za ugađanje glazbenih instrumenata.",
+      "notes": "Ispravci autora WillyJL."
+    },
+    "usb_midi": {
+      "desc": "Pretvara Flipper Zero u USB MIDI uređaj koji reproducira note na zvučniku Flippera.",
+      "notes": ""
+    },
+    "video_player": {
+      "desc": "Aplikacija za reprodukciju videa sa zvukom na uređaju Flipper Zero.",
+      "notes": "<- Pratite poveznicu za preuzimanje primjera i upute kako pretvoriti videozapise."
+    },
+    "zero_tracker": {
+      "desc": "Reproducira ugrađenu tracker skladbu.",
+      "notes": ""
+    },
+    "ami_tool": {
+      "desc": "Skup alata za NTAG215 oznake na Flipper Zero namijenjen oznakama za igraće konzole.",
+      "notes": ""
+    },
+    "cfs_tag_writer_plus": {
+      "desc": "Čitanje, pisanje i kloniranje NFC oznaka za kaleme CFS filamenta.",
+      "notes": "Čitanje, pisanje, kloniranje i brisanje NFC oznaka za kaleme CFS filamenta — odabir marke/materijala/boje/težine, biblioteka spremljenih oznaka i višekratni predlošci kalema."
+    },
+    "iso15693_nfc_writer": {
+      "desc": "Čitanje i pisanje podatkovnih blokova na visokofrekventnim ISO 15693-3 (NFC-V) RFID/NFC oznakama.",
+      "notes": ""
+    },
+    "metroflip": {
+      "desc": "Čitanje kartica javnog prijevoza iz cijelog svijeta.",
+      "notes": ""
+    },
+    "mfp_reader": {
+      "desc": "Čitač, dumper i emulator kartica MIFARE Plus SL3.",
+      "notes": ""
+    },
+    "mifare_fuzzer": {
+      "desc": "Emulira MIFARE Classic kartice s raznim UID-ovima radi provjere reakcije čitača.",
+      "notes": "Ispravljeno rušenje pri izlasku. / Ažuriranje: prilagođeno novom NFC API-ju autora @Sil333033."
+    },
+    "mtools": {
+      "desc": "Alati za magic oznake MIFARE Classic, Ultralight i ISO15693.",
+      "notes": ""
+    },
+    "nfc_apdu_runner": {
+      "desc": "Izvršava APDU naredbe iz skriptnih datoteka.",
+      "notes": ""
+    },
+    "nfc_apdu_spy": {
+      "desc": "Emulira ISO14443-4A karticu i bilježi sve APDU naredbe s telefona.",
+      "notes": "Emulira ISO14443-4A / ISO-DEP oznaku s izmjenjivim profilima te bilježi sve APDU naredbe i odgovore uživo i u `apps_data/nfc_apdu_spy`."
+    },
+    "nfc_canary": {
+      "desc": "Pasivni detektor NFC očitavanja (skimminga): oglašava alarm kada čitač pokuša očitati uređaj.",
+      "notes": "Pasivni detektor NFC očitavanja — oglašava alarm kada čitač pokuša očitati uređaj."
+    },
+    "nfc_comparator": {
+      "desc": "Alat za provjeru je li fizička NFC kartica istovjetna spremljenoj digitalnoj kartici.",
+      "notes": ""
+    },
+    "nfc_login": {
+      "desc": "Prijava na računalo pomoću NFC-a putem USB HID ili BLE HID sučelja.",
+      "notes": ""
+    },
+    "nfc_playlist": {
+      "desc": "Alat za uzastopno pokretanje popisa NFC kartica.",
+      "notes": ""
+    },
+    "nfc_stock_manager": {
+      "desc": "Upravljanje zalihama i inventarom putem NFC oznaka.",
+      "notes": ""
+    },
+    "passy": {
+      "desc": "Čitanje elektroničkih putovnica i eMRTD putnih isprava putem NFC-a uz BAC autentifikaciju.",
+      "notes": ""
+    },
+    "saflip": {
+      "desc": "Alat SaFlip za hotelske sustave zaključavanja na Flipper Zero.",
+      "notes": ""
+    },
+    "seader": {
+      "desc": "`Komunikacija sa SAM modulom s Flipper Zero putem UART-a`.",
+      "notes": ""
+    },
+    "seos": {
+      "desc": "Čitač i emulator kompatibilan sa sustavom Seos.",
+      "notes": ""
+    },
+    "uk_mbirth_sonicare": {
+      "desc": "NFC čitač glava četkica Philips Sonicare i poništavanje brojača korištenja.",
+      "notes": ""
+    },
+    "specter": {
+      "desc": "Protunadzorni alat za pretragu: pasivno otkriva aktivna 13,56 MHz polja NFC čitača i skimmere u blizini (skriveni POS skimmeri, neovlašteni čitači vrata) pomoću ugrađenog NFC čipa.",
+      "notes": ""
+    },
+    "ulc_brute": {
+      "desc": "Brute-force napad na Ultralight C autentifikaciju.",
+      "notes": "Probijanje krivotvorenih ULC kartica."
+    },
+    "ulc_relay": {
+      "desc": "Preusmjeravanje (relay) Ultralight C autentifikacije.",
+      "notes": "Probijanje krivotvorenih ULC kartica."
+    },
+    "ulcfkey": {
+      "desc": "Probijanje krivotvorenih ULC kartica.",
+      "notes": ""
+    },
+    "ulcfkey_next": {
+      "desc": "Probijanje krivotvorenih ULC kartica.",
+      "notes": ""
+    },
+    "vb_migrate": {
+      "desc": "Olakšava prijenos likova u aplikaciji VB Lab.",
+      "notes": ""
+    },
+    "vk_thermo": {
+      "desc": "Očitava temperaturu s implantata VivoKey Thermo ili Temptress putem NFC-a. Podržava senzore TMP112/117/119, praćenje više uređaja, povijest i grafički prikaz.",
+      "notes": "Čitanje temperature s implantata VivoKey Thermo putem ISO15693 NFC-a."
+    },
+    "weebo": {
+      "desc": "Parser, pisač, emulator, remikser i umnoživač NTAG215 oznaka.",
+      "notes": ""
+    },
+    "xiaomi_filter_reset": {
+      "desc": "Poništite ili provjerite brojač vijeka trajanja na NFC filtrima Xiaomi pročišćivača zraka.",
+      "notes": ""
+    },
+    "key_generator": {
+      "desc": "Generira popise EM4100 ključeva iz odabrane RFID datoteke za aplikaciju RFID Fuzzer.",
+      "notes": ""
+    },
+    "fdxb_maker": {
+      "desc": "Alat za izradu datoteka u FDX-B formatu za životinjske mikročipove.",
+      "notes": ""
+    },
+    "kyberwrite": {
+      "desc": "Programiranje EM4x05 kapsula kao kyber kristala iz tematskog parka Disney Galaxy's Edge.",
+      "notes": "Čitanje i pisanje kyber kristala za svjetlosne mačeve Disney Galaxy's Edge (EM4x05)."
+    },
+    "rfid_metal_detector": {
+      "desc": "Koristi 125 kHz RFID antensku zavojnicu Flipper Zero kao kratkodometni detektor metala.",
+      "notes": ""
+    },
+    "t5577_multiwriter": {
+      "desc": "Upisuje do tri EM4100 ključa na jednu T5577 oznaku, ponovno ih čita i zaključava oznaku.",
+      "notes": "Provjereno pisanje, provjera oznake, test čitača i lozinka autora mishamyte."
+    },
+    "t5577_writer": {
+      "desc": "Izravno pisanje sirovih konfiguracijskih i podatkovnih blokova na 125 kHz RFID oznake T5577.",
+      "notes": ""
+    },
+    "allstar_firefly": {
+      "desc": "Daljinski upravljač za vrata Allstar Firefly 318ALD31K — 9-bitni ternarni OOK dekoder i emulator.",
+      "notes": ""
+    },
+    "chief_cooker": {
+      "desc": "Sub-GHz alat za komunikaciju s kompatibilnim bežičnim sous-vide i kuhinjskim RF daljinskim uređajima.",
+      "notes": ""
+    },
+    "esubghz_chat": {
+      "desc": "Slanje tekstualnih poruka putem Sub-GHz radija drugim Flipper uređajima.",
+      "notes": ""
+    },
+    "fmtx": {
+      "desc": "Eksperimentalni prijenos MP3 zvuka putem CC1101 FM modulacije.",
+      "notes": ""
+    },
+    "freq_analyzer_ext": {
+      "desc": "Sub-GHz analizator frekvencija izdvojen iz Unleashed firmvera s podrškom za vanjske CC1101 module.",
+      "notes": ""
+    },
+    "genie_record": {
+      "desc": "Izdvaja kodove s Genie daljinskog upravljača garažnih vrata u .GNE datoteku i reproducira .GNE datoteku prema Genie otvaraču garažnih vrata.",
+      "notes": ""
+    },
+    "fmf_to_sub": {
+      "desc": "Pretvara Flipper glazbene datoteke (.FMF i .TXT) u Sub-GHz datoteke (.SUB).",
+      "notes": ""
+    },
+    "meal_pager": {
+      "desc": "Aktivirajte restoranske dojavljivače metodom grube sile (brute force), korisno za provjeru ispravnosti uređaja.",
+      "notes": ""
+    },
+    "shapshup": {
+      "desc": "Pregled RAW datoteka (+ ispravljen izlazak iz aplikacije).",
+      "notes": ""
+    },
+    "sub_analyzer": {
+      "desc": "Analizira Sub-GHz .sub datoteke za izdvajanje svih svojstava signala.",
+      "notes": ""
+    },
+    "sub_dup_finder": {
+      "desc": "Pronalazi i uklanja duplicirane .sub datoteke iz pohrane.",
+      "notes": ""
+    },
+    "subghz_editor": {
+      "desc": "Sub-GHz Editor: uređujte unaprijed definirane frekvencije, prilagođene frekvencije i kodove ključeva u spremljenim Sub-GHz datotekama.",
+      "notes": "Uređivanje frekvencijskog profila, prilagođene frekvencije i HEX koda ključa u spremljenim .sub datotekama, prepisivanje na mjestu ili spremanje kopije."
+    },
+    "subghz_playlist_creator": {
+      "desc": "Aplikacija za stvaranje i uređivanje Sub-GHz popisa za reprodukciju.",
+      "notes": ""
+    },
+    "subghz_signal_gen": {
+      "desc": "Sub-GHz generator signala za Flipper Zero.",
+      "notes": ""
+    },
+    "crane_remote": {
+      "desc": "Šalje krivotvorene okvire daljinskim upravljačima dizalica tipa Telecrane (2FSK, 848,93 / 850,92 MHz).",
+      "notes": ""
+    },
+    "tpms_bridge": {
+      "desc": "Očitava senzore tlaka u gumama automobila: 39 protokola, tlak, temperatura i signal.",
+      "notes": "Očitava TPMS senzore tlaka u gumama."
+    },
+    "tpms": {
+      "desc": "Koristi Sub-GHz i RFID za čitanje ili aktivaciju TPMS senzora.",
+      "notes": ""
+    },
+    "wmbuster": {
+      "desc": "EU wM-Bus prijamnik: T1/C1/T+C/S1, AES-128 način 5, OMS DIF/VIF, upravljački programi proizvođača. Samo prijem (RX).",
+      "notes": ""
+    },
+    "gps_rpc": {
+      "desc": "Prikazuje lokaciju popratnog uređaja putem RPC-a.",
+      "notes": ""
+    },
+    "analog_clock": {
+      "desc": "Prikazuje analogni sat na zaslonu Flippera.",
+      "notes": ""
+    },
+    "brainfuck": {
+      "desc": "Interpreter programskog jezika Brainfuck.",
+      "notes": ""
+    },
+    "caesar_cipher": {
+      "desc": "Šifriranje i dešifriranje teksta pomoću Cezarove šifre.",
+      "notes": ""
+    },
+    "calculator": {
+      "desc": "Kalkulator za jednostavne izraze, potencije i korijene. Dugi pritisak na X za ^ (potencija), / za sqrt(, ( za ).",
+      "notes": ""
+    },
+    "calendar": {
+      "desc": "Jednostavan mjesečni kalendar na Flipper Zero koji koristi ugrađeni sat stvarnog vremena (RTC).",
+      "notes": ""
+    },
+    "can_tools": {
+      "desc": "Alati za CAN sabirnicu, upravljanje DBC datotekama i dekodiranje podataka.",
+      "notes": ""
+    },
+    "flipper_chronometer": {
+      "desc": "Štoperica i kronometar s mjerenjem prolaznih vremena na Flipper Zero.",
+      "notes": ""
+    },
+    "combo_cracker": {
+      "desc": "Otkriva kombinaciju lokota u 8 ili manje pokušaja.",
+      "notes": ""
+    },
+    "cntdown_tim": {
+      "desc": "`gore/dolje`: postavljanje vrijednosti sekundi/minuta/sati.",
+      "notes": ""
+    },
+    "counter": {
+      "desc": "Jednostavan dodatak za Flipper Zero koji pruža brojač koji možete povećavati i smanjivati tipkama gore i dolje.",
+      "notes": ""
+    },
+    "dcf77_clock_spoof": {
+      "desc": "Lažira DCF77 vremenski signal s odabranim vremenom putem RFID antene i GPIO pina A4.",
+      "notes": "fork projekta dcf77-clock-sync."
+    },
+    "dcf77": {
+      "desc": "Laboratorij za emulaciju radio-satova s podrškom za DCF77, MSF, WWVB, JJY i druge protokole, uz brojne alate za otklanjanje pogrešaka.",
+      "notes": ""
+    },
+    "flipbip": {
+      "desc": "Kripto novčanik za Flipper Zero.",
+      "notes": ""
+    },
+    "flip_crypt": {
+      "desc": "Šifrirajte, dešifrirajte i izračunavajte sažetke (hash) teksta pomoću širokog spektra klasičnih i modernih kriptografskih alata.",
+      "notes": ""
+    },
+    "flipp_pomodoro": {
+      "desc": "Povećajte produktivnost pomoću Pomodoro mjerača vremena.",
+      "notes": ""
+    },
+    "trackerflipx": {
+      "desc": "Aplikacija za praćenje vremena na Flipper Zero koja korisniku omogućuje istovremeno praćenje više zadataka.",
+      "notes": ""
+    },
+    "flipper_wedge": {
+      "desc": "Čita RFID/NFC oznake i upisuje njihove UID-ove kao HID tipkovnicu putem USB-a ili Bluetootha. Podržava 5 načina skeniranja i NDEF tekstualne zapise.",
+      "notes": "Čita NFC/RFID oznake i upisuje UID-ove kao HID tipkovnica putem USB-a ili BT-a."
+    },
+    "fordradiocode": {
+      "desc": "Generator kodova za otključavanje Ford auto-radija serija 'M' i 'V'!",
+      "notes": "Zahtijeva apps_data/fordradiocodes/radiocodes.bin (dostupno u izvornom repozitoriju)."
+    },
+    "fzreader": {
+      "desc": "Čitač e-knjiga za EPUB datoteke.",
+      "notes": "Čitač EPUB knjiga — ćirilica i latinica, podesiva veličina fonta, skok na poglavlje/stranicu, spremanje i vraćanje položaja čitanja."
+    },
+    "hex_editor": {
+      "desc": "Čitajte tekstualne datoteke redak po redak i uređujte ih bez računala ili pametnog telefona.",
+      "notes": ""
+    },
+    "iconedit": {
+      "desc": "Crtajte i uređujte 1-bitne pikselne ikone izravno na Flipper Zero i spremajte ih na SD karticu.",
+      "notes": ""
+    },
+    "key_copier": {
+      "desc": "Mjerite, bilježite i vizualizirajte dubine ureza fizičkih ključeva za uobičajene profile cilindričnih brava.",
+      "notes": ""
+    },
+    "flipper_letterbeacon": {
+      "desc": "`Slovni/brojčani Morseov signalni odašiljač na 125 kHz / 13,56 MHz`.",
+      "notes": ""
+    },
+    "morse_flipper": {
+      "desc": "Učite, vježbajte, šaljite i eksperimentirajte s Morseovom abecedom na Flipper Zero.",
+      "notes": ""
+    },
+    "multi_counter": {
+      "desc": "Aplikacija brojača s 4 neovisna brojača za stolne igre.",
+      "notes": ""
+    },
+    "net_calculator": {
+      "desc": "Izvanmrežni IPv4 VLSM kalkulator podmreža.",
+      "notes": "Kalkulator IP podmreža i mreža."
+    },
+    "nickname_generator": {
+      "desc": "Generirajte nasumične nadimke i korisnička imena izravno na Flipper Zero.",
+      "notes": ""
+    },
+    "passgen": {
+      "desc": "Jednostavan generator lozinki.",
+      "notes": "Kvalitetan generator nasumičnosti autora henrygab."
+    },
+    "pomodoro_timer": {
+      "desc": "Koristite svoj Flipper Zero kao Pomodoro mjerač vremena.",
+      "notes": ""
+    },
+    "programmercalc": {
+      "desc": "Kalkulator za programere!",
+      "notes": ""
+    },
+    "pulse_bpm": {
+      "desc": "Tapnite u ritmu pulsa za mjerenje broja otkucaja srca; BPM uživo, zaključava se nakon 20 sekundi.",
+      "notes": ""
+    },
+    "qrcode": {
+      "desc": "Generirajte i prikažite QR kodove na zaslonu Flipper Zero iz spremljenih tekstualnih datoteka na SD kartici.",
+      "notes": ""
+    },
+    "resistors": {
+      "desc": "Jednostavna aplikacija za izračun otpora prema obojenim prstenovima na otporniku.",
+      "notes": ""
+    },
+    "sd_info": {
+      "desc": "Prikazuje informacije o microSD kartici.",
+      "notes": ""
+    },
+    "segment_clock": {
+      "desc": "Prikazuje jednostavan segmentni sat na zaslonu Flippera.",
+      "notes": ""
+    },
+    "telemetro": {
+      "desc": "Mjeri udaljenost na temelju vremenskog razmaka između munje i groma ili bljeska i praska.",
+      "notes": "udaljenost do oluje ili topa na temelju razmaka između bljeska i zvuka."
+    },
+    "theme_manager": {
+      "desc": "Upravljajte temama animacija dupina sa SD kartice.",
+      "notes": ""
+    },
+    "tone_gen": {
+      "desc": "Jednostavna aplikacija za generiranje zvučnih tonova.",
+      "notes": ""
+    },
+    "upython": {
+      "desc": "Prevođenje i izvršavanje MicroPython skripti.",
+      "notes": ""
+    },
+    "vin_decoder": {
+      "desc": "Dekoder identifikacijskog broja vozila (VIN).",
+      "notes": ""
+    },
+    "zerofido": {
+      "desc": "Implementacija sigurnosnog ključa FIDO2 / WebAuthn za prijavu bez lozinke i dvofaktorsku autentifikaciju putem USB-a.",
+      "notes": ""
+    },
+    "badusb_msc": {
+      "desc": "BadUSB skripte i izolirana USB masovna pohrana.",
+      "notes": "Kompozitni USB HID BadUSB + izolirani FAT16 USB pogon za masovnu pohranu s upraviteljem datoteka na uređaju. Ispravci RAM/OOM, stabilnosti USB HID/MSC, ponovnog montiranja FAT16, `assets/layouts` i prilagodljivog naziva pohrane autora @xMasterX."
+    },
+    "bc_scanner": {
+      "desc": "Emulira čitač crtičnih kodova za testiranje blagajni. Zašto kupovati skener kad imate Flipper?",
+      "notes": ""
+    },
+    "bettermouse": {
+      "desc": "USB daljinski miš s pravim pogonom kretanja: glatko ubrzanje, prave dijagonale, način pomicanja i opcionalni zamah.",
+      "notes": "USB daljinski miš s ubrzanjem, dijagonalama, pomicanjem i zamahom."
+    },
+    "ccid_test": {
+      "desc": "Emulira USB čitač pametnih kartica (CCID) s ISO7816 T=0 karticom.",
+      "notes": ""
+    },
+    "controller_ducky": {
+      "desc": "Pretvara vaš Flipper Zero u USB kontroler za igre s unosom uživo i prilagodljivom automatizacijom igranja.",
+      "notes": "Emulator žičanog USB kontrolera (Switch Pro, DualSense, Xbox/XInput) s unosom uživo i Ducky skriptama za automatizaciju igranja."
+    },
+    "hidtransfer": {
+      "desc": "Preuzmite klijentsku aplikaciju u izvornom repozitoriju.",
+      "notes": ""
+    },
+    "ldtoypad": {
+      "desc": "USB Toy Pad emulator za igru Lego Dimensions.",
+      "notes": ""
+    },
+    "usb_cdrom": {
+      "desc": "Emulira USB CD/DVD-ROM pogon iz .iso slika na SD kartici.",
+      "notes": ""
+    },
+    "usb_ccb": {
+      "desc": "USB Consumer Control (multimedijske tipke).",
+      "notes": ""
+    },
+    "usb_floppy": {
+      "desc": "Emulira USB disketni pogon (UFI) iz slike diskete od 720K ili 1,44M.",
+      "notes": ""
+    },
+    "xinput_controller": {
+      "desc": "Aplikacija koja emulira XInput kontrolere.",
+      "notes": ""
+    },
+    "usb_hid_autofire": {
+      "desc": "Emulira USB HID miša ili tipkovnicu koja automatski šalje ponovljene klikove ili pritiske tipki u zadanom intervalu.",
+      "notes": ""
+    },
+    "zero_buster": {
+      "desc": "Alat za USB tipkovnicu i serijsku komunikaciju s ugrađenim predlošcima skripti.",
+      "notes": ""
+    }
+  }
+}

@@ -1,0 +1,42 @@
+---
+title: "ULCFKey"
+description: "Crack per carte ULC contraffatte."
+pack: extra
+category: "NFC"
+appid: "ulcfkey"
+lastUpdated: false
+original: ["https://github.com/noproto", "https://github.com/xMasterX/all-the-plugins/tree/dev/non_catalog_apps/ulcfkey"]
+---
+# ULCFKey
+
+<div class="ul-pack-app-meta">
+  <span class="ul-pack-icon-chip"><img src="/pack/icons/ulcfkey.png" alt="" width="10" height="10" /></span>
+  <span class="ul-pack-badge extra">Pacchetto Extra</span>
+  <span class="ul-pack-cat-pill">NFC / MIFARE</span>
+</div>
+
+Crack per carte ULC contraffatte.
+
+| | |
+|---|---|
+| **Pacchetto** | Pacchetto Extra |
+| **Categoria** | NFC |
+| **Sottocartella** | `MIFARE` |
+| **Percorso SD** | `/ext/apps/NFC/MIFARE/ulcfkey.fap` |
+| **Autore** | noproto |
+| **Catalogo ufficiale** | Non presente nel catalogo ufficiale |
+
+## Come usarla
+
+- Apri `Apps → NFC → MIFARE → ULCFKey` e appoggia un tag MIFARE Ultralight C contraffatto contro l'antenna NFC di Flipper Zero.
+- Lavora con i dump `.nfc` in `/ext/nfc`; le chiavi utente e i log vengono scritti in `/ext/nfc/assets/mf_ultralight_c_dict_user.nfc` e `/ext/nfc/.ulcfkey.log`.
+
+## Come ottenerla
+
+Preinstallata nella build e di Unleashed. Per aggiungerla a una build predefinita o c, scarica il pacchetto Extra dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+
+## Link
+
+- [Repository upstream](https://github.com/noproto)
+- [Sorgente del pacchetto (all-the-plugins)](https://github.com/xMasterX/all-the-plugins/tree/dev/non_catalog_apps/ulcfkey)
+- [← Tutte le app dei pacchetti](/it/apps/pack/)

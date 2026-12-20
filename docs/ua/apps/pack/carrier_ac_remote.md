@@ -1,0 +1,45 @@
+---
+title: "Carrier"
+description: "Інфрачервоний пульт для кондиціонерів із протоколом Carrier."
+pack: extra
+category: "Infrared"
+appid: "carrier_ac_remote"
+lastUpdated: false
+original: ["https://github.com/bolknote/Flipper-Zero-Hangman-Game", "https://github.com/xMasterX/all-the-plugins/tree/dev/non_catalog_apps/carrier_ac_remote"]
+---
+# Carrier
+
+<div class="ul-pack-app-meta">
+  <span class="ul-pack-icon-chip"><img src="/pack/icons/carrier_ac_remote.png" alt="" width="10" height="10" /></span>
+  <span class="ul-pack-badge extra">Extra Pack</span>
+  <span class="ul-pack-cat-pill">Інфрачервоний / ACs</span>
+</div>
+
+Інфрачервоний пульт для кондиціонерів із протоколом Carrier.
+
+| | |
+|---|---|
+| **Пакет** | Extra Pack |
+| **Категорія** | Інфрачервоний |
+| **Підтека** | `ACs` |
+| **Шлях на SD** | `/ext/apps/Infrared/ACs/carrier_ac_remote.fap` |
+| **Автор** | xMasterX |
+| **Версія** | `1.0` |
+| **Офіційний каталог** | [Опубліковано автором](https://lab.flipper.net/apps/hangman) |
+
+## Як користуватися
+
+- Відкрийте `Apps → Infrared → ACs → Carrier` і спрямуйте ІЧ-світлодіод Flipper на кондиціонер із протоколом Carrier.
+- Налаштовуйте параметри та надсилайте ІЧ-команди за допомогою хрестовини й `OK`.
+- Стан пульта автоматично зберігається у `/ext/apps_data/carrier_ac_remote/state.txt`.
+
+## Як отримати
+
+Попередньо встановлено у збірці Unleashed e. Щоб додати до стандартної збірки або збірки c, завантажте пакет Extra із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+
+## Посилання
+
+- [Оригінальний репозиторій](https://github.com/bolknote/Flipper-Zero-Hangman-Game)
+- [Вихідний код пакету (all-the-plugins)](https://github.com/xMasterX/all-the-plugins/tree/dev/non_catalog_apps/carrier_ac_remote)
+- [Каталог Flipper Lab](https://lab.flipper.net/apps/hangman)
+- [← Усі застосунки пакетів](/ua/apps/pack/)

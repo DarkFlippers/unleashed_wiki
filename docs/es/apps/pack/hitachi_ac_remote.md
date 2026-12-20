@@ -1,0 +1,45 @@
+---
+title: "Hitachi"
+description: "Mando a distancia para aires acondicionados Hitachi."
+pack: extra
+category: "Infrared"
+appid: "hitachi_ac_remote"
+lastUpdated: false
+original: ["https://github.com/dogtopus/flipperzero-hitachi-ac-remote", "https://github.com/xMasterX/all-the-plugins/tree/dev/non_catalog_apps/hitachi_ac_remote"]
+---
+# Hitachi
+
+<div class="ul-pack-app-meta">
+  <span class="ul-pack-icon-chip"><img src="/pack/icons/hitachi_ac_remote.png" alt="" width="10" height="10" /></span>
+  <span class="ul-pack-badge extra">Paquete Extra</span>
+  <span class="ul-pack-cat-pill">Infrarrojos / ACs</span>
+</div>
+
+Mando a distancia para aires acondicionados Hitachi.
+
+| | |
+|---|---|
+| **Paquete** | Paquete Extra |
+| **Categoría** | Infrarrojos |
+| **Subcarpeta** | `ACs` |
+| **Ruta en SD** | `/ext/apps/Infrared/ACs/hitachi_ac_remote.fap` |
+| **Autor** | dogtopus |
+| **Versión** | `1.1` |
+| **Catálogo oficial** | [Publicado por el autor](https://lab.flipper.net/apps/hitachi_ac_remote) |
+
+## Cómo usarla
+
+- Abre `Apps → Infrared → ACs → Hitachi` y apunta el LED IR del Flipper a un aire acondicionado Hitachi.
+- Usa la cruceta y `OK` para enviar comandos, o configura `Side`, `Timer step`, `Allow auto` y `Reset settings`.
+- Las preferencias se guardan en `/ext/apps_data/hitachi_ac_remote/settings.txt`.
+
+## Cómo conseguirla
+
+Preinstalada en la compilación e de Unleashed. Para añadirla a una compilación estándar o c, descarga el paquete Extra desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+
+## Enlaces
+
+- [Repositorio original](https://github.com/dogtopus/flipperzero-hitachi-ac-remote)
+- [Código del paquete (all-the-plugins)](https://github.com/xMasterX/all-the-plugins/tree/dev/non_catalog_apps/hitachi_ac_remote)
+- [Catálogo de Flipper Lab](https://lab.flipper.net/apps/hitachi_ac_remote)
+- [← Todas las aplicaciones del paquete](/es/apps/pack/)

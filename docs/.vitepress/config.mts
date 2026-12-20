@@ -1,6 +1,6 @@
 import { defineConfig, type DefaultTheme, type LocaleConfig } from 'vitepress'
 import { LOCALES } from './i18n'
-import { buildSidebar } from './sidebar'
+import { buildPackSidebar, buildSidebar } from './sidebar'
 import { SITE_URL, seoHead, writeRobots } from './seo'
 
 const REPO = 'https://github.com/DarkFlippers/unleashed-firmware'
@@ -12,7 +12,10 @@ function themeFor(l: typeof LOCALES[number]): DefaultTheme.Config {
       { text: l.nav.guide, link: `${base}start/` },
       { text: l.nav.download, link: 'https://github.com/DarkFlippers/unleashed-firmware/releases' }
     ],
-    sidebar: { [base]: buildSidebar(l) },
+    sidebar: {
+      [`${base}apps/pack/`]: buildPackSidebar(l),
+      [base]: buildSidebar(l)
+    },
     outline: { level: [2, 3], label: l.ui.outline },
     docFooter: { prev: l.ui.prev, next: l.ui.next },
     lastUpdated: { text: l.ui.lastUpdated },
@@ -58,6 +61,7 @@ location.replace(d+location.search+location.hash)}catch(e){}})()`
 
 export default defineConfig({
   cleanUrls: true,
+  metaChunk: true,
   // Absolute URLs need the real origin: set UL_SITE_URL to enable the sitemap,
   // canonical links, hreflang and Open Graph tags.
   ...(SITE_URL ? { sitemap: { hostname: SITE_URL } } : {}),

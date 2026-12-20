@@ -1,0 +1,1639 @@
+{
+  "ui": {
+    "packSection": "App-Packs",
+    "allPacks": "Alle Packs",
+    "basePack": "Base-Pack",
+    "extraPack": "Extra-Pack",
+    "backToApps": "← Zurück zu Apps",
+    "backToPack": "← Alle Pack-Apps",
+    "browserTitle": "App-Packs-Verzeichnis",
+    "browserIntro": "Durchsuche alle {total} Community-Apps aus dem Unleashed Base-Pack ({base}) und Extra-Pack ({extra}).",
+    "searchPlaceholder": "Nach Name, Beschreibung, Autor oder App-ID filtern…",
+    "showingCount": "{shown} von {total} Apps angezeigt",
+    "noResults": "Keine Apps entsprechen deinem Filter.",
+    "resetFilters": "Filter zurücksetzen",
+    "onlyWithScreenshots": "Nur mit Screenshot",
+    "categoriesTitle": "Kategorien",
+    "allCategories": "Alle",
+    "baseNote": "Im Standard-Build und im e-Build von Unleashed enthalten.",
+    "extraNote": "Im e-Build enthalten oder manuell aus all-the-plugins installierbar.",
+    "fieldPack": "Pack",
+    "fieldCategory": "Kategorie",
+    "fieldSubcategory": "Unterordner",
+    "fieldAuthor": "Autor",
+    "fieldVersion": "Version",
+    "fieldPath": "SD-Pfad",
+    "fieldCatalog": "Offizieller Katalog",
+    "catalogOfficial": "Offiziell (OFW)",
+    "catalogUfw": "Veröffentlicht von UFW",
+    "catalogAuthor": "Veröffentlicht vom Autor",
+    "catalogNone": "Nicht im offiziellen Katalog",
+    "notesHeading": "Pack-Hinweise",
+    "guideHeading": "Ausführliche Anleitung",
+    "guideLinkText": "Vollständige Wiki-Anleitung für diese App lesen",
+    "installHeading": "Bezug & Installation",
+    "installBase": "Im Standard-Build und im e-Build von Unleashed vorinstalliert. Zur separaten Installation das Base-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.",
+    "installExtra": "Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.",
+    "linksHeading": "Links",
+    "linkUpstream": "Upstream-Repository",
+    "linkPackSource": "Pack-Quelle (all-the-plugins)",
+    "linkCatalog": "Flipper Lab Katalog",
+    "screenHeading": "Screenshot",
+    "screenAlt": "{name}-Screenshot auf dem Flipper Zero",
+    "categories": {
+      "Sub-GHz": "Sub-GHz",
+      "NFC": "NFC",
+      "RFID": "RFID",
+      "Infrared": "Infrarot",
+      "iButton": "iButton",
+      "GPIO": "GPIO",
+      "Bluetooth": "Bluetooth",
+      "USB": "USB",
+      "Tools": "Werkzeuge",
+      "Media": "Medien",
+      "Games": "Spiele"
+    }
+  },
+  "apps": {
+    "ble_spam": {
+      "desc": "Sendet massenhaft BLE-Advertisements, um störende Pop-ups und Benachrichtigungen auszulösen.",
+      "notes": ""
+    },
+    "camera_suite": {
+      "desc": "Kamera-Suite-App für das ESP32-CAM-Modul am Flipper Zero.",
+      "notes": ""
+    },
+    "esp32_wifi_marauder": {
+      "desc": "Erfordert ein angeschlossenes Dev-Board mit Marauder-Firmware. Installationsanleitung von UberGuidoZ siehe dort.",
+      "notes": "Speichern von .pcap auf der Flipper-microSD von tcpassos -> Nur mit angepasstem Marauder-Build (in der Marauder-Firmware muss \"#define WRITE_PACKETS_SERIAL\" in configs.h auskommentiert und die Firmware für das Wi-Fi-Board kompiliert werden.) Oder vorkompilierten Build herunterladen -> esp32_marauder_ver_flipper_sd_serial.bin herunterladen."
+    },
+    "esp8266_deauther": {
+      "desc": "Oberfläche für das DSTIKE-Deauther-Modul auf ESP8266-Basis.",
+      "notes": ""
+    },
+    "i2ctools": {
+      "desc": "Originallink – Sammlung von I2C-Werkzeugen für den Flipper Zero.",
+      "notes": "C0 -> SCL / C1 -> SDA / GND -> GND."
+    },
+    "gpio_sentry_safe": {
+      "desc": "App zur Ausnutzung einer Schwachstelle, um elektronische Tresore von Sentry Safe und Master Lock ohne PIN-Code über UART-Pins zu öffnen.",
+      "notes": ""
+    },
+    "hc_sr04": {
+      "desc": "Auslese-App für den Ultraschall-Abstandssensor HC-SR(04).",
+      "notes": "(Original von Sanqui) – Anschluss -> (5V -> VCC) / (GND -> GND) / (13\\."
+    },
+    "gps_nmea": {
+      "desc": "Arbeitet mit GPS-Modulen über UART mittels NMEA-Protokoll.",
+      "notes": "Funktioniert mit `NMEA 0183`-Modulen über UART (Pins 13TX, 14RX, GND am Flipper)."
+    },
+    "nrf24_mouse_jacker": {
+      "desc": "Arbeitet mit der NRF24-Sniffer-App zusammen, um Mousejack-Angriffe durchzuführen.",
+      "notes": ""
+    },
+    "nrf24_sniffer": {
+      "desc": "Erfasst Adressen zur Verwendung mit der NRF24-Mouse-Jacker-App für Mousejack-Angriffe.",
+      "notes": ""
+    },
+    "vgm_air_mouse": {
+      "desc": "Nutze den Flipper Zero mit der IMU des Video Game Module als kabellose USB- oder Bluetooth-Air-Mouse.",
+      "notes": ""
+    },
+    "video_game_module_tool": {
+      "desc": "Eigenständiges Firmware-Update- und Installationsprogramm für das Video Game Module.",
+      "notes": "von gsurkov."
+    },
+    "wifi_scanner": {
+      "desc": "Oberfläche für ein Wi-Fi-Scanner-Modul auf ESP8266-Basis.",
+      "notes": ""
+    },
+    "avr_isp": {
+      "desc": "Anwendung zum Flashen von AVR-Mikrocontrollern.",
+      "notes": ""
+    },
+    "dap_link": {
+      "desc": "Ermöglicht die Nutzung des Flipper als Debug-Probe für ARM-Geräte und implementiert das CMSIS-DAP-Protokoll.",
+      "notes": ""
+    },
+    "flip_tdi": {
+      "desc": "FTDI232H-Emulator für den Flipper.",
+      "notes": "von Skorpionm."
+    },
+    "lightmeter": {
+      "desc": "Belichtungsmesser-App für die Fotografie.",
+      "notes": ""
+    },
+    "nearby_files": {
+      "desc": "GPS-gestützter Dateibrowser, der Dateien nach Entfernung zu deinem aktuellen Standort sortiert anzeigt.",
+      "notes": "Mit Option zum Hinzufügen zu Dateien und GPS-Baudrate-Einstellungen."
+    },
+    "signal_generator": {
+      "desc": "Steuere GPIO-Pins zur Erzeugung digitaler Signale.",
+      "notes": ""
+    },
+    "spi_mem_manager": {
+      "desc": "Anwendung zum Lesen und Schreiben von SPI-Speicherchips der 25er-Serie.",
+      "notes": ""
+    },
+    "swd_probe": {
+      "desc": "ARM-SWD-Probe (Single Wire Debug).",
+      "notes": ""
+    },
+    "unitemp": {
+      "desc": "Universelles Auslesetool für Temperatursensoren.",
+      "notes": "DHT11/22, DS18B20, BMP280, HTU21x und weitere."
+    },
+    "uart_terminal": {
+      "desc": "Steuere verschiedene Geräte über die UART-Schnittstelle des Flipper Zero.",
+      "notes": "Neuer Modus und weitere Verbesserungen von @rnadyrshin."
+    },
+    "game_2048": {
+      "desc": "Spiele die Portierung des Spiels 2048 auf dem Flipper Zero.",
+      "notes": ""
+    },
+    "air_arkanoid": {
+      "desc": "Arkanoid-Spiel mit Unterstützung für den Bewegungssensor des Video Game Module.",
+      "notes": "von DrZlo13."
+    },
+    "arkanoid": {
+      "desc": "Klassisches Brick-Breaker-Arcade-Spiel: Lenke den Ball mit dem Schläger ab, um alle Blöcke abzuräumen.",
+      "notes": "überarbeitet von xMasterX, Original von gotnull."
+    },
+    "blackjack": {
+      "desc": "Spiele Blackjack (21) direkt auf dem Display des Flipper Zero gegen einen Dealer.",
+      "notes": ""
+    },
+    "bomberduck": {
+      "desc": "Bomberduck-(Bomberman)-Spiel.",
+      "notes": ""
+    },
+    "doom": {
+      "desc": "Ganz nach Tradition wird Doom auf nahezu jedes denkbare eingebettete Elektronikgerät portiert.",
+      "notes": "Original von p4nic4ttack."
+    },
+    "flappy_bird": {
+      "desc": "Flappy-Bird-Arcade-Spiel: Tippe, um durch die Lücken zwischen den Röhren zu fliegen.",
+      "notes": ""
+    },
+    "game15": {
+      "desc": "Klassisches 15-Puzzle-Schiebespiel: Ordne die nummerierten Kacheln in der richtigen Reihenfolge.",
+      "notes": ""
+    },
+    "heap_defence": {
+      "desc": "Heap-Defence-Spiel aus einem Hackathon (auch bekannt als Stack Attack).",
+      "notes": "auf aktuelle Firmware portiert von xMasterX, Original von wquinoa & Vedmein."
+    },
+    "jetpack_joyride": {
+      "desc": "Side-Scrolling-Endless-Runner inspiriert von Jetpack Joyride: Weiche Hindernissen aus und sammle Münzen.",
+      "notes": ""
+    },
+    "minesweeper_redux": {
+      "desc": "Minesweeper-Umsetzung für den Flipper Zero.",
+      "notes": "Alte Version von @panki27 ist im offiziellen Katalog veröffentlicht und wird durch die Redux-Version von @squee72564 ersetzt."
+    },
+    "solitaire": {
+      "desc": "Kartenspiel Klondike Solitaire.",
+      "notes": ""
+    },
+    "tetris": {
+      "desc": "Klassisches Puzzle-Spiel mit fallenden Blöcken, Drehung, Reihenabbau und Punktestand.",
+      "notes": ""
+    },
+    "tictactoe": {
+      "desc": "Tic-Tac-Toe-Spiel für 2 Spieler auf einem Gerät.",
+      "notes": "überarbeitet von xMasterX, Original von gotnull."
+    },
+    "zombiez": {
+      "desc": "Verteidige deine Mauern gegen die Zombies.",
+      "notes": "Original von Dooskington."
+    },
+    "flipper_share_ir": {
+      "desc": "Direkte Dateiübertragung zwischen Flippern über Infrarot.",
+      "notes": ""
+    },
+    "ir_scope": {
+      "desc": "App zum Sichtbarmachen eingehender Infrarotsignale.",
+      "notes": ""
+    },
+    "metronome": {
+      "desc": "Visuelles und akustisches Metronom mit einstellbarem BPM-Tempo und Taktarten.",
+      "notes": ""
+    },
+    "morse_code": {
+      "desc": "Einfacher Morsecode-Parser.",
+      "notes": ""
+    },
+    "music_player": {
+      "desc": "Spielt Chiptune-Melodien im Flipper Music Format (.fmf) von der SD-Karte über den Lautsprecher ab.",
+      "notes": ""
+    },
+    "wav_player": {
+      "desc": "Audioplayer für WAV-Dateien; empfohlen wird die Konvertierung in vorzeichenloses 8-Bit-PCM-Stereo, andere Formate funktionieren unter Umständen ebenfalls.",
+      "notes": "Korrigiert und verbessert von LTVA1 -> Gibt Audio außerdem über Pin `PA6` `3(A6)` aus."
+    },
+    "filter_scout": {
+      "desc": "Emuliert einen Schlüssel aus einem .nfc-Dump und zeigt an, welche Anti-Klon-Filter der Leser prüft sowie welche Tags diese bestehen. Unterstützt Leser von Vizit (Ultralight EV1) und Iron Logic (MIFARE Classic). „Test tag“ führt die Filter eines Vizit- oder Iron-Logic-Lesers direkt auf einem Tag aus.",
+      "notes": "Emuliert einen Schlüssel aus einem .nfc-Dump und zeigt an, welche Anti-Klon-Filter ein Vizit- oder Iron-Logic-Leser darauf anwendet und welche Tags sie bestehen. „Test tag“ prüft ein Tag gegen die Filter eines Vizit- oder Iron-Logic-Lesers."
+    },
+    "flipper_share_nfc": {
+      "desc": "Direkte Dateiübertragung zwischen Flippern über NFC.",
+      "notes": ""
+    },
+    "picopass": {
+      "desc": "App zur Kommunikation mit PicoPass-(iClass)-Tags.",
+      "notes": ""
+    },
+    "mfc_editor": {
+      "desc": "Anwendung zum Anzeigen und Bearbeiten von MIFARE Classic .nfc-Dateien.",
+      "notes": "Dumps direkt auf dem Flipper bearbeiten."
+    },
+    "nfc_eink": {
+      "desc": "Anwendung zum Emulieren und Beschreiben von NFC-E-Ink-Tags.",
+      "notes": "von RebornedBrain."
+    },
+    "nfc_magic": {
+      "desc": "Anwendung zum Beschreiben von NFC-Tags mit änderbarem Sektor 0.",
+      "notes": ""
+    },
+    "nfc_maker": {
+      "desc": "Erstellt NFC-Dateien für Bluetooth-MAC-Adressen, Kontakte, Links, E-Mails, Telefonnummern, Text und WLANs.",
+      "notes": "Tags mit URLs, WLAN und weiteren Inhalten erstellen."
+    },
+    "sniffer_card": {
+      "desc": "Liest MIFARE-Classic-Authentifizierungsspuren aus, die eine Super-Sniffer-Karte von einem Leser aufgezeichnet hat, und speichert sie als MFKey32-Nonces für die Schlüsselwiederherstellung mit der MFKey-App.",
+      "notes": "Liest von einer Super-Sniffer-Karte erfasste MIFARE-Classic-Authentifizierungen aus, übergibt sie als Nonces an MFKey und setzt die UID der Karte."
+    },
+    "fuzzer_rfid": {
+      "desc": "Fuzzer für LF-RFID-Leser.",
+      "notes": "Original von Ganapati & xMasterX."
+    },
+    "varta": {
+      "desc": "Anwendung für die Arbeit mit Varta-M-Schlüsseln und -Lesern.",
+      "notes": "Gegensprechanlagen-Schlüssel des Typs Варта-М (Varta-M) lesen, identifizieren und emulieren, einen funktionierenden Schlüssel aus der Nummer auf dem Anhänger rekonstruieren und prüfen, was ein Leser abfragt."
+    },
+    "flipper_share": {
+      "desc": "Direkte Dateiübertragung zwischen Flippern über Sub-GHz.",
+      "notes": ""
+    },
+    "pocsag_pager": {
+      "desc": "Empfängt und sendet POCSAG-Nachrichten (512/1200/2400) auf vom CC1101 unterstützten Frequenzen.",
+      "notes": "Verbesserter Decoder von htotoo."
+    },
+    "proto_pirate": {
+      "desc": "Dekodiert Funkschlüssel-Signale von Fahrzeugen über Sub-GHz.",
+      "notes": "Analyse-Toolkit für Funkschlüssel, das Schlüssel dekodieren und entschlüsseln kann (keine Emulation)."
+    },
+    "protoview": {
+      "desc": "Werkzeug zum Erkennen, Visualisieren, Bearbeiten und Wiedergeben digitaler Signale.",
+      "notes": ""
+    },
+    "radio_scanner": {
+      "desc": "Scannt für den CC1101 verfügbare Frequenzen und gibt sie über den Lautsprecher aus, sodass du sie hören kannst.",
+      "notes": ""
+    },
+    "spectrum_analyzer": {
+      "desc": "Zeigt ein Spektrogramm an, um HF-Signale in deiner Umgebung visuell darzustellen.",
+      "notes": "Ultra-Narrow-Modus & nicht-fortlaufendes Kanal-Scannen + viele Verbesserungen von @ALEEF02 & @LittleHelper00."
+    },
+    "subghz_bruteforcer": {
+      "desc": "Sub-GHz-BruteForcer aus der Unleashed-Firmware.",
+      "notes": "Original von Ganapati & xMasterX."
+    },
+    "subghz_playlist": {
+      "desc": "Verarbeitet eine Liste von Sub-GHz-Dateien aus einer .txt-Datei mit Pfaden zu den Zieldateien.",
+      "notes": "Neuauflage von @xMasterX mit Unterstützung für alle Schlüsseltypen."
+    },
+    "subghz_scheduler": {
+      "desc": "Sendet ein einzelnes oder wiederholtes Sub-GHz-Signal in einem festgelegten Intervall.",
+      "notes": "Neuauflage von @xMasterX mit Unterstützung für alle Schlüsseltypen."
+    },
+    "subghz_wardriving": {
+      "desc": "Sammelt und speichert Sub-GHz-Signale automatisch mit einem GPS-(NMEA-UART)-Modul, basierend auf Funktionen aus der Momentum-Firmware (von @WillyJL).",
+      "notes": ""
+    },
+    "rolling_flaws": {
+      "desc": "Rolling-Code-Empfänger (Version 1.5) zum Erlernen und Untersuchen von Schwachstellen in Rolling Codes.",
+      "notes": ""
+    },
+    "weather_station": {
+      "desc": "Empfängt Wetterdaten von einer großen Auswahl unterstützter Sub-1-GHz-Funksensoren.",
+      "notes": "Unterstützung für externe Funkmodule + „Read RAW File“ (Sensoren aus einer gespeicherten Sub-GHz-RAW-Aufnahme dekodieren) von @Lechnio."
+    },
+    "totp": {
+      "desc": "Softwarebasierter TOTP/HOTP-Authenticator für den Flipper Zero.",
+      "notes": ""
+    },
+    "barcode_app": {
+      "desc": "Ermöglicht die Anzeige verschiedener Barcodes auf dem Display des Flipper Zero.",
+      "notes": ""
+    },
+    "dtmf_dolphin": {
+      "desc": "DTMF-Wähler (Dual-Tone Multi-Frequency), Bluebox und Redbox.",
+      "notes": ""
+    },
+    "flipnote": {
+      "desc": "Ein vollwertiger Texteditor für den Flipper Zero. Dateien direkt auf dem Gerät öffnen, bearbeiten und speichern.",
+      "notes": "+ eigene Tastatur mit zusätzlichen Sonderzeichen hinzugefügt."
+    },
+    "hex_viewer": {
+      "desc": "Ermöglicht das Anzeigen verschiedener Dateien im HEX-Format.",
+      "notes": ""
+    },
+    "multi_converter": {
+      "desc": "Einheitenumrechner mit einem einfachen und erweiterbaren System zum Hinzufügen neuer Einheiten und Umrechnungsmethoden.",
+      "notes": ""
+    },
+    "pocketlab": {
+      "desc": "Lerne deinen Flipper mit kurzen, spielerischen Praxisübungen kennen.",
+      "notes": "Lerne den Umgang mit dem Flipper – direkt auf dem Flipper!"
+    },
+    "quac": {
+      "desc": "Universal-Fernbedienung für Schnellaktionen: Organisiere und starte Sub-GHz-, Infrarot-, NFC-, RFID- und Playlist-Aktionen aus einem Menü.",
+      "notes": "Diverse Korrekturen von @WillyJL, Korrekturen für „Last SubGHz“ und Link-Dateien von @xMasterX sowie erste Sub-GHz-Fixes von Dmitry."
+    },
+    "nfc_rfid_detector": {
+      "desc": "Identifiziert den Lesertyp: NFC (13,56 MHz) und/oder RFID (125 kHz).",
+      "notes": ""
+    },
+    "text_viewer": {
+      "desc": "Original von kowalski7cc & kyhwana.",
+      "notes": ""
+    },
+    "mass_storage": {
+      "desc": "Implementiert ein USB-Massenspeichergerät für Disk-Images.",
+      "notes": "von hedger & nminaylov."
+    },
+    "usb_i2s": {
+      "desc": "USB-Audio-Class-1-Soundkarte: Stereo 16 Bit bis 96 kHz / 24 Bit bis 48 kHz, I2S (SAI1) über GPIO-Header, optionaler MCLK.",
+      "notes": "USB-Audio-Class-1-Soundkarte für einen I2S-DAC am GPIO-Header – Stereo 16 Bit bis 96 kHz / 24 Bit bis 48 kHz, asynchrone Taktung mit Host-Lautstärke & Stummschaltung, wählbarer MCLK und integrierte Verkabelungsanleitung."
+    },
+    "dallas_tester": {
+      "desc": "Nur-Lese-Tester für Dallas-iButton-Schlüssel und -Rohlinge: misst die 1-Wire-Presence-Detect-Low-Zeit (tPDL) mit dem DWT-Zykluszähler inklusive Bereich/Jitter, tPDH und Familiencode. Beschreibt den Schlüssel niemals.",
+      "notes": "Nur-Lese-Messgerät für tPDL & Familiencode bei iButton-/Dallas-Schlüsseln und -Rohlingen (DS1990A, RW1990, TM1990 …)."
+    },
+    "ibutton_converter": {
+      "desc": "Konverter von Cyfral und Metakom zu Dallas.",
+      "notes": ""
+    },
+    "fuzzer_ibtn": {
+      "desc": "Fuzzer für iButton-Leser.",
+      "notes": "Original von xMasterX."
+    },
+    "claude_remote_ble": {
+      "desc": "Einhand-Bluetooth-Fernbedienung für KI-Coding-Agenten (Claude Code). 5-Tasten-Steuerkreuz, Makros, Offline-Handbuch und Quiz.",
+      "notes": ""
+    },
+    "btremote_kodi": {
+      "desc": "Bluetooth-Fernbedienung (Keynote) für Kodi (Original-App + Funktion: langes Drücken auf OK wechselt zwischen Leertaste und Eingabetaste, praktisch für die Menünavigation in Kodi).",
+      "notes": ""
+    },
+    "bt_trigger": {
+      "desc": "Steuere deine Smartphone-Kamera über den Flipper Zero.",
+      "notes": ""
+    },
+    "droidbeacon": {
+      "desc": "Emuliert BLE-Standort-Beacons aus Galaxy's Edge für Droid-Depot-Droiden.",
+      "notes": ""
+    },
+    "pc_monitor": {
+      "desc": "Anwendung zur Überwachung von PC-Ressourcen.",
+      "notes": "(+ App-Fixes für die neue API von @WillyJL) – PC-App (Backend) erforderlich! Download siehe dort."
+    },
+    "24cxxprog": {
+      "desc": "EEPROM-24Cxx-Programmierer über I2C mit Optionen zum Lesen, Schreiben, Löschen sowie Dumpen und Wiederherstellen.",
+      "notes": ""
+    },
+    "gpio_7segment_output": {
+      "desc": "Steuere eine 7-Segment-Anzeige über GPIO-Pins.",
+      "notes": ""
+    },
+    "vario": {
+      "desc": "Variometer zum Gleitschirmfliegen und Wandern mit einem BME280-Drucksensor.",
+      "notes": ""
+    },
+    "air_mouse": {
+      "desc": "Steuere einen Computer-Mauszeiger durch Neigen des Flipper Zero mit einem externen BMI160- oder LSM6DS3-IMU-Sensor über GPIO.",
+      "notes": ""
+    },
+    "gpio_reader": {
+      "desc": "Liest die Zustände von GPIO-Pins aus und zeigt sie auf dem Bildschirm an.",
+      "notes": ""
+    },
+    "gpio_timelapse": {
+      "desc": "Intervallometer und Fernauslöser für Kameras, die über GPIO am Flipper Zero angeschlossen sind.",
+      "notes": ""
+    },
+    "wire_tester": {
+      "desc": "Piept bei Durchgang einer Leitung.",
+      "notes": ""
+    },
+    "ina_meter": {
+      "desc": "Anwendung zum Auslesen von TI-INAxxx-Sensoren.",
+      "notes": ""
+    },
+    "flipper_atomicdiceroller": {
+      "desc": "Hardware-Echtzufalls-Würfel, gespeist durch Strahlungsimpulse eines externen J305-Geigerzählrohr-Moduls.",
+      "notes": ""
+    },
+    "flipper_geiger": {
+      "desc": "Funktioniert mit einer J305-Geigerzählröhre auf einer externen Platine.",
+      "notes": "Funktioniert mit externem Modul!"
+    },
+    "mh_z19": {
+      "desc": "Liest die CO2-Konzentration in Echtzeit (ppm) von einem MH-Z19- / MH-Z19B-Infrarot-Gassensor über UART aus.",
+      "notes": ""
+    },
+    "memsic_2125": {
+      "desc": "Liest Zweiachsen-Neigungs- und Beschleunigungswerte von einem über GPIO angeschlossenen thermischen Beschleunigungssensor Memsic Mx2125 aus.",
+      "notes": ""
+    },
+    "stepcounter": {
+      "desc": "Schrittzähler/Pedometer mit dem Memsic2125-Modul.",
+      "notes": ""
+    },
+    "airmon": {
+      "desc": "Auslesetool für Plantower-PMSx003-Feinstaubsensoren.",
+      "notes": ""
+    },
+    "rcwl_0516": {
+      "desc": "Erkennt Bewegungen mit einem externen Mikrowellen-Dopplerradarsensor RCWL-0516 über GPIO.",
+      "notes": ""
+    },
+    "flipper_spi_terminal": {
+      "desc": "Terminal-Anwendung für die SPI-Schnittstelle.",
+      "notes": ""
+    },
+    "fmradio_controller": {
+      "desc": "Stimmt und steuert ein externes TEA5767-I2C-UKW-Radioempfängermodul über den Flipper Zero.",
+      "notes": ""
+    },
+    "usping": {
+      "desc": "Ultraschallmessungen mit dem Parallax-PING)))-Sensor SKU 28015 (3 Leitungen).",
+      "notes": ""
+    },
+    "eth_troubleshooter": {
+      "desc": "Teste deine Ethernet-Verbindung mit einem W5500-Modul und dem Flipper.",
+      "notes": "mit Fixes von arag0re (weitere Details in der ReadMe) + SPI- und UI-Fixes von @xMasterX."
+    },
+    "lan_tester": {
+      "desc": "Tragbarer LAN-Tester und Sicherheitsanalysator über W5500: ARP, Ping, TCP-Ping, DHCP, LLDP/CDP, Portscan, SNMP, NTP-Sync, IPMI, TFTP, PXE-Boot/-Download, 802.1X, VLAN sowie Rogue-DHCP-/RA-Erkennung.",
+      "notes": ""
+    },
+    "ws2812b_tester_app": {
+      "desc": "WS2812B-LED-Tester-App zum Überprüfen der korrekten Funktion von WS2812B-LEDs.",
+      "notes": ""
+    },
+    "uhf_rfid": {
+      "desc": "Nutzt das YRM100-Modul für UHF-RFID-Funktionen.",
+      "notes": "In Arbeit (WIP) -> (+Icon hinzugefügt von @xMasterX)."
+    },
+    "camera": {
+      "desc": "Livebild und Fotoaufnahme mit dem ESP32-CAM-Modul.",
+      "notes": ""
+    },
+    "can_commander": {
+      "desc": "CAN-Bus-Diagnose- und Analyse-Toolkit für externe MCP2515-/CAN-Module: Frames mitschneiden, Nachrichten senden und Busverkehr untersuchen.",
+      "notes": ""
+    },
+    "nrf24channelscanner": {
+      "desc": "Scannt das 2,4-GHz-Band zur Auswertung der Kanalbelegung.",
+      "notes": ""
+    },
+    "coffee_eeprom": {
+      "desc": "Liest und bearbeitet EEPROM-Speicherchips kompatibler Espresso- und Kaffeemaschinen über GPIO.",
+      "notes": ""
+    },
+    "esp8266_wifi_deauther_v2": {
+      "desc": "Funktioniert mit ESP8266 Deauther v2 von @SpacehuhnTech (GitHub).",
+      "notes": ""
+    },
+    "esp_flasher": {
+      "desc": "QuickFlash-Modus und weitere Änderungen von @WillyJL, Marauder-Firmware-Quelle, BlackMagic-Firmware-Quelle.",
+      "notes": ""
+    },
+    "evil_portal": {
+      "desc": "Erstellt einen Evil-Captive-Portal-WLAN-Access-Point.",
+      "notes": ""
+    },
+    "fake_chip_detector": {
+      "desc": "Prüft vor dem Einlöten, ob ein I2C-Sensor wirklich der Chip ist, als der er verkauft wurde.",
+      "notes": "Liest das werkseitige ID-Register eines I2C-Sensors aus, um festzustellen, ob es sich wirklich um den angegebenen Chip handelt."
+    },
+    "flashlight": {
+      "desc": "Aktiviert 3,3 V auf Pin 7/C3 beim Drücken von OK und lässt die Spannung beim Beenden der App eingeschaltet.",
+      "notes": ""
+    },
+    "flipagotchi": {
+      "desc": "Verbinde deinen Flipper Zero über UART mit einem Pwnagotchi, um dessen Gesicht, Status und WLAN-Handshake-Aktivität auf dem Bildschirm anzuzeigen.",
+      "notes": ""
+    },
+    "fn_test": {
+      "desc": "Tester für Fiskalspeicher (FN/FN-M) russischer Registrierkassen.",
+      "notes": "Werkbank-Tester für Fiskalspeicher (FN/FN-M) russischer Registrierkassen über UART – Identität, Fiskalstatus, Lebensdauerzähler und Verkabelungsplan auf dem Bildschirm."
+    },
+    "ghost_esp": {
+      "desc": "Begleit-App für die Ghost-ESP-Firmware auf einem externen ESP32-Board: WLAN- und BLE-Scans, Angriffe und Paket-Werkzeuge.",
+      "notes": ""
+    },
+    "gpio_controller": {
+      "desc": "Visuelles Werkzeug zur Steuerung der GPIO-Pins des Flipper Zero.",
+      "notes": "`Visuelles Werkzeug zur Steuerung der GPIO-Pins des Flipper Zero`."
+    },
+    "gps_track": {
+      "desc": "GPS-NMEA-Tracker mit Breadcrumb-Navigation.",
+      "notes": ""
+    },
+    "hotspot_arcade": {
+      "desc": "Startet einen Offline-Mehrspieler-Spiele-Hotspot auf einem ESP32-WLAN-Board (offizielles S2-Dev-Board, WROOM oder C5).",
+      "notes": ""
+    },
+    "battery_reader": {
+      "desc": "SBS-Akku-Auslese- und Service-Tool für TI-BQ30/BQ40-Controller.",
+      "notes": "SBS-Akku-Auslese-/Service-Tool für TI-BQ30/BQ40-Controller (über I2C)."
+    },
+    "esp8266_ifttt_virtual_button": {
+      "desc": "Löst IFTTT-Webhooks über WLAN mit einem externen, über GPIO angeschlossenen ESP8266-Board aus.",
+      "notes": ""
+    },
+    "gpioreader2": {
+      "desc": "Überwacht und zeigt Live-Logikpegel (High/Low) an den GPIO-Eingangspins des Flipper Zero an.",
+      "notes": ""
+    },
+    "logic_analyzer": {
+      "desc": "Nutze den Flipper als Openbench-Logic-Sniffer-(OLS)-Logikanalysator in PulseView.",
+      "notes": "Nutzungshinweise."
+    },
+    "longwave_clock": {
+      "desc": "Dekodiert oder demonstriert Langwellen-Zeitsignale.",
+      "notes": ""
+    },
+    "lora_terminal": {
+      "desc": "Sendet und empfängt Nachrichten über ein externes LoRa-UART-Transceivermodul direkt vom Flipper Zero.",
+      "notes": ""
+    },
+    "magspoof": {
+      "desc": "Ermöglicht die drahtlose Übertragung von Magnetstreifendaten.",
+      "notes": "Lesemodus von hummusec – + GPIO- & Stromversorgungs-Fixes."
+    },
+    "marauder_gui": {
+      "desc": "ESP32-Marauder-Begleit-App – WLAN-/BT-Angriffe, Detektoren und Netzwerk-Tools über UART.",
+      "notes": "Menügeführte ESP32-Marauder-Begleit-App – PCAP-Aufzeichnung auf SD-Karte mit integriertem .pcap-Viewer, PMKID-Optionen, GPS-, Recon- und Tools-Menüs."
+    },
+    "nrf24_mouse_jacker_ms": {
+      "desc": "Mouse-Jacker-MS-Anwendung für den Flipper Zero (GPIO).",
+      "notes": ""
+    },
+    "alcohol_sensor": {
+      "desc": "Alkoholtester mit MQ-3-Sensor, dynamischer Nullpunktkalibrierung und Alkoholpegel-Skala.",
+      "notes": "Alkoholtester, funktioniert mit externem MQ-3-Alkoholsensormodul."
+    },
+    "nrf24_batch": {
+      "desc": "Führt nRF24L01+-Scan-, Sniffing- und Injektionsbefehle im Stapelbetrieb aus Skripten auf der SD-Karte aus.",
+      "notes": ""
+    },
+    "nrf24_scanner": {
+      "desc": "Scannt 2,4-GHz-Kanäle per nRF24L01+, um aktive Funkgeräte zu finden und deren Adressen zu protokollieren.",
+      "notes": ""
+    },
+    "nrf24tool": {
+      "desc": "Hilfsprogramm für den nRF24L01.",
+      "notes": ""
+    },
+    "pokemon": {
+      "desc": "Pokémon-Tausch zwischen Flipper Zero und Game Boy, unterstützt nicht-japanische Spiele der Generationen I und II.",
+      "notes": "Updates von R4g3D."
+    },
+    "gbhobbytech_pot_tester": {
+      "desc": "Testet passive Potentiometer und analysiert ihr elektrisches Verhalten.",
+      "notes": "Passiver Potentiometer-Tester (PB2 Pull-up + PC3 ADC) – Live-Positionsanzeige, 3-Pass-Sweep-Analyse, Widerstands-/Kennlinien-Erkennung und Referenzwiderstands-Kalibrierung."
+    },
+    "pwnpal": {
+      "desc": "Ein vollwertiges Pwnagotchi auf Flipper + ESP32: schließt Freundschaften mit anderen Pwnagotchis über pwngrid, fängt WPA/WPA2-Handshakes & PMKIDs ab, deckt versteckte SSIDs auf, führt GPS-Wardriving durch und entwickelt eine eigene Persönlichkeit. Nur für autorisierte Nutzung; Capture/Deauth sind standardmäßig hinter einer Einwilligungssperre deaktiviert.",
+      "notes": "Ein vollwertiges Pwnagotchi auf Flipper + ESP32 – befreundet sich mit anderen Pwnagotchis über pwngrid, fängt WPA/WPA2-Handshakes & PMKIDs ab, deckt versteckte SSIDs auf und unterstützt GPS-Wardriving."
+    },
+    "rad_sens": {
+      "desc": "Arbeitet mit dem externen RadSens-Modul.",
+      "notes": "Funktioniert mit dem RadSens-Modul."
+    },
+    "coleco": {
+      "desc": "Schnittstelle zu einem RC2014-ColecoVision-Retrocomputer über den GPIO-Header des Flipper Zero.",
+      "notes": ""
+    },
+    "flipperscope": {
+      "desc": "Oszilloskop-App – Signal mit einer Spannung von 0 V bis 2,5 V an Pin 16/PC0 und Masse an Pin 18/GND anlegen.",
+      "notes": "furi_bus-Probleme behoben von @xMasterX."
+    },
+    "sd_spi_app": {
+      "desc": "Verwaltung der SD-SPI-Sperre.",
+      "notes": ""
+    },
+    "servotester2": {
+      "desc": "Nutzt Pin A7 für die Servo-PWM-Ausgabe.",
+      "notes": ""
+    },
+    "servotester": {
+      "desc": "Nutzt Pin A7 für die Servo-PWM-Ausgabe. Bietet verschiedene Modi: Manual, Center, Auto.",
+      "notes": ""
+    },
+    "gbhobbytech_sh1106_test": {
+      "desc": "Diagnosetool für SH1106 128x64 I2C-OLED-Displays.",
+      "notes": "Diagnose für SH1106 128x64 I2C-OLEDs – Uhr-/Statusanzeige, Testmuster, I2C-Scanner, FPS-Benchmark und Software-Scrolling (Portierung von SSD1306 Test von martin bogomolni)."
+    },
+    "simultaneous_rfid_reader": {
+      "desc": "Simultaneous-UHF-RFID-Leser mit Unterstützung für Leser der Serien M6E Nano, M7E Hecto und YRM1000. Liest bis zu 150 UHF-Tags pro Sekunde [mit ThingMagic-Lesern]!",
+      "notes": ""
+    },
+    "nrf24_sniffer_ms": {
+      "desc": "Schneidet Funkpakete kabelloser Tastaturen und Mäuse auf 2,4 GHz mit einem externen nRF24L01+-Funkmodul mit.",
+      "notes": ""
+    },
+    "ssd1306_test": {
+      "desc": "Diagnosetool für SSD1306 I2C-OLED-Displays (128x64, Yellow-Bar- und Monochrom-Varianten).",
+      "notes": ""
+    },
+    "ssh_runner": {
+      "desc": "Führt SSH-Befehle und Skripte von der SD-Karte über ein ESP32-S3 + W5500 (LAN/WiFi) Add-on-Board aus.",
+      "notes": "SSH-Client über LAN oder 2,4-GHz-WLAN mit einem ESP32-S3 + W5500 Add-on-Board – gespeicherte Hosts, Schlüssel-/Passwort-Authentifizierung, Host-Key-Pinning und Skripte auf der SD-Karte."
+    },
+    "telink_sws": {
+      "desc": "Telink-SWire-(SWS)-Master: erkennen, RAM/Register auslesen, SPI-Flash dumpen.",
+      "notes": "SWire-(SWS)-Master für Telink-TLSR-Chips – erkennen, RAM/Register lesen und SPI-Flash per Bitbang dumpen, gesteuert über den `sws`-CLI-Befehl."
+    },
+    "tesla_mod": {
+      "desc": "Tesla-CAN-Bus-Toolkit — FSD-Regionssperre umgehen, Nag-Killer, BMS-Dashboard und mehr. Erfordert CAN-Add-on.",
+      "notes": ""
+    },
+    "ublox": {
+      "desc": "App zum Anzeigen und Protokollieren von Daten aus u-blox-GPS-Modulen über I2C.",
+      "notes": ""
+    },
+    "uart_logger": {
+      "desc": "Protokolliert UART-(USART/LPUART)-Daten im Text- oder Hex-Format auf der SD-Karte.",
+      "notes": "Protokolliert UART-(USART/LPUART)-Daten im Text- oder Hex-Format unter `apps_data`."
+    },
+    "uhf_expansion": {
+      "desc": "UHF-RFID-Inventarleser über GPIO-UART.",
+      "notes": "UHF-RFID-Inventarisierung, Tag-Speicher lesen/schreiben, EPC-Filterung, Regions-/Frequenzvoreinstellungen (FCC, ETSI, CHN, benutzerdefiniert) und Bibliothek gespeicherter Tags für das MTools-UHF-Erweiterungsboard."
+    },
+    "video_game_module_console": {
+      "desc": "Flipper-Zero-Konsole zur Darstellung von Spielgrafiken und Weiterleitung von Eingaben.",
+      "notes": "VGM mit dieser Firmware flashen (Link)."
+    },
+    "volt_probe": {
+      "desc": "Voltmeter, Sicherungstester und Spannungsprüfer für den Flipper Zero GPIO. ADC 0–2,048 V direkt, x6/x11 mit externem Spannungsteiler. Der Sicherungstest prüft nur Spannungsanwesenheit, nicht Widerstand (Ohm). Auf echter Hardware getestet.",
+      "notes": "GPIO-Voltmeter (0–2,048 V direkt, x6/x11-Teiler), Sicherungstester & 5V/3,3V/PB2-Spannungsprüfer + Beenden-, ADC/GPIO- & UI-Fixes."
+    },
+    "wch_swio_flasher": {
+      "desc": "Debugger- und Flasher-Tool für WCH CH32V003.",
+      "notes": ""
+    },
+    "wiegand_reader": {
+      "desc": "Anwendung zum Testen von Wiegand-Lesern und -Tastaturen.",
+      "notes": ""
+    },
+    "wifi_map": {
+      "desc": "Scannt WLAN-Netzwerke in der Nähe mit einem externen ESP32-Modul und protokolliert sie für Kartierung und Wardriving.",
+      "notes": ""
+    },
+    "wii_ec_anal": {
+      "desc": "Anwendung zum Testen von Wii-Erweiterungscontrollern.",
+      "notes": ""
+    },
+    "yrm100x_pro": {
+      "desc": "UHF-RFID-Toolkit zum Lesen, Schreiben, Klonen und Verwalten von Tags.",
+      "notes": "UHF-RFID-Toolkit zum Lesen, Schreiben, Klonen, Sperren und Deaktivieren (Kill) für das YRM100X-Modul."
+    },
+    "z5flip": {
+      "desc": "Z5Flip: Schlüsseldatenbank-Editor für IronLogic Z-5R.",
+      "notes": "Liest, bearbeitet und schreibt Schlüsseldatenbanken von IronLogic-Z-5R-Zutrittscontrollern direkt über I2C-EEPROM (24C64/24C32), inklusive BaseZ5R-`.bin`-Import/Export und `.ibtn`/`.rfid`-Schlüsselexport."
+    },
+    "4inrow": {
+      "desc": "Vier gewinnt für den Flipper Zero!!",
+      "notes": ""
+    },
+    "air_labyrinth": {
+      "desc": "Labyrinth-Spiel v0.1 mit Unterstützung für den Bewegungssensor des Video Game Module.",
+      "notes": ""
+    },
+    "arddrivin": {
+      "desc": "Retro-Top-Down-Arcade-Rennspiel, portiert vom Arduboy auf den Flipper Zero.",
+      "notes": ""
+    },
+    "ardugolf": {
+      "desc": "Spiele die Portierung des Wolfenduino-Spiels auf deinem Flipper Zero.",
+      "notes": ""
+    },
+    "arduventure": {
+      "desc": "Ein Retro-Rollenspiel-Abenteuer auf deinem Flipper Zero!",
+      "notes": ""
+    },
+    "asteroids": {
+      "desc": "Umsetzung des klassischen Asteroids-Spiels für den Flipper Zero. Enthält eine einfache 2D-Engine, die für weitere Spiele wiederverwendet werden kann. Hinweis: Dies ist SimplyMinimals Fork von Antirez' Version mit mehreren Anpassungen.",
+      "notes": "Modifiziert von SimplyMinimal; alle Änderungen sind über diesen Link einsehbar."
+    },
+    "bounce": {
+      "desc": "Bounce im Nokia-Stil: rolle, springe, sammle alle Ringe und erreiche den Ausgang.",
+      "notes": "Bounce im Nokia-Stil – rolle, springe, sammle alle Ringe und erreiche den Ausgang."
+    },
+    "catacombs": {
+      "desc": "Ego-3D-Dungeon-Crawler, portiert vom Arduboy: erkunde Katakomben und kämpfe gegen Monster.",
+      "notes": ""
+    },
+    "chess": {
+      "desc": "Spiele eine vollständige Partie Schach auf dem Flipper Zero gegen eine integrierte KI oder einen zweiten Spieler.",
+      "notes": ""
+    },
+    "chess_clock": {
+      "desc": "Eine einfache Schachuhr.",
+      "notes": ""
+    },
+    "citybloxx": {
+      "desc": "Turmbau-Arcade-Spiel: lasse schwingende Gebäudeblöcke präzise fallen, um den höchsten Wolkenkratzer zu errichten.",
+      "notes": ""
+    },
+    "color_guess": {
+      "desc": "Farben anhand ihres HEX-Codes erraten – ein Spiel für Webentwickler und Grafikdesigner.",
+      "notes": ""
+    },
+    "dice_app": {
+      "desc": "Würfle mehrseitige Tabletop-Rollenspielwürfel (W4, W6, W8, W10, W12, W20, W100) mit zufälligen Ergebnissen.",
+      "notes": ""
+    },
+    "drifter": {
+      "desc": "Steuere ein Boot durch einen kurvigen Flusslauf und weiche in diesem Arcade-Spiel Hindernissen aus.",
+      "notes": ""
+    },
+    "dvd_bounce": {
+      "desc": "Klassischer Bildschirmschoner mit abprallendem DVD-Logo für das Display des Flipper Zero.",
+      "notes": ""
+    },
+    "etch": {
+      "desc": "Verwandelt den Flipper Zero in ein Etch A Sketch.",
+      "notes": ""
+    },
+    "fighterjet": {
+      "desc": "Arcade-Shoot-'em-up, in dem du einen Kampfjet steuerst, gegnerischem Feuer ausweichst und Feinde abschießt.",
+      "notes": ""
+    },
+    "flipcraft": {
+      "desc": "Von Voxeln inspiriertes Überlebens- und Crafting-Minispiel für den Flipper Zero.",
+      "notes": ""
+    },
+    "flipjump": {
+      "desc": "Doodle-Jump-Adaption für den Flipper Zero.",
+      "notes": "Vertikale Doodle-Jump-Adaption mit steigendem Schwierigkeitsgrad, Gegnern, 10 freischaltbaren Skins und Speicherung auf der SD-Karte."
+    },
+    "flipper_hero": {
+      "desc": "Rhythmus- und Reaktions-Arcade-Spiel: drücke die passenden Richtungspfeile im Takt, sobald sie vorbeilaufen.",
+      "notes": ""
+    },
+    "furious_birds": {
+      "desc": "Physik-Schleuder-Arcade-Spiel inspiriert von Angry Birds: ziele und schieße Vögel ab, um Bauwerke zum Einsturz zu bringen.",
+      "notes": ""
+    },
+    "gameoflife": {
+      "desc": "Conways Spiel des Lebens ist ein zellulärer Automat, der 1970 vom britischen Mathematiker John Horton Conway entwickelt wurde.",
+      "notes": ""
+    },
+    "gta_vi_companion": {
+      "desc": "GTA-VI-Guides, Geheimnisse, Fahrzeuge und Sammel-Checklisten.",
+      "notes": "GTA-VI-Guides, PS5/Xbox-Cheatcodes, Tresor-/Türcodes, geheime Missionen, Fahrzeug-/Sammel-Checklisten mit Fortschrittsspeicherung auf der SD-Karte, NFC-URL-Tag-Teilen und Startbildschirmen."
+    },
+    "guess_the_number": {
+      "desc": "Errate die Zahl des Computers oder lass den Computer deine erraten.",
+      "notes": "Errate die Zahl des Computers oder lass den Computer deine erraten, mit eigenen Zahlenbereichen, Statistiken & Hall of Fame."
+    },
+    "hangman": {
+      "desc": "Klassisches Galgenmännchen-Wortratespiel (unterstützt russische und englische Wortlisten) auf dem Flipper Zero.",
+      "notes": ""
+    },
+    "laser_tag": {
+      "desc": "Laser-Tag-Spiel für den Flipper Zero.",
+      "notes": "Funktioniert über Infrarot."
+    },
+    "mandelbrotset": {
+      "desc": "Die Mandelbrot-Menge ist die Menge aller komplexen Zahlen, die Mandelbrots einfaches arithmetisches Kriterium erfüllen.",
+      "notes": ""
+    },
+    "matagotchi": {
+      "desc": "Tamagotchi-ähnliches Spiel.",
+      "notes": ""
+    },
+    "doom2": {
+      "desc": "Spiele die Portierung des arduboy3d-Spiels auf deinem Flipper Zero.",
+      "notes": ""
+    },
+    "microcity": {
+      "desc": "Städtebau-Simulation, portiert vom Arduboy.",
+      "notes": ""
+    },
+    "montyhall": {
+      "desc": "Beim Ziegenproblem (Monty Hall) sollst du erraten, hinter welcher geschlossenen Tür sich der Preis verbirgt.",
+      "notes": ""
+    },
+    "morse_trainer": {
+      "desc": "Lerne Morsecode von Grund auf in aufeinander aufbauenden Stufen.",
+      "notes": ""
+    },
+    "myblab": {
+      "desc": "Spiel Mystic Balloon, portiert vom Arduboy.",
+      "notes": ""
+    },
+    "nupogodi": {
+      "desc": "Elektronika IM-02 – Nu, Pogodi! / (Game & Watch – Egg) – sowjetisches Retro-Spiel.",
+      "notes": ""
+    },
+    "oregon_trail": {
+      "desc": "Textadventure-Portierung des klassischen Pionier-Überlebensspiels Oregon Trail.",
+      "notes": ""
+    },
+    "paint": {
+      "desc": "Einfache Zeichen-App. OK: Punkt setzen oder Stift anheben, OK gedrückt halten: Modus wechseln (Bewegen/Zeichnen/Radieren), Zurück gedrückt halten: löschen, Zurück: speichern und beenden. Die Leinwand wird beim nächsten Start wiederhergestellt.",
+      "notes": ""
+    },
+    "paper_plane": {
+      "desc": "Steuere ein Papierflugzeug durch Hindernisse und erziele den höchsten Punktestand.",
+      "notes": ""
+    },
+    "pinball0": {
+      "desc": "Spielbarer Tisch-Flipper mit Flipperfingern, Bumpern und Highscore-Anzeige.",
+      "notes": ""
+    },
+    "flipper_pong": {
+      "desc": "Ein Pong-Spiel für den Flipper Zero.",
+      "notes": "Modifiziert von SimplyMinimal."
+    },
+    "princeofarabia": {
+      "desc": "Entkomme aus den Verliesen und befreie die Prinzessin!",
+      "notes": ""
+    },
+    "quadrastic": {
+      "desc": "Quadrastic ist ein einfaches, fesselndes Spiel, inspiriert vom gleichnamigen Arduboy-Spiel.",
+      "notes": ""
+    },
+    "racegame": {
+      "desc": "Rennspiel, inspiriert vom Rennspiel auf BrickGame 9999 in 1.",
+      "notes": ""
+    },
+    "race_game": {
+      "desc": "3-spuriges Rennspiel mit Power-ups, Combos und Nachtmodus.",
+      "notes": ""
+    },
+    "reaction": {
+      "desc": "Ein einfaches Reaktionstest-Spiel.",
+      "notes": ""
+    },
+    "reversi": {
+      "desc": "Reversi-Spiel mit intuitiver Steuerung. Langes Drücken auf OK öffnet das Menü zum Starten einer neuen Partie.",
+      "notes": ""
+    },
+    "roots_of_life": {
+      "desc": "Ein Zen-Puzzlespiel für den Flipper Zero, entstanden beim GlobalGameJam23 (Thema: Roots).",
+      "notes": ""
+    },
+    "rubiks_cube_scrambler": {
+      "desc": "Erzeugt zufällige Zugfolgen zum Mischen eines Zauberwürfels (Rubik's Cube).",
+      "notes": ""
+    },
+    "scorched_tanks": {
+      "desc": "Ein von Scorched Earth inspiriertes Spiel für den Flipper Zero.",
+      "notes": ""
+    },
+    "secret_toggle": {
+      "desc": "Ein Spiel, bei dem Felder umgeschaltet werden.",
+      "notes": ""
+    },
+    "simon_says": {
+      "desc": "Merkspiel mit Sequenzen: beobachte die Richtungsfolge und wiederhole immer längere Muster.",
+      "notes": ""
+    },
+    "slotmachine": {
+      "desc": "Einfacher Spielautomaten-Simulator.",
+      "notes": ""
+    },
+    "snake20": {
+      "desc": "Erweitertes Snake-Spiel (Remake des originalen Snake).",
+      "notes": ""
+    },
+    "racso_sokoban": {
+      "desc": "Sokoban auf dem Flipper Zero. Bahne dir deinen Weg zum Sieg!",
+      "notes": ""
+    },
+    "spaceimpactii985e": {
+      "desc": "Klon von Space Impact II.",
+      "notes": ""
+    },
+    "stack_game": {
+      "desc": "Reflex- und rhythmusbasiertes Turmstapelspiel.",
+      "notes": "Stapele fallende Blöcke zum höchsten Turm – mit Vibrations-, Ton- & LED-Effekten."
+    },
+    "stack_attack": {
+      "desc": "Schiebe Kisten, fülle Reihen, lass dich nicht zerquetschen. Ein Remake des legendären Siemens-Handyspiels.",
+      "notes": ""
+    },
+    "sudoku": {
+      "desc": "Spiele klassische 9x9-Sudokus mit mehreren Schwierigkeitsgraden und Fortschrittsspeicherung.",
+      "notes": ""
+    },
+    "schip": {
+      "desc": "SUPER-CHIP-(Chip-8)-Emulator für den Flipper Zero.",
+      "notes": "In Arbeit (WIP), gefundene Fehler bitte dort melden."
+    },
+    "t_rex_runner": {
+      "desc": "Spiele die Portierung des Chrome-T-Rex-Spiels auf deinem Flipper Zero.",
+      "notes": ""
+    },
+    "tama_p1": {
+      "desc": "Benötigt das ROM im Ordner `tama_p1` auf der SD-Karte, umbenannt in `rom.bin`. – Modifiziert für Spielstand-Speicherung von DroomOne – Stummmodus & Einstellungen von Round-Pi.",
+      "notes": ""
+    },
+    "tanks": {
+      "desc": "Panzerkampf-Spiel für einen oder zwei Spieler auf dem Flipper Zero, mit Sub-GHz-Mehrspielerunterstützung.",
+      "notes": ""
+    },
+    "tarot": {
+      "desc": "Ziehe und lies Tarot-Kartenlegungen direkt auf dem Bildschirm des Flipper Zero.",
+      "notes": ""
+    },
+    "microtd": {
+      "desc": "Tower-Defense-Spiel, portiert vom Arduboy.",
+      "notes": ""
+    },
+    "racso_ultimate_tic_tac_toe": {
+      "desc": "Ultimate Tic-Tac-Toe: spiele auf einem großen Spielfeld, bei dem jedes Feld selbst ein Tic-Tac-Toe-Brett ist!",
+      "notes": ""
+    },
+    "game_vexed": {
+      "desc": "Vexed – klassisches Palm-OS-Puzzlespiel.",
+      "notes": ""
+    },
+    "videopoker": {
+      "desc": "Videopoker ist ein Casinospiel auf Basis von Five-Card Draw Poker.",
+      "notes": ""
+    },
+    "wave": {
+      "desc": "Spiel über eine Welle, die Hindernissen ausweicht – einfach cool.",
+      "notes": ""
+    },
+    "wolfenduino": {
+      "desc": "Spiele die Portierung des Spiels Wolfenduino auf deinem Flipper Zero.",
+      "notes": "Wie echtes Wolf3D!"
+    },
+    "yatzee": {
+      "desc": "Kniffel-/Yahtzee-Spiel für den Flipper Zero.",
+      "notes": ""
+    },
+    "racso_zero": {
+      "desc": "ZERO! Werde alle deine Karten los, bevor deine Gegner es schaffen!",
+      "notes": ""
+    },
+    "ac_detector": {
+      "desc": "Erkennt, welches Infrarotprotokoll eine Klimaanlagen-Fernbedienung verwendet.",
+      "notes": "Erkennt, welches Klimaanlagen-Protokoll eine Fernbedienung nutzt."
+    },
+    "ballu_ac_remote": {
+      "desc": "Infrarot-Fernbedienung für Klimaanlagen mit Ballu-Protokoll.",
+      "notes": ""
+    },
+    "carrier_ac_remote": {
+      "desc": "Infrarot-Fernbedienung für Klimaanlagen mit Carrier-Protokoll.",
+      "notes": ""
+    },
+    "coolix_ac_remote": {
+      "desc": "Infrarot-Fernbedienung für Klimaanlagen mit Coolix-Protokoll.",
+      "notes": ""
+    },
+    "xremote": {
+      "desc": "Sendet mehrere Befehle mit einem Klick.",
+      "notes": "Ein-Klick-Makro-Fernbedienung: sendet mehrere Infrarot-/Sub-GHz-Befehle."
+    },
+    "daikin_ac_remote": {
+      "desc": "Infrarot-Fernbedienung für Klimaanlagen mit Daikin-Protokoll.",
+      "notes": ""
+    },
+    "delonghi_ac_remote": {
+      "desc": "Infrarot-Fernbedienung für Klimaanlagen mit Delonghi-Protokoll.",
+      "notes": ""
+    },
+    "flame_rng": {
+      "desc": "Zufallszahlengenerator (RNG) zur Nutzung mit Flammen und anderen Infrarotquellen.",
+      "notes": ""
+    },
+    "flipirfreq": {
+      "desc": "Sendet Infrarotsignale im Trägerfrequenz- oder Niederfrequenz-Pulsmodus als Burst- oder Dauerausgabe.",
+      "notes": "Sendet Infrarot im Trägerfrequenz- oder Niederfrequenz-Pulsmodus mit einstellbarer Frequenz, Tastverhältnis und Ausgabemodus."
+    },
+    "fujitsu_ac_remote": {
+      "desc": "Infrarot-Fernbedienung für Klimaanlagen mit Fujitsu-Protokoll.",
+      "notes": ""
+    },
+    "goodweather_ac_remote": {
+      "desc": "Infrarot-Fernbedienung für Klimaanlagen mit Goodweather-Protokoll.",
+      "notes": ""
+    },
+    "gree_ac_remote": {
+      "desc": "Infrarot-Fernbedienung für Klimaanlagen mit Gree-Protokoll.",
+      "notes": ""
+    },
+    "haier_ac_remote": {
+      "desc": "Infrarot-Fernbedienung für Klimaanlagen mit Haier-Protokoll.",
+      "notes": ""
+    },
+    "hitachi_ac_remote": {
+      "desc": "Fernbedienung für Hitachi-Klimaanlagen.",
+      "notes": ""
+    },
+    "htw_ac_remote": {
+      "desc": "Infrarot-Fernbedienung für HTW-Klimaanlagen.",
+      "notes": ""
+    },
+    "ir_intervalometer": {
+      "desc": "Intervallometer für Pentax-, Canon-, Nikon- und Sony-Kameras über Infrarot-Fernauslösung.",
+      "notes": ""
+    },
+    "ir_raw_edit": {
+      "desc": "Öffnet ein Infrarot-Signal (.ir), zeigt dessen Signalverlauf an, lässt Start/Ende mit den Pfeiltasten wählen und speichert den zugeschnittenen Ausschnitt als RAW-Signal.",
+      "notes": "Gespeicherte .ir-Signale zuschneiden, schneiden, rückgängig machen und zusammenführen, Jitter normalisieren, Auswahl dekodieren und als RAW oder dekodiert speichern."
+    },
+    "ir_remote": {
+      "desc": "Belegt jede Taste des Flipper-Steuerkreuzes mit einer beliebigen Taste einer Infrarot-Fernbedienung – eine alternative Art, den Flipper als Infrarot-Fernbedienung zu nutzen.",
+      "notes": "Verbesserungen von friebel – Haltefunktion (Hold) und RAW-Unterstützung von d4ve10."
+    },
+    "kelon_ac_remote": {
+      "desc": "Infrarot-Fernbedienung für Klimaanlagen mit Kelon-Protokoll.",
+      "notes": ""
+    },
+    "kelvinator_ac_remote": {
+      "desc": "Infrarot-Fernbedienung für Klimaanlagen mit Kelvinator-Protokoll.",
+      "notes": ""
+    },
+    "lg_ac_remote": {
+      "desc": "Infrarot-Fernbedienung für Klimaanlagen mit LG-Protokoll.",
+      "notes": ""
+    },
+    "lidar_emulator": {
+      "desc": "Sendet Infrarot-Pulsmuster über den IR-Sender, die Signale von LIDAR- bzw. Laser-Geschwindigkeitsmessgeräten emulieren.",
+      "notes": ""
+    },
+    "midea_ac_remote": {
+      "desc": "Infrarot-Fernbedienung für Klimaanlagen mit Midea-Protokoll.",
+      "notes": ""
+    },
+    "mitsubishi_ac_remote": {
+      "desc": "Infrarot-Fernbedienung für Klimaanlagen mit Mitsubishi-(Full)-Protokoll.",
+      "notes": ""
+    },
+    "mitsubishi_ac_remote_new_protocol": {
+      "desc": "Fernbedienung für Mitsubishi-Klimaanlagen (neues Protokoll).",
+      "notes": ""
+    },
+    "mitsubishi_ac_remote_old": {
+      "desc": "Fernbedienung für Mitsubishi-Electric-Klimaanlagen.",
+      "notes": ""
+    },
+    "mitsubishi_heavy_ac_remote": {
+      "desc": "Infrarot-Fernbedienung für Klimaanlagen mit MitsuHeavy-Protokoll.",
+      "notes": ""
+    },
+    "neoclima_ac_remote": {
+      "desc": "Infrarot-Fernbedienung für Klimaanlagen mit Neoclima-Protokoll.",
+      "notes": ""
+    },
+    "panasonic_ac_remote": {
+      "desc": "Infrarot-Fernbedienung für Klimaanlagen mit Panasonic-Protokoll.",
+      "notes": ""
+    },
+    "pause_timer": {
+      "desc": "Pausiert deine Sendung, sobald die Werbepause endet.",
+      "notes": ""
+    },
+    "flip_rob": {
+      "desc": "Flipper-App zur Steuerung eines Nintendo R.O.B. / Family Computer Robot.",
+      "notes": ""
+    },
+    "samsung_ac_remote": {
+      "desc": "Infrarot-Fernbedienung für Klimaanlagen mit Samsung-Protokoll.",
+      "notes": ""
+    },
+    "samsung_ac_remote_old": {
+      "desc": "Fernbedienung für Samsung-Electric-Klimaanlagen.",
+      "notes": ""
+    },
+    "tagtinker": {
+      "desc": "Lern- und Analysewerkzeug für elektronische Regaletiketten (ESL) auf eigener Hardware.",
+      "notes": ""
+    },
+    "tcl_ac_remote": {
+      "desc": "Infrarot-Fernbedienung für Klimaanlagen mit TCL-Protokoll.",
+      "notes": ""
+    },
+    "timed_remote": {
+      "desc": "Sendet Infrarot-Befehle nach Ablauf einer festgelegten Zeit.",
+      "notes": ""
+    },
+    "toshiba_ac_remote": {
+      "desc": "Infrarot-Fernbedienung für Klimaanlagen mit Toshiba-Protokoll.",
+      "notes": ""
+    },
+    "xbox_controller": {
+      "desc": "Infrarot-Fernbedienung für die Xbox One.",
+      "notes": ""
+    },
+    "flipper_xremote": {
+      "desc": "Erweiterte Infrarot-Fernbedienungs-App.",
+      "notes": ""
+    },
+    "ai_composer": {
+      "desc": "Ein winziges neuronales Netz, das neue Melodien direkt auf dem Flipper komponiert.",
+      "notes": "Winziges neuronales Netz, das Melodien direkt auf dem Gerät komponiert – acht Stile mit Überblendung, Live-Pianorolle und Export als .fmf."
+    },
+    "atm": {
+      "desc": "ATM-Musikplayer aus Arduventure.",
+      "notes": ""
+    },
+    "bpm_tapper": {
+      "desc": "Tippe auf die mittlere Taste, um BPM zu messen.",
+      "notes": ""
+    },
+    "crypto_dict": {
+      "desc": "Kryptografie-Wörterbuch (Flipper Zero Edition).",
+      "notes": ""
+    },
+    "executor_keychain": {
+      "desc": "Echo Keyller / Executor Keychain.",
+      "notes": ""
+    },
+    "flizzer_tracker": {
+      "desc": "Fortschrittlicher 4-Kanal-Chiptune-Tracker für den Flipper Zero.",
+      "notes": ""
+    },
+    "morse_master": {
+      "desc": "Lerne Morsecode mit diesem Toolkit.",
+      "notes": ""
+    },
+    "mp3_player": {
+      "desc": "Spielt beliebige MP3-Dateien über den internen Lautsprecher, einen MAX98357A-I2S-Verstärker oder einen gefilterten PAM8403 ab.",
+      "notes": ""
+    },
+    "music_beeper": {
+      "desc": "Spielt Musiknoten und einfache Melodien über den internen Piezo-Lautsprecher des Flipper Zero ab.",
+      "notes": ""
+    },
+    "ocarina": {
+      "desc": "Einfache Okarina (of Time) mit derselben Steuerung wie in der N64-Version von Ocarina of Time.",
+      "notes": ""
+    },
+    "text2sam": {
+      "desc": "Wandelt Text auf dem Flipper Zero mit SAM (Software Automatic Mouth) in Sprache um.",
+      "notes": "Fixes von WillyJL."
+    },
+    "c_book": {
+      "desc": "The C Programming Language, Flipper Zero Edition (von Brian W. Kernighan, Dennis M. Ritchie).",
+      "notes": ""
+    },
+    "tuning_fork": {
+      "desc": "Erzeugt präzise Referenz-Stimmtöne über den Lautsprecher des Flipper Zero zum Stimmen von Musikinstrumenten.",
+      "notes": "Fixes von WillyJL."
+    },
+    "usb_midi": {
+      "desc": "Macht den Flipper Zero zu einem USB-MIDI-Gerät und spielt Noten über den Flipper-Lautsprecher ab.",
+      "notes": ""
+    },
+    "video_player": {
+      "desc": "App zur Wiedergabe von Videos samt Ton auf dem Flipper Zero.",
+      "notes": "<- Dem Link folgen, um Beispiele herunterzuladen und zu erfahren, wie Videos konvertiert werden."
+    },
+    "zero_tracker": {
+      "desc": "Spielt einen fest integrierten Tracker-Song ab.",
+      "notes": ""
+    },
+    "ami_tool": {
+      "desc": "NTAG215-Toolkit für den Flipper Zero zur Arbeit mit Tags für Spielkonsolen.",
+      "notes": ""
+    },
+    "cfs_tag_writer_plus": {
+      "desc": "Liest, beschreibt und klont NFC-Tags von CFS-Filamentspulen.",
+      "notes": "CFS-Filamentspulen-NFC-Tags lesen, schreiben, klonen und löschen – Auswahl für Marke/Material/Farbe/Gewicht, Bibliothek gespeicherter Tags und wiederverwendbare Spulenvorlagen."
+    },
+    "iso15693_nfc_writer": {
+      "desc": "Liest und schreibt Datenblöcke auf ISO-15693-3-(NFC-V)-Hochfrequenz-RFID/NFC-Tags.",
+      "notes": ""
+    },
+    "metroflip": {
+      "desc": "Liest ÖPNV-Fahrkarten aus aller Welt aus.",
+      "notes": ""
+    },
+    "mfp_reader": {
+      "desc": "Leser, Dumper und Emulator für MIFARE Plus SL3.",
+      "notes": ""
+    },
+    "mifare_fuzzer": {
+      "desc": "Emuliert MIFARE-Classic-Karten mit verschiedenen UIDs, um die Reaktion von Lesern zu prüfen.",
+      "notes": "Absturz beim Beenden behoben. / Update!: Auf die neue NFC-API portiert von @Sil333033."
+    },
+    "mtools": {
+      "desc": "Magic-Tag-Werkzeuge für MIFARE Classic, Ultralight und ISO15693.",
+      "notes": ""
+    },
+    "nfc_apdu_runner": {
+      "desc": "Führt APDU-Befehle aus Skriptdateien aus.",
+      "notes": ""
+    },
+    "nfc_apdu_spy": {
+      "desc": "Emuliert einen ISO14443-4A-Ausweis und protokolliert alle APDUs eines Smartphones.",
+      "notes": "Emuliert ein ISO14443-4A-/ISO-DEP-Tag mit bearbeitbaren Profilen und protokolliert alle APDUs und Antworten live sowie unter `apps_data/nfc_apdu_spy`."
+    },
+    "nfc_canary": {
+      "desc": "Passiver NFC-Skimming-Detektor: schlägt Alarm, wenn ein Leser das Gerät abfragt.",
+      "notes": "Passiver NFC-Skimming-Detektor – schlägt Alarm, wenn ein Leser das Gerät abfragt."
+    },
+    "nfc_comparator": {
+      "desc": "Werkzeug zum Prüfen, ob eine physische NFC-Karte mit einer gespeicherten digitalen Karte übereinstimmt.",
+      "notes": ""
+    },
+    "nfc_login": {
+      "desc": "NFC-basierte Desktop-Anmeldung über USB-HID oder BLE-HID.",
+      "notes": ""
+    },
+    "nfc_playlist": {
+      "desc": "Werkzeug zum automatischen Durchlaufen einer Liste von NFC-Karten.",
+      "notes": ""
+    },
+    "nfc_stock_manager": {
+      "desc": "Verwalte Lagerbestände über NFC-Tags.",
+      "notes": ""
+    },
+    "passy": {
+      "desc": "Liest elektronische Reisepässe und eMRTD-Reisedokumente über NFC mittels BAC-Authentifizierung aus.",
+      "notes": ""
+    },
+    "saflip": {
+      "desc": "SaFlip-Hospitality-Tool für den Flipper Zero.",
+      "notes": ""
+    },
+    "seader": {
+      "desc": "`Kommunikation mit einem SAM vom Flipper Zero über UART`.",
+      "notes": ""
+    },
+    "seos": {
+      "desc": "Seos-kompatibler Leser und Emulator.",
+      "notes": ""
+    },
+    "uk_mbirth_sonicare": {
+      "desc": "NFC-Leser für Philips-Sonicare-Bürstenköpfe inklusive Zurücksetzen des Nutzungszählers.",
+      "notes": ""
+    },
+    "specter": {
+      "desc": "Gegenüberwachungs-Scan: erkennt passiv aktive 13,56-MHz-NFC-Leser- und Skimmer-Felder in der Nähe (versteckte POS-Skimmer, manipulierte Türleser) mithilfe des integrierten NFC-Chips.",
+      "notes": ""
+    },
+    "ulc_brute": {
+      "desc": "Brute-Force-Angriff auf die Ultralight-C-Authentifizierung.",
+      "notes": "Gefälschte ULC-Karten knacken."
+    },
+    "ulc_relay": {
+      "desc": "Relay-Weiterleitung der Ultralight-C-Authentifizierung.",
+      "notes": "Gefälschte ULC-Karten knacken."
+    },
+    "ulcfkey": {
+      "desc": "Gefälschte ULC-Karten knacken.",
+      "notes": ""
+    },
+    "ulcfkey_next": {
+      "desc": "Gefälschte ULC-Karten knacken.",
+      "notes": ""
+    },
+    "vb_migrate": {
+      "desc": "Erleichtert das Übertragen von Charakteren mit VB Lab.",
+      "notes": ""
+    },
+    "vk_thermo": {
+      "desc": "Liest die Temperatur von deinem VivoKey Thermo oder Temptress über NFC aus. Unterstützt TMP112/117/119-Sensoren, Mehrgeräte-Tracking, Verlauf und Diagrammansichten.",
+      "notes": "Temperatur von VivoKey-Thermo-Implantaten über ISO15693-NFC auslesen."
+    },
+    "weebo": {
+      "desc": "Parser, Schreiber, Emulator, Remixer und Duplizierer für NTAG215.",
+      "notes": ""
+    },
+    "xiaomi_filter_reset": {
+      "desc": "Setzt den Filterlebensdauer-Zähler von NFC-Filtern für Xiaomi-Luftreiniger zurück oder liest ihn aus.",
+      "notes": ""
+    },
+    "key_generator": {
+      "desc": "Erzeugt EM4100-Schlüssellisten aus einer ausgewählten RFID-Schlüsseldatei für die RFID-Fuzzer-App.",
+      "notes": ""
+    },
+    "fdxb_maker": {
+      "desc": "Erstellt Dateien im FDX-B-Format für Tier-Mikrochips.",
+      "notes": ""
+    },
+    "kyberwrite": {
+      "desc": "Programmiert EM4x05-Röhrchen als Kyber-Kristalle für Disney Galaxy's Edge.",
+      "notes": "Liest/beschreibt Lichtschwert-Kyber-Kristalle aus Disney Galaxy's Edge (EM4x05)."
+    },
+    "rfid_metal_detector": {
+      "desc": "Nutzt die 125-kHz-RFID-Antennenspule des Flipper Zero als Nahbereichs-Metalldetektor.",
+      "notes": ""
+    },
+    "t5577_multiwriter": {
+      "desc": "Schreibt bis zu drei EM4100-Schlüssel auf einen T5577, liest sie zur Kontrolle zurück und sperrt den Tag.",
+      "notes": "Verifiziertes Schreiben, Tag-Prüfung, Lesertest & Passwort von mishamyte."
+    },
+    "t5577_writer": {
+      "desc": "Schreibt rohe Konfigurations- und Datenblöcke direkt auf T5577-125-kHz-RFID-Tags.",
+      "notes": ""
+    },
+    "allstar_firefly": {
+      "desc": "Torfernbedienung Allstar Firefly 318ALD31K – 9-Bit-Trinär-OOK-Decoder/-Emulator.",
+      "notes": ""
+    },
+    "chief_cooker": {
+      "desc": "Sub-GHz-Werkzeug für kompatible drahtlose Sous-vide- und Küchen-Funkfernbedienungen.",
+      "notes": ""
+    },
+    "esubghz_chat": {
+      "desc": "Sendet Textnachrichten über Sub-GHz-Funk an andere Flipper.",
+      "notes": ""
+    },
+    "fmtx": {
+      "desc": "Experimentelle MP3-Audioübertragung per FM über den CC1101.",
+      "notes": ""
+    },
+    "freq_analyzer_ext": {
+      "desc": "Sub-GHz-Frequenzanalysator aus der Unleashed-Firmware mit Unterstützung für externe CC1101-Module.",
+      "notes": ""
+    },
+    "genie_record": {
+      "desc": "Extrahiert Codes einer Genie-Garagentor-Fernbedienung in eine .GNE-Datei und sendet eine .GNE-Datei wieder an einen Genie-Garagentorantrieb.",
+      "notes": ""
+    },
+    "fmf_to_sub": {
+      "desc": "Konvertiert Flipper-Musikdateien (.FMF und .TXT) in Sub-GHz-Dateien (.SUB).",
+      "notes": ""
+    },
+    "meal_pager": {
+      "desc": "Löst Restaurant-Pager per Brute-Force aus – nützlich, um zu testen, ob die Geräte noch funktionieren.",
+      "notes": ""
+    },
+    "shapshup": {
+      "desc": "Vorschau für RAW-Dateien (+ App-Beenden korrigiert).",
+      "notes": ""
+    },
+    "sub_analyzer": {
+      "desc": "Analysiert Sub-GHz-.sub-Dateien und extrahiert sämtliche Signaleigenschaften.",
+      "notes": ""
+    },
+    "sub_dup_finder": {
+      "desc": "Erkennt und bereinigt doppelte .sub-Dateien im Speicher.",
+      "notes": ""
+    },
+    "subghz_editor": {
+      "desc": "Sub-GHz-Editor: Bearbeite Frequenz-Presets, eigene Frequenzen und Schlüsselcodes in gespeicherten Sub-GHz-Dateien.",
+      "notes": "Frequenz-Preset, eigene Frequenz und Hex-Schlüsselcode gespeicherter .sub-Dateien bearbeiten, direkt überschreiben oder als Kopie speichern."
+    },
+    "subghz_playlist_creator": {
+      "desc": "App zum Erstellen und Bearbeiten von Sub-GHz-Playlists.",
+      "notes": ""
+    },
+    "subghz_signal_gen": {
+      "desc": "Sub-GHz-Signalgenerator für den Flipper Zero.",
+      "notes": ""
+    },
+    "crane_remote": {
+      "desc": "Sendet gefälschte Frames an 2FSK-Kranfernsteuerungen im Telecrane-Stil (848,93 / 850,92 MHz).",
+      "notes": ""
+    },
+    "tpms_bridge": {
+      "desc": "Liest Reifendrucksensoren (RDKS/TPMS) von Fahrzeugen: 39 Protokolle, Druck, Temperatur, Signal.",
+      "notes": "Liest TPMS-Reifendrucksensoren aus."
+    },
+    "tpms": {
+      "desc": "Nutzt Sub-GHz und RFID zum Auslesen oder Aktivieren von TPMS-Sensoren.",
+      "notes": ""
+    },
+    "wmbuster": {
+      "desc": "EU-wM-Bus-Empfänger: T1/C1/T+C/S1, AES-128 Modus 5, OMS DIF/VIF, Herstellertreiber. Nur Empfang (RX-only).",
+      "notes": ""
+    },
+    "gps_rpc": {
+      "desc": "Zeigt den Standort des Begleitgeräts über RPC an.",
+      "notes": ""
+    },
+    "analog_clock": {
+      "desc": "Zeigt eine analoge Uhr auf dem Flipper-Bildschirm an.",
+      "notes": ""
+    },
+    "brainfuck": {
+      "desc": "Interpreter für die Programmiersprache Brainfuck.",
+      "notes": ""
+    },
+    "caesar_cipher": {
+      "desc": "Verschlüsselt und entschlüsselt Text mit der Caesar-Chiffre.",
+      "notes": ""
+    },
+    "calculator": {
+      "desc": "Taschenrechner für einfache Ausdrücke, Potenzen und Wurzeln. Langes Drücken auf X für ^ (Potenz), / für sqrt(, ( für ).",
+      "notes": ""
+    },
+    "calendar": {
+      "desc": "Einfacher Monatskalender auf dem Flipper Zero mithilfe der internen Echtzeituhr.",
+      "notes": ""
+    },
+    "can_tools": {
+      "desc": "CAN-Werkzeuge, DBC-Verwaltung und Datendekodierung.",
+      "notes": ""
+    },
+    "flipper_chronometer": {
+      "desc": "Stoppuhr und Chronometer mit Rundenzeitmessung auf dem Flipper Zero.",
+      "notes": ""
+    },
+    "combo_cracker": {
+      "desc": "Knackt Zahlenschlösser in höchstens 8 Versuchen.",
+      "notes": ""
+    },
+    "cntdown_tim": {
+      "desc": "`Auf/Ab`: Sekunden-, Minuten- oder Stundenwert einstellen.",
+      "notes": ""
+    },
+    "counter": {
+      "desc": "Einfaches Plugin für den Flipper Zero mit einem Zähler, der über die Tasten Auf und Ab erhöht bzw. verringert wird.",
+      "notes": ""
+    },
+    "dcf77_clock_spoof": {
+      "desc": "Emuliert ein DCF77-Zeitsignal mit wählbarer Uhrzeit über die RFID-Antenne und den GPIO-Pin A4.",
+      "notes": "Fork von dcf77-clock-sync."
+    },
+    "dcf77": {
+      "desc": "Funkuhr-Emulator-Labor mit DCF77, MSF, WWVB, JJY und weiteren Signalen sowie zahlreichen Debug-Funktionen.",
+      "notes": ""
+    },
+    "flipbip": {
+      "desc": "Krypto-Wallet für den Flipper.",
+      "notes": ""
+    },
+    "flip_crypt": {
+      "desc": "Verschlüsselt, entschlüsselt und hasht Text mit einer großen Auswahl klassischer und moderner Kryptografie-Werkzeuge.",
+      "notes": ""
+    },
+    "flipp_pomodoro": {
+      "desc": "Steigere deine Produktivität mit dem Pomodoro-Timer.",
+      "notes": ""
+    },
+    "trackerflipx": {
+      "desc": "Flipper Time Tracker ist eine Anwendung für den Flipper Zero, mit der du mehrere Aufgaben gleichzeitig erfassen kannst.",
+      "notes": ""
+    },
+    "flipper_wedge": {
+      "desc": "Liest RFID-/NFC-Tags aus und tippt deren UIDs per USB oder Bluetooth als HID-Tastatureingabe ein. Unterstützt 5 Scan-Modi und NDEF-Textdatensätze.",
+      "notes": "NFC-/RFID-Tags lesen und UIDs als HID-Tastatur über USB oder BT eingeben."
+    },
+    "fordradiocode": {
+      "desc": "Generator für Ford-Autoradio-Entsperrcodes der Serien „M“ und „V“!",
+      "notes": "Benötigt apps_data/fordradiocodes/radiocodes.bin (im Original-Repository enthalten)."
+    },
+    "fzreader": {
+      "desc": "E-Book-Reader für EPUB-Dateien.",
+      "notes": "EPUB-E-Book-Reader – Kyrillisch und Lateinisch, einstellbare Schriftgröße, Kapitel-/Seitensprung sowie Speichern und Wiederherstellen der Leseposition."
+    },
+    "hex_editor": {
+      "desc": "Liest Textdateien zeilenweise und bearbeitet sie ohne Computer oder Smartphone.",
+      "notes": ""
+    },
+    "iconedit": {
+      "desc": "Zeichne und bearbeite 1-Bit-Pixel-Art-Symbole direkt auf dem Flipper Zero und speichere sie auf der SD-Karte.",
+      "notes": ""
+    },
+    "key_copier": {
+      "desc": "Misst, erfasst und visualisiert Schließungstiefen physischer Stiftzylinder-Schlüssel für gängige Schlüsselprofile.",
+      "notes": ""
+    },
+    "flipper_letterbeacon": {
+      "desc": "`Ein Buchstaben-/Zahlen-Morse-Beacon auf 125 kHz / 13,56 MHz`.",
+      "notes": ""
+    },
+    "morse_flipper": {
+      "desc": "Lerne, übe, sende und experimentiere mit Morsecode auf dem Flipper Zero.",
+      "notes": ""
+    },
+    "multi_counter": {
+      "desc": "Zähler-App mit 4 Zählern für Tabletop-Spiele.",
+      "notes": ""
+    },
+    "net_calculator": {
+      "desc": "Offline-Subnetzrechner für IPv4-VLSM.",
+      "notes": "IP-Subnetz-/Netzwerkrechner."
+    },
+    "nickname_generator": {
+      "desc": "Erzeugt zufällige Spitznamen und Benutzernamen direkt auf dem Flipper Zero.",
+      "notes": ""
+    },
+    "passgen": {
+      "desc": "Einfacher Passwortgenerator.",
+      "notes": "Echte Zufallszahlen von henrygab."
+    },
+    "pomodoro_timer": {
+      "desc": "Nutze deinen Flipper Zero als Pomodoro-Timer.",
+      "notes": ""
+    },
+    "programmercalc": {
+      "desc": "Taschenrechner für Programmierer!",
+      "notes": ""
+    },
+    "pulse_bpm": {
+      "desc": "Im Takt des Pulses tippen, um die Herzfrequenz zu messen; Live-BPM, sperrt den Wert nach 20 Sekunden.",
+      "notes": ""
+    },
+    "qrcode": {
+      "desc": "Erzeugt und zeigt QR-Codes aus gespeicherten Textdateien auf der SD-Karte auf dem Display des Flipper Zero an.",
+      "notes": ""
+    },
+    "resistors": {
+      "desc": "Einfache App zur Berechnung von Widerstandswerten anhand der Farbringe. Siehe:.",
+      "notes": ""
+    },
+    "sd_info": {
+      "desc": "Zeigt Informationen zur SD-Karte an.",
+      "notes": ""
+    },
+    "segment_clock": {
+      "desc": "Zeigt eine einfache Segmentuhr auf dem Flipper-Bildschirm an.",
+      "notes": ""
+    },
+    "telemetro": {
+      "desc": "Misst die Entfernung anhand der Verzögerung zwischen Blitz und Donner oder Mündungsfeuer und Knall.",
+      "notes": "Entfernung zu einem Gewitter oder einer Kanone über die Verzögerung zwischen Blitz und Knall."
+    },
+    "theme_manager": {
+      "desc": "Verwaltet Delfin-Animations-Themes von der SD-Karte.",
+      "notes": ""
+    },
+    "tone_gen": {
+      "desc": "Einfache App zum Erzeugen von Tönen.",
+      "notes": ""
+    },
+    "upython": {
+      "desc": "Kompiliert und führt MicroPython-Skripte aus.",
+      "notes": ""
+    },
+    "vin_decoder": {
+      "desc": "Decoder für Fahrzeug-Identifizierungsnummern (FIN/VIN).",
+      "notes": ""
+    },
+    "zerofido": {
+      "desc": "FIDO2-/WebAuthn-Sicherheitsschlüssel für passwortlose und Zwei-Faktor-Authentifizierung über USB.",
+      "notes": ""
+    },
+    "badusb_msc": {
+      "desc": "BadUSB-Skripte und isolierter USB-Massenspeicher.",
+      "notes": "Kombiniertes USB-HID-BadUSB + isoliertes FAT16-USB-Massenspeicherlaufwerk mit integriertem Dateimanager. Fixes für RAM/OOM, USB-HID/MSC-Stabilität, FAT16-Remount, `assets/layouts` & konfigurierbaren Laufwerksnamen von @xMasterX."
+    },
+    "bc_scanner": {
+      "desc": "Emuliert einen Barcode-Scanner zum Testen von Registrierkassen. Warum einen Scanner kaufen, wenn du einen Flipper hast?",
+      "notes": ""
+    },
+    "bettermouse": {
+      "desc": "USB-Maus-Fernbedienung mit echter Bewegungs-Engine: sanfte Beschleunigung, echte Diagonalen, Scrollmodus und optionaler Schwung.",
+      "notes": "USB-Maus-Fernbedienung mit Beschleunigung, Diagonalen, Scrollen & Schwung."
+    },
+    "ccid_test": {
+      "desc": "Emuliert einen USB-Smartcard-Leser (CCID) mit einer ISO7816-T=0-Karte.",
+      "notes": ""
+    },
+    "controller_ducky": {
+      "desc": "Controller Ducky verwandelt deinen Flipper Zero in einen USB-Gamecontroller mit Live-Eingaben und anpassbarer Gameplay-Automatisierung.",
+      "notes": "Kabelgebundener USB-Gamecontroller-Emulator (Switch Pro, DualSense, Xbox/XInput) mit Live-Eingaben und Ducky-Skripten zur Gameplay-Automatisierung."
+    },
+    "hidtransfer": {
+      "desc": "Client-App im Original-Repository herunterladen.",
+      "notes": ""
+    },
+    "ldtoypad": {
+      "desc": "USB-Toy-Pad-Emulator für Lego Dimensions.",
+      "notes": ""
+    },
+    "usb_cdrom": {
+      "desc": "Emuliert ein USB-CD/DVD-ROM-Laufwerk aus .iso-Abbildern auf der SD-Karte.",
+      "notes": ""
+    },
+    "usb_ccb": {
+      "desc": "USB Consumer Control.",
+      "notes": ""
+    },
+    "usb_floppy": {
+      "desc": "Emuliert ein USB-Diskettenlaufwerk (UFI) aus einem 720K- oder 1,44M-Diskettenabbild.",
+      "notes": ""
+    },
+    "xinput_controller": {
+      "desc": "Emuliert XInput-Controller.",
+      "notes": ""
+    },
+    "usb_hid_autofire": {
+      "desc": "Emuliert eine USB-HID-Maus oder -Tastatur, die automatisch wiederholte Klicks oder Tastendrücke in einem festgelegten Intervall sendet.",
+      "notes": ""
+    },
+    "zero_buster": {
+      "desc": "Werkzeug für USB-Tastatur- und serielle Kommunikation mit integrierten Skript-Vorlagen.",
+      "notes": ""
+    }
+  }
+}

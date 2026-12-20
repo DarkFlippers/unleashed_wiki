@@ -1,0 +1,1793 @@
+{
+  "ble_spam": [
+    "Apri `Apps → Bluetooth → BLE Spam` e seleziona una modalità di advertisement (`Random`, `Custom`, `Bruteforce` o `Automatic`).",
+    "Regola i campi del payload come `Model Code`, `Device Color`, `Prefix`, `Action Type` e `Flags` prima di trasmettere.",
+    "Modifica `/ext/apps_data/ble_spam/nameflood.txt` o `/ext/apps_data/ble_spam/swiftpair.txt` per personalizzare le stringhe trasmesse."
+  ],
+  "camera_suite": [
+    "Collega un modulo ESP32-CAM via UART (`TX 13` / `RX 14`), quindi apri `Apps → GPIO → ESP32 → [ESP32] Camera Suite`.",
+    "Scegli `Stream Camera to Screen` per la visualizzazione live, oppure apri `Camera Settings` per regolare `Orientation`, `Dithering Type` e `Flash`.",
+    "Configura il feedback in `Application Settings` o consulta `Camera Suite Guide`; le foto `.bmp` scattate vengono salvate in `/ext/DCIM`."
+  ],
+  "esp32_wifi_marauder": [
+    "Collega una scheda ESP32 con firmware Marauder via UART (`TX 13` / `RX 14`) e `5V` GPIO (pin 1).",
+    "Apri `Apps → GPIO → ESP32 → [ESP32] WiFi Marauder`, esegui `Scan` e `Select`, quindi avvia le attività `Sniff`, `Deauth`, `Probe` o `Beacon`.",
+    "Salva i log della console o le catture `.pcap` direttamente sulla scheda SD se usi una build Marauder compilata con `WRITE_PACKETS_SERIAL`."
+  ],
+  "esp8266_deauther": [
+    "Collega una scheda DSTIKE ESP8266 Deauther alla UART di Flipper (`TX 13` / `RX 14`) e a `5V` GPIO (pin 1).",
+    "Apri `Apps → GPIO → ESP8266 → [ESP8266] Deauther` per controllare il modulo collegato ed eseguire scansioni di rete o comandi di deauth."
+  ],
+  "i2ctools": [
+    "Collega il dispositivo I2C a 3.3V ai pin `C0` (`SCL`, pin 16), `C1` (`SDA`, pin 15) e `GND`; usa un isolatore I2C se i livelli di tensione non sono certi.",
+    "Apri `Apps → GPIO → [GPIO] i2c Tools` per scansionare gli indirizzi, fare sniffing del traffico sul bus o ispezionare i dispositivi I2C collegati."
+  ],
+  "gpio_sentry_safe": [
+    "Apri `Apps → GPIO → [GPIO] Sentry Safe` e tieni premuto `OK` per aprire la guida al cablaggio (scorri con `Up`/`Down`).",
+    "Collega le linee UART della cassaforte ai pin GPIO di Flipper come mostrato nel menu di aiuto dell'app.",
+    "Scegli un codice a 5 cifre (o `00000` per cancellare), seleziona `P` (Primary) o `S` (Secondary) e premi `OK` per inviare il payload di sblocco."
+  ],
+  "hc_sr04": [
+    "Collega un sensore a ultrasuoni HC-SR04 a `5V` (pin 1), `GND`, `TX` (pin 13) e `RX` (pin 14).",
+    "Apri `Apps → GPIO → Sensors → [HC-SR] Dist. Sensor` per leggere in tempo reale le misure di distanza sullo schermo."
+  ],
+  "gps_nmea": [
+    "Collega un modulo GPS NMEA 0183 a `3.3V` (pin 9), `GND` (pin 11), `TX` (pin 13) e `RX` (pin 14), quindi apri `Apps → GPIO → GPS → [NMEA] GPS`.",
+    "Tieni premuto `Up` per cambiare baud rate (`4800`–`115200`, predefinito `9600`) e tieni premuto `Right` per alternare la velocità tra nodi e km/h.",
+    "Premi `OK` per attivare/disattivare la retroilluminazione fissa e tieni premuto `Back` per uscire."
+  ],
+  "nrf24_mouse_jacker": [
+    "Collega un modulo NRF24 via SPI (`A7` MOSI, `A6` MISO, `B3` SCK, `A4` CS) più `B2` (pin 6) e alimentazione.",
+    "Cattura prima gli indirizzi di destinazione con `[NRF24] Sniffer` in `/ext/apps_data/nrf24_sniffer/addresses.txt`.",
+    "Apri `Apps → GPIO → NRF24 → [NRF24] Mouse Jacker`, scegli un indirizzo target e seleziona un payload `.txt` da `/ext/badusb`."
+  ],
+  "nrf24_sniffer": [
+    "Collega un modulo NRF24 via SPI (`A7` MOSI, `A6` MISO, `B3` SCK, `A4` CS) più `B2` (pin 6) e alimentazione.",
+    "Apri `Apps → GPIO → NRF24 → [NRF24] Sniffer` per catturare gli indirizzi delle periferiche wireless vicine destinati a `[NRF24] Mouse Jacker`.",
+    "Controlla `/ext/nrfsniff` sulla scheda SD per i dati catturati dall'app."
+  ],
+  "vgm_air_mouse": [
+    "Collega il Video Game Module al connettore GPIO di Flipper Zero, quindi apri `Apps → GPIO → VGM → [VGM] Air Mouse`.",
+    "Scegli `USB Remote` o `Bluetooth Remote`, associa o collega l'host e inclina Flipper per muovere il puntatore.",
+    "Seleziona `Remove Pairing` dal menu principale per cancellare gli abbinamenti Bluetooth salvati."
+  ],
+  "video_game_module_tool": [
+    "Collega il Video Game Module al connettore GPIO e apri `Apps → GPIO → VGM → [VGM] Video Game Module Tool`.",
+    "Seleziona `Install Official Firmware` per la release integrata, oppure `Install Firmware from File` per flashare un'immagine firmware dalla scheda SD."
+  ],
+  "wifi_scanner": [
+    "Collega un modulo scanner WiFi ESP8266 compatibile via UART (`TX 13` / `RX 14`) e `5V` GPIO (pin 1).",
+    "Apri `Apps → GPIO → ESP32 → [WiFi] Scanner` per rilevare e visualizzare le reti wireless nelle vicinanze."
+  ],
+  "avr_isp": [
+    "Apri `Apps → GPIO → Programmers → AVR Flasher` e controlla `Wiring` per il pinout ISP esatto prima di collegare il chip AVR.",
+    "Usa `Dump AVR` per fare il backup della memoria del chip, `Flash AVR` per scrivere il firmware dalla scheda SD o `ISP Programmer` per il flashing da PC."
+  ],
+  "dap_link": [
+    "Apri `Apps → GPIO → Programmers → DAP Link` e consulta `Help and Pinout` per collegare il target ARM in SWD/JTAG e UART opzionale.",
+    "Configura `SWC SWD Pins`, `UART Pins` o `Swap TX RX` in base ai collegamenti della tua scheda.",
+    "Collega Flipper al computer via USB per usarlo come sonda di debug CMSIS-DAP v1/v2 e bridge USB-UART."
+  ],
+  "flip_tdi": [
+    "Collega Flipper al computer via USB e apri `Apps → GPIO → Programmers → FlipTDI` per esporre un'interfaccia compatibile FT232H.",
+    "Controlla `Wiring UART`, `Wiring SPI` o `Wiring GPIO` nel menu per collegare il dispositivo target ai pin GPIO corrispondenti."
+  ],
+  "lightmeter": [
+    "Collega un sensore di luce I2C BH1750 o MAX44009 a `3.3V`, `GND`, `C0` (`SCL`) e `C1` (`SDA`) (verifica in `Help and Pinout`).",
+    "Apri `Apps → GPIO → Sensors → Lightmeter` e seleziona `Sensor`, `I2C address` e `Resolution`.",
+    "Regola `ISO`, `ND factor` e `Diffusion dome` per le letture esposimetriche, oppure attiva `Lux meter only` per l'output grezzo in lux."
+  ],
+  "nearby_files": [
+    "Apri `Apps → GPIO → GPS → Nearby Files` e scegli `UART module (NMEA)` o `Companion app (RPC)` con il baud rate corrispondente.",
+    "Per il GPS UART, collega `3.3V` (pin 9), `GND` (pin 11), `TX 13` a GPS RX e `RX 14` a GPS TX (imposta `Listen UART` su `None` se instabile).",
+    "Sfoglia i file `.sub`, `.nfc`, `.rfid` e `.ibtn` geolocalizzati ordinati per distanza e clicca su una voce per avviare la relativa app nativa."
+  ],
+  "signal_generator": [
+    "Apri `Apps → GPIO → Signal Generator` e seleziona `PWM Generator` o `Clock Generator`.",
+    "Scegli il `GPIO Pin` desiderato, poi imposta `Frequency` e `Freq. divider` per generare il segnale digitale in uscita."
+  ],
+  "spi_mem_manager": [
+    "Apri `Apps → GPIO → Programmers → SPI Mem Manager` e controlla `Wiring` per collegare una memoria flash serie 25 via SPI (`A7`/`A6`/`B3`/`A4`).",
+    "Esegui `Read` per salvare dump `.bin` in `/ext/spimem`, oppure seleziona `Erase` per cancellare il chip.",
+    "Apri `Saved` per usare `Write`, `Compare`, visualizzare `Info` o fare `Delete` sui file `.bin` salvati."
+  ],
+  "swd_probe": [
+    "Collega `GND` di Flipper alla scheda target e collega due puntali a due pin qualsiasi del connettore GPIO di Flipper.",
+    "Apri `Apps → GPIO → Programmers → SWD Probe` e tocca i pad di test sul target finché Flipper non emette un bip su una risposta SWD valida.",
+    "Leggi direttamente sullo schermo il pinout SWD rilevato e il registro ID del chip."
+  ],
+  "unitemp": [
+    "Collega un sensore digitale supportato (DHT11/22, DS18B20, BMP280, HTU21x, ecc.) via I2C, SPI, 1-Wire o un pin GPIO configurabile.",
+    "Apri `Apps → GPIO → Sensors → Temp sensors reader`, seleziona `Add a new sensor`, imposta `Model`, `Name` e pin o `I2C address`, quindi `Save`.",
+    "Cambia le unità di temperatura e pressione in `Settings`; le definizioni dei sensori vengono salvate in `/ext/unitemp/sensors.cfg`."
+  ],
+  "uart_terminal": [
+    "Collega il dispositivo seriale alla UART di Flipper (`TX 13` / `RX 14` o la coppia di pin UART alternativa) e a `GND`.",
+    "Apri `Apps → GPIO → UART → UART Terminal`, scegli baud rate e pin UART e leggi i dati in tempo reale in modalità testo o esadecimale.",
+    "Trasmetti comandi di testo, comandi AT, comandi rapidi o pacchetti binari esadecimali grezzi direttamente dal terminale."
+  ],
+  "game_2048": [
+    "Apri `Apps → Games → Puzzle → 2048` e usa il D-pad per far scorrere e combinare le tessere uguali fino a 2048 (e fino a 65K).",
+    "Premi `Back` per uscire; lo stato attuale della griglia viene salvato automaticamente."
+  ],
+  "air_arkanoid": [
+    "Collega il Video Game Module se usi i controlli a inclinazione, poi apri `Apps → Games → Arcade → Air Arkanoid`.",
+    "Inclina Flipper o usa il D-pad per muovere la racchetta ed eliminare tutti i mattoni; premi `Back` per uscire."
+  ],
+  "arkanoid": [
+    "Apri `Apps → Games → Arcade → Arkanoid` e premi `OK` per lanciare la pallina.",
+    "Muovi la racchetta con `Left`/`Right` per far rimbalzare la pallina fino a distruggere tutti i blocchi; premi `Back` per uscire."
+  ],
+  "blackjack": [
+    "Apri `Apps → Games → Board → Blackjack` per iniziare una mano contro il banco.",
+    "Usa il D-pad e `OK` per puntare e giocare avvicinandoti a 21 senza sballare; premi `Back` per uscire."
+  ],
+  "bomberduck": [
+    "Apri `Apps → Games → Arcade → Bomberduck` per avviare una partita in stile Bomberman.",
+    "Muoviti nel labirinto con il D-pad, premi `OK` per piazzare bombe e far saltare blocchi o nemici, e premi `Back` per uscire."
+  ],
+  "doom": [
+    "Apri `Apps → Games → Arcade → DOOM` per avviare lo sparatutto raycasting.",
+    "Usa il D-pad per muoverti e ruotare, `OK` per sparare o interagire e `Back` per uscire."
+  ],
+  "flappy_bird": [
+    "Apri `Apps → Games → Arcade → Flappy Bird` per iniziare una partita.",
+    "Premi `OK` o `Up` per sbattere le ali e passare tra i tubi senza schiantarti; premi `Back` per uscire."
+  ],
+  "game15": [
+    "Apri `Apps → Games → Puzzle → Game 15` per avviare un puzzle scorrevole 4×4 mescolato.",
+    "Usa il D-pad per spostare le tessere nello spazio vuoto finché i numeri 1–15 non sono in ordine; premi `Back` per uscire."
+  ],
+  "heap_defence": [
+    "Apri `Apps → Games → Arcade → Heap Defence` per avviare il gioco in stile Stack Attack.",
+    "Usa il D-pad e `OK` per correre, spingere i blocchi in caduta formando righe complete ed evitare di essere schiacciato; premi `Back` per uscire."
+  ],
+  "jetpack_joyride": [
+    "Apri `Apps → Games → Arcade → Jetpack Joyride` per avviare l'endless runner.",
+    "Premi o tieni premuto `OK`/`Up` per volare sopra gli ostacoli e raccogliere monete; premi `Back` per uscire."
+  ],
+  "minesweeper_redux": [
+    "Apri `Apps → Games → Puzzle → Mine Sweeper` per iniziare una partita o aprire le impostazioni.",
+    "Configura `Difficulty`, `Board Width`, `Board Height`, `Ensure Solvable`, `Wrap`, `Feedback` e `Right For Info`.",
+    "Muoviti tra le celle con il D-pad, usa `OK` per scoprire o contrassegnare le mine e premi `Back` per aprire il menu o uscire."
+  ],
+  "solitaire": [
+    "Apri `Apps → Games → Board → Solitaire` per distribuire una partita di Klondike.",
+    "Spostati tra i mazzi con il D-pad e premi `OK` per prendere o posizionare carte sulle colonne alternate e sulle basi per seme.",
+    "Attiva Auto-Solve quando tutte le carte del tavolo sono scoperte per completare il mazzo e vedere il tempo di risoluzione."
+  ],
+  "tetris": [
+    "Apri `Apps → Games → Puzzle → Tetris` per iniziare a far cadere i pezzi.",
+    "Sposta i blocchi con `Left`/`Right`, ruota con `Up` o `OK`, accelera la discesa con `Down` e premi `Back` per mettere in pausa o uscire."
+  ],
+  "tictactoe": [
+    "Apri `Apps → Games → Board → Tic Tac Toe` per una partita a due giocatori su un solo Flipper.",
+    "Selezionate a turno le caselle con il D-pad e premete `OK` per posizionare X o O; premi `Back` per uscire."
+  ],
+  "zombiez": [
+    "Apri `Apps → Games → Arcade → Zombiez` per difendere le mura dalle ondate in arrivo.",
+    "Usa il D-pad per muoverti e mirare, `OK` per attaccare o attivare azioni e `Back` per uscire."
+  ],
+  "flipper_share_ir": [
+    "Sul Flipper ricevente, apri `Apps → Infrared → Flipper Share IR` e scegli `Receive via IR`.",
+    "Sul Flipper mittente, scegli `Send via IR`, seleziona un file e premi `OK`.",
+    "Mantieni le finestre IR sul bordo superiore puntate l'una verso l'altra fino al termine della verifica MD5; i file ricevuti vengono salvati in `/ext/inbox/`."
+  ],
+  "ir_scope": [
+    "Apri `Apps → Infrared → IR Scope` per metterti in ascolto degli impulsi infrarossi.",
+    "Punta un telecomando IR verso il ricevitore IR di Flipper e premi i tasti per ispezionare sullo schermo le forme d'onda ricevute."
+  ],
+  "metronome": [
+    "Apri `Apps → Media → Instruments → Metronome` per avviare il contatore del tempo.",
+    "Usa il D-pad per regolare i BPM (premi brevemente per variazioni fini, tieni premuto per salti ampi), i battiti per misura e la durata delle note.",
+    "Premi `Down` per alternare le modalità Beep, Vibrate e Silent seguendo la barra di avanzamento e il LED."
+  ],
+  "morse_code": [
+    "Apri `Apps → Media → Morse Code` per avviare il decodificatore Morse su dispositivo.",
+    "Inserisci punti e linee con i tasti di Flipper per decodificare le sequenze Morse in testo sullo schermo; premi `Back` per uscire."
+  ],
+  "music_player": [
+    "Copia i file chiptune `.fmf` in `/ext/music_player` sulla scheda microSD.",
+    "Apri `Apps → Media → Players → Music Player`, scegli una melodia `.fmf` e riproducila tramite l'altoparlante."
+  ],
+  "wav_player": [
+    "Inserisci file `.wav` mono/stereo a 8 o 16 bit in `/ext/wav_player` sulla scheda microSD.",
+    "Apri `Apps → Media → Players → WAV Player` e seleziona un file `.wav` da riprodurre sull'altoparlante interno.",
+    "In alternativa, preleva l'uscita audio esterna direttamente dal pin GPIO `A6` (pin 3)."
+  ],
+  "filter_scout": [
+    "Apri `Apps → NFC → Access → Filter Scout` e scegli `Scan reader` (chiave inclusa) o `Advanced scan` (un tuo dump `.nfc` da `/ext/nfc`).",
+    "Avvicina Flipper a un lettore Vizit (Ultralight EV1) o Iron Logic (MIFARE Classic) per vedere quali filtri anti-clonazione vengono eseguiti.",
+    "Premi `OK` per i dettagli dei controlli o `Right` per i tag vergini compatibili; usa `Test tag` per provare i filtri di un lettore su un tag fisico."
+  ],
+  "flipper_share_nfc": [
+    "Sul Flipper ricevente, apri `Apps → NFC → Flipper Share NFC` e seleziona `Receive via NFC`.",
+    "Sul Flipper mittente, seleziona `Send via NFC`, scegli un file e premi `OK`.",
+    "Tieni unite le antenne NFC di entrambi i Flipper (bordo superiore/posteriore) fino al termine della verifica MD5; i file vengono salvati in `/ext/inbox/`."
+  ],
+  "picopass": [
+    "Apri `Apps → NFC → Access → HID iClass (PicoPass)` e avvicina un tag PicoPass/iClass al retro di Flipper per leggerlo o ispezionarlo.",
+    "Aggiungi chiavi elite personalizzate in `/ext/apps_data/picopass/assets/iclass_elite_dict_user.txt` per l'autenticazione con dizionario."
+  ],
+  "mfc_editor": [
+    "Apri `Apps → NFC → MIFARE → MIFARE Classic Editor` e carica un dump `.nfc` MIFARE Classic salvato.",
+    "Modifica `UID`, `BCC`, `Manufacturer Bytes`, `Key A`, `Key B`, `Access Bits` o `User Byte`, quindi salva il dump modificato."
+  ],
+  "nfc_eink": [
+    "Apri `Apps → NFC → NFC Eink Tags` per usare `Emulate` su un tag e-ink o scegliere un'immagine da `Saved`.",
+    "Seleziona `Write` e avvicina a Flipper un tag display e-ink NFC supportato per aggiornarne lo schermo.",
+    "Regola `Write mode` e `Invert image` in `Settings`, oppure usa `Show`, `Info`, `Save` e `Delete` per gestire le immagini memorizzate."
+  ],
+  "nfc_magic": [
+    "Apri `Apps → NFC → MIFARE → NFC Magic` e avvicina un tag magic (settore 0 scrivibile) a Flipper per identificarlo.",
+    "Usa `Write` (con un file `.nfc`), `Write UID`, `Dump` o `Wipe` per programmare o cancellare il tag.",
+    "Esegui le opzioni specifiche del chip come `Auth With Password`, `Change password`, `Set Shadow Mode` e i toggle di Direct Write Mode secondo necessità."
+  ],
+  "nfc_maker": [
+    "Apri `Apps → NFC → NFC Maker` e scegli un modello (`HTTPS Link`, `Plain URL`, `WiFi Login`, `Contact Vcard`, `Bluetooth MAC`, `Text Note`, ecc.).",
+    "Compila i campi (scegliendo `Open`, `WPA 2 Personal` o `WPA 2 Enterprise` per il Wi-Fi) e salva il file `.nfc` in `/ext/nfc`.",
+    "Emula o scrivi il file `.nfc` generato usando l'app NFC di Flipper."
+  ],
+  "sniffer_card": [
+    "Apri `Apps → NFC → Sniffer Card`, scegli `Set Sniffer UID` e copia un UID target da 4 o 7 byte (da tag, dump `.nfc` o inserimento manuale) su una scheda Super Sniffer compatibile.",
+    "Avvicina la sniffer card al lettore target almeno due volte per settore per catturare le tracce di autenticazione MIFARE Classic.",
+    "Seleziona `Read Sniffer Card` per scrivere i nonce in `/ext/nfc/.mfkey32.log` e recuperare le chiavi con l'app MFKey."
+  ],
+  "fuzzer_rfid": [
+    "Apri `Apps → RFID → RFID Fuzzer` e scegli un protocollo a 125 kHz più una lista UID integrata o un dizionario `.txt` personalizzato da `/ext/rfidfuzzer`.",
+    "Avvicina Flipper al lettore RFID per testare UID predefiniti/frequenti e valutare il comportamento del lettore."
+  ],
+  "varta": [
+    "Apri `Apps → RFID → Varta` e leggi un portachiavi Varta-M sul retro di Flipper, oppure inserisci il numero stampato per ricostruire una chiave funzionante.",
+    "Scegli `Emulate` per aprire citofoni compatibili, `Info` per vedere i dettagli o `Save T5577 Dump` per salvare un dump `.rfid` in `/ext/lfrfid`."
+  ],
+  "flipper_share": [
+    "Sul Flipper ricevente, apri `Apps → Sub-GHz → Flipper Share` e seleziona `Receive`.",
+    "Sul Flipper mittente, seleziona `Send`, scegli un file e premi `OK` per avviare il trasferimento Sub-GHz.",
+    "Attendi il completamento della verifica MD5; i file ricevuti vengono salvati in `/ext/inbox/`."
+  ],
+  "pocsag_pager": [
+    "Apri `Apps → Sub-GHz → POCSAG Pager` per ricevere traffico POCSAG (predefinito `439.9875 MHz`) o regola `Frequency` e `Hopping`.",
+    "Per trasmettere, imposta `Freq (OK:edit)`, `RIC`, `Speed (baud)` (`512`/`1200`/`2400`), `Type`, `Polarity` e `Text`, poi seleziona `>> Send Message <<`.",
+    "Salva o richiama preset `.txt` in `/ext/apps_data/pocsag_pager/presets` tramite `Presets (SD)` e `[+] Save Current` (CC1101 interno o esterno)."
+  ],
+  "proto_pirate": [
+    "Apri `Apps → Sub-GHz → ProtoPirate` e scegli un preset ricevitore AM o FM adatto al telecomando auto da analizzare.",
+    "Premi il pulsante del telecomando vicino a Flipper (CC1101 interno o esterno) per decodificare e decifrare i dati della chiave (solo analisi; nessuna emulazione).",
+    "Trovi le catture salvate in `/ext/apps_data/proto_pirate/saved`."
+  ],
+  "protoview": [
+    "Apri `Apps → Sub-GHz → Analyzers → ProtoView` per catturare e visualizzare treni di impulsi Sub-GHz in ingresso.",
+    "Premi `Left` e `Right` per passare tra viste delle forme d'onda, impostazioni di modulazione/frequenza e schermate di modifica o replay.",
+    "Premi `Back` per tornare alla vista principale che mostra il segnale coerente più lungo rilevato."
+  ],
+  "radio_scanner": [
+    "Apri `Apps → Sub-GHz → Analyzers → Radio Scanner` per scansionare le frequenze supportate dal ricetrasmettitore CC1101.",
+    "Ascolta le trasmissioni RF attive attraverso l'altoparlante di Flipper (le bande radio FM commerciali non sono supportate)."
+  ],
+  "spectrum_analyzer": [
+    "Apri `Apps → Sub-GHz → Analyzers → Spectrum Analyzer` per visualizzare in tempo reale l'ampiezza dei segnali Sub-GHz sulla frequenza.",
+    "Usa `Left`/`Right` per cambiare banda, `Up`/`Down` per lo zoom, `OK` per regolare l'ampiezza di scansione e tieni premuto `OK` per alternare `DEFAULT`/`NARROW` (58 kHz).",
+    "Leggi i brevi impulsi dall'etichetta persistente del picco `Last:`; le impostazioni della vista si salvano automaticamente all'uscita."
+  ],
+  "subghz_bruteforcer": [
+    "Apri `Apps → Sub-GHz → Sub-GHz Bruteforcer`, seleziona un protocollo con `Up`/`Down` e regola le ripetizioni con `Left`/`Right`.",
+    "Premi `OK` per avviare la scansione del protocollo selezionato, oppure regola `TimeDelay`, `Repeats`, `Te`, `PT2262Code` e `Show Extra`.",
+    "Salva i codici trovati come file `.sub` in `/ext/subghz`; premi `Back` per chiudere l'app."
+  ],
+  "subghz_playlist": [
+    "Crea una playlist `.txt` in `/ext/subplaylist` elencando un percorso di file `.sub` per riga.",
+    "Apri `Apps → Sub-GHz → Sub-GHz Playlist`, seleziona la tua playlist `.txt` e trasmetti in sequenza i segnali elencati."
+  ],
+  "subghz_scheduler": [
+    "Apri `Apps → Sub-GHz → Sub-GHz Scheduler` e scegli `New Schedule` (o `Load Schedule` per i file `.sch` in `/ext/subghz_scheduler`).",
+    "Seleziona un file `.sub` o una playlist `.txt` e imposta l'intervallo `H:M:S` (`Left`/`Right` per il campo, `Up`/`Down` per il valore, `OK` per salvare).",
+    "Configura temporizzazione (`Relative`/`Precise`), modalità (`Normal`/`Immediate`/`One-Shot`), numero di TX (`x1`–`x6`) e ritardo prima di avviare."
+  ],
+  "subghz_wardriving": [
+    "Collega un modulo GPS NMEA via UART (`TX 13` / `RX 14` o LPUART `C0`/`C1`), poi apri `Apps → Sub-GHz → Sub-GHz WarDriving`.",
+    "Configura `GPS source`, `GPS Baudrate`, `GPS Pins`, `Module`, `Frequency` e `Modulation` (oltre a `Bin RAW` o `Remove Duplicates`).",
+    "Avvia la scansione per salvare automaticamente le catture Sub-GHz geolocalizzate in `/ext/subghz/wardriving`."
+  ],
+  "rolling_flaws": [
+    "Apri `Apps → Sub-GHz → Subghz Rolling Flaws` e usa `Config` per impostare `Frequency`, `Protocol`, `Replay attack` e `Window [next]`/`Window [future]`.",
+    "Seleziona `Sync Remote` per associare un telecomando di test, poi apri `Receive Signals` per osservare come il ricevitore simulato gestisce ogni attacco.",
+    "Usa `Transmit Signal` o `Reset count to 0` tra uno scenario di apprendimento e l'altro."
+  ],
+  "weather_station": [
+    "Apri `Apps → Sub-GHz → Sensors → Weather Station` e scegli `Read Weather Station` per ricevere i sensori meteo Sub-GHz nelle vicinanze.",
+    "Regola `Frequency`, `Hopping` e `Modulation` (CC1101 interno o esterno), oppure usa `Lock Keyboard` durante l'ascolto non presidiato.",
+    "Scegli `Read RAW File` per decodificare i pacchetti meteo da una cattura `.sub` RAW salvata in `/ext/subghz`."
+  ],
+  "totp": [
+    "Apri `Apps → Tools → Crypto → Authenticator` per visualizzare i codici di verifica TOTP e HOTP sul tuo Flipper.",
+    "Aggiungi o configura i token nell'app o tramite la CLI di Flipper (consulta `/ext/apps_assets/totp/cli/cli_help.txt` per i comandi CLI)."
+  ],
+  "barcode_app": [
+    "Apri `Apps → Tools → Barcode App` e scegli `Create Barcode` per generare codici UPC-A, EAN-8/13, Code 39/128/128C, Codabar o QR.",
+    "Usa `Load Barcode` o `Edit Barcode` per aprire e aggiornare i file `.txt` salvati in `/ext/apps_data/barcodes`.",
+    "Consulta `Error Codes Info` se un codice a barre non supera la validazione dei dati."
+  ],
+  "dtmf_dolphin": [
+    "Apri `Apps → Tools → DTMF Dolphin` e seleziona `Dialer`, `Bluebox`, `Redbox (US)`/`(UK)`/`(CA)` o `Misc`.",
+    "Usa il D-pad e `OK` per riprodurre le sequenze di toni selezionate sull'altoparlante di Flipper o sul pin GPIO `A6` (pin 3)."
+  ],
+  "flipnote": [
+    "Apri `Apps → Tools → Editors → FlipNote` e usa `Open`, `Save` o `Save As` per lavorare con i file di testo sulla scheda SD.",
+    "Modifica il testo con la tastiera a simboli estesi, scorri orizzontalmente con `Left`/`Right` e regola zoom (`0.25×`–`2.00×`) o numeri di riga.",
+    "Usa `Find`, `Find & Replace`, `Copy`/`Paste line`, `Delete row` e `Goto Row` per navigare e modificare file lunghi comodamente."
+  ],
+  "hex_viewer": [
+    "Apri `Apps → Tools → Editors → HEX Viewer` e scegli `Open file ...` per ispezionare qualsiasi file sulla scheda SD (fino a 16 MB) in esadecimale e testo.",
+    "Seleziona `Scroll to ...` per saltare a una posizione percentuale o `Show info ...` per i metadati del file.",
+    "Attiva o disattiva `Vibro/Haptic`, `Sound` e `LED FX` in `Settings`, poi scegli `Save Settings`."
+  ],
+  "multi_converter": [
+    "Apri `Apps → Tools → Calculators → Multi Converter` e scegli una categoria e le unità di ingresso/uscita.",
+    "Inserisci un numero con il D-pad e `OK` per calcolare le conversioni sullo schermo; premi `Back` per uscire."
+  ],
+  "pocketlab": [
+    "Apri `Apps → Tools → PocketLab` e scegli tra 36 laboratori guidati in 11 percorsi Flipper (Sub-GHz, NFC, RFID, IR, GPIO, BadUSB e altro).",
+    "Completa lezioni, quiz casuali e `Quiz mode` per ottenere XP, livelli, serie e badge (salvati in `/ext/apps_data/pocketlab`).",
+    "Cambia la lingua di interfaccia e laboratori tra inglese e russo in `Settings`."
+  ],
+  "quac": [
+    "Apri `Apps → Tools → Quac!` per organizzare e avviare azioni Sub-GHz, IR, NFC, RFID, iButton, Picopass e playlist da un unico menu.",
+    "Tieni premuto `Right` per gestire gli elementi tramite `* IMPORT ALL *`, `Import Here`, `Import Link Here`, `Create Group`, `Rename` o `Delete`.",
+    "Clicca su qualsiasi voce `.sub`, `.ir`, `.nfc`, `.rfid` o `.ibtn` per trasmetterla o emularla e personalizza il layout in `Settings`."
+  ],
+  "nfc_rfid_detector": [
+    "Apri `Apps → Tools → RFID detector` per attivare il rilevamento di campo.",
+    "Appoggia il retro di Flipper contro un lettore per verificare se opera su NFC a 13 MHz, RFID a 125 kHz o entrambi."
+  ],
+  "text_viewer": [
+    "Apri `Apps → Tools → Editors → Text Viewer` e seleziona un file di testo semplice dalla scheda microSD.",
+    "Scorri il file con il D-pad e premi `Back` per tornare al browser o uscire."
+  ],
+  "mass_storage": [
+    "Apri `Apps → USB → Mass Storage` e scegli `New image` (fino a 64 MB) o `Select disk image` per selezionare un file `.img` esistente.",
+    "Collega Flipper a un computer via USB per formattare, montare e usare l'immagine `.img` selezionata come unità USB."
+  ],
+  "usb_i2s": [
+    "Apri `Apps → USB → USB I2S Audio` e controlla `Wiring` per collegare un DAC I2S esterno (e MCLK opzionale) al connettore GPIO.",
+    "Configura `Clock` e `Settings`, poi collega Flipper a un host via USB per lo streaming audio a 16 bit/96 kHz o 24 bit/48 kHz.",
+    "Monitora frequenza di campionamento attiva, volume dell'host e stato mute dalla vista `Status`."
+  ],
+  "dallas_tester": [
+    "Apri `Apps → iButton → Dallas Tester` e scegli `Test` (strumento da banco in sola lettura; non scrive mai sulle chiavi).",
+    "Appoggia una chiave o un blank Dallas iButton (DS1990A, RW1990, TM1990) sui contatti iButton di Flipper.",
+    "Verifica `FAM` (`01` per DS1990), `CRC ok` e la mediana `tPDL` (~100–160 µs indica un blank affidabile per citofoni esigenti)."
+  ],
+  "ibutton_converter": [
+    "Apri `Apps → iButton → iButton Converter` e seleziona un file `.ibtn` Metakom o Cyfral salvato in `/ext/ibutton`.",
+    "Scegli una modalità di conversione: `Direct` o `Reversed` per Metakom, oppure `C1`–`C7` (incluso `C2 (Alt)`) per Cyfral.",
+    "Controlla `Info` se necessario, poi seleziona `Save` e inserisci un nome file per esportare la chiave Dallas `.ibtn`."
+  ],
+  "fuzzer_ibtn": [
+    "Apri `Apps → iButton → iButton Fuzzer` e seleziona un protocollo (`DS1990` Dallas, `Metakom` o `Cyfral`) più una lista integrata o un dizionario `.txt` in `/ext/ibtnfuzzer`.",
+    "Appoggia i contatti iButton di Flipper al lettore per testare UID predefiniti/frequenti e valutare le risposte del lettore."
+  ],
+  "claude_remote_ble": [
+    "Apri `Apps → Bluetooth → Agentic Remote` e associa Flipper via Bluetooth all'host su cui è in esecuzione Claude Code.",
+    "Usa il D-pad a 5 tasti per controllare il tuo agente di coding AI con una mano, oppure consulta il manuale offline e il quiz integrati.",
+    "Personalizza le macro modificando `/ext/apps_data/claude_remote_ble/macros.txt`."
+  ],
+  "btremote_kodi": [
+    "Apri `Apps → Bluetooth → BT Remote for Kodi` e associa Flipper al tuo dispositivo Kodi via Bluetooth.",
+    "Naviga nei menu con il D-pad e `OK`; tieni premuto `OK` per alternare tra `Space` e `Return`."
+  ],
+  "bt_trigger": [
+    "Apri `Apps → Bluetooth → BT Trigger`, associa Flipper (`Control`) allo smartphone e apri l'app Fotocamera (con volume su impostato come scatto).",
+    "Premi `Right` per scattare una foto o `OK` per la modalità multiscatto e imposta il ritardo tra gli scatti con `Up`/`Down`.",
+    "Premi `Left` per azzerare il contatore degli scatti."
+  ],
+  "droidbeacon": [
+    "Apri `Apps → Bluetooth → Droid Beacon` e scegli un beacon di area del parco Galaxy's Edge da emulare.",
+    "Tieni vicino il tuo droide Droid Depot acceso per attivare le reazioni BLE specifiche della zona."
+  ],
+  "pc_monitor": [
+    "Installa e avvia l'app backend PC Monitor sul computer, quindi associala a Flipper via Bluetooth.",
+    "Apri `Apps → Bluetooth → PC monitor` per visualizzare sullo schermo le statistiche live delle risorse del PC."
+  ],
+  "24cxxprog": [
+    "Collega un chip EEPROM I2C 24Cxx ai pin `C0` (`SCL`), `C1` (`SDA`), `3.3V` e `GND` di Flipper.",
+    "Apri `Apps → GPIO → Programmers → 24Cxx Programmer` per leggere, scrivere, cancellare, eseguire dump o ripristinare file `.bin` e `.rom` in `/ext/24cxxprog`."
+  ],
+  "gpio_7segment_output": [
+    "Collega un display a 7 segmenti alle uscite GPIO `A7`, `A6`, `A4`, `B3`, `B2`, `C3` e `C1` di Flipper più `GND`.",
+    "Apri `Apps → GPIO → Displays → 7-Segment Output` per pilotare le cifre sul display con segnali GPIO push-pull."
+  ],
+  "vario": [
+    "Collega un sensore di pressione BME280 via I2C (`C0` SCL, `C1` SDA, `3.3V`, `GND`).",
+    "Apri `Apps → GPIO → Sensors → [BME280] Vario` per monitorare velocità di salita/discesa e altitudine; i log di sessione vengono salvati in `/ext/VarioLog.csv`."
+  ],
+  "air_mouse": [
+    "Collega un sensore IMU esterno BMI160 o LSM6DS3 via I2C (`C0` SCL, `C1` SDA, `3.3V`, `GND`), poi apri `Apps → GPIO → VGM → [BMI/LSM] Air Mouse`.",
+    "Esegui prima `Calibration` (salvata in `/ext/apps_data/air_mouse/calibration.data`), quindi seleziona `Bluetooth` o `USB` per muovere il cursore inclinando Flipper.",
+    "Usa `Clear Bluetooth Pairings` quando devi associare un nuovo host."
+  ],
+  "gpio_reader": [
+    "Collega segnali logici di test a 3.3V e `GND` ai pin del connettore GPIO di Flipper (`A7`, `A6`, `A4`, `B3`, `B2`, `C3`, `C1`, `C0`).",
+    "Apri `Apps → GPIO → [GPIO] Reader` per osservare sullo schermo gli stati live alto/basso di ciascun pin GPIO."
+  ],
+  "gpio_timelapse": [
+    "Collega uno scatto remoto a 3 pin per fotocamera (tramite fotoaccoppiatori come EL817C) ai GPIO di Flipper, poi apri `Apps → GPIO → [GPIO] Timelapse`.",
+    "Imposta l'intervallo con `Up`/`Down` e il numero di scatti con `Left`/`Right` (`0` infinito, `-1` `BULB`; tieni premute le frecce per salti di ±10).",
+    "Premi `OK` per avviare/mettere in pausa (ritardo di 3 secondi), tieni premuto `OK` per la retroilluminazione, `Back` per azzerare e tieni premuto `Back` per uscire."
+  ],
+  "wire_tester": [
+    "Apri `Apps → GPIO → Testers → [GPIO] Wire Tester`.",
+    "Collega il cavo da testare tra i pin GPIO `6` (`B2`) e `8`; se c'è continuità il LED diventa verde e suona il cicalino."
+  ],
+  "ina_meter": [
+    "Apri `Apps → GPIO → Sensors → [INA2xx] INA Meter` e controlla `Wiring info` per collegare il sensore TI INA2xx via I2C (`C0` SCL / `C1` SDA).",
+    "Configura `Sensor Type`, `I2C Address`, `Shunt Resistor`, `V Precision`, `I Precision` e `Averaging` (salvati in `/ext/apps_data/ina_meter/config.ini`).",
+    "Monitora sullo schermo le misure live di tensione, corrente e potenza."
+  ],
+  "flipper_atomicdiceroller": [
+    "Collega un modulo tubo Geiger J305 esterno a `5V` (pin 1), `GND` e al pin di segnale `A7` (pin 2).",
+    "Apri `Apps → GPIO → [J305] Atomic Dice Roller` per lanciare dadi realmente casuali guidati dagli impulsi di radiazione ricevuti."
+  ],
+  "flipper_geiger": [
+    "Collega una scheda contatore Geiger J305 esterna a `5V` (pin 1), `GND` e all'ingresso impulsi `A7` (pin 2).",
+    "Apri `Apps → GPIO → Sensors → [J305] Geiger Counter` per visualizzare i conteggi live; i log con timestamp vengono salvati come `/ext/geiger-*.csv`."
+  ],
+  "mh_z19": [
+    "Collega un sensore CO2 MH-Z19 o MH-Z19B a `5V` (pin 1), `GND` e al pin dati `A6` (pin 3).",
+    "Apri `Apps → GPIO → Sensors → [MH-Z19] CO2 sensor` per leggere in tempo reale sullo schermo la concentrazione di CO2 in ppm."
+  ],
+  "memsic_2125": [
+    "Collega un accelerometro termico Memsic Mx2125 ai pin GPIO `C0` (pin 16) e `C1` (pin 15) più alimentazione e `GND`.",
+    "Apri `Apps → GPIO → Sensors → [Mx2125] Accelerometer` per monitorare in tempo reale i valori di inclinazione e accelerazione su due assi."
+  ],
+  "stepcounter": [
+    "Collega un modulo accelerometro Memsic Mx2125 al pin GPIO `C0` (pin 16) con alimentazione e `GND`.",
+    "Apri `Apps → GPIO → Sensors → [Mx2125] Step Counter` e cammina con Flipper per contare i passi sullo schermo."
+  ],
+  "airmon": [
+    "Collega un sensore Plantower PMS5003/PMS7003/PMS9003: pin 1 di Flipper (5V) → 5V, pin 11 → GND, pin 13 (TX) → RX del sensore, pin 14 (RX) → TX del sensore.",
+    "Apri `Apps → GPIO → Sensors → [PMSx003] Airmon` per attivare l'alimentazione GPIO 5V e monitorare via UART le letture live della qualità dell'aria."
+  ],
+  "rcwl_0516": [
+    "Collega un modulo radar Doppler a microonde RCWL-0516 esterno ai GPIO di Flipper (`A7` pin 2 e `A6` pin 3).",
+    "Apri `Apps → GPIO → Sensors → [RCWL-0516] Motion Sensor` per monitorare sullo schermo gli eventi di rilevamento movimento in tempo reale."
+  ],
+  "flipper_spi_terminal": [
+    "Collega il dispositivo target SPI ai GPIO di Flipper: `A7` (MOSI), `A6` (MISO), `B3` (SCK) e `A4` (CS).",
+    "Apri `Apps → GPIO → [SPI] Terminal` per inviare e ispezionare il traffico SPI; premi `OK` per visualizzare l'aiuto sullo schermo.",
+    "Le ultime impostazioni usate del terminale vengono salvate automaticamente in `/ext/apps_data/flipper_spi_terminal`."
+  ],
+  "fmradio_controller": [
+    "Collega un modulo radio FM TEA5767 esterno ai pin I2C di Flipper (`C0` SCL / `C1` SDA).",
+    "Apri `Apps → GPIO → [TEA5767] FM Radio`, regola `Freq (MHz)` e `Volume` in `Config`, poi seleziona `Listen Now`.",
+    "Usa `Left`/`Right` per cercare verso il basso/alto, `Up`/`Down` per cambiare preset e `OK` per attivare/disattivare il muto."
+  ],
+  "usping": [
+    "Collega un sensore a ultrasuoni Parallax PING))) a 3 pin (SKU 28015) a 5V (pin 1), GND e al segnale su `TX` (pin 13) di Flipper.",
+    "Apri `Apps → GPIO → [USPING] Dist. Sensor` per alimentare il modulo e visualizzare le misure di distanza in tempo reale."
+  ],
+  "eth_troubleshooter": [
+    "Collega un modulo W5500 Lite ai GPIO: MOSI→`A7`(2), MISO→`A6`(3), CS→`A4`(4), SCK→`B3`(5), RST→`C3`(7), 3V3→pin 9, GND→pin 8/11.",
+    "Collega un cavo RJ45 e apri `Apps → GPIO → Testers → [W5500] Ethernet` per impostare il MAC, richiedere un IP DHCP ed eseguire ping sugli host.",
+    "Configurazione e log vengono salvati come file `.txt` in `/ext/apps_data/eth_troubleshooter/`."
+  ],
+  "lan_tester": [
+    "Collega un modulo Ethernet W5500 via SPI (`A7` MOSI, `A6` MISO, `B3` SCK, `A4` CS) e inserisci un cavo di rete RJ45.",
+    "Apri `Apps → GPIO → Testers → [W5500] LAN Tester` per eseguire `Host Info`, `Ping`, `Traceroute`, `Port Scan`, `SNMP GET`, `IPMI Query` o `Wake-on-LAN`.",
+    "Log delle scansioni (`.txt`), catture (`/ext/apps_data/lan_tester/pcap`) e impostazioni vengono salvati in `/ext/apps_data/lan_tester/`."
+  ],
+  "ws2812b_tester_app": [
+    "Collega la linea dati WS2812B a un pin GPIO supportato (`A4`, `A6`, `A7`, `B2`, `B3` o `C3`); rispetta i limiti di corrente (3V3 max 1200mA, 5V pin 1 max 1000mA).",
+    "Apri `Apps → GPIO → Testers → [WS2812B] LED Tester` e seleziona `Test WS2812B`.",
+    "Imposta `LED Pin`, `LED Count`, `LED Pattern`, `LED Brightness` e attiva `+5V pin` solo se alimenti i LED dal pin 1."
+  ],
+  "uhf_rfid": [
+    "Collega un modulo UHF RFID YRM100 alla UART di Flipper (`TX` 13 / `RX` 14), 5V (pin 1) e `A7` (pin 2).",
+    "Apri `Apps → GPIO → UHF → [YRM100] UHF RFID` e scegli `Read Tag` o `Saved` per ispezionare i banchi EPC, TID e USER.",
+    "Usa `Write` (`Write EPC`, `Write User`, ecc.) e regola `Baudrate`, `Power(DBM)` e `Region` nelle impostazioni del modulo."
+  ],
+  "camera": [
+    "Collega un modulo ESP32-CAM alla UART di Flipper (`TX` 13 / `RX` 14).",
+    "Apri `Apps → GPIO → ESP32 → Camera` per vedere il feed live e scattare foto.",
+    "Le immagini `.bmp` acquisite vengono salvate in `/ext/DCIM`."
+  ],
+  "can_commander": [
+    "Collega un modulo MCP2515/CAN esterno alla UART di Flipper (`TX` 13 / `RX` 14) e a 5V (pin 1) secondo necessità.",
+    "Apri `Apps → GPIO → CAN Commander` per configurare impostazioni e filtri di `CAN0`/`CAN1`, monitorare il traffico o iniettare byte personalizzati.",
+    "Gestisci profili `.cfg`, configurazioni DBC e set di slot in `/ext/apps_data/can_commander/`."
+  ],
+  "nrf24channelscanner": [
+    "Collega un modulo nRF24L01+ alla SPI di Flipper (`A7` MOSI, `A6` MISO, `B3` SCK, `A4` CS), `B2` (pin 6) e 5V (pin 1) se necessario.",
+    "Apri `Apps → GPIO → NRF24 → Channel Scanner` per visualizzare in tempo reale l'occupazione dei canali a 2.4 GHz sullo spettro."
+  ],
+  "coffee_eeprom": [
+    "Collega il chip EEPROM della macchina da caffè target ai pin I2C di Flipper (`C0` SCL / `C1` SDA).",
+    "Apri `Apps → GPIO → Programmers → Coffee EEPROM` per leggere, modificare e scrivere il contenuto del chip.",
+    "I dump `.bin` dell'EEPROM vengono salvati in `/ext/apps_data/coffee_eeprom/Dump`."
+  ],
+  "esp8266_wifi_deauther_v2": [
+    "Collega un ESP8266 con firmware SpacehuhnTech Deauther v2 alla UART di Flipper (`TX` 13 / `RX` 14) e a 5V (pin 1).",
+    "Apri `Apps → GPIO → ESP8266 → Deauther v2` per scansionare i target Wi-Fi e controllare le azioni di deauth da Flipper."
+  ],
+  "esp_flasher": [
+    "Collega la scheda ESP alla UART di Flipper (`TX` 13 / `RX` 14), a 5V (pin 1) e ai pin GPIO opzionali di boot/reset.",
+    "Apri `Apps → GPIO → ESP32 → ESP Flasher` per flashare firmware (come Marauder o BlackMagic) in modalità standard o QuickFlash."
+  ],
+  "evil_portal": [
+    "Collega una scheda ESP32 con firmware per Evil Portal via UART (`TX` 13 / `RX` 14) e 5V (pin 1).",
+    "Posiziona i file HTML del portale e i file di configurazione in `/ext/apps_data/evil_portal`.",
+    "Apri `Apps → GPIO → ESP32 → Evil Portal` per avviare l'AP captive portal e monitorare i dati inviati."
+  ],
+  "fake_chip_detector": [
+    "Collega il sensore I2C (prima la massa, solo 3.3V): pin 8 → GND, pin 9 → 3V3, pin 15 → SDA, pin 16 → SCL.",
+    "Apri `Apps → GPIO → Programmers → Fake Chip Detector` e seleziona `Scan I2C bus` o `Scan 1-Wire` (vedi `How to wire` come guida).",
+    "Usa `Live tests`, `UART self-test` e `Settings` per configurare velocità di scansione, notifiche e salvataggio automatico dei log."
+  ],
+  "flashlight": [
+    "Collega un LED esterno tra il pin 7 (`C3`) di Flipper per `+` e un pin `GND`.",
+    "Apri `Apps → GPIO → Flashlight` e premi `OK` per erogare 3.3V sul pin 7 (`C3`); l'alimentazione resta attiva anche dopo l'uscita dall'app."
+  ],
+  "flipagotchi": [
+    "Collega un'unità Pwnagotchi alla UART di Flipper (`TX` 13 / `RX` 14).",
+    "Apri `Apps → GPIO → Flipagotchi` per visualizzare volto, stato e attività degli handshake Wi-Fi di Pwnagotchi."
+  ],
+  "fn_test": [
+    "Apri `Apps → GPIO → Testers → FN Tester` e segui lo schema di cablaggio sullo schermo per collegare un'unità fiscale FN/FN-M via UART (`TX` 13 / `RX` 14) o LPUART (`C0`/`C1`).",
+    "Ispeziona sullo schermo identità dell'unità, stato fiscale e contatori complessivi; le impostazioni vengono salvate in `/ext/apps_data/fn_test/settings.txt`."
+  ],
+  "ghost_esp": [
+    "Collega una scheda ESP32 con firmware Ghost ESP alla UART (`TX` 13 / `RX` 14) o LPUART (`C0`/`C1`), con 5V (pin 1) se necessario.",
+    "Apri `Apps → GPIO → ESP32 → Ghost ESP` per usare `Network Scan`, `Evil Portal`, `WiFi Connection`, `AirTag`, `Flipper & Skimmer` e `IoT Control`.",
+    "Salva l'HTML del portale in `/ext/apps_data/ghost/html`; log, catture e `settings.ini` risiedono in `/ext/apps_data/ghost_esp/`."
+  ],
+  "gpio_controller": [
+    "Apri `Apps → GPIO → GPIO Controller` per visualizzare l'interfaccia grafica dei pin GPIO di Flipper.",
+    "Usa il D-pad e `OK` per selezionare i singoli pin GPIO e commutarne gli stati di uscita."
+  ],
+  "gps_track": [
+    "Collega un ricevitore GPS NMEA esterno alla UART di Flipper (`TX` 13 / `RX` 14) e a 5V (pin 1).",
+    "Apri `Apps → GPIO → GPS → GPS Track` per vedere i fix GPS live e seguire la navigazione a percorso; i dati vengono salvati in `/ext/apps_data`."
+  ],
+  "hotspot_arcade": [
+    "Collega una scheda ESP32 supportata (Official Dev Board, WROOM o C5) via UART (`TX` 13 / `RX` 14) e 5V (pin 1).",
+    "Apri `Apps → GPIO → ESP32 → Hotspot Arcade`, scegli il modello della tua scheda e avvia l'hotspot di giochi multigiocatore offline.",
+    "Avvia party game tra cui `Trivia`, `Would You Rather`, `Word Scramble`, `Spectrum`, `Kiss Marry Kill` e `Secrets`."
+  ],
+  "battery_reader": [
+    "Collega l'interfaccia SMBus/I2C di una batteria smart TI BQ30/BQ40 ai pin `C0` (pin 16, SCL), `C1` (pin 15, SDA) e GND di Flipper.",
+    "Apri `Apps → GPIO → I2C BMS Reader` per leggere le metriche SBS della batteria ed eseguire operazioni di servizio."
+  ],
+  "esp8266_ifttt_virtual_button": [
+    "Collega una scheda ESP8266 alla UART di Flipper (`TX` 13 / `RX` 14) e configura le credenziali in `/ext/apps_data/ifttt/config/config.settings`.",
+    "Apri `Apps → GPIO → ESP8266 → IFTTT Btn` e seleziona `Send IFTTT command` per attivare il tuo webhook."
+  ],
+  "gpioreader2": [
+    "Apri `Apps → GPIO → Input Reader 2` per monitorare in tempo reale i livelli logici alto/basso sui pin GPIO di Flipper.",
+    "Scegli `GPIO Manual Read`, `GPIO Manual Control` o `USB-UART Bridge` e regola `5V on GPIO`, `Baudrate`, `USB Channel`, `UART Pins` e `RTS/DTR Pins`."
+  ],
+  "logic_analyzer": [
+    "Collega fino a 8 canali digitali (`C0` come canale 0, `C1` come canale 1, fino ad `A7` come canale 7) e connetti Flipper al computer via USB.",
+    "Apri `Apps → GPIO → Testers → Logic Analyzer`, poi aggiungi un dispositivo `Openbench Logic Sniffer (ols)` in PulseView sulla seconda porta seriale di Flipper.",
+    "Avvia un'acquisizione single-shot (fino a 16.384 campioni) in PulseView; riapri la finestra di cattura tra una sessione e l'altra se necessario."
+  ],
+  "longwave_clock": [
+    "Collega l'uscita di un ricevitore di segnale orario a onde lunghe a un pin dati GPIO configurabile (`A4`, `A7`, `B2`, `C0` o `C1`).",
+    "Apri `Apps → GPIO → Longwave Clock` e configura `Data pin`, `GPIO data` e `Run mode` per decodificare o mostrare i segnali.",
+    "Le configurazioni DCF77 e MSF sono salvate in `/ext/apps_data/longwave_clock/`."
+  ],
+  "lora_terminal": [
+    "Collega un ricetrasmettitore LoRa UART esterno alla UART di Flipper (`TX` 13 / `RX` 14).",
+    "Apri `Apps → GPIO → UART → LoRA_Terminal` per inviare e ricevere messaggi di testo LoRa sullo schermo."
+  ],
+  "magspoof": [
+    "Collega la bobina/driver di trasmissione MagSpoof (o un lettore) ai pin GPIO configurabili di Flipper e a 5V (pin 1) secondo necessità.",
+    "Posiziona i file delle tracce magnetiche in `/ext/mag` o `/ext/magspoof`, poi apri `Apps → GPIO → MagSpoof`.",
+    "Configura `Input pin`, `Output pin`, `TX via`, `Clock`, `Track`, `Reverse`, `Repeat` e `Interpacket`, quindi scegli `Emulate`."
+  ],
+  "marauder_gui": [
+    "Collega una scheda ESP32 con firmware Marauder via UART (`TX` 13 / `RX` 14) e 5V (pin 1).",
+    "Apri `Apps → GPIO → ESP32 → Marauder GUI` per accedere ai menu di attacchi Wi-Fi/BT, rilevatori, PMKID, Recon, GPS e Tools.",
+    "Salva le catture `.pcap` sulla scheda SD e ispezionale nel visualizzatore `.pcap` integrato; i dati dell'app sono in `/ext/apps_data/marauder_gui`."
+  ],
+  "nrf24_mouse_jacker_ms": [
+    "Collega un modulo nRF24L01+ alla SPI di Flipper (`A7` MOSI, `A6` MISO, `B3` SCK, `A4` CS) e a `B2` (pin 6).",
+    "Posiziona gli script `.txt` o i file target in `/ext/mousejacker` (o i log di sniffing in `/ext/apps_data/nrf24_sniffer_ms`).",
+    "Apri `Apps → GPIO → NRF24 → Mouse Jacker MS` per scegliere un target ed eseguire i payload."
+  ],
+  "alcohol_sensor": [
+    "Collega un modulo sensore alcol MQ-3 esterno a 5V (pin 1), GND e ai GPIO (`A7` pin 2 / `C3` pin 7) di Flipper.",
+    "Apri `Apps → GPIO → Sensors → MQ-3 Alcometer`, attendi che la calibrazione dinamica dello zero si stabilizzi e verifica la lettura del soffio sulla scala.",
+    "Le letture vengono registrate in `/ext/apps_data/alcohol_sensor/measuring.log`."
+  ],
+  "nrf24_batch": [
+    "Collega un modulo nRF24L01+ alla SPI di Flipper (`A7` MOSI, `A6` MISO, `B3` SCK, `A4` CS), `B2` (pin 6) e 5V (pin 1) se necessario.",
+    "Posiziona gli script batch di comandi `.txt` all'interno di `/ext/nrf24batch`.",
+    "Apri `Apps → GPIO → NRF24 → NRF24 Batch` e seleziona uno script per eseguire automaticamente scansioni, sniffing o injection."
+  ],
+  "nrf24_scanner": [
+    "Collega un modulo radio nRF24L01+ alla SPI di Flipper (`A7` MOSI, `A6` MISO, `B3` SCK, `A4` CS), `B2` (pin 6) e 5V (pin 1) se necessario.",
+    "Apri `Apps → GPIO → NRF24 → NRF24 Scanner` per scansionare i canali a 2.4 GHz alla ricerca di trasmettitori nRF24 attivi.",
+    "Gli indirizzi rilevati vengono salvati come file `.txt` in `/ext/nrf24scan`."
+  ],
+  "nrf24tool": [
+    "Collega un modulo nRF24L01+ alla SPI di Flipper (`A7` MOSI, `A6` MISO, `B3` SCK, `A4` CS) e a `B2` (pin 6).",
+    "Apri `Apps → GPIO → NRF24 → NRF24 Tool` e scegli `Reception`, `Emission`, `Sniffer` o `Bad Mouse`.",
+    "Liste indirizzi, impostazioni e log RX/TX si trovano in `/ext/apps_data/nrf24tool/`; `Bad Mouse` usa script `.txt` e layout `.kl` da `/ext/badusb`."
+  ],
+  "pokemon": [
+    "Collega un cavo link Game Boy ai pin GPIO configurabili di Flipper e assegna `SI`/`SO` in `Select EXT Pinout`.",
+    "Apri `Apps → GPIO → Pokemon Trade Tool`, scegli `Gen I (R/B/Y non-JPN)` o `Gen II (G/S/C non-JPN)` e imposta `Select Types`, `Select Moves` e genere.",
+    "Scegli `Trade PKMN` per effettuare lo scambio con il Game Boy, oppure `Reset Connection` se il collegamento va riavviato."
+  ],
+  "gbhobbytech_pot_tester": [
+    "Collega un potenziometro passivo ai pin `B2` (pin 6, pull-up), `C3` (pin 7, ADC) e GND di Flipper.",
+    "Apri `Apps → GPIO → Testers → Pot Tester` per vedere il quadrante di posizione in tempo reale, eseguire l'analisi a 3 passaggi e identificare resistenza e curva.",
+    "Calibra con una resistenza di riferimento; i dati di calibrazione vengono salvati in `/ext/apps_data/gbhobbytech_pot_tester/calibration.bin`."
+  ],
+  "pwnpal": [
+    "Collega una scheda ESP32 compatibile via UART (`TX` 13 / `RX` 14) e 5V (pin 1).",
+    "Apri `Apps → GPIO → ESP32 → Pwnpal` per scansionare gli AP, interagire con i peer pwngrid e registrare sessioni di wardriving GPS.",
+    "Cattura handshake/PMKID e deauth restano disabilitati dietro una conferma esplicita (solo uso autorizzato); i log `.pcap` e CSV si salvano in `/ext/apps_data/pwnpal/`."
+  ],
+  "rad_sens": [
+    "Collega un modulo sensore di radiazioni RadSens esterno ai pin I2C di Flipper (`C0` SCL / `C1` SDA).",
+    "Apri `Apps → GPIO → Sensors → Radiation Sensor` per monitorare in tempo reale i livelli di radiazione."
+  ],
+  "coleco": [
+    "Collega l'interfaccia RC2014 ColecoVision al connettore GPIO di Flipper Zero (usa pin GPIO configurabili e 5V sul pin 1).",
+    "Apri `Apps → GPIO → RC2014 ColecoVision` per interfacciarti con il sistema retrocomputer collegato."
+  ],
+  "flipperscope": [
+    "Applica il segnale in ingresso (da 0V a 2.5V max) al pin 16 (`PC0`) e collega la massa al pin 18 (`GND`).",
+    "Apri `Apps → GPIO → Testers → Scope`, regola `Time period`, `Scale`, `FFT window` e `Measurement` in `Setup`, poi scegli `Run`."
+  ],
+  "sd_spi_app": [
+    "Collega un breakout esterno per scheda SD alla SPI di Flipper (`A7` MOSI, `A6` MISO, `B3` SCK, `A4` CS).",
+    "Apri `Apps → GPIO → SD SPI` ed esegui `SD Init` o `SD Status` per controllare la scheda collegata.",
+    "Configura `Password` ed esegui `SD Lock`, `SD Unlock` o `SD Force Erase`; i dati dell'app vengono salvati in `/ext/apps_data/sdspi`."
+  ],
+  "servotester2": [
+    "Collega il filo del segnale PWM del servo al pin `A7` di Flipper (oltre a un'alimentazione adeguata per il servo e GND comune).",
+    "Apri `Apps → GPIO → Testers → Servo Tester 2` e usa i controlli sullo schermo per muovere e testare il servo."
+  ],
+  "servotester": [
+    "Collega il filo del segnale PWM del servo al pin `A7` di Flipper (e 5V sul pin 1 / GND se alimenti da Flipper un servo a basso assorbimento).",
+    "Apri `Apps → GPIO → Testers → ServoTester` e scorri tra le modalità `Manual`, `Center` e `Auto` per testare il servo."
+  ],
+  "gbhobbytech_sh1106_test": [
+    "Collega un display OLED I2C SH1106 128x64 ai pin I2C di Flipper (`C0` SCL / `C1` SDA).",
+    "Apri `Apps → GPIO → Displays → SH1106 Test` per eseguire lo scanner I2C, i pattern di test, il benchmark FPS, la schermata orologio/stato e le demo di scorrimento.",
+    "Lo stato salvato viene memorizzato in `/ext/apps_data/gbhobbytech_sh1106_test`."
+  ],
+  "simultaneous_rfid_reader": [
+    "Collega un lettore UHF ThingMagic M6E Nano, M7E Hecto o YRM1000 alla UART di Flipper (`TX` 13 / `RX` 14) e a 5V (pin 1).",
+    "Apri `Apps → GPIO → UHF → Simultaneous UHF RFID Reader`, regola le impostazioni in `Configure` e seleziona `Read` per l'inventario dei tag.",
+    "Usa `Saved` per ispezionare `Tag Data` o usare `Write`, `Lock`, `Kill`, `Rename` o `Delete` sui tag; gli EPC salvati risiedono in `/ext/apps_data/simultaneous_rfid_reader/`."
+  ],
+  "nrf24_sniffer_ms": [
+    "Collega un modulo nRF24L01+ alla SPI di Flipper (`A7` MOSI, `A6` MISO, `B3` SCK, `A4` CS) e a `B2` (pin 6).",
+    "Apri `Apps → GPIO → NRF24 → Sniffer MS` per catturare pacchetti di tastiere e mouse wireless a 2.4 GHz."
+  ],
+  "ssd1306_test": [
+    "Collega un display OLED I2C SSD1306 128x64 (monocromatico o con barra gialla) ai pin I2C di Flipper (`C0` SCL / `C1` SDA).",
+    "Apri `Apps → GPIO → Displays → SSD1306 Test` per eseguire le schermate diagnostiche e verificare l'uscita OLED.",
+    "Lo stato dell'app viene salvato in `/ext/apps_data/ssd1306_test`."
+  ],
+  "ssh_runner": [
+    "Collega una scheda add-on ESP32-S3 + W5500 (LAN/Wi-Fi) via UART (`TX` 13 / `RX` 14).",
+    "Apri `Apps → GPIO → ESP32 → SSH Runner`, imposta `Transport`, `Protocol`, `Auth` e `Host Key` / `Trusted Keys`, poi seleziona `Connect`.",
+    "Salva i profili host `.conf` e gli script su scheda SD in `/ext/apps_data/ssh_runner`, oppure esegui `Link Test 1 MiB` per testare il throughput."
+  ],
+  "telink_sws": [
+    "Collega le linee SWS Telink TLSR ai pin GPIO `C0` (pin 16), `C1` (pin 15) e `C3` (pin 7) di Flipper più GND.",
+    "Apri `Apps → GPIO → Programmers → Telink SWS` e usa il comando CLI `sws` per rilevare chip, leggere RAM/registri ed eseguire il dump della flash SPI."
+  ],
+  "tesla_mod": [
+    "Collega una scheda CAN Add-On ai GPIO di Flipper (`A4`, `A6`, `A7`, `B3`) e connettiti al bus CAN del veicolo.",
+    "Apri `Apps → GPIO → Tesla Mod`, scegli `HW3` o `HW4 (FSD V14)` e usa la dashboard BMS o i comandi del veicolo (`Hazard Lights`, `Auto Wipers Off`, ecc.).",
+    "Le catture (`.bin`, `.json`) vengono salvate in `/ext/apps_data/tesla_mod/captures`."
+  ],
+  "ublox": [
+    "Apri `Apps → GPIO → GPS → u-blox GPS` e controlla `Wiring` per collegare un modulo GPS u-blox su I2C (`C0` SCL / `C1` SDA).",
+    "Seleziona `Data Display` per la telemetria live, `Sync Time to GPS` per sincronizzare l'orologio di Flipper o regola `Refresh Rate`, `Display Mode`, `Platform Model` e `Odo Mode`.",
+    "Le tracce GPS registrate vengono salvate in formato `.kml`."
+  ],
+  "uart_logger": [
+    "Collega il dispositivo seriale alla UART di Flipper (`TX` 13 / `RX` 14) o alla LPUART (`C0`/`C1`).",
+    "Apri `Apps → GPIO → UART → UART Logger`, scegli le opzioni di registrazione in testo o esadecimale e seleziona `Start` per salvare i dati in ingresso in `apps_data`."
+  ],
+  "uhf_expansion": [
+    "Collega una scheda di espansione UHF MTools alla UART di Flipper (`TX` 13 / `RX` 14) più i pin di controllo `A7` (pin 2) e `C0` (pin 16).",
+    "Apri `Apps → GPIO → UHF → UHF Expansion` per eseguire scansioni di inventario, filtrare EPC, leggere/scrivere la memoria dei tag e impostare preset regionali (FCC, ETSI, CHN, personalizzato).",
+    "Le librerie di tag salvati vengono memorizzate in `/ext/apps_data/uhf_expansion/`."
+  ],
+  "video_game_module_console": [
+    "Flasha sul Video Game Module il firmware companion e collegalo a Flipper tramite GPIO UART (`TX` 13 / `RX` 14).",
+    "Apri `Apps → GPIO → VGM → Video Game Module Console` e seleziona `Run` per visualizzare l'output VGM e inoltrare i comandi di Flipper."
+  ],
+  "volt_probe": [
+    "Apri `Apps → GPIO → Testers → Volt Probe` e leggi prima `Wiring & Safety` (l'ADC supporta 0–2.048V diretti, oppure x6/x11 tramite partitore esterno).",
+    "Seleziona `Voltmeter` per misurare tensioni, `Fuse Tester` per verificare la presenza di tensione (non ohm) o `Power Probe` per uscite 5V/3.3V/PB2."
+  ],
+  "wch_swio_flasher": [
+    "Apri `Apps → GPIO → Programmers → WHC SWIO Flasher` e consulta `Wiring` per collegare un chip WCH CH32V003 a `C0` (pin 16) e `C1` (pin 15).",
+    "Usa `Get chip info`, `Erase chip`, `Write chip`, `Flash CH32Vxx` con file firmware `.bin` oppure `Start debugger`."
+  ],
+  "wiegand_reader": [
+    "Apri `Apps → GPIO → Wiegand Reader` e leggi `Instructions` prima di collegare un lettore/tastierino Wiegand ai GPIO (`A4`, `A6`, `A7`, `B3`) e a 5V (pin 1).",
+    "Seleziona `Read` o `Scan w/AutoSave` per catturare i segnali e `Load` per rivedere le catture salvate in `/ext/apps_data` (usa solo su dispositivi di tua proprietà)."
+  ],
+  "wifi_map": [
+    "Collega una scheda ESP32 esterna alla UART di Flipper (`TX` 13 / `RX` 14).",
+    "Apri `Apps → GPIO → ESP32 → WIFI Mapping` per scansionare le reti Wi-Fi vicine e registrare i risultati per wardriving e mappatura."
+  ],
+  "wii_ec_anal": [
+    "Collega un adattatore Wii Extension Controller al connettore GPIO di Flipper Zero.",
+    "Apri `Apps → GPIO → Testers → Wii EC Analyser` per ispezionare in tempo reale pulsanti, joystick e sensori."
+  ],
+  "yrm100x_pro": [
+    "Collega un modulo UHF RFID YRM100X alla UART di Flipper (`TX` 13 / `RX` 14) e a 5V (pin 1).",
+    "Apri `Apps → GPIO → UHF → YRM100X_PRO`, regola `Configure`, poi esegui `Read (Single)`, `Read (Multi)`, `Read Full` o `Read Forever`.",
+    "Usa `Get Info Bank on Tag`, `Check TAG Rewritable` e `Saved Dumps` per scrivere, clonare, bloccare o eliminare tag; i dati vengono salvati in `/ext/apps_data/yrm100x_pro/`."
+  ],
+  "z5flip": [
+    "Collega un'EEPROM I2C IronLogic Z-5R (24C64/24C32) ai pin `C0` (pin 16, SCL) e `C1` (pin 15, SDA) di Flipper.",
+    "Apri `Apps → GPIO → Programmers → Z5Flip` per leggere, modificare, contrassegnare, eliminare e scrivere le voci del database chiavi.",
+    "Importa/esporta file `.bin` BaseZ5R in `/ext/apps_data/z5flip`, oppure esporta le chiavi come `.ibtn` (`/ext/ibutton`) e `.rfid` (`/ext/lfrfid`)."
+  ],
+  "4inrow": [
+    "Apri `Apps → Games → Board → 4 in row`.",
+    "Usa `Left`/`Right` per scegliere una colonna e `OK` per far cadere il gettone, puntando ad allinearne quattro di fila; premi `Back` per uscire."
+  ],
+  "air_labyrinth": [
+    "Collega il Video Game Module per abilitare il controllo tramite sensore di inclinazione.",
+    "Apri `Apps → Games → Arcade → Air Labyrinth` e inclina Flipper per guidare la pallina nel labirinto; premi `Back` per uscire."
+  ],
+  "arddrivin": [
+    "Apri `Apps → Games → Arcade → Ardudrivin`.",
+    "Usa il D-pad e `OK` per sterzare e gareggiare in questo porting arcade top-down da Arduboy; premi `Back` per uscire."
+  ],
+  "ardugolf": [
+    "Apri `Apps → Games → Arcade → ArduGolf` (usa `/ext/apps_data/golf/fxdata.bin` per i dati FX se presente).",
+    "Usa il D-pad e `OK` per giocare e `Back` per uscire; i salvataggi risiedono in `/ext/apps_data/golf/` e `/ext/apps_data/ardugolf/`."
+  ],
+  "arduventure": [
+    "Apri `Apps → Games → Arcade → Arduventure`.",
+    "Usa il D-pad per esplorare, `OK` per interagire o combattere e `Back` per menu/uscita; i salvataggi risiedono in `/ext/apps_data/arduventure/`."
+  ],
+  "asteroids": [
+    "Apri `Apps → Games → Arcade → Asteroids`.",
+    "Premi `Left`/`Right` per ruotare, `Up`/`Down` per accelerare/decelerare, `OK` breve per raffica e `OK` prolungato per fuoco automatico.",
+    "Premi brevemente `Back` per mettere in pausa o tieni premuto `Back` per uscire; i record si salvano automaticamente in `/ext/apps/Games/game_asteroids.save`."
+  ],
+  "bounce": [
+    "Apri `Apps → Games → Arcade → Bounce`.",
+    "Usa il D-pad e `OK` per rotolare e saltare nei livelli, raccogliendo tutti gli anelli prima di raggiungere l'uscita; premi `Back` per uscire.",
+    "I progressi vengono salvati in `/ext/apps_data/bounce/bounce.save`."
+  ],
+  "catacombs": [
+    "Apri `Apps → Games → Arcade → Catacombs Of The Damned!`.",
+    "Usa il D-pad per esplorare il dungeon 3D, `OK` per combattere i mostri e `Back` per uscire; i progressi si salvano in `/ext/apps_data/catacombs/eeprom.bin`."
+  ],
+  "chess": [
+    "Apri `Apps → Games → Board → Chess`, configura `White`, `Black` e `Vibro/Haptic` in `Settings`, poi scegli `New Game` o `Resume Game`.",
+    "Usa il D-pad per spostare il cursore sulla scacchiera, `OK` per selezionare e muovere i pezzi e `Back` per tornare indietro; lo stato si salva in `/ext/apps_data/flipchess`."
+  ],
+  "chess_clock": [
+    "Apri `Apps → Games → Chess Clock`.",
+    "Imposta il timer di partita con il D-pad e `OK`, poi premi per alternare il cronometro attivo tra i giocatori; premi `Back` per uscire."
+  ],
+  "citybloxx": [
+    "Apri `Apps → Games → Arcade → City Bloxx`.",
+    "Premi `OK` al momento giusto per far cadere i blocchi oscillanti in modo preciso sul tuo grattacielo; premi `Back` per uscire."
+  ],
+  "color_guess": [
+    "Apri `Apps → Games → Puzzle → Color Guess`, imposta `Vibro/Haptic`, `Sound` e `LED FX` in `Settings`, poi scegli `Play Game` o `Set Color`.",
+    "Indovina il colore mostrato dal LED regolando i valori HEX con il D-pad e `OK` su tre livelli di difficoltà aiutandoti con i feedback a vibrazione.",
+    "I dati dell'app vengono salvati in `/ext/apps_data/color_guess`."
+  ],
+  "dice_app": [
+    "Apri `Apps → Games → Board → Dice D&D`.",
+    "Seleziona `Coin`, `d4`, `d6`, `d8`, `d10`, `d12`, `d20` o `d100` con il D-pad e premi `OK` per lanciare; premi `Back` per uscire."
+  ],
+  "drifter": [
+    "Apri `Apps → Games → Arcade → Drifter`.",
+    "Usa il D-pad per guidare la barca lungo il fiume tortuoso evitando gli ostacoli; premi `Back` per uscire.",
+    "I record vengono salvati in `/ext/apps_data/drifter/highscore`."
+  ],
+  "dvd_bounce": [
+    "Apri `Apps → Games → Arcade → DVD Bouncer` per avviare lo screensaver con il logo DVD rimbalzante.",
+    "Premi `Back` quando vuoi tornare al menu."
+  ],
+  "etch": [
+    "Apri `Apps → Games → Arcade → Etch A Sketch`.",
+    "Usa il D-pad per tracciare linee continue sullo schermo, `OK` per le azioni e `Back` per uscire."
+  ],
+  "fighterjet": [
+    "Apri `Apps → Games → Arcade → Fighter Jet`.",
+    "Usa il D-pad per pilotare il caccia ed evitare il fuoco nemico, `OK` per sparare e `Back` per uscire."
+  ],
+  "flipcraft": [
+    "Apri `Apps → Games → Simulation → Flipcraft` ed entra in `Worlds` per usare `Create` su un mondo (imposta `Name`, `Seed`, `Gamemode` o `Templates`) o sceglierne uno esistente.",
+    "Seleziona `Play` per esplorare e costruire con il D-pad e `OK`, oppure gestisci i mondi con `Info`, `Settings`, `Rename` e `Delete`."
+  ],
+  "flipjump": [
+    "Apri `Apps → Games → Arcade → FlipJump`.",
+    "Usa `Left`/`Right` per saltare tra le piattaforme, schivare nemici e sbloccare fino a 10 skin; premi `Back` per uscire.",
+    "I progressi e le skin sbloccate vengono salvati in `/ext/apps_data/flipjump/save.txt`."
+  ],
+  "flipper_hero": [
+    "Apri `Apps → Games → Arcade → Flipper Hero` (le tracce `.fmf` personalizzate vanno inserite in `/ext/apps_data/flipper_hero`).",
+    "Premi a tempo le frecce del D-pad corrispondenti mentre scorrono sullo schermo; premi `Back` per uscire.",
+    "Punteggi e configurazione vengono salvati in `/ext/apps/Games/game_flipper_hero.save` e `game_flipper_hero_config.save`."
+  ],
+  "furious_birds": [
+    "Apri `Apps → Games → Arcade → Furious Birds`.",
+    "Usa il D-pad per mirare e `OK` per lanciare gli uccelli contro i maiali eliminandoli tutti entro tre tentativi; premi `Back` per uscire."
+  ],
+  "gameoflife": [
+    "Apri `Apps → Games → Simulation → Game of Life`.",
+    "Usa il D-pad e `OK` per modificare le celle o far avanzare la simulazione dell'automa cellulare di Conway; premi `Back` per uscire."
+  ],
+  "gta_vi_companion": [
+    "Apri `Apps → Games → GTA VI Companion` per consultare guide, trucchi PS5/Xbox, codici di casseforti/porte, missioni segrete e schermate splash.",
+    "Spunta veicoli e collezionabili (salvati in `/ext/apps_data/gta_vi_cheats`) oppure condividi le voci tramite tag URL NFC."
+  ],
+  "guess_the_number": [
+    "Apri `Apps → Games → Puzzle → Guess The Number` e scegli se indovinare il numero del computer o farlo indovinare a lui.",
+    "Configura intervalli personalizzati e gioca con il D-pad e `OK`; statistiche e Hall of Fame si salvano in `/ext/apps_data/guess_the_number/stats.bin`."
+  ],
+  "hangman": [
+    "Apri `Apps → Games → Puzzle → Hangman` e seleziona la lista di parole inglese o russa.",
+    "Usa il D-pad e `OK` per indovinare le lettere prima di esaurire i tentativi; premi `Back` per uscire."
+  ],
+  "laser_tag": [
+    "Apri `Apps → Games → Arcade → Laser Tag` sui Flipper Zero partecipanti (usa IR; supporta hardware GPIO esterno opzionale su 5V pin 1 / `A7` pin 2).",
+    "Punta il ricetrasmettitore IR verso gli avversari e premi `OK` per sparare; premi `Back` per uscire."
+  ],
+  "mandelbrotset": [
+    "Apri `Apps → Games → Simulation → Mandelbrot Set`.",
+    "Usa il D-pad e `OK` per spostarti e fare zoom sul frattale; premi `Back` per uscire."
+  ],
+  "matagotchi": [
+    "Apri `Apps → Games → Simulation → Matagotchi` e usa il D-pad e `OK` per prenderti cura del tuo animaletto virtuale.",
+    "Attiva o disattiva `Sound` e `Vibration` nel menu, oppure seleziona `Reset game` per ricominciare."
+  ],
+  "doom2": [
+    "Apri `Apps → Games → Arcade → Maze of doom`.",
+    "Usa il D-pad per esplorare il labirinto 3D, `OK` per sparare o interagire e `Back` per uscire; i salvataggi vengono scritti in `/ext/apps_data/doom2/eeprom.bin`."
+  ],
+  "microcity": [
+    "Apri `Apps → Games → Simulation → MicroCity`.",
+    "Usa il D-pad e `OK` per posizionare zone, costruire infrastrutture e gestire la tua città; premi `Back` per uscire.",
+    "I progressi della città vengono salvati in `/ext/apps_data/microcity/eeprom.bin`."
+  ],
+  "montyhall": [
+    "Apri `Apps → Games → Puzzle → Monty Hall`.",
+    "Usa il D-pad e `OK` per scegliere una porta chiusa, poi decidi se restare o cambiare dopo l'apertura di una porta vuota; premi `Back` per uscire."
+  ],
+  "morse_trainer": [
+    "Apri `Apps → Games → Puzzle → Morse Trainer` e seleziona `Encoding`, `Decoding`, `Mixed` o `Practice` per allenarti su livelli progressivi.",
+    "Controlla `Progress` o apri `Settings` per regolare `Sound`, `Vibration`, `Letter gaps`, `Visuals` e `LED`; i dati si salvano in `/ext/apps_data/morse_trainer`."
+  ],
+  "myblab": [
+    "Apri `Apps → Games → Mystic Balloon`.",
+    "Usa il D-pad e `OK` per affrontare i livelli del platform Arduboy; premi `Back` per uscire.",
+    "I progressi vengono salvati in `/ext/apps_data/myblab/eeprom.bin`."
+  ],
+  "nupogodi": [
+    "Apri `Apps → Games → Arcade → Nu pogodi`.",
+    "Usa il D-pad per spostare il cestino tra i quattro scivoli e raccogliere le uova prima che si rompano; premi `Back` per uscire."
+  ],
+  "oregon_trail": [
+    "Apri `Apps → Games → Simulation → Oregon Trail`.",
+    "Usa il D-pad e `OK` per fare scelte, gestire le scorte e sopravvivere al viaggio dei pionieri; premi `Back` per uscire."
+  ],
+  "paint": [
+    "Apri `Apps → Games → Paint` e sposta il cursore sulla tela con il D-pad.",
+    "Premi `OK` per disegnare un punto o sollevare la penna; tieni premuto `OK` per alternare le modalità Move, Draw ed Erase.",
+    "Tieni premuto `Back` per pulire la tela, oppure premi `Back` per salvare in `/ext/apps_data/paint/canvas.bin` e uscire."
+  ],
+  "paper_plane": [
+    "Apri `Apps → Games → Arcade → Paper Plane` per iniziare un volo.",
+    "Usa il D-pad e `OK` per guidare l'aeroplano di carta tra gli ostacoli e ottenere un punteggio alto.",
+    "Premi `Back` per uscire dal gioco."
+  ],
+  "pinball0": [
+    "Apri `Apps → Games → Arcade → Pinball0` per avviare il flipper da tavolo.",
+    "Usa il D-pad e `OK` per lanciare la pallina, azionare le palette e colpire i bumper per fare punti.",
+    "Supera il tuo record partita dopo partita e premi `Back` per uscire."
+  ],
+  "flipper_pong": [
+    "Apri `Apps → Games → Arcade → Pong` e tieni Flipper in orientamento verticale.",
+    "Premi `Up` o `Down` per muovere la racchetta e respingere la pallina.",
+    "Premi `Back` per uscire dal gioco."
+  ],
+  "princeofarabia": [
+    "Apri `Apps → Games → Arcade → Prince Of Arabia` per iniziare l'avventura nei sotterranei.",
+    "Usa il D-pad e `OK` per esplorare le stanze, evitare le trappole e avanzare verso la principessa.",
+    "I file di salvataggio vengono memorizzati sulla scheda SD in `/ext/apps_data/princeofarabia`."
+  ],
+  "quadrastic": [
+    "Apri `Apps → Games → Arcade → Quadrastic` per avviare il gioco arcade ispirato ad Arduboy.",
+    "Gioca con il D-pad e `OK`, oppure apri `Menu` per `Resume`, cambiare `Difficulty` o fare `Quit`.",
+    "Attiva o disattiva `Sound`, `Vibro` e `LED` nel menu impostazioni."
+  ],
+  "racegame": [
+    "Apri `Apps → Games → Arcade → Race` per avviare il gioco di corse in stile BrickGame.",
+    "Usa il D-pad e `OK` per cambiare corsia ed evitare il traffico in arrivo.",
+    "Premi `Back` per uscire."
+  ],
+  "race_game": [
+    "Apri `Apps → Games → Arcade → Race Game` per avviare una corsa a 3 corsie.",
+    "Usa il D-pad e `OK` per cambiare corsia, raccogliere potenziamenti, accumulare combo e affrontare la modalità notturna.",
+    "I record vengono salvati automaticamente in `/ext/apps_data/race_game/highscore.dat`."
+  ],
+  "reaction": [
+    "Apri `Apps → Games → Arcade → Reaction test` per avviare un round di riflessi.",
+    "Attendi il segnale sullo schermo e premi `OK` il più velocemente possibile per registrare il tuo tempo.",
+    "Premi `Back` per uscire al termine."
+  ],
+  "reversi": [
+    "Apri `Apps → Games → Board → Reversi` e usa il D-pad e `OK` per posizionare le pedine.",
+    "Tieni premuto `OK` per aprire il menu e iniziare una nuova partita.",
+    "I progressi della partita vengono salvati in `/ext/apps_data/reversi/reversi.save`."
+  ],
+  "roots_of_life": [
+    "Apri `Apps → Games → Simulation → Roots of Life` per iniziare il puzzle zen di crescita delle radici.",
+    "Usa il D-pad e `OK` per interagire con le tessere e risolvere ogni livello con calma.",
+    "Premi `Back` per uscire."
+  ],
+  "rubiks_cube_scrambler": [
+    "Apri `Apps → Games → Puzzle → Rubik's Cube Scrambler` per generare sequenze di mescolamento del cubo.",
+    "Seleziona `New` per un nuovo scramble e `On/Off` per attivare o disattivare le notifiche con vibrazione.",
+    "Segui la notazione standard delle facce (`R`/`L`/`U`/`D`/`F`/`B`, `2` per doppie rotazioni, `'` per senso antiorario)."
+  ],
+  "scorched_tanks": [
+    "Apri `Apps → Games → Arcade → Scorched Tanks` per iniziare una partita di artiglieria.",
+    "Usa il D-pad e `OK` per mirare con il carro armato oltre la collina centrale e fare fuoco.",
+    "Premi `Back` per uscire dal gioco."
+  ],
+  "secret_toggle": [
+    "Apri `Apps → Games → Secret Toggle` per avviare il puzzle di commutazione dei quadrati.",
+    "Spostati sulla griglia con il D-pad e premi `OK` per commutare i quadrati.",
+    "Premi `Back` per uscire."
+  ],
+  "simon_says": [
+    "Apri `Apps → Games → Puzzle → Simon Says` e osserva ogni sequenza di direzioni.",
+    "Ripeti la sequenza usando il D-pad mentre diventa più lunga a ogni round.",
+    "Premi `Back` per uscire."
+  ],
+  "slotmachine": [
+    "Apri `Apps → Games → Board → Slot Machine` per far girare i rulli.",
+    "Usa il D-pad e `OK` per avviare i giri e puntare alle combinazioni vincenti.",
+    "I record vengono salvati in `/ext/apps_data/slotmachine/slotmachine.save`."
+  ],
+  "snake20": [
+    "Apri `Apps → Games → Arcade → Snake 2.0` e guida il serpente verso le mele con il D-pad.",
+    "Tieni premuta una freccia direzionale per accelerare, metti in pausa quando serve e controlla la barra di completamento.",
+    "I salvataggi sono memorizzati in `/ext/apps_data/snake20/snake2.save`."
+  ],
+  "racso_sokoban": [
+    "Apri `Apps → Games → Puzzle → Sokoban` per caricare i livelli del puzzle spingi-casse.",
+    "Usa il D-pad per spingere le casse sui bersagli e `OK`/`Back` per menu e controlli.",
+    "I progressi vengono salvati automaticamente in `/ext/apps_data/racso_sokoban/sokoban.save`."
+  ],
+  "spaceimpactii985e": [
+    "Apri `Apps → Games → Arcade → Space Impact II` per avviare lo sparatutto a scorrimento orizzontale.",
+    "Guida l'astronave con il D-pad per schivare gli ostacoli e premi `OK` per sparare ai nemici.",
+    "Premi `Back` per uscire."
+  ],
+  "stack_game": [
+    "Apri `Apps → Games → Arcade → Stack` per avviare il gioco di riflessi in cui impili torri.",
+    "Premi `OK` al momento giusto per allineare i blocchi in caduta e costruire la torre più alta con segnali audio, vibrazione e LED.",
+    "I punteggi vengono salvati in `/ext/apps_data/stack/stack.save`."
+  ],
+  "stack_attack": [
+    "Apri `Apps → Games → Arcade → Stack Attack` per giocare al gioco di casse in stile Siemens.",
+    "Usa il D-pad e `OK` per muoverti, saltare e spingere le casse formando righe complete senza farti schiacciare.",
+    "I record vengono salvati in `/ext/apps_data/stack_attack/hiscore.bin`."
+  ],
+  "sudoku": [
+    "Apri `Apps → Games → Puzzle → Sudoku` e scegli un livello di difficoltà per iniziare una griglia 9x9.",
+    "Spostati tra le celle con il D-pad e usa `OK` per inserire i numeri.",
+    "Le partite in corso vengono salvate in `/ext/apps_data/sudoku/save.dat`."
+  ],
+  "schip": [
+    "Copia i file ROM CHIP-8 o SUPER-CHIP `.ch8` in `/ext/schip` sulla scheda SD.",
+    "Apri `Apps → Games → Simulation → SUPER-CHIP` e seleziona una ROM `.ch8` da avviare.",
+    "Gioca con il D-pad e `OK` e premi `Back` per uscire."
+  ],
+  "t_rex_runner": [
+    "Apri `Apps → Games → Arcade → T-Rex runner` per avviare l'endless runner.",
+    "Salta i cactus in arrivo mentre la velocità aumenta per raggiungere un punteggio sempre più alto.",
+    "Premi `Back` per uscire."
+  ],
+  "tama_p1": [
+    "Copia una ROM P1 compatibile in `/ext/tama_p1/rom.bin` sulla scheda SD prima di avviare l'app.",
+    "Apri `Apps → Games → Simulation → TAMA P1` e usa il D-pad e `OK` per prenderti cura del tuo animaletto.",
+    "Regola la modalità muto e le impostazioni nell'app; lo stato viene salvato in `/ext/tama_p1/save.bin`."
+  ],
+  "tanks": [
+    "Apri `Apps → Games → Arcade → Tanks` e scegli partita singola o multigiocatore Sub-GHz a due giocatori.",
+    "Usa il D-pad e `OK` per guidare, mirare e sparare ai carri armati nemici.",
+    "Supporta l'alimentazione 5V GPIO (`pin 1`) quando è collegato un modulo Sub-GHz esterno."
+  ],
+  "tarot": [
+    "Apri `Apps → Games → Board → Tarot` e scegli `Run` per estrarre e leggere una stesa di Tarocchi.",
+    "Usa `Browse Deck` per consultare le singole carte, oppure apri `Settings` per configurare le opzioni.",
+    "Premi `Back` per tornare al menu o uscire."
+  ],
+  "microtd": [
+    "Apri `Apps → Games → Arcade → Tower Defense` per avviare il gioco di difesa portato da Arduboy.",
+    "Usa il D-pad e `OK` per posizionare e gestire le torri contro le ondate in arrivo.",
+    "I salvataggi di gioco sono memorizzati sulla scheda SD in `/ext/apps_data/microtd`."
+  ],
+  "racso_ultimate_tic_tac_toe": [
+    "Apri `Apps → Games → Board → Ultimate Tic-Tac-Toe` per giocare sulle griglie 3x3 annidate.",
+    "Spostati con il D-pad e premi `OK` per conquistare le caselle dentro la sottogriglia attiva.",
+    "Vinci tre sottogriglie in fila per aggiudicarti la partita; premi `Back` per uscire."
+  ],
+  "game_vexed": [
+    "Apri `Apps → Games → Puzzle → Vexed` per giocare al classico puzzle di abbinamento blocchi per Palm OS.",
+    "Usa il D-pad e `OK` per far scorrere insieme i blocchi uguali fino a svuotare la griglia.",
+    "Aggiungi livelli personalizzati in `/ext/apps_data/game_vexed/extra_levels`; i punteggi si salvano in `/ext/apps_data/game_vexed/scores`."
+  ],
+  "videopoker": [
+    "Apri `Apps → Games → Board → Video Poker` per ricevere una mano di cinque carte.",
+    "Usa il D-pad e `OK` per tenere le carte scelte e pescare le sostituzioni cercando il punteggio più alto.",
+    "Premi `Back` per uscire."
+  ],
+  "wave": [
+    "Apri `Apps → Games → Arcade → Wave` e scegli la difficoltà Easy, Medium o Hard.",
+    "Guida l'onda attraverso gli ostacoli per migliorare il tuo record.",
+    "I record per ciascuna difficoltà e le impostazioni della lingua vengono salvati in `/ext/wave_game`."
+  ],
+  "wolfenduino": [
+    "Apri `Apps → Games → Arcade → Wolfenduino` per avviare lo sparatutto 3D nei corridoi.",
+    "Usa il D-pad e `OK` per esplorare i labirinti, mirare e combattere i nemici.",
+    "I salvataggi sono memorizzati sulla scheda SD in `/ext/apps_data/wolfenduino`."
+  ],
+  "yatzee": [
+    "Apri `Apps → Games → Board → Yatzee` e premi `Up` per tirare i dadi (fino a 3 tiri per turno).",
+    "Spostati con `Left`/`Right` e premi `OK` per bloccare i dadi tra un tiro e l'altro.",
+    "Spostati oltre i dadi sul segnapunti per vedere l'anteprima del punteggio, poi premi `Down` per confermarlo."
+  ],
+  "racso_zero": [
+    "Apri `Apps → Games → Puzzle → ZERO!` per iniziare una mano di carte contro gli avversari.",
+    "Scorri la tua mano con il D-pad e premi `OK` per giocare le carte fino a finirle per primo.",
+    "Premi `Back` per uscire."
+  ],
+  "ac_detector": [
+    "Apri `Apps → Infrared → ACs → AC Detector` per metterti in ascolto dei segnali IR dei climatizzatori.",
+    "Punta il telecomando di un climatizzatore verso il ricevitore IR di Flipper e premi un tasto per rilevarne il protocollo.",
+    "Usa il protocollo rilevato per scegliere il telecomando corrispondente in `Apps → Infrared → ACs`."
+  ],
+  "ballu_ac_remote": [
+    "Apri `Apps → Infrared → ACs → Ballu` e punta il LED IR di Flipper verso un climatizzatore con protocollo Ballu.",
+    "Usa il D-pad e `OK` per regolare le impostazioni e trasmettere i comandi IR.",
+    "Lo stato del telecomando viene salvato automaticamente in `/ext/apps_data/ballu_ac_remote/state.txt`."
+  ],
+  "carrier_ac_remote": [
+    "Apri `Apps → Infrared → ACs → Carrier` e punta il LED IR di Flipper verso un climatizzatore con protocollo Carrier.",
+    "Usa il D-pad e `OK` per regolare le impostazioni e trasmettere i comandi IR.",
+    "Lo stato del telecomando viene salvato automaticamente in `/ext/apps_data/carrier_ac_remote/state.txt`."
+  ],
+  "coolix_ac_remote": [
+    "Apri `Apps → Infrared → ACs → Coolix` e punta il LED IR di Flipper verso un climatizzatore con protocollo Coolix.",
+    "Usa il D-pad e `OK` per regolare le impostazioni e trasmettere i comandi IR.",
+    "Lo stato del telecomando viene salvato automaticamente in `/ext/apps_data/coolix_ac_remote/state.txt`."
+  ],
+  "xremote": [
+    "Apri `Apps → Infrared → Cross Remote` e seleziona `New Command Chain` per creare una macro multi-passo.",
+    "Aggiungi passaggi `Infrared` (`.ir` da `/ext/infrared`), `SubGhz` (`.sub`) e `Pause`, regola `Set Timing` e fai `Save`.",
+    "Usa `Run Saved Command` o `Edit / Delete Command` per rieseguire o gestire le macro in `/ext/apps_data/xremote`.",
+    "Supporta l'alimentazione 5V GPIO (`pin 1`) quando trasmetti con moduli IR o Sub-GHz esterni."
+  ],
+  "daikin_ac_remote": [
+    "Apri `Apps → Infrared → ACs → Daikin` e punta il LED IR di Flipper verso un climatizzatore con protocollo Daikin.",
+    "Usa il D-pad e `OK` per regolare le impostazioni e trasmettere i comandi IR.",
+    "Lo stato del telecomando viene salvato automaticamente in `/ext/apps_data/daikin_ac_remote/state.txt`."
+  ],
+  "delonghi_ac_remote": [
+    "Apri `Apps → Infrared → ACs → Delonghi` e punta il LED IR di Flipper verso un climatizzatore con protocollo Delonghi.",
+    "Usa il D-pad e `OK` per regolare le impostazioni e trasmettere i comandi IR.",
+    "Lo stato del telecomando viene salvato automaticamente in `/ext/apps_data/delonghi_ac_remote/state.txt`."
+  ],
+  "flame_rng": [
+    "Apri `Apps → Infrared → Flame RNG` e punta il ricevitore IR di Flipper verso una fiamma o una sorgente IR variabile.",
+    "Campiona le fluttuazioni IR con i controlli sullo schermo per generare valori casuali.",
+    "I dati in uscita vengono salvati sulla scheda SD in `/ext/random_gen`."
+  ],
+  "flipirfreq": [
+    "Apri `Apps → Infrared → FlipIRFreq` e scegli la modalità portante o impulsi a bassa frequenza.",
+    "Imposta frequenza, duty cycle e uscita a raffica o continua, poi trasmetti via IR interno o GPIO `A7` (pin 2).",
+    "Le impostazioni vengono salvate in `/ext/apps_data/flipirfreq/flipirfreq.settings`."
+  ],
+  "fujitsu_ac_remote": [
+    "Apri `Apps → Infrared → ACs → Fujitsu` e punta il LED IR di Flipper verso un climatizzatore con protocollo Fujitsu.",
+    "Usa il D-pad e `OK` per regolare le impostazioni e trasmettere i comandi IR.",
+    "Lo stato del telecomando viene salvato automaticamente in `/ext/apps_data/fujitsu_ac_remote/state.txt`."
+  ],
+  "goodweather_ac_remote": [
+    "Apri `Apps → Infrared → ACs → Goodweather` e punta il LED IR di Flipper verso un climatizzatore con protocollo Goodweather.",
+    "Usa il D-pad e `OK` per regolare le impostazioni e trasmettere i comandi IR.",
+    "Lo stato del telecomando viene salvato automaticamente in `/ext/apps_data/goodweather_ac_remote/state.txt`."
+  ],
+  "gree_ac_remote": [
+    "Apri `Apps → Infrared → ACs → Gree` e punta il LED IR di Flipper verso un climatizzatore con protocollo Gree.",
+    "Usa il D-pad e `OK` per regolare le impostazioni e trasmettere i comandi IR.",
+    "Lo stato del telecomando viene salvato automaticamente in `/ext/apps_data/gree_ac_remote/state.txt`."
+  ],
+  "haier_ac_remote": [
+    "Apri `Apps → Infrared → ACs → Haier` e punta il LED IR di Flipper verso un climatizzatore con protocollo Haier.",
+    "Usa il D-pad e `OK` per regolare le impostazioni e trasmettere i comandi IR.",
+    "Lo stato del telecomando viene salvato automaticamente in `/ext/apps_data/haier_ac_remote/state.txt`."
+  ],
+  "hitachi_ac_remote": [
+    "Apri `Apps → Infrared → ACs → Hitachi` e punta il LED IR di Flipper verso un climatizzatore Hitachi.",
+    "Usa il D-pad e `OK` per inviare comandi, oppure configura `Side`, `Timer step`, `Allow auto` e `Reset settings`.",
+    "Le preferenze vengono salvate in `/ext/apps_data/hitachi_ac_remote/settings.txt`."
+  ],
+  "htw_ac_remote": [
+    "Apri `Apps → Infrared → ACs → HTW` e punta il LED IR di Flipper verso un climatizzatore HTW.",
+    "Usa il D-pad e `OK` per regolare le impostazioni e trasmettere i comandi IR.",
+    "Lo stato del telecomando viene salvato automaticamente in `/ext/apps_data/htw_ac_remote/state.txt`."
+  ],
+  "ir_intervalometer": [
+    "Apri `Apps → Infrared → IR Intervalometer` e seleziona la modalità fotocamera Pentax, Canon, Nikon o Sony.",
+    "Punta il LED IR di Flipper verso la fotocamera; per default avvia un timer di 2 secondi, oppure scorri le impostazioni per intervalli timelapse e raffiche.",
+    "Supporta l'alimentazione 5V GPIO (`pin 1`) quando si usa un emettitore IR esterno."
+  ],
+  "ir_raw_edit": [
+    "Apri `Apps → Infrared → IR RAW Edit` e scegli `Select .ir file` da `/ext/infrared` oppure `Merge .ir signals`.",
+    "Ispeziona la forma d'onda, imposta i punti di inizio e fine con le frecce per ritagliare o tagliare, e decodifica o salva come `.ir` raw o parsato.",
+    "Regola `Normalize jitter`, `Merge gap` e `Repeat` in `Config`."
+  ],
+  "ir_remote": [
+    "Posiziona i file `.txt` di mappatura dei pulsanti in `/ext/infrared/remote` sulla scheda SD.",
+    "Apri `Apps → Infrared → IR Remote`, scegli una mappatura e premi o tieni premuti i tasti del D-pad per inviare i segnali IR/RAW associati.",
+    "Supporta l'alimentazione 5V GPIO (`pin 1`) quando si usa un emettitore IR esterno."
+  ],
+  "kelon_ac_remote": [
+    "Apri `Apps → Infrared → ACs → Kelon` e punta il LED IR di Flipper verso un climatizzatore con protocollo Kelon.",
+    "Usa il D-pad e `OK` per regolare le impostazioni e trasmettere i comandi IR.",
+    "Lo stato del telecomando viene salvato automaticamente in `/ext/apps_data/kelon_ac_remote/state.txt`."
+  ],
+  "kelvinator_ac_remote": [
+    "Apri `Apps → Infrared → ACs → Kelvinator` e punta il LED IR di Flipper verso un climatizzatore con protocollo Kelvinator.",
+    "Usa il D-pad e `OK` per regolare le impostazioni e trasmettere i comandi IR.",
+    "Lo stato del telecomando viene salvato automaticamente in `/ext/apps_data/kelvinator_ac_remote/state.txt`."
+  ],
+  "lg_ac_remote": [
+    "Apri `Apps → Infrared → ACs → LG` e punta il LED IR di Flipper verso un climatizzatore con protocollo LG.",
+    "Usa il D-pad e `OK` per regolare le impostazioni e trasmettere i comandi IR.",
+    "Lo stato del telecomando viene salvato automaticamente in `/ext/apps_data/lg_ac_remote/state.txt`."
+  ],
+  "lidar_emulator": [
+    "Apri `Apps → Infrared → LIDAR Emulator` e scegli un pattern in `Predefined GUNs`.",
+    "Apri `Settings` per selezionare `IR Output` (LED IR integrato o GPIO esterno `A7`, pin 2) e attivare/disattivare `5V on GPIO`.",
+    "Punta il trasmettitore IR verso il bersaglio di test e premi `OK` per emettere gli impulsi."
+  ],
+  "midea_ac_remote": [
+    "Apri `Apps → Infrared → ACs → Midea` e punta il LED IR di Flipper verso un climatizzatore con protocollo Midea.",
+    "Usa il D-pad e `OK` per regolare le impostazioni e trasmettere i comandi IR.",
+    "Lo stato del telecomando viene salvato automaticamente in `/ext/apps_data/midea_ac_remote/state.txt`."
+  ],
+  "mitsubishi_ac_remote": [
+    "Apri `Apps → Infrared → ACs → Mitsubishi (Full)` e punta il LED IR di Flipper verso un climatizzatore Mitsubishi.",
+    "Usa il D-pad e `OK` per regolare le impostazioni e trasmettere i comandi IR.",
+    "Lo stato del telecomando viene salvato automaticamente in `/ext/apps_data/mitsubishi_ac_remote/state.txt`."
+  ],
+  "mitsubishi_ac_remote_new_protocol": [
+    "Apri `Apps → Infrared → ACs → Mitsubishi (New)` e punta il LED IR di Flipper verso un climatizzatore Mitsubishi compatibile.",
+    "Usa il D-pad e `OK` per regolare le impostazioni e trasmettere i comandi IR.",
+    "Le impostazioni vengono salvate in `/ext/apps_data/mitsubishi_ac_remote_new_protocol/settings.txt`."
+  ],
+  "mitsubishi_ac_remote_old": [
+    "Apri `Apps → Infrared → ACs → Mitsubishi (Old)` e punta il LED IR di Flipper verso un climatizzatore Mitsubishi Electric compatibile.",
+    "Usa il D-pad e `OK` per regolare le impostazioni e trasmettere i comandi IR.",
+    "Le impostazioni vengono salvate in `/ext/apps_data/mitsubishi_ac_remote_old/settings.txt`."
+  ],
+  "mitsubishi_heavy_ac_remote": [
+    "Apri `Apps → Infrared → ACs → MitsuHeavy` e punta il LED IR di Flipper verso un climatizzatore con protocollo MitsuHeavy.",
+    "Usa il D-pad e `OK` per regolare le impostazioni e trasmettere i comandi IR.",
+    "Lo stato del telecomando viene salvato automaticamente in `/ext/apps_data/mitsubishi_heavy_ac_remote/state.txt`."
+  ],
+  "neoclima_ac_remote": [
+    "Apri `Apps → Infrared → ACs → Neoclima` e punta il LED IR di Flipper verso un climatizzatore con protocollo Neoclima.",
+    "Usa il D-pad e `OK` per regolare le impostazioni e trasmettere i comandi IR.",
+    "Lo stato del telecomando viene salvato automaticamente in `/ext/apps_data/neoclima_ac_remote/state.txt`."
+  ],
+  "panasonic_ac_remote": [
+    "Apri `Apps → Infrared → ACs → Panasonic` e punta il LED IR di Flipper verso un climatizzatore con protocollo Panasonic.",
+    "Usa il D-pad e `OK` per regolare le impostazioni e trasmettere i comandi IR.",
+    "Lo stato del telecomando viene salvato automaticamente in `/ext/apps_data/panasonic_ac_remote/state.txt`."
+  ],
+  "pause_timer": [
+    "Apri `Apps → Infrared → Pause Timer` e imposta la durata del conto alla rovescia per la pausa pubblicitaria.",
+    "Punta il LED IR di Flipper verso la TV o il lettore multimediale così da inviare la pausa allo scadere del timer.",
+    "Supporta l'alimentazione 5V GPIO (`pin 1`) quando è collegato un trasmettitore IR esterno."
+  ],
+  "flip_rob": [
+    "Apri `Apps → Infrared → R.O.B. Control` e punta il LED IR di Flipper verso il tuo Nintendo R.O.B. / Famicom Robot.",
+    "Usa il D-pad e `OK` per scegliere e inviare i comandi di movimento al robot.",
+    "Premi `Back` per uscire."
+  ],
+  "samsung_ac_remote": [
+    "Apri `Apps → Infrared → ACs → Samsung (Full)` e punta il LED IR di Flipper verso un climatizzatore con protocollo Samsung.",
+    "Usa il D-pad e `OK` per regolare le impostazioni e trasmettere i comandi IR.",
+    "Lo stato del telecomando viene salvato automaticamente in `/ext/apps_data/samsung_ac_remote/state.txt`."
+  ],
+  "samsung_ac_remote_old": [
+    "Apri `Apps → Infrared → ACs → Samsung (Old)` e punta il LED IR di Flipper verso un climatizzatore Samsung Electric.",
+    "Usa il D-pad e `OK` per regolare le impostazioni e trasmettere i comandi IR.",
+    "Le impostazioni vengono salvate in `/ext/apps_data/samsung_ac_remote_old/settings.txt`."
+  ],
+  "tagtinker": [
+    "Apri `Apps → Infrared → TagTinker` per sperimentare comandi IR su hardware ESL di tua proprietà.",
+    "Scegli `Change Page` o `Diagnostic Page`, imposta `Page`, `Duration`/`Forever` e `Repeats`, poi seleziona `>> Transmit <<`.",
+    "Configura `Width`, `Height` e `Color` con `>> Save <<`; i file dell'app sono salvati in `/ext/apps_data/tagtinker`.",
+    "Opzionalmente collega un companion UART su `TX` (pin 13) / `RX` (pin 14)."
+  ],
+  "tcl_ac_remote": [
+    "Apri `Apps → Infrared → ACs → TCL` e punta il LED IR di Flipper verso un climatizzatore con protocollo TCL.",
+    "Usa il D-pad e `OK` per regolare le impostazioni e trasmettere i comandi IR.",
+    "Lo stato del telecomando viene salvato automaticamente in `/ext/apps_data/tcl_ac_remote/state.txt`."
+  ],
+  "timed_remote": [
+    "Apri `Apps → Infrared → Timed Remote` e scegli un file `.ir` e un comando da `/ext/infrared`.",
+    "Imposta `Mode`, durata del timer e `Repeat`, poi seleziona `>> Start Timer <<`.",
+    "Mantieni Flipper puntato verso il dispositivo target finché il conto alla rovescia non avvia la trasmissione."
+  ],
+  "toshiba_ac_remote": [
+    "Apri `Apps → Infrared → ACs → Toshiba` e punta il LED IR di Flipper verso un climatizzatore con protocollo Toshiba.",
+    "Usa il D-pad e `OK` per regolare le impostazioni e trasmettere i comandi IR.",
+    "Lo stato del telecomando viene salvato automaticamente in `/ext/apps_data/toshiba_ac_remote/state.txt`."
+  ],
+  "xbox_controller": [
+    "Apri `Apps → Infrared → Xbox Controller` e punta il LED IR di Flipper verso la console Xbox One.",
+    "Seleziona `Xbox One`, `Media` o `Power` per inviare comandi di navigazione, riproduzione o accensione.",
+    "Premi `Back` per tornare al menu o uscire."
+  ],
+  "flipper_xremote": [
+    "Apri `Apps → Infrared → XRemote` e seleziona telecomandi `.ir` salvati da `/ext/infrared`.",
+    "Invia i comandi con i tasti di Flipper; configurazione e nomi alternativi si trovano in `/ext/apps_data/flipper_xremote`.",
+    "Supporta l'alimentazione 5V GPIO (`pin 1`) quando collegato a un modulo IR esterno."
+  ],
+  "ai_composer": [
+    "Apri `Apps → Media → AI Composer` per generare nuove melodie sul dispositivo con la rete neurale.",
+    "Seleziona o mescola gli otto stili integrati e osserva le note suonare sul piano roll live.",
+    "Salva le melodie generate come file `.fmf` in `/ext/apps_data/ai_composer`."
+  ],
+  "atm": [
+    "Apri `Apps → Media → Players → ATM player` per riprodurre la musica chiptune ATM di Arduventure.",
+    "Usa il D-pad e `OK` per controllare la riproduzione e premi `Back` per uscire."
+  ],
+  "bpm_tapper": [
+    "Apri `Apps → Media → Instruments → BPM Tapper` per misurare il tempo.",
+    "Premi ripetutamente a tempo qualsiasi tasto tranne `Back`; i BPM vengono mediati sugli ultimi 8 tocchi.",
+    "Premi `Back` per uscire."
+  ],
+  "crypto_dict": [
+    "Apri `Apps → Media → Crypto Dictionary` per consultare offline termini di crittografia.",
+    "Usa il D-pad e `OK` per scegliere le voci e leggere le definizioni, poi premi `Back` per tornare indietro."
+  ],
+  "executor_keychain": [
+    "Apri `Apps → Media → Flipper Keyller` per avviare l'app Echo Keyller / Executor Keychain.",
+    "Usa il D-pad e `OK` per attivare le interazioni sullo schermo e premi `Back` per uscire."
+  ],
+  "flizzer_tracker": [
+    "Apri `Apps → Media → Players → Flizzer Tracker` per comporre o riprodurre chiptune a 4 canali.",
+    "Usa il menu per `Load song`, `Save song`, `Load instrument`/`Save instrument`, `Copy`/`Paste`/`Cut`/`Clear` e `Help`.",
+    "Scegli l'altoparlante interno o il GPIO esterno `A6` (pin 3) tramite `Settings` → `Audio output`.",
+    "Brani e strumenti vengono salvati in `/ext/apps_data/flizzer_tracker` e nella sua cartella `instruments`."
+  ],
+  "morse_master": [
+    "Apri `Apps → Media → Morse Master` per avviare il kit di apprendimento del codice Morse.",
+    "Usa il D-pad e `OK` per scegliere le modalità ed esercitarti con le sequenze Morse.",
+    "Premi `Back` per tornare al menu o uscire."
+  ],
+  "mp3_player": [
+    "Copia i file MP3 in `/ext/music` sulla scheda SD, poi apri `Apps → Media → Players → MP3 Player`.",
+    "Riproduci le tracce tramite l'altoparlante interno, un amplificatore I2S MAX98357A o un PAM8403 filtrato.",
+    "Collega l'hardware audio esterno ai GPIO `A4`/`A6`/`A7`/`B3` e 5V (`pin 1`); le impostazioni si salvano in `/ext/apps_data/mp3_player`."
+  ],
+  "music_beeper": [
+    "Apri `Apps → Media → Players → Music Beeper` per riprodurre note e melodie `.fmf` sull'altoparlante interno.",
+    "Usa il D-pad e `OK` per avviare note o brani e premi `Back` per uscire."
+  ],
+  "ocarina": [
+    "Apri `Apps → Media → Instruments → Ocarina` per suonare melodie tramite l'altoparlante di Flipper.",
+    "Usa il D-pad come i tasti C del N64 e `OK` al posto del tasto `A`.",
+    "Premi `Back` per uscire."
+  ],
+  "text2sam": [
+    "Apri `Apps → Media → Text to SAM` e digita una frase con la tastiera sullo schermo.",
+    "Premi `Back` (oppure scegli Save, poi premi `Back` nell'anteprima) per far pronunciare il testo a SAM e uscire.",
+    "L'input testuale può usare anche `/ext/sam.txt` sulla scheda SD."
+  ],
+  "c_book": [
+    "Apri `Apps → Media → The C Prog. Language` per leggere il manuale di riferimento K&R sul linguaggio C.",
+    "Usa il D-pad e `OK` per sfogliare i capitoli e scorrere le pagine, e premi `Back` per tornare indietro o uscire."
+  ],
+  "tuning_fork": [
+    "Apri `Apps → Media → Instruments → Tuning Fork` per riprodurre toni di riferimento sull'altoparlante.",
+    "Seleziona le frequenze diapason (`440Hz`, `432Hz`), l'intonazione scientifica (`256Hz`/`512Hz`/`1024Hz`) o i preset per chitarra e basso.",
+    "Usa `OK` per avviare o fermare un tono e `Back` per tornare indietro."
+  ],
+  "usb_midi": [
+    "Collega Flipper Zero a un computer via USB e apri `Apps → Media → Instruments → USB Midi`.",
+    "Seleziona Flipper come uscita USB MIDI nella tua DAW o strumento MIDI per suonare note sull'altoparlante di Flipper.",
+    "Premi `Back` per uscire dalla modalità USB MIDI."
+  ],
+  "video_player": [
+    "Posiziona i file video convertiti in `/ext/apps_data/video_player` sulla scheda SD.",
+    "Apri `Apps → Media → Players → Video Player`, scegli un file e riproduci il video con audio.",
+    "Supporta l'uscita audio esterna sul pin GPIO `A6` (pin 3)."
+  ],
+  "zero_tracker": [
+    "Apri `Apps → Media → Players → Zero Tracker` per riprodurre il brano tracker dimostrativo integrato.",
+    "Supporta l'uscita GPIO su `C3` (pin 7); premi `Back` per interrompere la riproduzione e uscire."
+  ],
+  "ami_tool": [
+    "Apri `Apps → NFC → Gaming → AmiTool` e scegli `Read`, `Generate` (`Select by Name` o `Select by Games`) o `Blank Tag Emulation`.",
+    "Da una voce, seleziona `Emulate`, `Write to Tag` (NTAG215), `Change UID`, `Usage Info` o `Save to Storage` come `.nfc`.",
+    "Tieni il retro di Flipper contro il lettore della console o un tag fisico durante l'emulazione o la scrittura."
+  ],
+  "cfs_tag_writer_plus": [
+    "Apri `Apps → NFC → CFS Tag Writer+` e avvicina un tag NFC di bobina filamento CFS al retro di Flipper.",
+    "Usa `Reading tags`, `Writing tags` (marca/materiale/colore/peso), `Clone & Edit`, `Dual tag (x2)` o `Erasing`.",
+    "Gestisci i tag `.nfc` salvati e i modelli di bobina in `Saved Tags` e `Template` sotto `/ext/apps_data/cfs_tag_writer_plus`."
+  ],
+  "iso15693_nfc_writer": [
+    "Apri `Apps → NFC → ISO 15693-3 NFC Writer` e avvicina un tag ISO 15693-3 (NFC-V) al retro di Flipper.",
+    "Usa `Read Single Block`, `Read Dump`, `Write Single Block`, `Write Dump` o `FF to All Block` (file `.txt` in `/ext/apps_data/ISO15693-3_Writer`).",
+    "Configura `AFI`/`DSFID` o blocca i blocchi tramite `Lock Block`, `Lock All Blocks` e `Lock AFI` (il blocco è irreversibile)."
+  ],
+  "metroflip": [
+    "Apri `Apps → NFC → Metroflip` e appoggia una tessera dei trasporti pubblici supportata sul retro di Flipper.",
+    "Scegli un sistema supportato (come `Navigo`, `Opus`, `Rav-Kav`, `Troika`, `Charliecard` o `RENFE`) oppure analizza un file `.nfc` salvato.",
+    "Consulta i dati decodificati della tessera sullo schermo e premi `Back` per tornare indietro."
+  ],
+  "mfp_reader": [
+    "Apri `Apps → NFC → MIFARE → MFP Reader` e seleziona `Read card` tenendo una carta MIFARE Plus SL3 sul retro di Flipper.",
+    "Visualizza `Card Info` o `View dump`, fai `Save` in `/ext/apps_data/mfp_reader` oppure apri `Saved cards` per usare `Emulate` o `Delete`.",
+    "Scegli emulazione `Writable` o `Read-only (discard)`; i dump di sola emulazione possono essere inseriti anche in `/ext/mfp_emuonly`."
+  ],
+  "mifare_fuzzer": [
+    "Apri `Apps → NFC → MIFARE → Mifare Fuzzer` e scegli `Classic 1k`, `Classic 4k`, `Ultralight` o `From file` (`.nfc` in `/ext/nfc`).",
+    "Seleziona `Test Values`, `Random Values` o `Load UIDs from file` (elenchi `.txt` in `/ext/mifare_fuzzer`).",
+    "Avvicina Flipper a un lettore per ciclare gli UID emulati e verificare come reagisce il lettore."
+  ],
+  "mtools": [
+    "Apri `Apps → NFC → MIFARE → MTools` e appoggia un tag magic MIFARE Classic, Ultralight o ISO15693 sul retro di Flipper.",
+    "Seleziona un'operazione per tag magic e carica dump `.nfc` da `/ext/nfc` durante la scrittura o la clonazione.",
+    "Tieni fermo il tag fino al completamento, poi premi `Back` per uscire."
+  ],
+  "nfc_apdu_runner": [
+    "Posiziona i file script APDU in `/ext/apps_data/nfc_apdu_runner` sulla scheda SD.",
+    "Apri `Apps → NFC → NFC APDU Runner` e scegli `Load Script` per selezionare uno script.",
+    "Avvicina la carta NFC target al retro di Flipper per eseguire i comandi APDU e visualizzare le risposte."
+  ],
+  "nfc_apdu_spy": [
+    "Apri `Apps → NFC → NFC Apdu Spy` per emulare un badge ISO14443-4A / ISO-DEP.",
+    "Scegli o modifica un profilo `.txt` in `/ext/apps_data/nfc_apdu_spy/profiles`, poi avvicina Flipper a uno smartphone o a un lettore.",
+    "Osserva APDU e risposte in tempo reale sullo schermo e ispeziona i log `.txt` salvati in `/ext/apps_data/nfc_apdu_spy`."
+  ],
+  "nfc_canary": [
+    "Apri `Apps → NFC → NFC Canary` e posiziona Flipper Zero dove vuoi monitorare la presenza di lettori NFC attivi.",
+    "Attendi un avviso ogni volta che un lettore esterno interroga il dispositivo; gli eventi vengono registrati in `/ext/apps_data/nfc_canary/events.csv`."
+  ],
+  "nfc_comparator": [
+    "Apri `Apps → NFC → NFC Comparator` e scegli `Compare Tools` o `Finder Tools`.",
+    "Usa `Select NFC Card` per scegliere un file `.nfc` salvato da `/ext/nfc`, poi avvia `Start Physical` o `Start Digital` per verificare la corrispondenza.",
+    "Attiva `Recursive Search` e regola le opzioni in `Settings` se cerchi nelle sottocartelle di `/ext/nfc`."
+  ],
+  "nfc_login": [
+    "Collega Flipper Zero al computer via USB HID o BLE HID, poi apri `Apps → NFC → NFC Login`.",
+    "Usa `Add NFC Card` per registrare un tag, rivedi le voci in `List Cards` e scegli `Start Scan` per autenticarti al passaggio di un tag registrato.",
+    "Configura il comportamento in `Settings`; i layout tastiera `.kl` si caricano da `/ext/badusb/assets/layouts` e i dati dell'app risiedono in `/ext/apps_data/nfc_login`."
+  ],
+  "nfc_playlist": [
+    "Apri `Apps → NFC → NFC Playlist`, scegli `Create Playlist` o `Edit playlist` e aggiungi dump `.nfc` da `/ext/nfc/` in una lista `.txt`.",
+    "Usa `Move Item` e `Remove Line` per gestire le voci, poi seleziona `Select playlist` per scorrere automaticamente ogni tessera.",
+    "Regola `Emulate time`, `Delay time` e `LED Indicator` in `Settings`; le playlist si salvano in `/ext/apps_data/nfc_playlist/playlists`."
+  ],
+  "nfc_stock_manager": [
+    "Apri `Apps → NFC → NFC Stock Manager` e seleziona `Scan tag` per aggiungere o aggiornare articoli in inventario avvicinando i loro tag NFC.",
+    "Sfoglia `Inventory` per fare `Edit` o `Delete` sulle voci, oppure gestisci i database `.bin` in `/ext/apps_data/nfc_stock_manager` tramite `New database` e `Switch existing`.",
+    "Usa `Select warehouse` per organizzare il magazzino, `Export CSV` per salvare report oppure `Reset stock to 0` / `Clear all inventory` per ripartire da zero."
+  ],
+  "passy": [
+    "Apri `Apps → NFC → Passport Reader` e inserisci i dati di autenticazione BAC richiesti per il tuo documento di viaggio.",
+    "Appoggia il retro di Flipper Zero ben piatto contro il passaporto elettronico o il chip eMRTD per autenticarti e leggerlo via NFC."
+  ],
+  "saflip": [
+    "Apri `Apps → NFC → Access → SaFlip` e scegli `Read Card` per leggere una keycard, `Create` per crearne una o `Saved` per aprire un file `.nfc`.",
+    "Usa `Edit`, `Change UID` o `Info` per ispezionare e modificare i campi, poi seleziona `Emulate` o `Write`.",
+    "Salva i risultati in `/ext/nfc` con `Save` o `Save as NFC`."
+  ],
+  "seader": [
+    "Collega un modulo SAM compatibile a Flipper Zero via UART, poi apri `Apps → NFC → Access → Seader`.",
+    "Interagisci con il SAM tramite l'interfaccia dell'app; eventuali script APDU opzionali vanno salvati in `/ext/apps_data/seader/script.apdu`."
+  ],
+  "seos": [
+    "Apri `Apps → NFC → Access → Seos Compatible` e scegli `Read NFC`, `Start BLE Reader`, `Saved` o `Saved (Seader)`.",
+    "Esegui `NFC Emulate`, `BLE Emulate Central`, `BLE Emulate Peripheral`, `Write` o `Inspect` su una credenziale caricata.",
+    "Per hardware esterno, collega `UART (TX 13 / RX 14)` o `LPUART (C0 / C1)` con `5V GPIO (pin 1)`; i file `.txt` Seader si caricano da `/ext/apps_data/seader`."
+  ],
+  "uk_mbirth_sonicare": [
+    "Apri `Apps → NFC → Sonicare Head ID`, scegli `Read Brush Head` e avvicina una testina Philips Sonicare all'antenna NFC.",
+    "Seleziona `Write Brush Head` per aggiornare o azzerare i dati d'uso, oppure `Add Manually` per inserire a mano l'ID della testina."
+  ],
+  "specter": [
+    "Apri `Apps → NFC → Specter` ed esegui `Sweep - find it` per rilevare passivamente campi attivi a 13.56 MHz, oppure `Fingerprint - type` per classificare un lettore.",
+    "Regola `Sensitivity`, `Survey time`, `Meter scale` e le modalità di avviso (`Sound`, `Vibrate`, `LED`, `Stealth`) per la scansione.",
+    "Attiva `Save findings` per registrare i rilevamenti in `/ext/apps_data/specter/logbook.csv` e `logbook.txt`, oppure cancella la cronologia con `Clear logbook...`."
+  ],
+  "ulc_brute": [
+    "Apri `Apps → NFC → MIFARE → UL-C Bruteforce` per avviare un brute-force delle chiavi di autenticazione su un tag MIFARE Ultralight C contraffatto.",
+    "Tieni ferma la tessera Ultralight C target contro il retro di Flipper Zero fino al termine della scansione."
+  ],
+  "ulc_relay": [
+    "Apri `Apps → NFC → MIFARE → UL-C Relay` e seleziona un file `.nfc` salvato da `/ext/nfc` quando richiesto.",
+    "Segui la procedura sullo schermo per inoltrare gli scambi di autenticazione MIFARE Ultralight C tra tessera e lettore."
+  ],
+  "ulcfkey": [
+    "Apri `Apps → NFC → MIFARE → ULCFKey` e appoggia un tag MIFARE Ultralight C contraffatto contro l'antenna NFC di Flipper Zero.",
+    "Lavora con i dump `.nfc` in `/ext/nfc`; le chiavi utente e i log vengono scritti in `/ext/nfc/assets/mf_ultralight_c_dict_user.nfc` e `/ext/nfc/.ulcfkey.log`."
+  ],
+  "ulcfkey_next": [
+    "Apri `Apps → NFC → MIFARE → ULCFKey (Next)` e appoggia un tag MIFARE Ultralight C contraffatto contro l'antenna NFC di Flipper Zero.",
+    "Usa i file `.nfc` in `/ext/nfc`; le chiavi recuperate e i log vengono scritti in `/ext/nfc/assets/mf_ultralight_c_dict_user.nfc` e `/ext/nfc/.ulcfkey.log`."
+  ],
+  "vb_migrate": [
+    "Apri `Apps → NFC → Gaming → VB Migration Assistant` e scegli `Register Vital Bracelet` per salvare il tuo dispositivo via NFC.",
+    "Seleziona un profilo `.nfc` salvato tramite `Select Vital Bracelet` e segui le istruzioni per semplificare il trasferimento dei personaggi con VB Lab."
+  ],
+  "vk_thermo": [
+    "Apri `Apps → NFC → VK Thermo` e posiziona l'antenna NFC sopra il tuo impianto ISO15693 VivoKey Thermo o Temptress (TMP112/117/119) per leggere la temperatura.",
+    "Alterna tra tracciamento multi-dispositivo, cronologia e vista grafico; i log `.csv` vengono salvati in `/ext/apps_data/vk_thermo`.",
+    "Personalizza `Temp Unit:`, `EH Timeout:`, `Vibro/Haptic:`, `Sound:` e `LED FX:` nel menu impostazioni."
+  ],
+  "weebo": [
+    "Posiziona i file NTAG215 `.bin` o `.nfc` in `/ext/nfc` (o `/ext/nfc/amiibo`), poi apri `Apps → NFC → Gaming → Weebo`.",
+    "Seleziona `Saved` per scegliere un dump, poi usa `Emulate`, `Write`, `Duplicate` o `Info` per ispezionare, modificare o clonare il tag."
+  ],
+  "xiaomi_filter_reset": [
+    "Apri `Apps → NFC → Xiaomi Filter Reset` e scegli `Check filter life` o `Reset filter life`.",
+    "Appoggia il retro di Flipper Zero contro il tag NFC sul filtro del purificatore d'aria Xiaomi fino al completamento dell'operazione."
+  ],
+  "key_generator": [
+    "Apri `Apps → RFID → EM4100 Key generator` e seleziona un file chiave EM4100 `.rfid` esistente da `/ext/lfrfid`.",
+    "Genera la lista di chiavi derivate, salvata in `/ext/rfidfuzzer/generated.txt` per l'uso con l'app RFID Fuzzer."
+  ],
+  "fdxb_maker": [
+    "Apri `Apps → RFID → FDX-B Maker` e scegli `New` per creare un file microchip animale o `Edit` per caricare un file `.rfid` esistente.",
+    "Configura `Animal bit`, `Retagging`, `RUDI bit`, `Data block`, `Visual start digit` e `Set user info`, poi procedi con `Next` per salvare in `/ext/lfrfid`."
+  ],
+  "kyberwrite": [
+    "Apri `Apps → RFID → KyberWrite` e avvicina un tubo EM4x05 all'antenna RFID a 125 kHz di Flipper Zero.",
+    "Scegli `Read Crystal` per ispezionare un cristallo, `Quick Change (color)` per cambiarne il codice colore o `Full Init (new chip)` per inizializzare un nuovo chip."
+  ],
+  "rfid_metal_detector": [
+    "Apri `Apps → RFID → RFID Metal Detector` per attivare il rilevamento di metalli a corto raggio tramite la bobina RFID integrata a 125 kHz.",
+    "Muovi lentamente il retro di Flipper Zero vicino alle superfici e osserva la risposta sullo schermo quando un metallo entra nel campo della bobina."
+  ],
+  "t5577_multiwriter": [
+    "Apri `Apps → RFID → T5577 MultiWriter` e usa `Write first key`, `Write second key` e `Write third key` per scrivere fino a tre chiavi EM4100 `.rfid` su un singolo T5577.",
+    "Esegui `Check tag` per verificare i blocchi scritti e `Test tag` per contare 50 frame e confermare che tutte le chiavi programmate vengano trasmesse.",
+    "Gestisci la protezione con password tramite `Password`, `Lock tag` e `Unlock tag` (nota: i lettori che richiedono frame consecutivi identici rifiuteranno i tag multi-chiave)."
+  ],
+  "t5577_writer": [
+    "Apri `Apps → RFID → T5577 Raw Writer` e scegli `Config` per impostare configurazione e blocchi dati raw T5577, oppure `Load` per caricare un preset salvato.",
+    "Avvicina un tag T5577 a 125 kHz al retro di Flipper Zero e seleziona `Write`, oppure scegli `Save` per conservare il layout dei blocchi."
+  ],
+  "allstar_firefly": [
+    "Apri `Apps → Sub-GHz → Allstar Firefly` per decodificare o emulare segnali OOK ternari a 9 bit per telecomandi cancello Allstar Firefly 318ALD31K.",
+    "Cattura la trasmissione di un telecomando esistente oppure imposta gli switch ternari a 9 bit sullo schermo per trasmettere."
+  ],
+  "chief_cooker": [
+    "Apri `Apps → Sub-GHz → Chief Cooker` per interagire con dispositivi RF wireless compatibili per cottura sous-vide e cucina.",
+    "Dati delle stazioni e impostazioni si salvano in `/ext/apps_data/chief_cooker/stations` e `config.fff`; `5V GPIO (pin 1)` è supportato per moduli RF esterni."
+  ],
+  "esubghz_chat": [
+    "Apri `Apps → Sub-GHz → Enhanced Sub-Ghz Chat`, scegli una modalità chiave (`No encryption`, `Password`, `Hex Key`, `Generate Key` o `Read Key from NFC`) e inserisci la frequenza in Hz.",
+    "Digita un messaggio (o lascia vuoto per aprire subito la chat); premi `Back` per scrivere di nuovo e `Right` per mostrare la chiave esadecimale da condividere con un altro Flipper.",
+    "Nella vista chat, tieni premuto `OK` per bloccare la tastiera e premi `Back` tre volte rapidamente per sbloccarla (`5V GPIO (pin 1)` è supportato per schede RF esterne)."
+  ],
+  "fmtx": [
+    "Copia i file audio `.mp3` sulla scheda SD, poi apri `Apps → Sub-GHz → FM TX`.",
+    "Seleziona una traccia con `Choose file`, imposta `Transmit frequency` in `Settings` e scegli `Start` per trasmettere in FM tramite CC1101."
+  ],
+  "freq_analyzer_ext": [
+    "Apri `Apps → Sub-GHz → Analyzers → Frequency Analyzer` e premi il tasto di un trasmettitore Sub-GHz vicino per misurarne frequenza e livello del segnale.",
+    "Opzionalmente collega un CC1101 esterno via `SPI (A7 MOSI / A6 MISO / B3 SCK / A4 CS)` e `5V GPIO (pin 1)`; le liste personalizzate si caricano da `/ext/subghz/assets/setting_user`."
+  ],
+  "genie_record": [
+    "Apri `Apps → Sub-GHz → Genie Door Recorder` e imposta `Frequency` e `Genie File` in `Config`.",
+    "Seleziona `Learn` per estrarre i codici di un telecomando garage Genie in un file `.GNE`, poi scegli `Send` per ritrasmetterli all'apriporta.",
+    "I file si salvano in `/ext/apps_data` (`.txt` / `.GNE`), con GPIO `A7 (pin 2)` supportato per I/O di segnale."
+  ],
+  "fmf_to_sub": [
+    "Apri `Apps → Sub-GHz → Music to Sub-GHz Radio` e seleziona `Configure` per scegliere il file musicale `.fmf` (o `.txt`) e le impostazioni di conversione.",
+    "Esegui `Convert` per esportare un file radio `.sub` riproducibile in `/ext/subghz/`."
+  ],
+  "meal_pager": [
+    "Apri `Apps → Sub-GHz → Restaurant Pager Trigger` e configura `Pager Type:`, `Signal Repeat`, `Set First/Last Station` e `Set First/Last Pager` in `Settings`.",
+    "Scegli `Send Data` per trasmettere trigger di test nell'intervallo scelto (`5V GPIO (pin 1)` è supportato per schede RF esterne).",
+    "I dati dell'app e i file `.sub` vengono salvati in `/ext/apps_data/meal_pager` e `/ext/subghz`."
+  ],
+  "shapshup": [
+    "Apri `Apps → Sub-GHz → Files → ShapShup` e scegli una cattura `.sub` RAW da `/ext/subghz`.",
+    "Visualizza in anteprima la forma d'onda del segnale sullo schermo per ispezionare gli impulsi prima di trasmettere o modificare."
+  ],
+  "sub_analyzer": [
+    "Apri `Apps → Sub-GHz → Analyzers → Sub Analyzer` e scegli `Select .sub file` per aprire una cattura Sub-GHz salvata.",
+    "Ispeziona le proprietà estratte del segnale; la ricerca delle chiavi KeeLoq legge `/ext/subghz/assets/keeloq_mfcodes` e `keeloq_mfcodes_user`."
+  ],
+  "sub_dup_finder": [
+    "Apri `Apps → Sub-GHz → Files → Sub Duplicate Finder`, naviga fino a una cartella (predefinita `/ext/subghz`) e scegli `[Use this folder]`.",
+    "Seleziona `Find Duplicates` per individuare ed eliminare i file `.sub` duplicati in quella cartella."
+  ],
+  "subghz_editor": [
+    "Apri `Apps → Sub-GHz → Files → Sub-GHz Editor` e scegli `Open .sub File` per caricare una cattura salvata da `/ext/subghz`.",
+    "Controlla `Proto:` e modifica `Freq:` (preset o frequenza personalizzata) o il codice esadecimale `Key:`.",
+    "Scegli `Save (Overwrite)` per modificare il file `.sub` originale oppure `Save As Copy` per conservarlo intatto."
+  ],
+  "subghz_playlist_creator": [
+    "Apri `Apps → Sub-GHz → Files → Sub-GHz Playlist Creator` e scegli `Create` per una nuova playlist o `Edit` per aggiornare una lista `.txt` esistente.",
+    "Usa `[+] Add file` per aggiungere catture `.sub` da `/ext/subghz`, poi seleziona `[s] Save playlist` per salvarla in `/ext/subghz/playlist`."
+  ],
+  "subghz_signal_gen": [
+    "Apri `Apps → Sub-GHz → SubGHz Signal Generator` per configurare sullo schermo i parametri del segnale RF di test.",
+    "Avvia o ferma la trasmissione secondo necessità (`5V GPIO (pin 1)` è supportato per moduli RF esterni)."
+  ],
+  "crane_remote": [
+    "Apri `Apps → Sub-GHz → Telecrane Control` e scegli `Sniff RC` per catturare un telecomando o `New RC from Serial` per crearne uno manualmente.",
+    "Seleziona un profilo salvato in `My RCs` per inviare frame 2FSK (848.93/850.92 MHz); i profili si salvano in `/ext/apps_data/crane_remote` (`5V GPIO (pin 1)` supportato)."
+  ],
+  "tpms_bridge": [
+    "Apri `Apps → Sub-GHz → Sensors → TPMS Bridge` per ascoltare le trasmissioni di pressione pneumatici su 39 protocolli supportati.",
+    "Osserva le letture ricevute dai sensori per pressione degli pneumatici, temperatura e intensità del segnale."
+  ],
+  "tpms": [
+    "Apri `Apps → Sub-GHz → Sensors → TPMS Reader`, scegli `Read TPMS` e imposta `Frequency:`, `Hopping:` o `Modulation:` (FSK/OOK) per ricevere i pacchetti dei sensori.",
+    "Per i sensori fermi, scegli `Relearn` (o `Relearn 125kHz`), avvicina il retro di Flipper Zero alla valvola e premi `Right` per un impulso di risveglio a 125 kHz di 1 secondo.",
+    "Usa `Lock Keyboard` durante il monitoraggio (`5V GPIO (pin 1)` è supportato per moduli Sub-GHz esterni)."
+  ],
+  "wmbuster": [
+    "Apri `Apps → Sub-GHz → Sensors → wM-Buster`, imposta `Mode` (T1/C1/T+C/S1), `Filter`, `Sort by` e `Module` in `Settings`, poi esegui `Scan` (solo RX).",
+    "Aggiungi chiavi AES-128 modalità 5 in `Keys` e attiva `Log to SD` per salvare le catture in `/ext/apps_data/wmbuster`.",
+    "Opzionalmente collega una radio esterna via `SPI (A7 MOSI / A6 MISO / B3 SCK / A4 CS)` con `5V GPIO (pin 1)`."
+  ],
+  "gps_rpc": [
+    "Collega Flipper Zero a un dispositivo companion che trasmette la posizione via RPC, poi apri `Apps → Tools → [RPC] GPS`.",
+    "Visualizza in tempo reale le coordinate GPS e gli aggiornamenti di posizione inoltrati dal dispositivo collegato."
+  ],
+  "analog_clock": [
+    "Apri `Apps → Tools → Clocks → Analog Clock` per visualizzare l'ora corrente su un quadrante analogico.",
+    "Assicurati che l'orologio di sistema di Flipper Zero sia impostato correttamente nelle Impostazioni e premi `Back` per uscire."
+  ],
+  "brainfuck": [
+    "Apri `Apps → Tools → Brainfuck` e seleziona `New` per scrivere codice oppure `Open` per caricare uno script da `/ext/brainfuck`.",
+    "Scegli `Learn` per una guida rapida agli 8 comandi Brainfuck e al nastro da 128 celle."
+  ],
+  "caesar_cipher": [
+    "Apri `Apps → Tools → Crypto → Caesar Cipher` e inserisci il testo con la tastiera sullo schermo, usando il trattino basso (`_`) al posto degli spazi.",
+    "Seleziona `Save`, poi scorri i risultati con scorrimento alfabetico per cifrare o decifrare il messaggio."
+  ],
+  "calculator": [
+    "Apri `Apps → Tools → Calculators → Calculator` e usa il tastierino sullo schermo per calcolare espressioni aritmetiche.",
+    "Tieni premuto `X` per `^` (potenza), `/` per `sqrt(` e `(` per `)` quando inserisci potenze, radici o parentesi."
+  ],
+  "calendar": [
+    "Apri `Apps → Tools → Calendar` per consultare il mese corrente usando l'orologio in tempo reale di Flipper Zero.",
+    "Naviga tra date e mesi con il D-pad e premi `Back` al termine."
+  ],
+  "can_tools": [
+    "Apri `Apps → Tools → CAN Tools` e crea segnali in `DBC Maker` (`Create DBC` → `Generate & Save`), oppure apri definizioni salvate in `DBC Files`.",
+    "Ispeziona o modifica le definizioni in `View DBC` (`View details`, `Edit`, `Delete`), salvate in `/ext/apps_data/can_tools`.",
+    "Seleziona `Decode Data` e scegli `Manual frame` o `Decode log` per decodificare i payload CAN usando i tuoi segnali DBC salvati."
+  ],
+  "flipper_chronometer": [
+    "Apri `Apps → Tools → Timers → Chronometer` per usare il cronometro e il timer dei giri.",
+    "Avvia, metti in pausa, registra i tempi parziali e azzera il cronometro con i controlli sullo schermo."
+  ],
+  "combo_cracker": [
+    "Apri `Apps → Tools → Combo Cracker` e leggi `Tutorial` per imparare a individuare i punti di resistenza del lucchetto.",
+    "Seleziona `Crack Lock` e inserisci le misurazioni per ridurre la combinazione a 8 o meno tentativi."
+  ],
+  "cntdown_tim": [
+    "Apri `Apps → Tools → Timers → Count Down Timer`, premi `Left`/`Right` per scegliere ore, minuti o secondi e `Up`/`Down` per impostare il valore.",
+    "Premi `OK` per avviare o mettere in pausa il conto alla rovescia e tieni premuto `OK` per fermarlo e azzerarlo."
+  ],
+  "counter": [
+    "Apri `Apps → Tools → Timers → Counter` per iniziare a contare sullo schermo.",
+    "Premi `Up` per incrementare il conteggio e `Down` per decrementarlo."
+  ],
+  "dcf77_clock_spoof": [
+    "Apri `Apps → Tools → Clocks → DCF77 Clock Spoof` e imposta l'orario che vuoi trasmettere.",
+    "Avvicina un orologio radiocontrollato DCF77 all'antenna RFID di Flipper Zero, oppure preleva il segnale spoofato sul pin GPIO `A4 (pin 4)`."
+  ],
+  "dcf77": [
+    "Apri `Apps → Tools → Clocks → DCF77 Transmitter`, scegli un segnale orario (`DCF77`, `WWVB`, `MSF`, `JJY`, `BPC`, `BSF` o `HBG`) in `Signal & LF` e premi `Start`.",
+    "Usa `Advanced` per configurare `Time warp` (pausa, inversione o velocità del tempo), `Tx Ratio` o una frequenza LF personalizzata (`20–200 kHz`).",
+    "Attiva le uscite `SubGHz` o `Debug` (GPIO banda base/RF configurabile, LED, buzzer); le impostazioni si salvano in `/ext/apps_data/dcf77`."
+  ],
+  "flipbip": [
+    "Apri `Apps → Tools → Crypto → FlipBIP Crypto Wallet` per creare o importare un portafoglio crypto BIP sul dispositivo.",
+    "Gestisci le voci del portafoglio dal menu; i file del wallet sono memorizzati in `/ext/apps_data/flipbip`."
+  ],
+  "flip_crypt": [
+    "Apri `Apps → Tools → Crypto → FlipCrypt` e scegli `Ciphers`, `Hashes`, `Other` o `Decode Text`.",
+    "Inserisci il testo da elaborare, consulta `Learn` per le spiegazioni sugli algoritmi e accedi agli elementi salvati in `/ext/apps_data/flip_crypt/saved`."
+  ],
+  "flipp_pomodoro": [
+    "Apri `Apps → Tools → Timers → Flipp Pomodoro` per eseguire intervalli temporizzati di concentrazione e pausa.",
+    "Segui i controlli sullo schermo per avviare o avanzare tra le fasi; le impostazioni si salvano in `/ext/apps_data/flipp_pomodoro/flipp_pomodoro.conf`."
+  ],
+  "trackerflipx": [
+    "Apri `Apps → Tools → Timers → Flipper Time Tracker` e scegli `Create a new task` (`Name`, `Description`, `Price per Hour`) o `Continue last task`.",
+    "Usa `View tasks` per `Start`, `Stop`, `Edit`, `Mark as done` o vedere `Stats` tra attività simultanee.",
+    "I record delle attività e le durate vengono salvati in `/ext/apps_data/trackerflipx/data.csv`."
+  ],
+  "flipper_wedge": [
+    "Apri `Apps → Tools → Flipper Wedge`, entra in `Settings` e scegli `Output:` (USB o Bluetooth tramite `Pair Bluetooth...`) più `KB Layout:`.",
+    "Seleziona una delle 5 modalità di scansione (`Start Mode:`) e avvicina un tag NFC o RFID per digitare il suo UID o record di testo NDEF come tastiera HID.",
+    "Regola `Byte Delimiter:`, `Append Enter:`, `NDEF Max Len:` e `Log to SD:` (i log si salvano in `/ext/apps_data/flipper_wedge/scan_log.txt`; i layout in `layouts/`)."
+  ],
+  "fordradiocode": [
+    "Copia `radiocodes.bin` dal repository originale in `apps_data/fordradiocodes/radiocodes.bin` (o `/ext/apps_data/fordradiocode` se richiesto).",
+    "Apri `Apps → Tools → Calculators → Ford Radio Codes` e inserisci il numero di serie `M` o `V` della tua autoradio Ford per generare il codice di sblocco."
+  ],
+  "fzreader": [
+    "Copia i libri `.epub` sulla scheda SD, poi apri `Apps → Tools → FZReader` e seleziona un libro (supporta caratteri latini e cirillici).",
+    "Regola la dimensione del testo o salta per capitolo/pagina durante la lettura; la posizione si salva automaticamente in `/ext/apps_data/fzreader/state.txt`."
+  ],
+  "hex_editor": [
+    "Apri `Apps → Tools → Editors → HEX Editor` e scegli un file sulla scheda SD per scorrerlo riga per riga.",
+    "Seleziona un carattere e premi `OK` per modificarlo direttamente sul dispositivo (comodo per modificare dump `.nfc` senza PC o telefono)."
+  ],
+  "iconedit": [
+    "Apri `Apps → Tools → Editors → IconEdit` per creare una nuova icona pixel art a 1 bit o modificarne una esistente.",
+    "Disegna i pixel con i tasti di Flipper e salva l'icona completata direttamente sulla scheda SD."
+  ],
+  "key_copier": [
+    "Apri `Apps → Tools → Key Copier`, consulta `Help` o `Video Instruction` se necessario e scegli il profilo della serratura tramite `Select Key Format`.",
+    "Seleziona `Measure` per registrare e visualizzare le profondità dei tagli della chiave a perni, poi usa `Save` o `Load` per salvare e riaprire i profili."
+  ],
+  "flipper_letterbeacon": [
+    "Apri `Apps → Tools → Letter Beacon` e imposta lettere o numeri e banda di frequenza (`125 kHz` o `13.56 MHz`).",
+    "Avvia la trasmissione per emettere il beacon Morse tramite l'antenna RFID o NFC di Flipper Zero."
+  ],
+  "morse_flipper": [
+    "Apri `Apps → Tools → Morse Flipper` e scegli `Training` (`Listening`, `Straight key trainer`, `ICR`, `RX Callsigns`), `Free Practice`, `Flipper Radio` o `Ham Keyer`.",
+    "Segui i progressi in `Progress`, consulta `Help` o aggiungi set personalizzati in `/ext/apps_data/morse_flipper/flipper-cw-custom-characters.txt`.",
+    "Seleziona un pin GPIO configurabile in `Settings` se colleghi un tasto telegrafico esterno."
+  ],
+  "multi_counter": [
+    "Apri `Apps → Tools → Timers → Multi Counter` per gestire fino a 4 contatori separati per giochi da tavolo.",
+    "Passa tra i 4 slot e incrementa o decrementa ciascun punteggio direttamente sullo schermo."
+  ],
+  "net_calculator": [
+    "Apri `Apps → Tools → Net Calculator` e usa `Add host request` per indicare il numero di host richiesti per ogni sottorete.",
+    "Seleziona `Calculate` per calcolare le sottoreti IPv4 VLSM, oppure `Reset` per cancellare tutte le richieste."
+  ],
+  "nickname_generator": [
+    "Apri `Apps → Tools → NickName Generator` per generare nickname e nomi utente casuali direttamente sul dispositivo.",
+    "Genera nuovi suggerimenti quanto desideri e premi `Back` al termine."
+  ],
+  "passgen": [
+    "Apri `Apps → Tools → Crypto → Password Generator` per creare una password casuale direttamente su Flipper Zero.",
+    "Regola le opzioni sullo schermo se disponibili e rigenera finché non ottieni la password desiderata."
+  ],
+  "pomodoro_timer": [
+    "Apri `Apps → Tools → Timers → Pomodoro Timer` e scegli `Classic: 25 work 5 rest`, `Long: 50 work 10 rest` o `Sprint: 10 work 2 rest`.",
+    "Segui i cicli temporizzati di lavoro e pausa con avvisi sonori, vista orologio integrata e contatore pomodori."
+  ],
+  "programmercalc": [
+    "Apri `Apps → Tools → Calculators → Programmer Calculator` per eseguire calcoli per programmatori su Flipper Zero.",
+    "Inserisci gli operandi e scegli gli operatori sullo schermo per calcolare e ispezionare i risultati."
+  ],
+  "pulse_bpm": [
+    "Apri `Apps → Tools → Timers → Pulse BPM` mentre misuri il battito cardiaco.",
+    "Premi a tempo con ogni battito per visualizzare i BPM live; la lettura si blocca automaticamente dopo 20 secondi."
+  ],
+  "qrcode": [
+    "Salva i file di testo con il contenuto da codificare dentro `/ext/qrcodes` sulla scheda SD.",
+    "Apri `Apps → Tools → QR Code` e seleziona un file per visualizzare il relativo codice QR sullo schermo di Flipper Zero."
+  ],
+  "resistors": [
+    "Apri `Apps → Tools → Calculators → Resistance calculator` e scegli `3-bar`, `4-bar`, `5-bar` o `6-bar resistor`.",
+    "Premi `Left`/`Right` per spostarti tra le bande e `Up`/`Down` per scegliere i colori; resistenza, tolleranza e coefficiente termico si aggiornano in tempo reale."
+  ],
+  "sd_info": [
+    "Apri `Apps → Tools → SD Info` per ispezionare capacità, filesystem e dettagli hardware della scheda microSD inserita.",
+    "Esamina i parametri mostrati e premi `Back` per uscire."
+  ],
+  "segment_clock": [
+    "Apri `Apps → Tools → Clocks → Segment Clock` per mostrare un orologio a 7 segmenti (il formato 12/24 ore segue le impostazioni di sistema).",
+    "Premi `Up`/`Down` per la luminosità; premi di nuovo `Down` al livello minimo per attivare/disattivare la luce notturna rossa soffusa.",
+    "Premi `Right` per impostare una sveglia giornaliera (qualsiasi tasto la silenzia mantenendola attiva); le impostazioni si salvano in `/ext/apps_data/segment_clock/settings.save`."
+  ],
+  "telemetro": [
+    "Apri `Apps → Tools → Calculators → Telemeter` e avvia il cronometro quando vedi un fulmine o un lampo di sparo.",
+    "Ferma il cronometro quando senti il tuono o il boato per calcolare la distanza stimata dal ritardo tra lampo e suono."
+  ],
+  "theme_manager": [
+    "Posiziona i temi di animazione del delfino in `/ext/animation_packs` o `/ext/my_anims`, poi apri `Apps → Tools → Theme Manager`.",
+    "Scegli un tema da installare in `/ext/dolphin`, oppure seleziona `>> Restore Previous <<` per ripristinare da `/ext/dolphin_backup`."
+  ],
+  "tone_gen": [
+    "Apri `Apps → Tools → Tone Generator` e scegli `Adjust Tone` per impostare `Frequency` e `Volume`.",
+    "Seleziona `Play Tone` per emettere il suono e visualizzarne la forma d'onda in `Wave Display`."
+  ],
+  "upython": [
+    "Copia i tuoi script MicroPython sulla scheda SD, poi apri `Apps → Tools → uPython`.",
+    "Seleziona un file script per compilarlo ed eseguirlo direttamente su Flipper Zero."
+  ],
+  "vin_decoder": [
+    "Apri `Apps → Tools → Calculators → VIN decoder` e seleziona `Enter VIN`.",
+    "Inserisci il numero di telaio (VIN) con la tastiera sullo schermo per visualizzare i dettagli decodificati del veicolo."
+  ],
+  "zerofido": [
+    "Collega Flipper Zero al computer via USB, poi apri `Apps → Tools → ZeroFIDO`.",
+    "Registrati o accedi a un sito FIDO2 / WebAuthn e conferma la presenza utente su Flipper Zero quando richiesto."
+  ],
+  "badusb_msc": [
+    "Metti gli script Ducky `.txt` in `/ext/badusb` e apri `Apps → USB → BadUSB MSC` per eseguire BadUSB insieme a un'unità USB Mass Storage FAT16 isolata.",
+    "Imposta `Connection`, `Keyboard Layout (global)` (`.kl`), `Storage Name`, i descrittori USB (`Set Manufacturer/Product Name`) o le opzioni BLE nelle impostazioni.",
+    "Gestisci i file sull'unità FAT16 isolata tramite il file manager integrato; i dati dell'app risiedono in `/ext/apps_data/badusb_msc`."
+  ],
+  "bc_scanner": [
+    "Collega Flipper Zero a una cassa o a un host via USB (o `UART (TX 13 / RX 14)`), poi apri `Apps → USB → BarCode ScannerE`.",
+    "Seleziona o inserisci i codici a barre sullo schermo per inviare letture emulate di scanner per test POS."
+  ],
+  "bettermouse": [
+    "Collega Flipper Zero via USB, apri `Apps → USB → Better Mouse` e controlla `Controls` per la mappatura dei tasti.",
+    "Apri `Mouse` per accelerazione fluida, diagonali e modalità scorrimento; regola l'inerzia in `Settings` (salvate in `/ext/apps_data/bettermouse/bettermouse.settings`)."
+  ],
+  "ccid_test": [
+    "Collega Flipper Zero a un host via USB e apri `Apps → USB → CCID Emu` per emulare un lettore di smart card USB CCID.",
+    "Scegli `Insert smartcard` per simulare l'inserimento di una carta ISO7816 T=0 e `Remove smartcard` per espellerla."
+  ],
+  "controller_ducky": [
+    "Posiziona gli script di gioco Ducky `.txt` in `/ext/apps_data/controller_ducky/scripts`, collega via USB e apri `Apps → USB → Controller Ducky`.",
+    "Scegli una modalità controller (Switch Pro, DualSense o Xbox/XInput) per inviare comandi live o eseguire script automatizzati."
+  ],
+  "hidtransfer": [
+    "Collega via USB, scarica il client companion dal repository originale (o usa `Send Client`) e apri `Apps → USB → HID File Transfer`.",
+    "Scegli `Send File` o `Receive File` per trasferire file tramite USB HID, oppure usa `Debug Send` / `Debug Receive` per i test."
+  ],
+  "ldtoypad": [
+    "Collega Flipper Zero via USB alla console o all'host LEGO Dimensions, poi apri `Apps → USB → LEGO Dimensions Toy Pad`.",
+    "Configura `Skip vehicle selection / Minifig only mode` o `Quick minifig switching` in `Config`, poi scegli `Emulate`."
+  ],
+  "usb_cdrom": [
+    "Posiziona le immagini disco `.iso` sulla scheda SD, collega Flipper Zero via USB e apri `Apps → USB → USB CD-ROM`.",
+    "Seleziona `Disc type` se necessario e scegli `Insert disc` per montare un'immagine `.iso` come unità USB CD/DVD-ROM."
+  ],
+  "usb_ccb": [
+    "Collega Flipper Zero all'host via USB e apri `Apps → USB → USB Consumer Control`.",
+    "Controlla `Help` per la mappatura dei comandi, poi scegli `Start` per inviare comandi multimediali/consumer USB HID."
+  ],
+  "usb_floppy": [
+    "Posiziona immagini disco `.img` da 720K o 1.44M sulla scheda SD, collega via USB e apri `Apps → USB → USB Floppy`.",
+    "Imposta `Transport` e `Write protect`, poi scegli `Select disk image` per montare il file `.img` come unità floppy USB UFI."
+  ],
+  "xinput_controller": [
+    "Collega Flipper Zero a un PC o a un host compatibile via USB e apri `Apps → USB → USB Game Controller`.",
+    "Usa i tasti di Flipper per inviare all'host input emulati di controller XInput."
+  ],
+  "usb_hid_autofire": [
+    "Collega Flipper Zero al computer via USB e apri `Apps → USB → USB HID Autofire`.",
+    "Consulta la schermata di aiuto nell'app, imposta l'intervallo di ripetizione e attiva l'autofire per inviare clic o pressioni di tasti USB HID ripetuti."
+  ],
+  "zero_buster": [
+    "Collega Flipper Zero via USB e apri `Apps → USB → Zero Buster` per eseguire i preset integrati di tastiera HID e seriale.",
+    "Posiziona script personalizzati in `/ext/apps_data/zero_buster/payloads` o modifica `custom_hid.txt`; gli output catturati vengono salvati in `loot/`.",
+    "I file di layout tastiera (`.kl`) vengono caricati da `/ext/badusb/assets/layouts`."
+  ]
+}

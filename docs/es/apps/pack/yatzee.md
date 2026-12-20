@@ -1,0 +1,47 @@
+---
+title: "Yatzee"
+description: "Juego Yahtzee para Flipper Zero."
+pack: extra
+category: "Games"
+appid: "yatzee"
+lastUpdated: false
+original: ["https://github.com/emfleak/flipperzero-yatzee", "https://github.com/xMasterX/all-the-plugins/tree/dev/apps_source_code/flipperzero-yatzee-main"]
+---
+# Yatzee
+
+<div class="ul-pack-app-meta">
+  <span class="ul-pack-icon-chip"><img src="/pack/icons/yatzee.png" alt="" width="10" height="10" /></span>
+  <span class="ul-pack-badge extra">Paquete Extra</span>
+  <span class="ul-pack-cat-pill">Juegos / Board</span>
+</div>
+
+Juego Yahtzee para Flipper Zero.
+
+![Captura de pantalla de Yatzee en Flipper Zero](/pack/screens/yatzee.png)
+
+| | |
+|---|---|
+| **Paquete** | Paquete Extra |
+| **Categoría** | Juegos |
+| **Subcarpeta** | `Board` |
+| **Ruta en SD** | `/ext/apps/Games/Board/yatzee.fap` |
+| **Autor** | @emfleak |
+| **Versión** | `1.3` |
+| **Catálogo oficial** | [Publicado por UFW](https://lab.flipper.net/apps/yatzee) |
+
+## Cómo usarla
+
+- Abre `Apps → Games → Board → Yatzee` y pulsa `Up` para lanzar los dados (hasta 3 tiradas por ronda).
+- Desplázate con `Left`/`Right` y pulsa `OK` para bloquear dados entre tiradas.
+- Baja desde los dados hasta la hoja de puntuación para previsualizar puntos y pulsa `Down` para confirmar una casilla.
+
+## Cómo conseguirla
+
+Preinstalada en la compilación e de Unleashed. Para añadirla a una compilación estándar o c, descarga el paquete Extra desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+
+## Enlaces
+
+- [Repositorio original](https://github.com/emfleak/flipperzero-yatzee)
+- [Código del paquete (all-the-plugins)](https://github.com/xMasterX/all-the-plugins/tree/dev/apps_source_code/flipperzero-yatzee-main)
+- [Catálogo de Flipper Lab](https://lab.flipper.net/apps/yatzee)
+- [← Todas las aplicaciones del paquete](/es/apps/pack/)

@@ -8,7 +8,9 @@
     "preview": "vitepress preview docs",
     "images": "node scripts/localize-images.mjs",
     "check": "node scripts/check-i18n.mjs",
-    "screens": "bash scripts/screens/build.sh"
+    "screens": "bash scripts/screens/build.sh",
+    "pack:extract": "python3 scripts/pack-apps/extract.py",
+    "pack:generate": "node scripts/pack-apps/generate.mjs"
   },
   "devDependencies": {
     "vitepress": "^1.6.4",

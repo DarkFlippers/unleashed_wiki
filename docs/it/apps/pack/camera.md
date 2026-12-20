@@ -1,0 +1,44 @@
+---
+title: "Camera"
+description: "Streaming live e acquisizione foto con ESP32-CAM."
+pack: extra
+category: "GPIO"
+appid: "camera"
+lastUpdated: false
+original: ["https://github.com/Z4urce/flipper-camera", "https://github.com/xMasterX/all-the-plugins/tree/dev/non_catalog_apps/flipperzero-camera"]
+---
+# Camera
+
+<div class="ul-pack-app-meta">
+  <span class="ul-pack-icon-chip"><img src="/pack/icons/camera.png" alt="" width="10" height="10" /></span>
+  <span class="ul-pack-badge extra">Pacchetto Extra</span>
+  <span class="ul-pack-cat-pill">GPIO / ESP32</span>
+</div>
+
+Streaming live e acquisizione foto con ESP32-CAM.
+
+| | |
+|---|---|
+| **Pacchetto** | Pacchetto Extra |
+| **Categoria** | GPIO |
+| **Sottocartella** | `ESP32` |
+| **Percorso SD** | `/ext/apps/GPIO/ESP32/camera.fap` |
+| **Autore** | Z4urce |
+| **Catalogo ufficiale** | [Pubblicata da UFW](https://lab.flipper.net/apps/bt_trigger) |
+
+## Come usarla
+
+- Collega un modulo ESP32-CAM alla UART di Flipper (`TX` 13 / `RX` 14).
+- Apri `Apps → GPIO → ESP32 → Camera` per vedere il feed live e scattare foto.
+- Le immagini `.bmp` acquisite vengono salvate in `/ext/DCIM`.
+
+## Come ottenerla
+
+Preinstallata nella build e di Unleashed. Per aggiungerla a una build predefinita o c, scarica il pacchetto Extra dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+
+## Link
+
+- [Repository upstream](https://github.com/Z4urce/flipper-camera)
+- [Sorgente del pacchetto (all-the-plugins)](https://github.com/xMasterX/all-the-plugins/tree/dev/non_catalog_apps/flipperzero-camera)
+- [Catalogo Flipper Lab](https://lab.flipper.net/apps/bt_trigger)
+- [← Tutte le app dei pacchetti](/it/apps/pack/)

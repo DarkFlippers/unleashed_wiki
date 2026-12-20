@@ -1,0 +1,47 @@
+---
+title: "Race"
+description: "Гоночная игра, вдохновлённая гонками с тетриса BrickGame 9999 in 1."
+pack: extra
+category: "Games"
+appid: "racegame"
+lastUpdated: false
+original: ["https://github.com/zyuhel/flipperzero-racegame", "https://github.com/xMasterX/all-the-plugins/tree/dev/apps_source_code/racegame"]
+---
+# Race
+
+<div class="ul-pack-app-meta">
+  <span class="ul-pack-icon-chip"><img src="/pack/icons/racegame.png" alt="" width="10" height="10" /></span>
+  <span class="ul-pack-badge extra">Extra-пак</span>
+  <span class="ul-pack-cat-pill">Игры / Arcade</span>
+</div>
+
+Гоночная игра, вдохновлённая гонками с тетриса BrickGame 9999 in 1.
+
+![Скриншот Race на Flipper Zero](/pack/screens/racegame.png)
+
+| | |
+|---|---|
+| **Пак** | Extra-пак |
+| **Категория** | Игры |
+| **Подпапка** | `Arcade` |
+| **Путь на SD** | `/ext/apps/Games/Arcade/racegame.fap` |
+| **Автор** | @zyuhel |
+| **Версия** | `1.3` |
+| **Официальный каталог** | [Опубликовано UFW](https://lab.flipper.net/apps/racegame) |
+
+## Как пользоваться
+
+- Откройте `Apps → Games → Arcade → Race`, чтобы запустить гонку в стиле BrickGame.
+- Перестраивайтесь между полосами крестовиной и `OK`, избегая встречных машин.
+- Нажмите `Back` для выхода.
+
+## Как установить
+
+Предустановлено в сборке Unleashed e. Чтобы добавить в стандартную сборку или сборку c, скачайте Extra-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+
+## Ссылки
+
+- [Репозиторий автора](https://github.com/zyuhel/flipperzero-racegame)
+- [Исходники пака (all-the-plugins)](https://github.com/xMasterX/all-the-plugins/tree/dev/apps_source_code/racegame)
+- [Каталог Flipper Lab](https://lab.flipper.net/apps/racegame)
+- [← Все приложения паков](/ru/apps/pack/)
