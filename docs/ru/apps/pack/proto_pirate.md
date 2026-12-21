@@ -17,6 +17,8 @@ original: ["https://github.com/RocketGod-git/ProtoPirate", "https://github.com/x
 
 Декодирование Sub-GHz-сигналов автомобильных брелоков.
 
+![Скриншот ProtoPirate на Flipper Zero](/pack/screens/proto_pirate.png)
+
 | | |
 |---|---|
 | **Пак** | Base-пак |
@@ -28,9 +30,11 @@ original: ["https://github.com/RocketGod-git/ProtoPirate", "https://github.com/x
 
 ## Как пользоваться
 
-- Откройте `Apps → Sub-GHz → ProtoPirate` и выберите пресет приёмника AM или FM, подходящий к целевому автобрелоку.
-- Нажмите кнопку брелока рядом с Flipper (встроенный или внешний CC1101), чтобы декодировать и расшифровать данные ключа (только анализ, без эмуляции).
-- Сохранённые перехваты находятся в `/ext/apps_data/proto_pirate/saved`.
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/RocketGod-git/ProtoPirate" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
+- Откройте `Apps → Sub-GHz → ProtoPirate` и выберите пресет приёмника AM или FM под нужный автобрелок (поддерживаются Chrysler, Fiat, Ford, Honda, Kia, Mazda, PSA, Renault, Subaru, Suzuki, VW и др.).
+- Нажмите кнопку на брелоке рядом с Flipper (встроенный или внешний CC1101), чтобы декодировать и проанализировать пакеты динамического кода на 315 / 433.92 / 434.25 МГц.
+- Передача сигналов отключена по умолчанию во избежание случайной рассинхронизации брелока; сохранённые захваты лежат в `/ext/apps_data/proto_pirate/saved`.
 
 ## Заметки пака
 
@@ -38,7 +42,11 @@ original: ["https://github.com/RocketGod-git/ProtoPirate", "https://github.com/x
 
 ## Как установить
 
-Предустановлено в стандартной сборке Unleashed и сборке e. Для отдельной установки скачайте Base-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в **стандартной** сборке Unleashed и сборке <span class="ul-build-tag ul-build-e">e</span>. Для отдельной установки скачайте Base-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

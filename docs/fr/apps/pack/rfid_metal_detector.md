@@ -17,6 +17,8 @@ original: ["https://github.com/hnsvrdmn/flipper-rfid-metal-detector", "https://g
 
 Utilise la bobine d'antenne RFID 125 kHz du Flipper Zero comme détecteur de métaux de proximité à courte portée.
 
+![Capture d'écran de RFID Metal Detector sur Flipper Zero](/pack/screens/rfid_metal_detector.png)
+
 | | |
 |---|---|
 | **Pack** | Pack Extra |
@@ -27,12 +29,19 @@ Utilise la bobine d'antenne RFID 125 kHz du Flipper Zero comme détecteur de mé
 
 ## Utilisation
 
-- Ouvrez `Apps → RFID → RFID Metal Detector` pour activer la détection de métaux à courte portée via la bobine RFID 125 kHz intégrée.
-- Déplacez lentement le dos du Flipper Zero près des surfaces et observez la réaction à l'écran lorsqu'un métal entre dans le champ de la bobine.
+<p class="ul-pack-manual-src">Instructions résumées depuis la <a href="https://github.com/hnsvrdmn/flipper-rfid-metal-detector" target="_blank" rel="noopener">documentation officielle du dépôt</a>.</p>
+
+- Ouvrez `Apps → RFID → RFID Metal Detector` pour utiliser la bobine RFID 125 kHz intégrée comme détecteur de métaux par induction à courte portée.
+- Déplacez lentement le dos du Flipper à quelques centimètres des surfaces et observez la réaction du bargraphe, de la tonalité, de la vibration et de la LED (portée expérimentale de quelques centimètres seulement).
+- Appuyez sur `Left`/`Right` pour diminuer/augmenter la sensibilité, `OK` pour alterner les modes d'alerte (`Sound+Vibro`, `Sound only`, `Vibro only`, `None`), `Up`/`Down` pour l'aide et `Back` pour quitter.
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed e. Pour l'ajouter à un build par défaut ou c, téléchargez le pack Extra depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed <span class="ul-build-tag ul-build-e">e</span>. Pour l'ajouter à un build **par défaut** ou <span class="ul-build-tag ul-build-c">c</span>, téléchargez le pack Extra depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

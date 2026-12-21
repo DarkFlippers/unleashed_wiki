@@ -17,6 +17,8 @@ original: ["https://github.com/Negenii/flipper-stack-attack", "https://github.co
 
 Poussez des caisses, remplissez des rangées, ne vous faites pas écraser. Remake du légendaire jeu mobile Siemens.
 
+![Capture d'écran de Stack Attack sur Flipper Zero](/pack/screens/stack_attack.png)
+
 | | |
 |---|---|
 | **Pack** | Pack Extra |
@@ -29,13 +31,20 @@ Poussez des caisses, remplissez des rangées, ne vous faites pas écraser. Remak
 
 ## Utilisation
 
-- Ouvrez `Apps → Games → Arcade → Stack Attack` pour jouer au jeu de caisses façon Siemens.
-- Utilisez le D-pad et `OK` pour vous déplacer, sauter et pousser les caisses afin de compléter des lignes sans vous faire écraser.
-- Les meilleurs scores sont enregistrés dans `/ext/apps_data/stack_attack/hiscore.bin`.
+<p class="ul-pack-manual-src">Instructions résumées depuis la <a href="https://github.com/Negenii/flipper-stack-attack" target="_blank" rel="noopener">documentation officielle du dépôt</a>.</p>
+
+- Ouvrez `Apps → Games → Arcade → Stack Attack` et choisissez `Original` (15 FPS, 1 grue) ou `Fast` (20 FPS, 2 grues ; chaque ligne complétée ajoute une grue jusqu'à 5).
+- Appuyez sur `Left`/`Right` pour marcher et pousser les caisses, et sur `Up` ou `OK` pour sauter en complétant des lignes sans vous faire écraser.
+- Appuyez sur `Back` pour mettre en pause (`Continue`, `Options` pour son/LED/vibration, `Menu`) ou maintenez `Back` pour quitter.
+- Les réglages et meilleurs scores sont sauvegardés dans `/ext/apps_data/stack_attack/` (`hiscore.bin`).
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed e. Pour l'ajouter à un build par défaut ou c, téléchargez le pack Extra depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed <span class="ul-build-tag ul-build-e">e</span>. Pour l'ajouter à un build **par défaut** ou <span class="ul-build-tag ul-build-c">c</span>, téléchargez le pack Extra depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

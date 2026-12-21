@@ -17,6 +17,8 @@ original: ["https://github.com/Play2BReal/NFC-Login", "https://github.com/xMaste
 
 NFC based desktop login using USB HID or BLE HID.
 
+![NFC Login screenshot on Flipper Zero](/pack/screens/nfc_login.png)
+
 | | |
 |---|---|
 | **Pack** | Extra Pack |
@@ -28,13 +30,20 @@ NFC based desktop login using USB HID or BLE HID.
 
 ## How to use
 
-- Connect the Flipper Zero to your computer over USB HID or BLE HID, then open `Apps → NFC → NFC Login`.
-- Use `Add NFC Card` to enroll a tag, review entries in `List Cards`, and choose `Start Scan` to authenticate when a registered tag is tapped.
-- Configure behavior in `Settings`; `.kl` keyboard layouts load from `/ext/badusb/assets/layouts` and app data lives in `/ext/apps_data/nfc_login`.
+<p class="ul-pack-manual-src">Usage notes distilled from the <a href="https://github.com/Play2BReal/NFC-Login" target="_blank" rel="noopener">upstream documentation</a>.</p>
+
+- Connect the Flipper to your computer via USB HID or BLE HID and open `Apps → NFC → NFC Login` (first launch prompts for an optional AES-256-CBC passcode tied to your Flipper's secure enclave).
+- Choose `Add NFC Card` (or import from `.nfc`), name it, tap the tag, and assign a password; manage saved entries in `List Cards` (stored in `/ext/apps_data/nfc_login`).
+- Select `Start Scan` and tap a registered tag to auto-type its password; press `Back` to stop scanning.
+- In `Settings`, switch USB/BLE mode, adjust delays, Enter behavior, `.kl` layouts (`/ext/badusb/assets/layouts`), or `Active Scan` (`ON` keeps field active; `OFF` requires pressing `OK` per scan).
 
 ## How to get it
 
-Preinstalled in the Unleashed e build. To add it to a default or c build, download the Extra pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the Unleashed <span class="ul-build-tag ul-build-e">e</span> build. To add it to a **default** or <span class="ul-build-tag ul-build-c">c</span> build, download the Extra pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

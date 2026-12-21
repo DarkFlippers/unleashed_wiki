@@ -17,6 +17,8 @@ original: ["https://github.com/Str4ch/flipperzero-mitsubishi-ac-remote-new-proto
 
 Infracrveni daljinski upravljač za klima-uređaje Mitsubishi (novi protokol).
 
+![Snimka zaslona aplikacije Mitsubishi (New) na Flipper Zero](/pack/screens/mitsubishi_ac_remote_new_protocol.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Extra |
@@ -29,13 +31,19 @@ Infracrveni daljinski upravljač za klima-uređaje Mitsubishi (novi protokol).
 
 ## Kako koristiti
 
-- Otvorite `Apps → Infrared → ACs → Mitsubishi (New)` i usmjerite IR LED Flippera prema kompatibilnom klima-uređaju Mitsubishi.
-- Koristite D-pad i `OK` za podešavanje postavki i slanje IR naredbi.
-- Postavke se spremaju u `/ext/apps_data/mitsubishi_ac_remote_new_protocol/settings.txt`.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/Str4ch/flipperzero-mitsubishi-ac-remote-new-protocol" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Otvorite `Apps → Infrared → ACs → Mitsubishi (New)` i usmjerite IR LED Flippera prema novijem Mitsubishi klima-uređaju (testirano na `SRK20ZSP-S`, `SRK25ZSP-S`, `SRK35ZSP-S`, `SRK45ZSP-S`).
+- Koristite D-pad i `OK` za podešavanje opcija i slanje IR naredbi.
+- Postavke se automatski spremaju u `/ext/apps_data/mitsubishi_ac_remote_new_protocol/settings.txt`.
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

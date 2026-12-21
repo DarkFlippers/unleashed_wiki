@@ -27,12 +27,20 @@ Utilidad Sub-GHz para interactuar con dispositivos de cocina / sous-vide inalám
 
 ## Cómo usarla
 
-- Abre `Apps → Sub-GHz → Chief Cooker` para interactuar con dispositivos inalámbricos de cocina y sous-vide por RF compatibles.
-- Los datos de estaciones y ajustes se guardan en `/ext/apps_data/chief_cooker/stations` y `config.fff`; admite `5V GPIO (pin 1)` para módulos RF externos.
+<p class="ul-pack-manual-src">Instrucciones resumidas de la <a href="https://github.com/denr01/FZ-ChiefCooker" target="_blank" rel="noopener">documentación original</a>.</p>
+
+- Abre `Apps → Sub-GHz → Chief Cooker` para recibir, decodificar, editar y transmitir señales de buscapersonas de restaurante (p. ej., Retekess T111, iBells ZJ-68).
+- Las señales capturadas decodifican número de estación, número de buscapersonas y acción (`Ring`/`Mute`/etc.); cambia la codificación en tiempo real si falla la autodetección.
+- Edita el número de buscapersonas o la acción para reenviar a uno solo o hacer sonar todos a la vez, y guarda estaciones con nombre en categorías de patio de comidas.
+- Las estaciones y ajustes se guardan en `/ext/apps_data/chief_cooker/stations` y `config.fff`; admite módulo `CC1101` externo (`5V GPIO` pin 1) para mayor alcance.
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación e de Unleashed. Para añadirla a una compilación estándar o c, descarga el paquete Extra desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación <span class="ul-build-tag ul-build-e">e</span> de Unleashed. Para añadirla a una compilación **estándar** o <span class="ul-build-tag ul-build-c">c</span>, descarga el paquete Extra desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

@@ -17,6 +17,8 @@ original: ["https://github.com/GMMan/flipperzero-tamagotch-p1", "https://github.
 
 Requires this rom IN `tama_p1` folder on SD renamed as `rom.bin` to make it work. - Modified to allow saving game state by DroomOne - Mute mode & settings by Round-Pi.
 
+![TAMA P1 screenshot on Flipper Zero](/pack/screens/tama_p1.png)
+
 | | |
 |---|---|
 | **Pack** | Extra Pack |
@@ -28,13 +30,19 @@ Requires this rom IN `tama_p1` folder on SD renamed as `rom.bin` to make it work
 
 ## How to use
 
-- Copy a compatible P1 ROM to `/ext/tama_p1/rom.bin` on the SD card before launching.
-- Open `Apps → Games → Simulation → TAMA P1` and use the D-pad and `OK` to care for your pet.
-- Adjust mute mode and settings in-app; state persists to `/ext/tama_p1/save.bin`.
+<p class="ul-pack-manual-src">Usage notes distilled from the <a href="https://github.com/GMMan/flipperzero-tamagotch-p1" target="_blank" rel="noopener">upstream documentation</a>.</p>
+
+- Place a compatible Tamagotchi P1 ROM at `/ext/tama_p1/rom.bin` on the SD card before launching.
+- Open `Apps → Games → Simulation → TAMA P1` and control the pet with `Left` (A), `OK` (B), and `Right` (C).
+- Hold `Back` to exit; adjust mute and settings in-app (state saves to `/ext/tama_p1/save.bin`).
 
 ## How to get it
 
-Preinstalled in the Unleashed e build. To add it to a default or c build, download the Extra pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the Unleashed <span class="ul-build-tag ul-build-e">e</span> build. To add it to a **default** or <span class="ul-build-tag ul-build-c">c</span> build, download the Extra pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

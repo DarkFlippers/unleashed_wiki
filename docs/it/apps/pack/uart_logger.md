@@ -17,6 +17,8 @@ original: ["https://github.com/2p4g0/flipper-uart-logger", "https://github.com/x
 
 Registra i dati UART (USART/LPUART) su scheda SD in formato testo o esadecimale.
 
+![Screenshot di UART Logger su Flipper Zero](/pack/screens/uart_logger.png)
+
 | | |
 |---|---|
 | **Pacchetto** | Pacchetto Extra |
@@ -29,8 +31,12 @@ Registra i dati UART (USART/LPUART) su scheda SD in formato testo o esadecimale.
 
 ## Come usarla
 
-- Collega il dispositivo seriale alla UART di Flipper (`TX` 13 / `RX` 14) o alla LPUART (`C0`/`C1`).
-- Apri `Apps → GPIO → UART → UART Logger`, scegli le opzioni di registrazione in testo o esadecimale e seleziona `Start` per salvare i dati in ingresso in `apps_data`.
+<p class="ul-pack-manual-src">Note d'uso riassunte dalla <a href="https://github.com/2p4g0/flipper-uart-logger" target="_blank" rel="noopener">documentazione originale</a>.</p>
+
+- Collega una UART a logica 3.3V: USART `TX` dispositivo→`pin 14` (`RX`) e `RX`→`pin 13` (`TX`), oppure LPUART `TX`→`pin 16` e `RX`→`pin 15`, più `GND` (`pin 8` o `18`).
+- Apri `Apps → GPIO → UART → UART Logger` e imposta `Baudrate` (`9600`–`921600`, predefinito `115200`), `Pins`, `Mode` (`Text` o `Hex` a 16 byte) e la cartella `Save in`.
+- Seleziona `Start` per iniziare la registrazione automatica in `/ext/apps_data/uart_logger/log_YYYYMMDD_HHMMSS.txt` (o nella cartella SD scelta).
+- Nella schermata log premi `OK` per mettere in pausa/riprendere, `Up`/`Down` per scorrere la cronologia e `Back` per fermare scegliendo se conservare il file.
 
 ## Note del pacchetto
 
@@ -38,7 +44,11 @@ Registra i dati UART (USART/LPUART) in `apps_data` in formato testo o esadecimal
 
 ## Come ottenerla
 
-Preinstallata nella build e di Unleashed. Per aggiungerla a una build predefinita o c, scarica il pacchetto Extra dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build <span class="ul-build-tag ul-build-e">e</span> di Unleashed. Per aggiungerla a una build **predefinita** o <span class="ul-build-tag ul-build-c">c</span>, scarica il pacchetto Extra dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

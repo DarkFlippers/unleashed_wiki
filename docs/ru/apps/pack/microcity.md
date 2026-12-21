@@ -17,6 +17,8 @@ original: ["https://github.com/apfxtech/FlipperMicroCity.git", "https://github.c
 
 Градостроительный симулятор, портированный с Arduboy.
 
+![Скриншот MicroCity на Flipper Zero](/pack/screens/microcity.png)
+
 | | |
 |---|---|
 | **Пак** | Extra-пак |
@@ -29,13 +31,20 @@ original: ["https://github.com/apfxtech/FlipperMicroCity.git", "https://github.c
 
 ## Как пользоваться
 
-- Откройте `Apps → Games → Simulation → MicroCity`.
-- Используйте крестовину и `OK`, чтобы размещать зоны, строить инфраструктуру и управлять городом; нажмите `Back` для выхода.
-- Прогресс города сохраняется в `/ext/apps_data/microcity/eeprom.bin`.
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/apfxtech/FlipperMicroCity.git" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
+- Откройте `Apps → Games → Simulation → MicroCity`, чтобы строить город на прокручиваемой карте 48×48 клеток со стартовым бюджетом $10,000.
+- С помощью крестовины и `OK` размечайте жилые, коммерческие и промышленные зоны, прокладывайте дороги и ЛЭП, стройте полицию, пожарные части, парки, стадионы и электростанции.
+- Балансируйте налоги, бюджет, электроснабжение, загрязнение, преступность и пожары для роста населения; нажмите `Back` для выхода.
+- Прогресс города автоматически сохраняется в `/ext/apps_data/microcity/eeprom.bin`.
 
 ## Как установить
 
-Предустановлено в сборке Unleashed e. Чтобы добавить в стандартную сборку или сборку c, скачайте Extra-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в сборке Unleashed <span class="ul-build-tag ul-build-e">e</span>. Чтобы добавить в **стандартную** сборку или сборку <span class="ul-build-tag ul-build-c">c</span>, скачайте Extra-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

@@ -17,6 +17,8 @@ original: ["https://github.com/leedave/flipper-zero-meal-pager", "https://github
 
 This app triggers restaurant pagers in a brute force manner, useful to test if devices are still functional.
 
+![Restaurant Pager Trigger screenshot on Flipper Zero](/pack/screens/meal_pager.png)
+
 | | |
 |---|---|
 | **Pack** | Extra Pack |
@@ -28,13 +30,19 @@ This app triggers restaurant pagers in a brute force manner, useful to test if d
 
 ## How to use
 
-- Open `Apps → Sub-GHz → Restaurant Pager Trigger` and configure `Pager Type:`, `Signal Repeat`, `Set First/Last Station`, and `Set First/Last Pager` in `Settings`.
-- Choose `Send Data` to transmit test triggers across the selected range (`5V GPIO (pin 1)` is supported for external RF boards).
-- App data and `.sub` files are stored under `/ext/apps_data/meal_pager` and `/ext/subghz`.
+<p class="ul-pack-manual-src">Usage notes distilled from the <a href="https://github.com/leedave/flipper-zero-meal-pager" target="_blank" rel="noopener">upstream documentation</a>.</p>
+
+- Open `Apps → Sub-GHz → Restaurant Pager Trigger`; in `Settings`, pick one `Pager Type:`, `Signal Repeat` (`1`–`10`; `0` sends none), `First/Last Station` (≤10 rec.), and `First/Last Pager` (`0`–`31` typical).
+- Choose `Send Data` to transmit triggers across the range (`5V` GPIO pin 1 supported for external RF boards); blinking yellow LED = generating codes, blinking purple LED = transmitting.
+- Keep station/pager ranges small so generated signals do not exhaust RAM; app data and `.sub` files store under `/ext/apps_data/meal_pager` and `/ext/subghz`.
 
 ## How to get it
 
-Preinstalled in the Unleashed e build. To add it to a default or c build, download the Extra pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the Unleashed <span class="ul-build-tag ul-build-e">e</span> build. To add it to a **default** or <span class="ul-build-tag ul-build-c">c</span> build, download the Extra pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

@@ -17,6 +17,8 @@ original: ["https://github.com/mrq1911/pwnpal", "https://github.com/xMasterX/all
 
 Ein vollwertiges Pwnagotchi auf Flipper + ESP32: schließt Freundschaften mit anderen Pwnagotchis über pwngrid, fängt WPA/WPA2-Handshakes & PMKIDs ab, deckt versteckte SSIDs auf, führt GPS-Wardriving durch und entwickelt eine eigene Persönlichkeit. Nur für autorisierte Nutzung; Capture/Deauth sind standardmäßig hinter einer Einwilligungssperre deaktiviert.
 
+![Pwnpal-Screenshot auf dem Flipper Zero](/pack/screens/pwnpal.png)
+
 | | |
 |---|---|
 | **Pack** | Extra-Pack |
@@ -29,9 +31,12 @@ Ein vollwertiges Pwnagotchi auf Flipper + ESP32: schließt Freundschaften mit an
 
 ## Verwendung
 
-- Verbinde ein kompatibles ESP32-Board über UART (`TX` 13 / `RX` 14) und 5V (Pin 1).
-- Öffne `Apps → GPIO → ESP32 → Pwnpal`, um Access Points zu scannen, mit pwngrid-Peers zu interagieren und GPS-Wardriving-Sitzungen zu protokollieren.
-- Handshake-/PMKID-Mitschnitt und Deauth bleiben hinter einer Zustimmungsabfrage deaktiviert (nur für autorisierte Nutzung); `.pcap`- und CSV-Logs werden in `/ext/apps_data/pwnpal/` gespeichert.
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/mrq1911/pwnpal" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Verbinde ein ESP32-WLAN-Board mit geflashtem pwnpal-Marauder-Fork (z. B. Feberis Pro oder kompatibler ESP32/S2/S3) über UART (`TX` 13 / `RX` 14) und `5V` (Pin 1).
+- Öffne `Apps → GPIO → ESP32 → Pwnpal`, um pwngrid-Peers zu senden/mitzuschneiden, APs mit Signalbalken und Karten-QRs zu durchsuchen und `Wardrive` (nur PMKID), `Roam`, `Siege` oder `Auto` zu wählen.
+- Opt-in-Assoziation (PMKID), gezieltes Deauth (Handshakes) und Enttarnen versteckter ESSIDs sind durch eine Zustimmungsabfrage geschützt (nur für autorisierte Nutzung); aktiviere bei Bedarf das stromsparende Duty-Cycling.
+- Mitschnitte werden unter `/ext/apps_data/pwnpal/` als `.pcap`-Dateien pro BSSID (fertig für hashcat `-m 22000`) sowie WiGLE-kompatible `wardrive.csv`-GPS-Logs gespeichert.
 
 ## Pack-Hinweise
 
@@ -39,7 +44,11 @@ Ein vollwertiges Pwnagotchi auf Flipper + ESP32 – befreundet sich mit anderen 
 
 ## Bezug & Installation
 
-Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder <span class="ul-build-tag ul-build-c">c</span>-Build hinzuzufügen, das Extra-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

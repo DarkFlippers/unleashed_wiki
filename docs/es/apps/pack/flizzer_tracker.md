@@ -17,6 +17,8 @@ original: ["https://github.com/LTVA1/flizzer_tracker", "https://github.com/xMast
 
 Avanzado tracker chiptune de 4 canales para Flipper Zero.
 
+![Captura de pantalla de Flizzer Tracker en Flipper Zero](/pack/screens/flizzer_tracker.png)
+
 | | |
 |---|---|
 | **Paquete** | Paquete Extra |
@@ -35,7 +37,11 @@ Avanzado tracker chiptune de 4 canales para Flipper Zero.
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación e de Unleashed. Para añadirla a una compilación estándar o c, descarga el paquete Extra desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación <span class="ul-build-tag ul-build-e">e</span> de Unleashed. Para añadirla a una compilación **estándar** o <span class="ul-build-tag ul-build-c">c</span>, descarga el paquete Extra desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

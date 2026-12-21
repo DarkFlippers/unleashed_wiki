@@ -17,6 +17,8 @@ original: ["https://github.com/bolknote/Flipper-Zero-Hangman-Game", "https://git
 
 Класична гра в слова «Шибениця» (підтримує російський та англійський словники) на Flipper Zero.
 
+![Скриншот Hangman на Flipper Zero](/pack/screens/hangman.png)
+
 | | |
 |---|---|
 | **Пакет** | Extra Pack |
@@ -28,12 +30,18 @@ original: ["https://github.com/bolknote/Flipper-Zero-Hangman-Game", "https://git
 
 ## Як користуватися
 
-- Відкрийте `Apps → Games → Puzzle → Hangman` і виберіть англійський або російський словник.
-- Вибирайте літери хрестовиною та `OK`, поки не закінчилися спроби; натисніть `Back` для виходу.
+<p class="ul-pack-manual-src">Коротку інструкцію складено за <a href="https://github.com/bolknote/Flipper-Zero-Hangman-Game" target="_blank" rel="noopener">оригінальною документацією</a>.</p>
+
+- Відкрийте `Apps → Games → Puzzle → Hangman` і виберіть один із 4 вбудованих словників: англійський, іспанський, російський або татарський.
+- Використовуйте хрестовину й `OK`, щоб вгадувати літери, доки шибениця не домалювалася; натисніть `Back` для виходу.
 
 ## Як отримати
 
-Попередньо встановлено у збірці Unleashed e. Щоб додати до стандартної збірки або збірки c, завантажте пакет Extra із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у збірці Unleashed <span class="ul-build-tag ul-build-e">e</span>. Щоб додати до **стандартної** збірки або збірки <span class="ul-build-tag ul-build-c">c</span>, завантажте пакет Extra із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

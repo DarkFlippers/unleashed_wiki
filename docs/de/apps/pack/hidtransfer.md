@@ -27,12 +27,20 @@ Client-App im Original-Repository herunterladen.
 
 ## Verwendung
 
-- Verbinde den Flipper per USB, lade den Begleit-Client aus dem Original-Repo (oder nutze `Send Client`) und öffne `Apps → USB → HID File Transfer`.
-- Wähle `Send File` oder `Receive File` für Dateiübertragungen per USB-HID oder nutze `Debug Send` / `Debug Receive` zum Testen.
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/Kavakuo/HID-File-Transfer" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Überträgt Dateien über USB-HID (~260 KB/s über 6 Endpunkte) ohne USB-Massenspeicherzugriff; erfordert Windows (PowerShell, niedrige Rechte reichen) oder Linux (Root erforderlich).
+- Stufe 1: Öffne einen Texteditor am Host, starte das BadUSB-Payload `HIDMinimalClient` (~3 Min.), speichere und starte das erzeugte PowerShell-/Bash-Skript, entpacke dann die erzeugte `.zip` und führe sie aus.
+- Stufe 2: Öffne `Apps → USB → HID File Transfer`, wähle `Send Client`, um `HIDFullClient.zip`/`HIDFullClient.exe.zip` zu übertragen (~60 KB/s), und starte `HIDFullClient` am PC.
+- Nutze `Send File` oder `Receive File` (bzw. `Debug Send`/`Debug Receive`), um Dateien mit dem Host auszutauschen.
 
 ## Bezug & Installation
 
-Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder <span class="ul-build-tag ul-build-c">c</span>-Build hinzuzufügen, das Extra-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

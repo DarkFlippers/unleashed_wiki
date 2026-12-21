@@ -17,6 +17,8 @@ original: ["https://github.com/armixz/Flipper-Zero-Programmer-Calculator", "http
 
 Калькулятор для програмістів!
 
+![Скриншот Programmer Calculator на Flipper Zero](/pack/screens/programmercalc.png)
+
 | | |
 |---|---|
 | **Пакет** | Extra Pack |
@@ -29,12 +31,19 @@ original: ["https://github.com/armixz/Flipper-Zero-Programmer-Calculator", "http
 
 ## Як користуватися
 
-- Відкрийте `Apps → Tools → Calculators → Programmer Calculator`, щоб виконувати програмістські обчислення на Flipper Zero.
-- Вводьте операнди й вибирайте оператори на екрані для обчислення та перегляду результатів.
+<p class="ul-pack-manual-src">Коротку інструкцію складено за <a href="https://github.com/armixz/Flipper-Zero-Programmer-Calculator" target="_blank" rel="noopener">оригінальною документацією</a>.</p>
+
+- Відкрийте `Apps → Tools → Calculators → Programmer Calculator` для перетворення систем числення прямо на пристрої.
+- Вводьте значення на екранній клавіатурі й натискайте клавішу `MODE` для перемикання між режимами `Decimal`, `Binary`, `Hexadecimal` і `Character`.
+- Переглядайте перетворені значення на екрані та натисніть `Back` для виходу.
 
 ## Як отримати
 
-Попередньо встановлено у збірці Unleashed e. Щоб додати до стандартної збірки або збірки c, завантажте пакет Extra із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у збірці Unleashed <span class="ul-build-tag ul-build-e">e</span>. Щоб додати до **стандартної** збірки або збірки <span class="ul-build-tag ul-build-c">c</span>, завантажте пакет Extra із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

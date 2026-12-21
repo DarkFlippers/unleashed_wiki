@@ -17,6 +17,8 @@ original: ["https://github.com/jean-edouard/drifter", "https://github.com/xMaste
 
 Upravljajte čamcem niz vijugavu rijeku i izbjegavajte prepreke u ovoj arkadnoj igri.
 
+![Snimka zaslona aplikacije Drifter na Flipper Zero](/pack/screens/drifter.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Extra |
@@ -29,13 +31,19 @@ Upravljajte čamcem niz vijugavu rijeku i izbjegavajte prepreke u ovoj arkadnoj 
 
 ## Kako koristiti
 
-- Otvorite `Apps → Games → Arcade → Drifter`.
-- Koristite D-pad za upravljanje čamcem niz vijugavu rijeku i izbjegavanje prepreka; pritisnite `Back` za izlaz.
-- Najbolji rezultati spremaju se u `/ext/apps_data/drifter/highscore`.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/jean-edouard/drifter" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Otvorite `Apps → Games → Arcade → Drifter` i upravljajte čamcem niz vijugavu rijeku.
+- Kontrole: držite `Left`/`Right` za zanošenje (dulji pritisak daje jače zanošenje), pritisnite `OK` nakon sudara za novu igru i `Back` za izlaz.
+- Množitelj bodova neprekidno raste dok nijedna tipka nije pritisnuta; najbolji rezultati spremaju se u `/ext/apps_data/drifter/highscore`.
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

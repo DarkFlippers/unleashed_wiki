@@ -17,6 +17,8 @@ original: ["https://github.com/anfractuosity/flipperscope", "https://github.com/
 
 Applicazione oscilloscopio: applica il segnale al pin 16/PC0 con tensione da 0 V a 2,5 V e la massa al pin 18/GND.
 
+![Screenshot di Scope su Flipper Zero](/pack/screens/flipperscope.png)
+
 | | |
 |---|---|
 | **Pacchetto** | Pacchetto Extra |
@@ -29,8 +31,12 @@ Applicazione oscilloscopio: applica il segnale al pin 16/PC0 con tensione da 0 V
 
 ## Come usarla
 
-- Applica il segnale in ingresso (da 0V a 2.5V max) al pin 16 (`PC0`) e collega la massa al pin 18 (`GND`).
-- Apri `Apps → GPIO → Testers → Scope`, regola `Time period`, `Scale`, `FFT window` e `Measurement` in `Setup`, poi scegli `Run`.
+<p class="ul-pack-manual-src">Note d'uso riassunte dalla <a href="https://github.com/anfractuosity/flipperscope" target="_blank" rel="noopener">documentazione originale</a>.</p>
+
+- Collega il segnale in ingresso (`0V` fino a `2.5V` max) al pin 16 (`PC0`) e la massa al pin 18 (`GND`).
+- Apri `Apps → GPIO → Testers → Scope`, configura `Time period`, `Scale`, `FFT window` e `Measurement` in `Setup`, poi seleziona `Run`.
+- Premi `OK` per mettere in pausa o riprendere la traccia live; misura frequenza (Hz), tensione min/max/`Vpp` ed esegue l'analisi spettrale FFT.
+- Le catture `.dat` salvate contengono campioni ADC grezzi unsigned a 16 bit little-endian (`<H`), convertibili con `(raw / 2500) * 2.5 V`.
 
 ## Note del pacchetto
 
@@ -38,7 +44,11 @@ Corretti problemi furi_bus da @xMasterX.
 
 ## Come ottenerla
 
-Preinstallata nella build e di Unleashed. Per aggiungerla a una build predefinita o c, scarica il pacchetto Extra dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build <span class="ul-build-tag ul-build-e">e</span> di Unleashed. Per aggiungerla a una build **predefinita** o <span class="ul-build-tag ul-build-c">c</span>, scarica il pacchetto Extra dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

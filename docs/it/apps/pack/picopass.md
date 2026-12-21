@@ -17,6 +17,8 @@ original: ["https://github.com/xMasterX/all-the-plugins/tree/dev/base_pack/picop
 
 App per comunicare con tag PicoPass (iClass).
 
+![Screenshot di HID iClass (PicoPass) su Flipper Zero](/pack/screens/picopass.png)
+
 | | |
 |---|---|
 | **Pacchetto** | Pacchetto Base |
@@ -33,7 +35,11 @@ App per comunicare con tag PicoPass (iClass).
 
 ## Come ottenerla
 
-Preinstallata nella build predefinita di Unleashed e nella build e. Per installarla separatamente, scarica il pacchetto Base dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build **predefinita** di Unleashed e nella build <span class="ul-build-tag ul-build-e">e</span>. Per installarla separatamente, scarica il pacchetto Base dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

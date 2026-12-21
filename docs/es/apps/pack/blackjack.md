@@ -17,6 +17,8 @@ original: ["https://github.com/doofy-dev/flipper_blackjack/tree/main", "https://
 
 Juega al Blackjack (21) directamente en la pantalla del Flipper Zero contra la banca.
 
+![Captura de pantalla de Blackjack en Flipper Zero](/pack/screens/blackjack.png)
+
 | | |
 |---|---|
 | **Paquete** | Paquete Base |
@@ -34,7 +36,11 @@ Juega al Blackjack (21) directamente en la pantalla del Flipper Zero contra la b
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación estándar de Unleashed y en la compilación e. Para instalarla por separado, descarga el paquete Base desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación **estándar** de Unleashed y en la compilación <span class="ul-build-tag ul-build-e">e</span>. Para instalarla por separado, descarga el paquete Base desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

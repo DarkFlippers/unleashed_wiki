@@ -17,6 +17,8 @@ original: ["https://github.com/DarkFlippers/unleashed-firmware/pull/62", "https:
 
 Esegue un elenco di file Sub-GHz a partire da un file .txt contenente i percorsi dei file di destinazione.
 
+![Screenshot di Sub-GHz Playlist su Flipper Zero](/pack/screens/subghz_playlist.png)
+
 | | |
 |---|---|
 | **Pacchetto** | Pacchetto Base |
@@ -37,7 +39,11 @@ Riscritta da @xMasterX per funzionare con tutti i tipi di chiavi.
 
 ## Come ottenerla
 
-Preinstallata nella build predefinita di Unleashed e nella build e. Per installarla separatamente, scarica il pacchetto Base dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build **predefinita** di Unleashed e nella build <span class="ul-build-tag ul-build-e">e</span>. Per installarla separatamente, scarica il pacchetto Base dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

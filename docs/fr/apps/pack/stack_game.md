@@ -17,6 +17,8 @@ original: ["https://github.com/bergr22/Stack", "https://github.com/xMasterX/all-
 
 Jeu d'empilement de tour basé sur les réflexes et le rythme.
 
+![Capture d'écran de Stack sur Flipper Zero](/pack/screens/stack_game.png)
+
 | | |
 |---|---|
 | **Pack** | Pack Extra |
@@ -39,7 +41,11 @@ empilez les blocs qui tombent pour bâtir la plus haute tour : vibration, effets
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed e. Pour l'ajouter à un build par défaut ou c, téléchargez le pack Extra depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed <span class="ul-build-tag ul-build-e">e</span>. Pour l'ajouter à un build **par défaut** ou <span class="ul-build-tag ul-build-c">c</span>, téléchargez le pack Extra depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

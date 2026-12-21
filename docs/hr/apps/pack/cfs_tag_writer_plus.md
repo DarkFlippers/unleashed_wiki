@@ -17,6 +17,8 @@ original: ["https://github.com/BaniMun/cfs-tag-writer", "https://github.com/xMas
 
 Čitanje, pisanje i kloniranje NFC oznaka za kaleme CFS filamenta.
 
+![Snimka zaslona aplikacije CFS Tag Writer+ na Flipper Zero](/pack/screens/cfs_tag_writer_plus.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Extra |
@@ -28,9 +30,12 @@ original: ["https://github.com/BaniMun/cfs-tag-writer", "https://github.com/xMas
 
 ## Kako koristiti
 
-- Otvorite `Apps → NFC → CFS Tag Writer+` i prislonite NFC oznaku CFS špule filamenta na stražnju stranu Flippera.
-- Koristite `Reading tags`, `Writing tags` (marka/materijal/boja/težina), `Clone & Edit`, `Dual tag (x2)` ili `Erasing`.
-- Upravljajte spremljenim `.nfc` oznakama i predlošcima špula u `Saved Tags` i `Template` unutar `/ext/apps_data/cfs_tag_writer_plus`.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/BaniMun/cfs-tag-writer" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Otvorite `Apps → NFC → CFS Tag Writer+` i prislonite Creality CFS oznaku špule — ili bilo koju upisivu generičku `MIFARE Classic 1K` oznaku — na stražnju stranu Flippera.
+- Koristite `Reading tags` za pregled marke, materijala, boje, težine, duljine, serijskog broja, UID-a i 48-bajtnog ASCII+hex sadržaja pod `Raw / Details`.
+- Koristite `Writing tags` (`brand → material → color → weight`, s 240 imenovanih nijansi boja), `Clone & Edit`, `Dual tag (x2)` (uz upit za zamjenu obje oznake špule) ili `Erasing`.
+- Upravljajte spremljenim standardnim `.nfc` oznakama i predlošcima pod `Saved Tags` i `Template` u `/ext/apps_data/cfs_tag_writer_plus`.
 
 ## Napomene paketa
 
@@ -38,7 +43,11 @@ original: ["https://github.com/BaniMun/cfs-tag-writer", "https://github.com/xMas
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

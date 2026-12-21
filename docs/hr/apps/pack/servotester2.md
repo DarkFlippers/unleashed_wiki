@@ -17,6 +17,8 @@ original: ["https://github.com/mhasbini/ServoTesterApp/tree/master", "https://gi
 
 Koristi pin A7 za PWM izlaz za upravljanje servo motorima.
 
+![Snimka zaslona aplikacije Servo Tester 2 na Flipper Zero](/pack/screens/servotester2.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Extra |
@@ -29,12 +31,20 @@ Koristi pin A7 za PWM izlaz za upravljanje servo motorima.
 
 ## Kako koristiti
 
-- Spojite PWM signalnu žicu serva na Flipper pin `A7` (uz odgovarajuće napajanje serva i zajednički GND).
-- Otvorite `Apps → GPIO → Testers → Servo Tester 2` i koristite kontrole na zaslonu za pomicanje i testiranje serva.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/mhasbini/ServoTesterApp/tree/master" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Spojite PWM signalni pin servomotora na Flipper `A7` te spojite napajanje servomotora sa zajedničkim `GND` na Flipperu.
+- Otvorite `Apps → GPIO → Testers → Servo Tester 2` i pritisnite `Up`/`Down` za prebacivanje između načina `Manual`, `Center` i `Sweep`.
+- U načinu `Manual` (0°–180°) pritisnite `Left` za povećanje kuta za 10° i `Right` za smanjenje za 10°.
+- `Center` pomiče servo na 90°; `Sweep` svake 1 sekunde naizmjenično mijenja položaj između 0° i 180°.
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

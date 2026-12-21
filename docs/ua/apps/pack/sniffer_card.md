@@ -30,9 +30,12 @@ original: ["https://github.com/DarkFlippers/super-sniffer-card", "https://github
 
 ## Як користуватися
 
-- Відкрийте `Apps → NFC → Sniffer Card`, виберіть `Set Sniffer UID` і запишіть цільовий 4- або 7-байтовий UID (із мітки, `.nfc`-дампу чи вручну) на сумісну карту Super Sniffer.
-- Прикладіть карту-сніфер до цільового зчитувача принаймні двічі на сектор, щоб зібрати сліди автентифікації MIFARE Classic.
-- Виберіть `Read Sniffer Card`, щоб записати nonces у `/ext/nfc/.mfkey32.log` для відновлення ключів у застосунку MFKey.
+<p class="ul-pack-manual-src">Коротку інструкцію складено за <a href="https://github.com/DarkFlippers/super-sniffer-card" target="_blank" rel="noopener">оригінальною документацією</a>.</p>
+
+- Відкрийте `Apps → NFC → Sniffer Card` і виберіть `Set Sniffer UID`, щоб завантажити цільовий UID із мітки, збереженого `.nfc`-дампу або ввести вручну.
+- Прикладіть відповідну 4-байтну або 7-байтну карту Super Sniffer до Flipper, щоб записати й перевірити UID (кожна карта приймає лише свою фізичну довжину UID).
+- Прикладіть карту-сніфер до цільового зчитувача MIFARE Classic щонайменше двічі на сектор, щоб перехопити нонси автентифікації.
+- Запустіть `Read Sniffer Card`, щоб переглянути захоплені сектори, типи ключів і нонси та зберегти їх у `/ext/nfc/.mfkey32.log` для MFKey.
 
 ## Примітки пакету
 
@@ -40,7 +43,11 @@ original: ["https://github.com/DarkFlippers/super-sniffer-card", "https://github
 
 ## Як отримати
 
-Попередньо встановлено у стандартній збірці Unleashed та збірці e. Для окремого встановлення завантажте пакет Base із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у **стандартній** збірці Unleashed та збірці <span class="ul-build-tag ul-build-e">e</span>. Для окремого встановлення завантажте пакет Base із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

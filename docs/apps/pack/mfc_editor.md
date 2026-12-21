@@ -17,6 +17,8 @@ original: ["https://github.com/TollyH/flipper-apps/tree/main/mfc-editor", "https
 
 Application for viewing and editing MIFARE Classic .nfc files.
 
+![MIFARE Classic Editor screenshot on Flipper Zero](/pack/screens/mfc_editor.png)
+
 | | |
 |---|---|
 | **Pack** | Base Pack |
@@ -29,8 +31,12 @@ Application for viewing and editing MIFARE Classic .nfc files.
 
 ## How to use
 
-- Open `Apps → NFC → MIFARE → MIFARE Classic Editor` and load a saved MIFARE Classic `.nfc` dump.
-- Edit `UID`, `BCC`, `Manufacturer Bytes`, `Key A`, `Key B`, `Access Bits`, or `User Byte`, then save your modified dump.
+<p class="ul-pack-manual-src">Usage notes distilled from the <a href="https://github.com/TollyH/flipper-apps/tree/main/mfc-editor" target="_blank" rel="noopener">upstream documentation</a>.</p>
+
+- Open `Apps → NFC → MIFARE → MIFARE Classic Editor` and load a saved MIFARE Classic Mini (0.3K), 1K, or 4K `.nfc` dump (4- or 7-byte UID).
+- Browse data by sector and block to edit raw blocks or dedicated fields (`UID`, `BCC`, `Manufacturer Bytes`, `Key A`, `Key B`, `Access Bits`, `User Byte`).
+- On 4-byte UID cards, use the built-in `BCC` check to detect and fix invalid BCC bytes; if an emulation `.shd` shadow file exists, choose whether to edit the `.nfc` or `.shd` file.
+- Access bit bracket values show check-bit expectations and auto-fix on edit; invalid check bits disable an entire sector on real cards, and readable `Key B` cannot authenticate.
 
 ## Pack notes
 
@@ -38,7 +44,11 @@ edit dumps on flipper.
 
 ## How to get it
 
-Preinstalled in the default Unleashed build and the e build. To install separately, download the Base pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the **default** Unleashed build and the <span class="ul-build-tag ul-build-e">e</span> build. To install separately, download the Base pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

@@ -17,6 +17,8 @@ original: ["https://github.com/zinongli/KeyCopier", "https://github.com/xMasterX
 
 Mide, registra y visualiza las profundidades de tallado de llaves de pines para los perfiles de cerradura más comunes.
 
+![Captura de pantalla de Key Copier en Flipper Zero](/pack/screens/key_copier.png)
+
 | | |
 |---|---|
 | **Paquete** | Paquete Extra |
@@ -28,12 +30,19 @@ Mide, registra y visualiza las profundidades de tallado de llaves de pines para 
 
 ## Cómo usarla
 
-- Abre `Apps → Tools → Key Copier`, revisa `Help` o `Video Instruction` si lo necesitas y elige el perfil de tu cerradura en `Select Key Format`.
-- Selecciona `Measure` para registrar y visualizar las profundidades de tallado de los pines, y usa `Save` o `Load` para guardar y volver a abrir perfiles de llaves.
+<p class="ul-pack-manual-src">Instrucciones resumidas de la <a href="https://github.com/zinongli/KeyCopier" target="_blank" rel="noopener">documentación original</a>.</p>
+
+- Abre `Apps → Tools → Key Copier`, consulta `Help` o `Video Instruction` si lo necesitas y elige un perfil simple o doble (incluidos de automoción) en `Select Key Format`.
+- Selecciona `Measure`, coloca tu llave física directamente sobre la pantalla del Flipper alineada con el contorno (cierra un ojo para reducir el paralaje) y ajusta la profundidad de cada perno hasta igualarla.
+- Usa `Save` y `Load` para guardar y volver a abrir los perfiles de tallado medidos.
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación e de Unleashed. Para añadirla a una compilación estándar o c, descarga el paquete Extra desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación <span class="ul-build-tag ul-build-e">e</span> de Unleashed. Para añadirla a una compilación **estándar** o <span class="ul-build-tag ul-build-c">c</span>, descarga el paquete Extra desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

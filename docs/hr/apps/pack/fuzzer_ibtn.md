@@ -30,8 +30,11 @@ Fuzzer alat za iButton čitače.
 
 ## Kako koristiti
 
-- Otvorite `Apps → iButton → iButton Fuzzer` i odaberite protokol (`DS1990` Dallas, `Metakom` ili `Cyfral`) te ugrađeni popis ili `.txt` rječnik u `/ext/ibtnfuzzer`.
-- Prislonite iButton kontakte Flippera na svoj čitač za testiranje zadanih/čestih UID-ova i provjeru odziva čitača.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/DarkFlippers/Multi_Fuzzer" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Otvorite `Apps → iButton → iButton Fuzzer` i odaberite protokol (`DS1990` Dallas, `Metakom` ili `Cyfral`).
+- Odaberite način napada: `Default Values` (ugrađeni popis), `Load UIDs from file` (prilagođeni `.txt` u `/ext/ibtnfuzzer`), `Load file` (iteracija bajtova ključa u FlipperFormat datoteci) ili `BFCustomer ID` (brute-force jednog bajta).
+- Podesite vremensko kašnjenje (`TD`) i vrijeme emulacije (`EmT`) od `0.00` do `8.00s` (kratak pritisak `±0.01s`, dug pritisak `±0.10s`; `0.00` koristi minimalno kašnjenje veće od nule) dok prislanjate kontakte na čitač.
 
 ## Napomene paketa
 
@@ -43,7 +46,11 @@ izvorni autor xMasterX.
 
 ## Kako preuzeti
 
-Predinstalirano u zadanoj Unleashed inačici i e inačici. Za zasebnu instalaciju preuzmite paket Base iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u **zadanoj** Unleashed inačici i <span class="ul-build-tag ul-build-e">e</span> inačici. Za zasebnu instalaciju preuzmite paket Base iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

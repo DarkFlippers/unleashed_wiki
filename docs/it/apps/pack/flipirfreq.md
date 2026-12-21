@@ -17,6 +17,8 @@ original: ["https://github.com/jsammarco/FlipIRFreq", "https://github.com/xMaste
 
 Trasmette segnali IR in modalità portante o a impulsi a bassa frequenza, con uscita a burst o continua.
 
+![Screenshot di FlipIRFreq su Flipper Zero](/pack/screens/flipirfreq.png)
+
 | | |
 |---|---|
 | **Pacchetto** | Pacchetto Extra |
@@ -28,9 +30,12 @@ Trasmette segnali IR in modalità portante o a impulsi a bassa frequenza, con us
 
 ## Come usarla
 
-- Apri `Apps → Infrared → FlipIRFreq` e scegli la modalità portante o impulsi a bassa frequenza.
-- Imposta frequenza, duty cycle e uscita a raffica o continua, poi trasmetti via IR interno o GPIO `A7` (pin 2).
-- Le impostazioni vengono salvate in `/ext/apps_data/flipirfreq/flipirfreq.settings`.
+<p class="ul-pack-manual-src">Note d'uso riassunte dalla <a href="https://github.com/jsammarco/FlipIRFreq" target="_blank" rel="noopener">documentazione originale</a>.</p>
+
+- Apri `Apps → Infrared → FlipIRFreq` e imposta `Signal Type` su `CARR` (`10 kHz`–`1 MHz`) o `PULSE` (`10.0 Hz`–`500.0 Hz`).
+- Regola `Frequency` con `Left`/`Right` (`CARR`: pressione breve ±`100 Hz`, prolungata ±`1 kHz`; `PULSE`: breve ±`0.1 Hz`, prolungata ±`1.0 Hz`), `Duty Cycle` (`1%`–`99%`) e `Burst Time` (`1 ms`–`5000 ms` in `BURST` vs `CONT`).
+- Seleziona `IR Output` (`AUTO`, `INT` o `EXT` su GPIO `PA7` pin 2) e attiva `Transmit` (diventa `STOP` durante la trasmissione).
+- Le impostazioni vengono salvate tra gli avvii in `/ext/apps_data/flipirfreq/flipirfreq.settings`.
 
 ## Note del pacchetto
 
@@ -38,7 +43,11 @@ Invia IR in modalità portante o impulsi a bassa frequenza con frequenza, duty c
 
 ## Come ottenerla
 
-Preinstallata nella build e di Unleashed. Per aggiungerla a una build predefinita o c, scarica il pacchetto Extra dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build <span class="ul-build-tag ul-build-e">e</span> di Unleashed. Per aggiungerla a una build **predefinita** o <span class="ul-build-tag ul-build-c">c</span>, scarica il pacchetto Extra dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

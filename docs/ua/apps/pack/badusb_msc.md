@@ -28,9 +28,12 @@ original: ["https://github.com/ZombieDolphin/BadUSB_MSC", "https://github.com/xM
 
 ## Як користуватися
 
-- Помістіть Ducky `.txt`-скрипти у `/ext/badusb` і відкрийте `Apps → USB → BadUSB MSC`, щоб запускати BadUSB разом з ізольованим диском FAT16 USB Mass Storage.
-- У налаштуваннях задайте `Connection`, `Keyboard Layout (global)` (`.kl`), `Storage Name`, USB-дескриптори (`Set Manufacturer/Product Name`) або параметри BLE.
-- Керуйте файлами на ізольованому диску FAT16 через вбудований файловий менеджер; дані застосунку зберігаються у `/ext/apps_data/badusb_msc`.
+<p class="ul-pack-manual-src">Коротку інструкцію складено за <a href="https://github.com/ZombieDolphin/BadUSB_MSC" target="_blank" rel="noopener">оригінальною документацією</a>.</p>
+
+- Розмістіть DuckyScript-скрипти `.txt` у `/ext/badusb` і відкрийте `Apps → USB → BadUSB MSC`, щоб запустити HID-клавіатуру разом із постійним віртуальним диском FAT16 на 8 МіБ (`drive.img`, мітка `BADUSBMSC` у Windows).
+- У `BadUSB` виберіть скрипт і налаштуйте розкладку клавіатури (55 розкладок `.kl` встановлюються автоматично без перезапису власних), USB-ідентифікатори або транспорт USB/BLE HID (MSC-диск працює лише через USB).
+- У `Files` переглядайте й керуйте локальними файлами на ізольованому томі FAT16; дані застосунку зберігаються в `/ext/apps_data/badusb_msc`.
+- Безпечно виймайте `BADUSBMSC` на хості перед закриттям застосунку або від'єднанням USB, щоб уникнути пошкодження віртуального диска.
 
 ## Примітки пакету
 
@@ -38,7 +41,11 @@ original: ["https://github.com/ZombieDolphin/BadUSB_MSC", "https://github.com/xM
 
 ## Як отримати
 
-Попередньо встановлено у збірці Unleashed e. Щоб додати до стандартної збірки або збірки c, завантажте пакет Extra із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у збірці Unleashed <span class="ul-build-tag ul-build-e">e</span>. Щоб додати до **стандартної** збірки або збірки <span class="ul-build-tag ul-build-c">c</span>, завантажте пакет Extra із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

@@ -17,6 +17,8 @@ original: ["https://github.com/zinongli/KeyCopier", "https://github.com/xMasterX
 
 Mesure, enregistre et visualise les profondeurs de taillage de clés à goupilles pour les profils de serrures courants.
 
+![Capture d'écran de Key Copier sur Flipper Zero](/pack/screens/key_copier.png)
+
 | | |
 |---|---|
 | **Pack** | Pack Extra |
@@ -28,12 +30,19 @@ Mesure, enregistre et visualise les profondeurs de taillage de clés à goupille
 
 ## Utilisation
 
-- Ouvrez `Apps → Tools → Key Copier`, consultez `Help` ou `Video Instruction` si besoin, et choisissez le profil de votre serrure via `Select Key Format`.
-- Sélectionnez `Measure` pour relever et visualiser les profondeurs de taillage des goupilles, puis utilisez `Save` ou `Load` pour enregistrer et rouvrir vos profils de clés.
+<p class="ul-pack-manual-src">Instructions résumées depuis la <a href="https://github.com/zinongli/KeyCopier" target="_blank" rel="noopener">documentation officielle du dépôt</a>.</p>
+
+- Ouvrez `Apps → Tools → Key Copier`, consultez `Help` ou `Video Instruction` si besoin, et choisissez un profil de clé simple ou double face (y compris automobile) dans `Select Key Format`.
+- Sélectionnez `Measure`, posez votre clé physique directement sur l'écran du Flipper alignée sur le contour (fermez un œil pour réduire la parallaxe) et ajustez la profondeur de chaque goupille.
+- Utilisez `Save` et `Load` pour enregistrer et rouvrir les profils de taillage mesurés.
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed e. Pour l'ajouter à un build par défaut ou c, téléchargez le pack Extra depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed <span class="ul-build-tag ul-build-e">e</span>. Pour l'ajouter à un build **par défaut** ou <span class="ul-build-tag ul-build-c">c</span>, téléchargez le pack Extra depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

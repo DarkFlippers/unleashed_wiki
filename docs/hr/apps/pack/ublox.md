@@ -17,6 +17,8 @@ original: ["https://github.com/liamhays/ublox", "https://github.com/xMasterX/all
 
 Aplikacija za prikaz i zapisivanje podataka s u-blox GPS modula putem I2C sučelja.
 
+![Snimka zaslona aplikacije u-blox GPS na Flipper Zero](/pack/screens/ublox.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Extra |
@@ -28,13 +30,20 @@ Aplikacija za prikaz i zapisivanje podataka s u-blox GPS modula putem I2C sučel
 
 ## Kako koristiti
 
-- Otvorite `Apps → GPIO → GPS → u-blox GPS` i provjerite `Wiring` za spajanje u-blox GPS modula na I2C (`C0` SCL / `C1` SDA).
-- Odaberite `Data Display` za telemetriju uživo, `Sync Time to GPS` za usklađivanje sata Flippera ili podesite `Refresh Rate`, `Display Mode`, `Platform Model` i `Odo Mode`.
-- Snimljeni GPS tragovi spremaju se u `.kml` formatu.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/liamhays/ublox" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Spojite u-blox GPS (UBX v15+, npr. SAM-M8Q, NEO-M9N, MAX-M10S) putem I2C-a: `3V3` (crvena), `GND` (crna), `C1` `SDA` (plava) i `C0` `SCL` (žuta).
+- Otvorite `Apps → GPIO → GPS → u-blox GPS` i odaberite `Data Display` za telemetriju uživo (`Handheld` potpuni prikaz ili `Car` s velikim fontom, koristeći metričke/imperijalne jedinice Flippera).
+- Pritisnite `Right` na zaslonu podataka za uključivanje/isključivanje `.kml` bilježenja trase, ili koristite `Sync Time to GPS` iz izbornika za podešavanje sata Flippera.
+- Podesite `Refresh Rate`, `Display Mode`, `Platform Model` i `Odo Mode` u aplikaciji (provjerite `Wiring` u bilo kojem trenutku za raspored pinova).
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

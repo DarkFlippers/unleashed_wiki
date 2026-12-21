@@ -17,6 +17,8 @@ original: ["https://github.com/xMasterX/all-the-plugins/tree/dev/base_pack/music
 
 Reproducirajte chiptune melodije u Flipper Music Format (.fmf) sa SD kartice putem zvučnika.
 
+![Snimka zaslona aplikacije Music Player na Flipper Zero](/pack/screens/music_player.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Base |
@@ -32,7 +34,11 @@ Reproducirajte chiptune melodije u Flipper Music Format (.fmf) sa SD kartice put
 
 ## Kako preuzeti
 
-Predinstalirano u zadanoj Unleashed inačici i e inačici. Za zasebnu instalaciju preuzmite paket Base iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u **zadanoj** Unleashed inačici i <span class="ul-build-tag ul-build-e">e</span> inačici. Za zasebnu instalaciju preuzmite paket Base iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

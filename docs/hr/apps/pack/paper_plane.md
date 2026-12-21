@@ -17,6 +17,8 @@ original: ["https://github.com/Larry-the-Pig/flipper-plane", "https://github.com
 
 Vodite papirnati avion kroz prepreke za postizanje najvišeg rezultata.
 
+![Snimka zaslona aplikacije Paper Plane na Flipper Zero](/pack/screens/paper_plane.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Extra |
@@ -35,7 +37,11 @@ Vodite papirnati avion kroz prepreke za postizanje najvišeg rezultata.
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

@@ -17,6 +17,8 @@ original: ["https://github.com/jsammarco/FlipIRFreq", "https://github.com/xMaste
 
 Sendet Infrarotsignale im Trägerfrequenz- oder Niederfrequenz-Pulsmodus als Burst- oder Dauerausgabe.
 
+![FlipIRFreq-Screenshot auf dem Flipper Zero](/pack/screens/flipirfreq.png)
+
 | | |
 |---|---|
 | **Pack** | Extra-Pack |
@@ -28,9 +30,12 @@ Sendet Infrarotsignale im Trägerfrequenz- oder Niederfrequenz-Pulsmodus als Bur
 
 ## Verwendung
 
-- Öffne `Apps → Infrared → FlipIRFreq` und wähle den Träger- oder Niederfrequenz-Impulsmodus.
-- Stelle Frequenz, Tastverhältnis sowie Burst- oder Dauerausgabe ein und sende über internes IR oder GPIO `A7` (Pin 2).
-- Einstellungen werden in `/ext/apps_data/flipirfreq/flipirfreq.settings` gespeichert.
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/jsammarco/FlipIRFreq" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Öffne `Apps → Infrared → FlipIRFreq` und stelle `Signal Type` auf `CARR` (`10 kHz`–`1 MHz`) oder `PULSE` (`10.0 Hz`–`500.0 Hz`).
+- Stelle `Frequency` mit `Left`/`Right` ein (`CARR`: Tippen ±`100 Hz`, Halten ±`1 kHz`; `PULSE`: Tippen ±`0.1 Hz`, Halten ±`1.0 Hz`), dazu `Duty Cycle` (`1%`–`99%`) und `Burst Time` (`1 ms`–`5000 ms` in `BURST` vs. `CONT`).
+- Wähle `IR Output` (`AUTO`, `INT` oder `EXT` an GPIO `PA7` Pin 2) und aktiviere `Transmit` (wechselt während des Sendens auf `STOP`).
+- Einstellungen bleiben über Neustarts hinweg in `/ext/apps_data/flipirfreq/flipirfreq.settings` gespeichert.
 
 ## Pack-Hinweise
 
@@ -38,7 +43,11 @@ Sendet Infrarot im Trägerfrequenz- oder Niederfrequenz-Pulsmodus mit einstellba
 
 ## Bezug & Installation
 
-Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder <span class="ul-build-tag ul-build-c">c</span>-Build hinzuzufügen, das Extra-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

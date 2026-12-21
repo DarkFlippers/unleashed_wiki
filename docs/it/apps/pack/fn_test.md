@@ -17,6 +17,8 @@ original: ["https://github.com/polarikus/flipper-zero_fn_tester", "https://githu
 
 Tester per memorie fiscali (FN/FN-M) dei registratori di cassa russi.
 
+![Screenshot di FN Tester su Flipper Zero](/pack/screens/fn_test.png)
+
 | | |
 |---|---|
 | **Pacchetto** | Pacchetto Extra |
@@ -28,8 +30,12 @@ Tester per memorie fiscali (FN/FN-M) dei registratori di cassa russi.
 
 ## Come usarla
 
-- Apri `Apps → GPIO → Testers → FN Tester` e segui lo schema di cablaggio sullo schermo per collegare un'unità fiscale FN/FN-M via UART (`TX` 13 / `RX` 14) o LPUART (`C0`/`C1`).
-- Ispeziona sullo schermo identità dell'unità, stato fiscale e contatori complessivi; le impostazioni vengono salvate in `/ext/apps_data/fn_test/settings.txt`.
+<p class="ul-pack-manual-src">Note d'uso riassunte dalla <a href="https://github.com/polarikus/flipper-zero_fn_tester" target="_blank" rel="noopener">documentazione originale</a>.</p>
+
+- Collega un modulo fiscale FN/FN-M alla UART di Flipper: `TX` (pin 13), `RX` (pin 14), `GND` e `+3.3V` (oppure LPUART `C0`/`C1`); il rilevamento espansioni è disattivato in esecuzione mentre il logging USB resta attivo.
+- Apri `Apps → GPIO → Testers → FN Tester` (scegli EN/RU al primo avvio o da `Language / Язык`; salvato in `/ext/apps_data/fn_test/settings.txt`) e consulta lo schema pinout integrato se necessario.
+- Leggi seriale FN, stato del ciclo di vita, numeri di turno/scontrino, stato OFD, versioni FFD, tipo MGM o produzione, memoria residua 5 anni/30 giorni e flag di avviso.
+- Naviga i risultati con `Up`/`Down` (righe), `Left`/`Right` (pagine o pulsanti di conferma), `OK` (apri/conferma) e `Back` (indietro); la cancellazione di un drive di test MGM (`60 16`) richiede conferma e non è interrompibile (~30 s).
 
 ## Note del pacchetto
 
@@ -37,7 +43,11 @@ Tester da banco via UART per memorie fiscali (FN/FN-M) dei registratori di cassa
 
 ## Come ottenerla
 
-Preinstallata nella build e di Unleashed. Per aggiungerla a una build predefinita o c, scarica il pacchetto Extra dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build <span class="ul-build-tag ul-build-e">e</span> di Unleashed. Per aggiungerla a una build **predefinita** o <span class="ul-build-tag ul-build-c">c</span>, scarica il pacchetto Extra dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

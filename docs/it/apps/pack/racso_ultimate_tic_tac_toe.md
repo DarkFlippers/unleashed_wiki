@@ -17,6 +17,8 @@ original: ["https://games.by.rac.so/flipper-zero", "https://github.com/xMasterX/
 
 Ultimate Tic-Tac-Toe: gioca su una grande griglia in cui ogni casella è a sua volta una partita di Tris!
 
+![Screenshot di Ultimate Tic-Tac-Toe su Flipper Zero](/pack/screens/racso_ultimate_tic_tac_toe.png)
+
 | | |
 |---|---|
 | **Pacchetto** | Pacchetto Extra |
@@ -35,7 +37,11 @@ Ultimate Tic-Tac-Toe: gioca su una grande griglia in cui ogni casella è a sua v
 
 ## Come ottenerla
 
-Preinstallata nella build e di Unleashed. Per aggiungerla a una build predefinita o c, scarica il pacchetto Extra dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build <span class="ul-build-tag ul-build-e">e</span> di Unleashed. Per aggiungerla a una build **predefinita** o <span class="ul-build-tag ul-build-c">c</span>, scarica il pacchetto Extra dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

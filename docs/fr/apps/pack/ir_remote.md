@@ -17,6 +17,8 @@ original: ["https://github.com/Hong5489/ir_remote", "https://github.com/xMasterX
 
 Associe n'importe quel bouton de télécommande infrarouge à chaque bouton du D-pad du Flipper, offrant une autre manière d'utiliser le Flipper comme télécommande IR.
 
+![Capture d'écran de IR Remote sur Flipper Zero](/pack/screens/ir_remote.png)
+
 | | |
 |---|---|
 | **Pack** | Pack Extra |
@@ -28,9 +30,11 @@ Associe n'importe quel bouton de télécommande infrarouge à chaque bouton du D
 
 ## Utilisation
 
-- Placez des fichiers `.txt` de mappage de boutons dans `/ext/infrared/remote` sur la carte SD.
-- Ouvrez `Apps → Infrared → IR Remote`, sélectionnez un mappage et appuyez ou maintenez les boutons du D-pad pour envoyer les signaux IR/RAW associés.
-- Prend en charge l'alimentation GPIO 5V (`pin 1`) avec un émetteur IR externe.
+<p class="ul-pack-manual-src">Instructions résumées depuis la <a href="https://github.com/Hong5489/ir_remote" target="_blank" rel="noopener">documentation officielle du dépôt</a>.</p>
+
+- Placez vos fichiers de correspondance `.txt` dans `/ext/infrared/remote` (ou `/ext/ir_remote`) : `REMOTE: /ext/infrared/<file>.ir` avec noms de signaux courts (`UP`/`DOWN`/`LEFT`/`RIGHT`/`OK`/`BACK`) et longs (`UPHOLD`..`OKHOLD`).
+- Ajoutez `REPEATSIGNAL: false` pour désactiver la répétition au maintien, séparez jusqu'à 11 télécommandes dans un fichier par des lignes vides et choisissez en option IR interne ou externe (`5V` broche 1 pris en charge).
+- Ouvrez `Apps → Infrared → IR Remote`, choisissez une configuration `.txt`, appuyez/maintenez les boutons pour émettre et maintenez `Back` pour quitter.
 
 ## Notes du pack
 
@@ -38,7 +42,11 @@ améliorations par friebel : option maintien et prise en charge RAW par d4ve10.
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed e. Pour l'ajouter à un build par défaut ou c, téléchargez le pack Extra depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed <span class="ul-build-tag ul-build-e">e</span>. Pour l'ajouter à un build **par défaut** ou <span class="ul-build-tag ul-build-c">c</span>, téléchargez le pack Extra depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

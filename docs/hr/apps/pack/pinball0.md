@@ -17,6 +17,8 @@ original: ["https://github.com/rdefeo/pinball0", "https://github.com/xMasterX/al
 
 Igrivi stolni fliper s ručicama, odbojnicima i praćenjem najboljeg rezultata.
 
+![Snimka zaslona aplikacije Pinball0 na Flipper Zero](/pack/screens/pinball0.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Extra |
@@ -29,13 +31,20 @@ Igrivi stolni fliper s ručicama, odbojnicima i praćenjem najboljeg rezultata.
 
 ## Kako koristiti
 
-- Otvorite `Apps → Games → Arcade → Pinball0` za pokretanje stolnog flipera.
-- Koristite D-pad i `OK` za ispaljivanje kuglice, pokretanje ručica i pogađanje odbojnika za bodove.
-- Nadmašite svoj najbolji rezultat kroz runde i pritisnite `Back` za izlaz.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/rdefeo/pinball0" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Otvorite `Apps → Games → Arcade → Pinball0` i odaberite stol (zadani i prilagođeni JSON stolovi nalaze se u `/apps_assets/pinball0/tables`).
+- Kontrole: `OK` ispaljuje lopticu, `Left`/`Right` pokreću fliper poluge, `Back` vraća u izbornik ili izlazi, a `Up` trese stol (najviše 1/s; treći udarac izaziva tilt i gubitak loptice kada je `tilt_detect` uključen).
+- Odaberite `SETTINGS` (zadnja stavka na popisu stolova) za podešavanje zvuka, LED-a, vibracije i Debug načina (`Up`/`Down` za kretanje, `OK` za prebacivanje; sprema se u `/data/.pinball0.conf`).
+- Izbornik automatski izlazi nakon ~2 minute neaktivnosti radi uštede baterije.
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

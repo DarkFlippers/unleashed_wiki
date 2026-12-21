@@ -30,13 +30,19 @@ original: ["https://github.com/lomalkin/flipper-zero-apps/blob/-/flipper_share",
 
 ## Как пользоваться
 
-- На принимающем Flipper откройте `Apps → Sub-GHz → Flipper Share` и выберите `Receive`.
-- На отправляющем Flipper выберите `Send`, укажите файл и нажмите `OK`, чтобы начать передачу по Sub-GHz.
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/lomalkin/flipper-zero-apps/blob/-/flipper_share" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
+- На принимающем Flipper откройте `Apps → Sub-GHz → Flipper Share` и выберите `Receive`; на отправляющем выберите `Send`, укажите файл и нажмите `OK`.
+- Передаёт любые файлы без внешнего оборудования через встроенный CC1101 на скорости ~700 Б/с по возобновляемому протоколу с проверкой целостности; поддерживает широковещательную передачу сразу на несколько приёмников.
 - Дождитесь завершения проверки MD5; принятые файлы сохраняются в `/ext/inbox/`.
 
 ## Как установить
 
-Предустановлено в стандартной сборке Unleashed и сборке e. Для отдельной установки скачайте Base-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в **стандартной** сборке Unleashed и сборке <span class="ul-build-tag ul-build-e">e</span>. Для отдельной установки скачайте Base-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

@@ -31,13 +31,19 @@ original: ["https://github.com/Xorboo/root-of-life", "https://github.com/xMaster
 
 ## Как пользоваться
 
-- Откройте `Apps → Games → Simulation → Roots of Life`, чтобы начать медитативную головоломку с ростом корней.
-- Взаимодействуйте с плитками крестовиной и `OK`, проходя каждый этап в своём темпе.
-- Нажмите `Back` для выхода.
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/Xorboo/root-of-life" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
+- Откройте `Apps → Games → Simulation → Roots of Life` и нажмите `OK`, чтобы начать дзен-головоломку по выращиванию корней.
+- Перемещайте фрагменты корней 3×3 крестовиной (`✔️` или `❌` справа вверху показывает допустимость стыковки) и собирайте вращающиеся капли воды за бонусные очки.
+- Нажмите `OK`, чтобы установить подходящий фрагмент или перебросить неподходящий (перебросы ограничены, их исчерпание завершает игру); `Back` — выход.
 
 ## Как установить
 
-Предустановлено в сборке Unleashed e. Чтобы добавить в стандартную сборку или сборку c, скачайте Extra-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в сборке Unleashed <span class="ul-build-tag ul-build-e">e</span>. Чтобы добавить в **стандартную** сборку или сборку <span class="ul-build-tag ul-build-c">c</span>, скачайте Extra-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

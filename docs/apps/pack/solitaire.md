@@ -31,13 +31,20 @@ Klondike Solitaire card game.
 
 ## How to use
 
-- Open `Apps → Games → Board → Solitaire` to deal a Klondike game.
-- Move across piles with the D-pad and press `OK` to pick up or place cards onto alternating columns and suit foundations.
-- Trigger Auto-Solve once all tableau cards are face up to complete the deck and view your solve time.
+<p class="ul-pack-manual-src">Usage notes distilled from the <a href="https://github.com/doofy-dev/flipper_solitaire" target="_blank" rel="noopener">upstream documentation</a>.</p>
+
+- Open `Apps → Games → Board → Solitaire` to deal a Klondike game and track your solve time.
+- Navigate piles with the D-pad and press `OK` to pick up or place cards (alternating descending columns, ascending suit foundations).
+- Hold any arrow to jump to the furthest pile in that direction, hold `OK` to auto-send a card to a foundation, and hold `Back` to exit.
+- Use Auto-Solve once all tableau cards are flipped face up to finish the deck automatically.
 
 ## How to get it
 
-Preinstalled in the default Unleashed build and the e build. To install separately, download the Base pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the **default** Unleashed build and the <span class="ul-build-tag ul-build-e">e</span> build. To install separately, download the Base pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

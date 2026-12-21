@@ -17,6 +17,8 @@ original: ["https://github.com/mtoolstec/flipper-mtools", "https://github.com/xM
 
 Outils pour tags magiques MIFARE Classic, Ultralight et ISO 15693.
 
+![Capture d'écran de MTools sur Flipper Zero](/pack/screens/mtools.png)
+
 | | |
 |---|---|
 | **Pack** | Pack Extra |
@@ -35,7 +37,11 @@ Outils pour tags magiques MIFARE Classic, Ultralight et ISO 15693.
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed e. Pour l'ajouter à un build par défaut ou c, téléchargez le pack Extra depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed <span class="ul-build-tag ul-build-e">e</span>. Pour l'ajouter à un build **par défaut** ou <span class="ul-build-tag ul-build-c">c</span>, téléchargez le pack Extra depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

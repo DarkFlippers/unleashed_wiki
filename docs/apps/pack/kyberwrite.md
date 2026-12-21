@@ -17,6 +17,8 @@ original: ["https://github.com/spandox2/KyberWrite", "https://github.com/xMaster
 
 Program EM4x05 tubes as Disney Galaxy's Edge kyber crystals.
 
+![KyberWrite screenshot on Flipper Zero](/pack/screens/kyberwrite.png)
+
 | | |
 |---|---|
 | **Pack** | Extra Pack |
@@ -28,8 +30,11 @@ Program EM4x05 tubes as Disney Galaxy's Edge kyber crystals.
 
 ## How to use
 
-- Open `Apps → RFID → KyberWrite` and hold an EM4x05 tube against the Flipper Zero's 125 kHz RFID antenna.
-- Choose `Read Crystal` to inspect a crystal, `Quick Change (color)` to switch its color code, or `Full Init (new chip)` to initialize a new chip.
+<p class="ul-pack-manual-src">Usage notes distilled from the <a href="https://github.com/spandox2/KyberWrite" target="_blank" rel="noopener">upstream documentation</a>.</p>
+
+- Open `Apps → RFID → KyberWrite` to program blank `EM4x05` RFID tubes (including `FDX-B` animal chips) as Disney Galaxy's Edge kyber crystals.
+- Hold the tube flat against the back of the Flipper centered over the top teardrop-shaped `125 kHz` RFID coil, and keep it completely still during writes to prevent block-write failures.
+- Choose `Full Init (new chip)` on blank chips (writes all 13 blocks), `Quick Change (color)` on formatted crystals (writes address 6 only), or `Read Crystal` to inspect.
 
 ## Pack notes
 
@@ -37,7 +42,11 @@ Read/write Disney Galaxy's Edge lightsaber kyber crystals (EM4x05).
 
 ## How to get it
 
-Preinstalled in the Unleashed e build. To add it to a default or c build, download the Extra pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the Unleashed <span class="ul-build-tag ul-build-e">e</span> build. To add it to a **default** or <span class="ul-build-tag ul-build-c">c</span> build, download the Extra pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

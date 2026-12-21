@@ -28,9 +28,12 @@ Script BadUSB e archiviazione di massa USB isolata.
 
 ## Come usarla
 
-- Metti gli script Ducky `.txt` in `/ext/badusb` e apri `Apps → USB → BadUSB MSC` per eseguire BadUSB insieme a un'unità USB Mass Storage FAT16 isolata.
-- Imposta `Connection`, `Keyboard Layout (global)` (`.kl`), `Storage Name`, i descrittori USB (`Set Manufacturer/Product Name`) o le opzioni BLE nelle impostazioni.
-- Gestisci i file sull'unità FAT16 isolata tramite il file manager integrato; i dati dell'app risiedono in `/ext/apps_data/badusb_msc`.
+<p class="ul-pack-manual-src">Note d'uso riassunte dalla <a href="https://github.com/ZombieDolphin/BadUSB_MSC" target="_blank" rel="noopener">documentazione originale</a>.</p>
+
+- Posiziona i payload DuckyScript `.txt` in `/ext/badusb` e apri `Apps → USB → BadUSB MSC` per usare una tastiera HID insieme a un disco virtuale FAT16 persistente da 8 MiB (`drive.img`, etichettato `BADUSBMSC` su Windows).
+- Usa `BadUSB` per scegliere uno script e configurare layout tastiera (55 layout `.kl` autoinstallati senza sovrascrivere quelli personalizzati), identità USB o trasporto HID USB/BLE (il disco MSC funziona solo via USB).
+- Usa `Files` per sfogliare e gestire i file locali sul volume FAT16 isolato; i dati dell'app risiedono in `/ext/apps_data/badusb_msc`.
+- Espelli in sicurezza `BADUSBMSC` sull'host prima di chiudere l'app o scollegare il cavo USB per evitare di corrompere il disco virtuale.
 
 ## Note del pacchetto
 
@@ -38,7 +41,11 @@ Dispositivo composito USB HID BadUSB + unità USB Mass Storage FAT16 isolata con
 
 ## Come ottenerla
 
-Preinstallata nella build e di Unleashed. Per aggiungerla a una build predefinita o c, scarica il pacchetto Extra dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build <span class="ul-build-tag ul-build-e">e</span> di Unleashed. Per aggiungerla a una build **predefinita** o <span class="ul-build-tag ul-build-c">c</span>, scarica il pacchetto Extra dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

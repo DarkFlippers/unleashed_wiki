@@ -17,6 +17,8 @@ original: ["https://github.com/molodos/dcf77-clock-spoof", "https://github.com/x
 
 Simula un segnale orario DCF77 con orario selezionabile sull'antenna RFID e sul pin GPIO A4.
 
+![Screenshot di DCF77 Clock Spoof su Flipper Zero](/pack/screens/dcf77_clock_spoof.png)
+
 | | |
 |---|---|
 | **Pacchetto** | Pacchetto Extra |
@@ -29,8 +31,12 @@ Simula un segnale orario DCF77 con orario selezionabile sull'antenna RFID e sul 
 
 ## Come usarla
 
-- Apri `Apps → Tools → Clocks → DCF77 Clock Spoof` e imposta l'orario che vuoi trasmettere.
-- Avvicina un orologio radiocontrollato DCF77 all'antenna RFID di Flipper Zero, oppure preleva il segnale spoofato sul pin GPIO `A4 (pin 4)`.
+<p class="ul-pack-manual-src">Note d'uso riassunte dalla <a href="https://github.com/molodos/dcf77-clock-spoof" target="_blank" rel="noopener">documentazione originale</a>.</p>
+
+- Apri `Apps → Tools → Clocks → DCF77 Clock Spoof`; posiziona un orologio DCF77 entro `50 cm` dall'antenna RFID (sincronizza in 2–5 min), oppure usa il segnale PWM a `77.5 kHz` su GPIO `A4` (pin 4).
+- Controlli predefiniti: `OK` attiva/disattiva il lampeggio LED, `Up`/`Down` alterna tra `CEST` (ora legale) e `CET` e `Left`/`Right` entra in modalità modifica.
+- Controlli in modifica: `Left`/`Right` seleziona ore/minuti/secondi, `Up`/`Down` regola il valore (aggiorna la data in overflow), `OK` salva e `Back` annulla.
+- Per l'uscita GPIO `A4`, collega un'antenna in ferrite tramite una resistenza da `330 Ω` e un condensatore verso `GND` (o un piccolo cicalino/auricolare); mantieni una portata ridotta per test locali.
 
 ## Note del pacchetto
 
@@ -38,7 +44,11 @@ fork di dcf77-clock-sync.
 
 ## Come ottenerla
 
-Preinstallata nella build e di Unleashed. Per aggiungerla a una build predefinita o c, scarica il pacchetto Extra dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build <span class="ul-build-tag ul-build-e">e</span> di Unleashed. Per aggiungerla a una build **predefinita** o <span class="ul-build-tag ul-build-c">c</span>, scarica il pacchetto Extra dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

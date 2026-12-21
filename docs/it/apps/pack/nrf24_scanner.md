@@ -17,6 +17,8 @@ original: ["https://github.com/vad7/nrf24scan", "https://github.com/xMasterX/all
 
 Scansiona i canali 2,4 GHz con nRF24L01+ per scoprire dispositivi wireless attivi e registrarne gli indirizzi.
 
+![Screenshot di NRF24 Scanner su Flipper Zero](/pack/screens/nrf24_scanner.png)
+
 | | |
 |---|---|
 | **Pacchetto** | Pacchetto Extra |
@@ -28,13 +30,20 @@ Scansiona i canali 2,4 GHz con nRF24L01+ per scoprire dispositivi wireless attiv
 
 ## Come usarla
 
-- Collega un modulo radio nRF24L01+ alla SPI di Flipper (`A7` MOSI, `A6` MISO, `B3` SCK, `A4` CS), `B2` (pin 6) e 5V (pin 1) se necessario.
-- Apri `Apps → GPIO → NRF24 → NRF24 Scanner` per scansionare i canali a 2.4 GHz alla ricerca di trasmettitori nRF24 attivi.
-- Gli indirizzi rilevati vengono salvati come file `.txt` in `/ext/nrf24scan`.
+<p class="ul-pack-manual-src">Note d'uso riassunte dalla <a href="https://github.com/vad7/nrf24scan" target="_blank" rel="noopener">documentazione originale</a>.</p>
+
+- Collega un modulo nRF24L01+ ai GPIO di Flipper: `2/A7`→MOSI, `3/A6`→MISO, `4/A4`→CSN, `5/B3`→SCK, `6/B2`→CE, `8/GND`→GND, `9/3V3`→VCC (lascia IRQ scollegato; aggiungi un condensatore da 3.3–10 µF tra VCC/GND se instabile).
+- Apri `Apps → GPIO → NRF24 → NRF24 Scanner`: parte in modalità `sniff` cercando pacchetti Enhanced ShockBurst validi o grezzi (payload RAW max 23 byte).
+- Usa `Up`/`Down` per navigare i menu, `Left`/`Right` per regolare impostazioni (CRC 1/2 byte, ESB, payload minimo) o vista elenco, `OK` breve per scegliere modalità e `OK` lungo per azioni secondarie.
+- Gli indirizzi rilevati e i log vengono salvati come file `.txt` in `/ext/nrf24scan` e possono essere ritrasmessi.
 
 ## Come ottenerla
 
-Preinstallata nella build e di Unleashed. Per aggiungerla a una build predefinita o c, scarica il pacchetto Extra dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build <span class="ul-build-tag ul-build-e">e</span> di Unleashed. Per aggiungerla a una build **predefinita** o <span class="ul-build-tag ul-build-c">c</span>, scarica il pacchetto Extra dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

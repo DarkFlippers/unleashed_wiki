@@ -17,6 +17,8 @@ original: ["https://github.com/nostrumuva/secret_toggle.git", "https://github.co
 
 Igra prebacivanja stanja kvadratića.
 
+![Snimka zaslona aplikacije Secret Toggle na Flipper Zero](/pack/screens/secret_toggle.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Extra |
@@ -27,13 +29,19 @@ Igra prebacivanja stanja kvadratića.
 
 ## Kako koristiti
 
-- Otvorite `Apps → Games → Secret Toggle` za početak slagalice prebacivanja kvadrata.
-- Pomičite se po mreži pomoću D-pada i pritisnite `OK` za prebacivanje stanja kvadrata.
-- Pritisnite `Back` za izlaz.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/nostrumuva/secret_toggle.git" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Otvorite `Apps → Games → Secret Toggle` za pokretanje slagalice prebacivanja polja kroz 10 razina.
+- Krećite se mrežom pomoću D-pada i pritisnite `OK` za prebacivanje kvadrata (neki su kvadrati međusobno povezani).
+- Posvijetlite sve kvadrate za prolazak svake razine i dovršite 10. razinu za pobjedu; pritisnite `Back` za izlaz.
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

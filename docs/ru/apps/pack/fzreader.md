@@ -17,6 +17,8 @@ original: ["https://github.com/Leptopt1los/fzreader", "https://github.com/xMaste
 
 Читалка электронных книг в формате EPUB.
 
+![Скриншот FZReader на Flipper Zero](/pack/screens/fzreader.png)
+
 | | |
 |---|---|
 | **Пак** | Extra-пак |
@@ -28,8 +30,12 @@ original: ["https://github.com/Leptopt1los/fzreader", "https://github.com/xMaste
 
 ## Как пользоваться
 
-- Поместите книги `.epub` на SD-карту, затем откройте `Apps → Tools → FZReader` и выберите книгу (поддерживаются латиница и кириллица).
-- Меняйте размер шрифта или переходите по главам/страницам во время чтения; позиция сохраняется автоматически в `/ext/apps_data/fzreader/state.txt`.
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/Leptopt1los/fzreader" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
+- Поместите незашифрованные книги `.epub` на SD-карту, затем откройте `Apps → Tools → FZReader` и выберите книгу (поддерживаются латиница и кириллица; без ZIP64, изображений и таблиц).
+- Управление чтением: `Left`/`Right` листает страницы, удержание `Up`/`Down` меняет размер шрифта, `OK` открывает инфо о книге и переход к странице, `Back` выбирает другую книгу, удержание `Back` сохраняет позицию и выходит.
+- На экране перехода нажимайте `Left`/`Right` для шага на 1 страницу или удерживайте для ускорения (`1`→`2`→`4`→...→`64` стр.), `OK` — перейти, `Back` — отмена, удержание `Back` — сохранить и выйти.
+- Позиция чтения и размер шрифта сохраняются в `/ext/apps_data/fzreader/state.txt`; последняя книга открывается автоматически, если путь и размер файла не изменились.
 
 ## Заметки пака
 
@@ -37,7 +43,11 @@ original: ["https://github.com/Leptopt1los/fzreader", "https://github.com/xMaste
 
 ## Как установить
 
-Предустановлено в сборке Unleashed e. Чтобы добавить в стандартную сборку или сборку c, скачайте Extra-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в сборке Unleashed <span class="ul-build-tag ul-build-e">e</span>. Чтобы добавить в **стандартную** сборку или сборку <span class="ul-build-tag ul-build-c">c</span>, скачайте Extra-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

@@ -17,6 +17,8 @@ original: ["https://www.wolfror.com/products/netcalculator-for-flipper-zero", "h
 
 Calculadora sin conexión de subredes IPv4 VLSM.
 
+![Captura de pantalla de Net Calculator en Flipper Zero](/pack/screens/net_calculator.png)
+
 | | |
 |---|---|
 | **Paquete** | Paquete Extra |
@@ -28,8 +30,12 @@ Calculadora sin conexión de subredes IPv4 VLSM.
 
 ## Cómo usarla
 
-- Abre `Apps → Tools → Net Calculator` y usa `Add host request` para indicar el número de hosts requeridos por cada subred.
-- Selecciona `Calculate` para calcular subredes IPv4 VLSM, o elige `Reset` para borrar todas las solicitudes.
+<p class="ul-pack-manual-src">Instrucciones resumidas de la <a href="https://github.com/WolfRorDev/Net-Calculator-for-Flipper-Zero" target="_blank" rel="noopener">documentación original</a>.</p>
+
+- Abre `Apps → Tools → Net Calculator`, fija la `IP` de la red padre (4 octetos decimales, normalizada automáticamente a dirección de red) y `Prefix` (`/8` a `/30`).
+- Selecciona `Add host request` para añadir hasta 16 conteos de hosts por subred (ordenados automáticamente de mayor a menor con detección de desbordamiento).
+- Abre `Requests` (`Up`/`Down` para elegir, `OK` para eliminar) para editar la lista o elige `Reset` para borrar todas las entradas.
+- Selecciona `Calculate` para calcular sin conexión direcciones de red IPv4 VLSM, primer/último host utilizable y broadcast.
 
 ## Notas del paquete
 
@@ -37,7 +43,11 @@ Calculadora de redes y subredes IP.
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación e de Unleashed. Para añadirla a una compilación estándar o c, descarga el paquete Extra desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación <span class="ul-build-tag ul-build-e">e</span> de Unleashed. Para añadirla a una compilación **estándar** o <span class="ul-build-tag ul-build-c">c</span>, descarga el paquete Extra desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

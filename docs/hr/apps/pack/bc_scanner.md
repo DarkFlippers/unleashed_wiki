@@ -27,12 +27,20 @@ Emulira čitač crtičnih kodova za testiranje blagajni. Zašto kupovati skener 
 
 ## Kako koristiti
 
-- Spojite Flipper Zero na blagajnu ili računalo putem USB-a (ili `UART (TX 13 / RX 14)`), zatim otvorite `Apps → USB → BarCode ScannerE`.
-- Odaberite ili unesite vrijednosti barkoda na zaslonu za slanje emuliranih očitanja skenera radi POS testiranja.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/polarikus/flipper-zero_bc_scanner_emulator" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Spojite Flipper putem USB-a (emulira COM priključak na `19200` bauda) ili `UART (TX 13 / RX 14)`, zatim otvorite `Apps → USB → BarCode ScannerE`.
+- Za rad s datotekama spremite obične tekstualne barkodove (uključujući kontrolne znakove GS1/GS) s nastavkom `.bc` u `/ext/bcscanner`.
+- Odaberite `.bc` datoteku i pritisnite `Run` za prijenos dok zaslon ne dosegne `100%`; ponovno pritisnite `Run` za ponovno slanje ili `Back` za izlaz.
+- Podržava i prateću Android aplikaciju (`flipper-zero_bc_scanner_emulator-Android-app`) koja kamerom telefona skenira barkodove/QR kodove i prosljeđuje ih putem BLE RPC-a bez `.bc` datoteka.
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

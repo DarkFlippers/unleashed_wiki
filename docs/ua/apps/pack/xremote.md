@@ -17,6 +17,8 @@ original: ["https://github.com/leedave/flipper-zero-cross-remote", "https://gith
 
 Надсилання кількох команд одним натисканням.
 
+![Скриншот Cross Remote на Flipper Zero](/pack/screens/xremote.png)
+
 | | |
 |---|---|
 | **Пакет** | Extra Pack |
@@ -28,10 +30,12 @@ original: ["https://github.com/leedave/flipper-zero-cross-remote", "https://gith
 
 ## Як користуватися
 
-- Відкрийте `Apps → Infrared → Cross Remote` і виберіть `New Command Chain`, щоб створити багатокроковий макрос.
-- Додайте кроки `Infrared` (`.ir` із `/ext/infrared`), `SubGhz` (`.sub`) і `Pause`, налаштуйте `Set Timing` та натисніть `Save`.
-- Використовуйте `Run Saved Command` або `Edit / Delete Command`, щоб запускати й редагувати макроси в `/ext/apps_data/xremote`.
-- Підтримується живлення 5V GPIO (`pin 1`) під час передачі через зовнішні ІЧ- або Sub-GHz модулі.
+<p class="ul-pack-manual-src">Коротку інструкцію складено за <a href="https://github.com/leedave/flipper-zero-cross-remote" target="_blank" rel="noopener">оригінальною документацією</a>.</p>
+
+- Відкрийте `Apps → Infrared → Cross Remote`, виберіть `New Command Chain` і скомбінуйте кроки `Infrared` (`.ir` із `/ext/infrared`), `SubGhz` (`.sub`) та `Pause`.
+- Запускайте або редагуйте збережені ланцюжки в `/ext/apps_data/xremote` через `Run Saved Command` або `Edit / Delete Command`.
+- Налаштуйте `IR time ms`, `SubG. time ms` (лише кодовані сигнали; RAW відтворюються повністю), `Loop transmit`, `LED FX` і `External IR & 5V on GPIO` (`pin 1`) у Settings.
+- Увага: переміщення, перейменування або видалення використаних `.sub`-файлів ламає кроки Sub-GHz в існуючих ланцюжках команд.
 
 ## Примітки пакету
 
@@ -39,7 +43,11 @@ original: ["https://github.com/leedave/flipper-zero-cross-remote", "https://gith
 
 ## Як отримати
 
-Попередньо встановлено у збірці Unleashed e. Щоб додати до стандартної збірки або збірки c, завантажте пакет Extra із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у збірці Unleashed <span class="ul-build-tag ul-build-e">e</span>. Щоб додати до **стандартної** збірки або збірки <span class="ul-build-tag ul-build-c">c</span>, завантажте пакет Extra із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

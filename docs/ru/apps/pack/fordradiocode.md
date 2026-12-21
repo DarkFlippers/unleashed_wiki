@@ -17,6 +17,8 @@ original: ["https://github.com/DavidB445/fz_fordradiocodes", "https://github.com
 
 Генератор кодов разблокировки автомагнитол Ford серий «M» и «V».
 
+![Скриншот Ford Radio Codes на Flipper Zero](/pack/screens/fordradiocode.png)
+
 | | |
 |---|---|
 | **Пак** | Extra-пак |
@@ -29,8 +31,11 @@ original: ["https://github.com/DavidB445/fz_fordradiocodes", "https://github.com
 
 ## Как пользоваться
 
-- Скопируйте `radiocodes.bin` из оригинального репозитория в `apps_data/fordradiocodes/radiocodes.bin` (или `/ext/apps_data/fordradiocode`, если требуется).
-- Откройте `Apps → Tools → Calculators → Ford Radio Codes` и введите серийный номер `M` или `V` магнитолы Ford, чтобы получить код разблокировки.
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/DavidB445/fz_fordradiocodes" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
+- Запустите `Apps → Tools → Calculators → Ford Radio Codes` один раз, чтобы создать `/ext/apps_data/fordradiocode/`, затем скопируйте `radiocodes.bin` из репозитория в эту папку.
+- Кнопками `Up` и `Down` введите серийный номер серии `M` или `V` вашей магнитолы Ford.
+- Считайте сгенерированный 4-значный код разблокировки прямо с экрана.
 
 ## Заметки пака
 
@@ -38,7 +43,11 @@ original: ["https://github.com/DavidB445/fz_fordradiocodes", "https://github.com
 
 ## Как установить
 
-Предустановлено в сборке Unleashed e. Чтобы добавить в стандартную сборку или сборку c, скачайте Extra-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в сборке Unleashed <span class="ul-build-tag ul-build-e">e</span>. Чтобы добавить в **стандартную** сборку или сборку <span class="ul-build-tag ul-build-c">c</span>, скачайте Extra-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

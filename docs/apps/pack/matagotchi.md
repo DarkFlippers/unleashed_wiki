@@ -17,6 +17,8 @@ original: ["https://github.com/MrModd/Matagotchi", "https://github.com/xMasterX/
 
 Tamagotchi like game.
 
+![Matagotchi screenshot on Flipper Zero](/pack/screens/matagotchi.png)
+
 | | |
 |---|---|
 | **Pack** | Extra Pack |
@@ -29,12 +31,19 @@ Tamagotchi like game.
 
 ## How to use
 
-- Open `Apps → Games → Simulation → Matagotchi` and use the D-pad and `OK` to care for your virtual pet.
+<p class="ul-pack-manual-src">Usage notes distilled from the <a href="https://github.com/MrModd/Matagotchi" target="_blank" rel="noopener">upstream documentation</a>.</p>
+
+- Open `Apps → Games → Simulation → Matagotchi` and use the D-pad and `OK` to raise your virtual cat from egg to adult through periodic XP gains.
+- Time keeps advancing while the app is closed (state auto-saves on exit); feed candies to prevent hunger and health loss, and cure sickness with pills.
 - Toggle `Sound` and `Vibration` in the menu, or select `Reset game` to restart.
 
 ## How to get it
 
-Preinstalled in the Unleashed e build. To add it to a default or c build, download the Extra pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the Unleashed <span class="ul-build-tag ul-build-e">e</span> build. To add it to a **default** or <span class="ul-build-tag ul-build-c">c</span> build, download the Extra pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

@@ -17,6 +17,8 @@ original: ["https://github.com/Wet-wr-Labs/claupper", "https://github.com/xMaste
 
 Однорукий Bluetooth-пульт для ШІ-агентів програмування (Claude Code). 5-кнопкове керування хрестовиною, макроси, офлайн-довідник і вікторина.
 
+![Скриншот Agentic Remote на Flipper Zero](/pack/screens/claude_remote_ble.png)
+
 | | |
 |---|---|
 | **Пакет** | Extra Pack |
@@ -28,13 +30,20 @@ original: ["https://github.com/Wet-wr-Labs/claupper", "https://github.com/xMaste
 
 ## Як користуватися
 
-- Відкрийте `Apps → Bluetooth → Agentic Remote` і виконайте Bluetooth-сполучення Flipper із хостом, на якому запущено Claude Code.
-- Використовуйте 5-кнопкову хрестовину для керування AI-агентом однією рукою або переглядайте вбудований офлайн-посібник і вікторину.
-- Налаштовуйте макроси, редагуючи `/ext/apps_data/claude_remote_ble/macros.txt`.
+<p class="ul-pack-manual-src">Коротку інструкцію складено за <a href="https://github.com/Wet-wr-Labs/claupper" target="_blank" rel="noopener">оригінальною документацією</a>.</p>
+
+- Відкрийте `Apps → Bluetooth → Agentic Remote`, виконайте Bluetooth-сполучення з комп'ютером або телефоном і виберіть `Mac`, `Windows` чи `Linux` у `Settings`, щоб гарячі клавіші відповідали вашій ОС.
+- Керуйте Claude Code однією рукою: варіанти `1`/`2`/`3` підтверджують/відхиляють/вибирають альтернативи, `OK` підтверджує, `Down` запускає голосовий ввід, подвійний клік `Up`/`Down` прокручує, подвійний клік `OK` перемикає вікна термінала.
+- Утримуйте `Left`+`Down`, щоб відкрити власні макроси, які редагуються в `/ext/apps_data/claude_remote_ble/macros.txt`, або переглядайте вбудований офлайн-посібник і вікторину.
+- За бажанням виконайте `npx github:Wet-wr-Labs/claupper` на хості, щоб встановити скіл підказок `/claupper` із 3 варіантами та 7 редагованих пресетів макросів для копіювання на SD-карту.
 
 ## Як отримати
 
-Попередньо встановлено у збірці Unleashed e. Щоб додати до стандартної збірки або збірки c, завантажте пакет Extra із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у збірці Unleashed <span class="ul-build-tag ul-build-e">e</span>. Щоб додати до **стандартної** збірки або збірки <span class="ul-build-tag ul-build-c">c</span>, завантажте пакет Extra із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

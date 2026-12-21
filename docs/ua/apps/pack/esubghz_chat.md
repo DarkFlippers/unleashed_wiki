@@ -30,13 +30,20 @@ original: ["https://github.com/twisted-pear/esubghz_chat", "https://github.com/x
 
 ## Як користуватися
 
-- Відкрийте `Apps → Sub-GHz → Enhanced Sub-Ghz Chat`, виберіть режим ключа (`No encryption`, `Password`, `Hex Key`, `Generate Key` або `Read Key from NFC`) і введіть частоту в Hz.
-- Введіть повідомлення (або залиште поле порожнім, щоб одразу перейти до чату); натисніть `Back`, щоб знову писати, і `Right`, щоб показати hex-ключ для підключення іншого Flipper.
-- У вікні чату утримуйте `OK` для блокування клавіатури та швидко натисніть `Back` тричі для розблокування (`5V GPIO (pin 1)` підтримується для зовнішніх RF-плат).
+<p class="ul-pack-manual-src">Коротку інструкцію складено за <a href="https://github.com/twisted-pear/esubghz_chat" target="_blank" rel="noopener">оригінальною документацією</a>.</p>
+
+- Відкрийте `Apps → Sub-GHz → Enhanced Sub-Ghz Chat`, виберіть режим ключа (`No encryption`, `Password`, `Hex Key`, `Generate Key` або `Read Key from NFC`) та введіть частоту в `Hz`.
+- Введіть повідомлення (або залиште порожнім, щоб одразу відкрити чат); натисніть `Back` для повторного введення та `Right`, щоб показати hex-ключ або поділитися ним через NFC для сполучення з іншим Flipper.
+- У вікні чату утримуйте `OK` для блокування клавіатури та швидко натисніть `Back` тричі для розблокування (підтримується `5V GPIO` пін 1 для зовнішніх RF-модулів).
+- У режимі `No encryption` застосунок сумісний із вбудованим CLI Sub-GHz чатом Flipper (сирі escape-послідовності CLI відображатимуться в чаті).
 
 ## Як отримати
 
-Попередньо встановлено у збірці Unleashed e. Щоб додати до стандартної збірки або збірки c, завантажте пакет Extra із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у збірці Unleashed <span class="ul-build-tag ul-build-e">e</span>. Щоб додати до **стандартної** збірки або збірки <span class="ul-build-tag ul-build-c">c</span>, завантажте пакет Extra із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

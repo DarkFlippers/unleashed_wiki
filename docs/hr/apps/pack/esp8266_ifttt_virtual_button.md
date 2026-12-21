@@ -17,6 +17,8 @@ original: ["https://github.com/bolknote/Flipper-Zero-Hangman-Game", "https://git
 
 Pokreće IFTTT webhookove putem Wi-Fi mreže pomoću vanjske ESP8266 ploče spojene na GPIO.
 
+![Snimka zaslona aplikacije IFTTT Btn na Flipper Zero](/pack/screens/esp8266_ifttt_virtual_button.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Extra |
@@ -33,7 +35,11 @@ Pokreće IFTTT webhookove putem Wi-Fi mreže pomoću vanjske ESP8266 ploče spoj
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

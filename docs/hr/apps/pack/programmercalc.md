@@ -17,6 +17,8 @@ original: ["https://github.com/armixz/Flipper-Zero-Programmer-Calculator", "http
 
 Kalkulator za programere!
 
+![Snimka zaslona aplikacije Programmer Calculator na Flipper Zero](/pack/screens/programmercalc.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Extra |
@@ -29,12 +31,19 @@ Kalkulator za programere!
 
 ## Kako koristiti
 
-- Otvorite `Apps → Tools → Calculators → Programmer Calculator` za programerske izračune na Flipperu Zero.
-- Unesite operande i odaberite operatore na zaslonu za izračun i pregled rezultata.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/armixz/Flipper-Zero-Programmer-Calculator" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Otvorite `Apps → Tools → Calculators → Programmer Calculator` za pretvorbe brojevnih sustava na uređaju.
+- Koristite tipkovnicu na zaslonu za unos vrijednosti i pritisnite tipku `MODE` za prebacivanje između pretvorbi `Decimal`, `Binary`, `Hexadecimal` i `Character`.
+- Pregledajte pretvorene rezultate izravno na zaslonu i pritisnite `Back` za izlaz.
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

@@ -17,6 +17,8 @@ original: ["https://github.com/Sladkisnovraper/SD-Info-For-Flipper-Zero", "https
 
 Відображає детальну інформацію про SD-карту.
 
+![Скриншот SD Info на Flipper Zero](/pack/screens/sd_info.png)
+
 | | |
 |---|---|
 | **Пакет** | Extra Pack |
@@ -33,7 +35,11 @@ original: ["https://github.com/Sladkisnovraper/SD-Info-For-Flipper-Zero", "https
 
 ## Як отримати
 
-Попередньо встановлено у збірці Unleashed e. Щоб додати до стандартної збірки або збірки c, завантажте пакет Extra із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у збірці Unleashed <span class="ul-build-tag ul-build-e">e</span>. Щоб додати до **стандартної** збірки або збірки <span class="ul-build-tag ul-build-c">c</span>, завантажте пакет Extra із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

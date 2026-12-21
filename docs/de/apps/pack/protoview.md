@@ -31,13 +31,20 @@ Werkzeug zum Erkennen, Visualisieren, Bearbeiten und Wiedergeben digitaler Signa
 
 ## Verwendung
 
-- Öffne `Apps → Sub-GHz → Analyzers → ProtoView`, um eingehende Sub-GHz-Impulsfolgen aufzunehmen und darzustellen.
-- Wechsle mit `Left` und `Right` zwischen Wellenform-Ansichten, Modulations-/Frequenzeinstellungen sowie Bearbeitungs- und Replay-Ansichten.
-- Drücke `Back`, um zur Hauptansicht mit dem längsten zusammenhängend erkannten Signal zurückzukehren.
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/antirez/protoview" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Öffne `Apps → Sub-GHz → Analyzers → ProtoView`, um rohe Sub-GHz-Impulsfolgen aufzuzeichnen und darzustellen.
+- Wechsle mit `Left` und `Right` zwischen Wellenformansicht, Frequenz-/Modulationseinstellungen, Protokolldekodern und Bearbeitungs-/Wiedergabeansichten; `Back` kehrt zum längsten zusammenhängenden Signal zurück.
+- Integrierte Dekoder erkennen TPMS-Sensoren (Renault, Toyota, Schrader, Citroën, Ford), Microchip HCS200/300/301 KeeLoq, Oregon-Thermometer v2 und PT2262/SC5262-Fernbedienungen.
+- Dekodierte Signale lassen sich in saubere theoretische Pulsbreiten neu berechnen und erneut senden.
 
 ## Bezug & Installation
 
-Im Standard-Build und im e-Build von Unleashed vorinstalliert. Zur separaten Installation das Base-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im **Standard**-Build und im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Zur separaten Installation das Base-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

@@ -31,9 +31,12 @@ Emulira ključ iz .nfc zapisa i prikazuje koje filtre protiv kloniranja čitač 
 
 ## Kako koristiti
 
-- Otvorite `Apps → NFC → Access → Filter Scout` i odaberite `Scan reader` (ugrađeni ključ) ili `Advanced scan` (vlastiti `.nfc` dump iz `/ext/nfc`).
-- Prislonite Flipper na čitač Vizit (Ultralight EV1) ili Iron Logic (MIFARE Classic) kako biste vidjeli koji su filtri protiv kloniranja aktivni.
-- Pritisnite `OK` za pojedinosti provjere ili `Right` za kompatibilne prazne medije; koristite `Test tag` za testiranje filtara čitača na fizičkoj oznaci.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/DarkFlippers/filter-scout" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Otvorite `Apps → NFC → Access → Filter Scout` i odaberite `Scan reader` (ugrađeni ključ) ili `Advanced scan` (vlastiti `.nfc` dump iz `/ext/nfc`; Ultralight automatski bira Vizit, MIFARE Classic bira Iron Logic).
+- Prislonite Flipper na Vizit (MIFARE Ultralight EV1) ili Iron Logic (MIFARE Classic) portafonski čitač kako biste vidjeli koje provjere protiv kloniranja pokreće.
+- Otkriva filtre kao što su Vizit `Gen1 backdoor` (`40`), provjere bajta proizvođača `GET_VERSION` (`60`) (`34` Mikron vs `04` NXP) i test pisanja stranice 3 `OTP write test`; pritisnite `OK` za detalje ili `Right` za kompatibilne prazne oznake.
+- Koristite `Test tag` za odabir sustava Vizit ili Iron Logic i pokretanje njegovih filtara na fizičkoj oznaci prislonjenoj na stražnju stranu Flippera.
 
 ## Napomene paketa
 
@@ -41,7 +44,11 @@ Emulirajte ključ iz .nfc zapisa i vidite koje filtre protiv kloniranja pokreće
 
 ## Kako preuzeti
 
-Predinstalirano u zadanoj Unleashed inačici i e inačici. Za zasebnu instalaciju preuzmite paket Base iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u **zadanoj** Unleashed inačici i <span class="ul-build-tag ul-build-e">e</span> inačici. Za zasebnu instalaciju preuzmite paket Base iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

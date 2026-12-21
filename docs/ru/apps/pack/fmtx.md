@@ -17,6 +17,8 @@ original: ["https://github.com/yo3gnd/fmtx", "https://github.com/xMasterX/all-th
 
 Экспериментальная передача MP3-аудио в FM-диапазоне через CC1101.
 
+![Скриншот FM TX на Flipper Zero](/pack/screens/fmtx.png)
+
 | | |
 |---|---|
 | **Пак** | Extra-пак |
@@ -28,12 +30,19 @@ original: ["https://github.com/yo3gnd/fmtx", "https://github.com/xMasterX/all-th
 
 ## Как пользоваться
 
-- Скопируйте аудиофайлы `.mp3` на SD-карту, затем откройте `Apps → Sub-GHz → FM TX`.
-- Выберите трек через `Choose file`, задайте `Transmit frequency` в `Settings` и нажмите `Start` для вещания в FM через CC1101.
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/yo3gnd/fmtx" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
+- Откройте `Apps → Sub-GHz → FM TX`, выберите файл `.mp3` через `Choose file` или подключите USB для потоковой передачи моно USB-аудио `48 kHz` с хоста.
+- Задайте `Transmit frequency` в `Settings` и нажмите `Start` для вещания через встроенный CC1101 или внешний передатчик.
+- Настройте портативный радиоприёмник или рацию на ту же частоту для прослушивания (демонстрационная FSK/PDM FM-модуляция).
 
 ## Как установить
 
-Предустановлено в сборке Unleashed e. Чтобы добавить в стандартную сборку или сборку c, скачайте Extra-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в сборке Unleashed <span class="ul-build-tag ul-build-e">e</span>. Чтобы добавить в **стандартную** сборку или сборку <span class="ul-build-tag ul-build-c">c</span>, скачайте Extra-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

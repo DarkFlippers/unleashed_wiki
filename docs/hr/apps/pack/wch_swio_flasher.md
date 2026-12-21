@@ -17,6 +17,8 @@ original: ["https://github.com/sukvojte/wch_swio_flasher", "https://github.com/x
 
 Alat za otklanjanje pogrešaka i programiranje WCH CH32V003 mikrokontrolera.
 
+![Snimka zaslona aplikacije WHC SWIO Flasher na Flipper Zero](/pack/screens/wch_swio_flasher.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Extra |
@@ -34,7 +36,11 @@ Alat za otklanjanje pogrešaka i programiranje WCH CH32V003 mikrokontrolera.
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

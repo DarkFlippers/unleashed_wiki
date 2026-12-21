@@ -17,6 +17,8 @@ original: ["https://github.com/kamylwnb/24cxxprog", "https://github.com/xMasterX
 
 Programmatore EEPROM 24Cxx via I2C con opzioni di lettura, scrittura, cancellazione e dump/ripristino.
 
+![Screenshot di 24Cxx Programmer su Flipper Zero](/pack/screens/24cxxprog.png)
+
 | | |
 |---|---|
 | **Pacchetto** | Pacchetto Extra |
@@ -29,12 +31,20 @@ Programmatore EEPROM 24Cxx via I2C con opzioni di lettura, scrittura, cancellazi
 
 ## Come usarla
 
-- Collega un chip EEPROM I2C 24Cxx ai pin `C0` (`SCL`), `C1` (`SDA`), `3.3V` e `GND` di Flipper.
-- Apri `Apps → GPIO → Programmers → 24Cxx Programmer` per leggere, scrivere, cancellare, eseguire dump o ripristinare file `.bin` e `.rom` in `/ext/24cxxprog`.
+<p class="ul-pack-manual-src">Note d'uso riassunte dalla <a href="https://github.com/kamylwnb/24cxxprog" target="_blank" rel="noopener">documentazione originale</a>.</p>
+
+- Collega un chip EEPROM I2C 24Cxx a Flipper sui pin `C0` (`SCL`), `C1` (`SDA`), `3.3V` e `GND`.
+- Apri `Apps → GPIO → Programmers → 24Cxx Programmer` per leggere (visualizzatore esadecimale scorrevole), scrivere indirizzi specifici o cancellare per byte, pagina o intero chip.
+- Esporta o ripristina backup `.bin` e `.rom` in `/ext/24cxxprog` con avanzamento in tempo reale.
+- Configura l'indirizzo I2C (`0x50`–`0x57`), la dimensione di memoria automatica o manuale (`1KB`–`64KB`+) e la dimensione di pagina (`8`–`256` byte); le impostazioni vengono salvate tra gli avvii.
 
 ## Come ottenerla
 
-Preinstallata nella build e di Unleashed. Per aggiungerla a una build predefinita o c, scarica il pacchetto Extra dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build <span class="ul-build-tag ul-build-e">e</span> di Unleashed. Per aggiungerla a una build **predefinita** o <span class="ul-build-tag ul-build-c">c</span>, scarica il pacchetto Extra dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

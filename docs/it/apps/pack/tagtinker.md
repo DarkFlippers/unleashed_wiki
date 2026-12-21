@@ -17,6 +17,8 @@ original: ["https://github.com/i12bp8/TagTinker", "https://github.com/xMasterX/a
 
 Strumento didattico per lo studio di etichette elettroniche da scaffale (ESL) di propria proprietà.
 
+![Screenshot di TagTinker su Flipper Zero](/pack/screens/tagtinker.png)
+
 | | |
 |---|---|
 | **Pacchetto** | Pacchetto Extra |
@@ -28,14 +30,21 @@ Strumento didattico per lo studio di etichette elettroniche da scaffale (ESL) di
 
 ## Come usarla
 
-- Apri `Apps → Infrared → TagTinker` per sperimentare comandi IR su hardware ESL di tua proprietà.
-- Scegli `Change Page` o `Diagnostic Page`, imposta `Page`, `Duration`/`Forever` e `Repeats`, poi seleziona `>> Transmit <<`.
-- Configura `Width`, `Height` e `Color` con `>> Save <<`; i file dell'app sono salvati in `/ext/apps_data/tagtinker`.
-- Opzionalmente collega un companion UART su `TX` (pin 13) / `RX` (pin 14).
+<p class="ul-pack-manual-src">Note d'uso riassunte dalla <a href="https://github.com/i12bp8/TagTinker" target="_blank" rel="noopener">documentazione originale</a>.</p>
+
+- Apri `Apps → Infrared → TagTinker` per inviare comandi IR (`Change Page`, `Diagnostic Page`) o immagini `.bmp` con dithering (tramite il preparatore web) a etichette ESL IR di tua proprietà.
+- Imposta `Page`, `Duration`/`Forever` e `Repeats`, poi scegli `>> Transmit <<`; configura `Width`, `Height` e `Color` (`>> Save <<`, salvati in `/ext/apps_data/tagtinker`).
+- Funzionano solo le ESL a infrarossi corrispondenti alle cifre 13–16 del codice a barre a 17 caratteri (i tag RF 2.4 GHz come VUSION/Hanshow non sono supportati; `+ Scan NFC` non distingue IR da RF).
+- Attenzione: molte ESL IR conservano firmware e indirizzo in RAM volatile — rimuovere o scaricare la batteria può cancellare definitivamente il tag.
+- Opzionalmente collega un modulo companion UART su `TX` (`pin 13`) / `RX` (`pin 14`).
 
 ## Come ottenerla
 
-Preinstallata nella build e di Unleashed. Per aggiungerla a una build predefinita o c, scarica il pacchetto Extra dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build <span class="ul-build-tag ul-build-e">e</span> di Unleashed. Per aggiungerla a una build **predefinita** o <span class="ul-build-tag ul-build-c">c</span>, scarica il pacchetto Extra dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

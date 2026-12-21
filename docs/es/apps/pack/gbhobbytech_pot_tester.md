@@ -17,6 +17,8 @@ original: ["https://github.com/gbhobbytech/flipper-pot-tester", "https://github.
 
 Comprueba potenciómetros pasivos y analiza su respuesta eléctrica.
 
+![Captura de pantalla de Pot Tester en Flipper Zero](/pack/screens/gbhobbytech_pot_tester.png)
+
 | | |
 |---|---|
 | **Paquete** | Paquete Extra |
@@ -28,9 +30,12 @@ Comprueba potenciómetros pasivos y analiza su respuesta eléctrica.
 
 ## Cómo usarla
 
-- Conecta un potenciómetro pasivo a `B2` (pin 6, pull-up), `C3` (pin 7, ADC) y GND del Flipper.
-- Abre `Apps → GPIO → Testers → Pot Tester` para ver el indicador de posición en directo, ejecutar un barrido de análisis en 3 pasadas e identificar resistencia y curva.
-- Calibra con una resistencia de referencia; los datos de calibración se guardan en `/ext/apps_data/gbhobbytech_pot_tester/calibration.bin`.
+<p class="ul-pack-manual-src">Instrucciones resumidas de la <a href="https://github.com/gbhobbytech/flipper-pot-tester" target="_blank" rel="noopener">documentación original</a>.</p>
+
+- Conecta un potenciómetro aislado y sin alimentación al pin `6` (`PB2`, extremo/VCC), pin `7` (`PC3`, cursor) y pin `8` (`GND`, extremo/GND); nunca apliques tensión externa ni conectes módulos alimentados o digitales.
+- Abre `Apps → GPIO → Testers → Pot Tester` y pulsa dos veces `OK` en el menú principal para ver la guía de cableado (`Left`/`Right` navegan la ayuda).
+- Elige `Live Test` (captura topes, posición/ADC en vivo; mantén `OK` para recalibrar), `Sweep Analysis` (3 barridos suaves de 3–5 s para detectar zonas sospechosas) o `Identify Pot` (topes + punto medio para resistencia/curva).
+- Para `Calibration`, retira el potenciómetro, conecta una resistencia de `4.7`, `10`, `22` o `47 kΩ` entre los pines `6`+`7` (unidos) y el pin `8`, y captura; se guarda en `/ext/apps_data/gbhobbytech_pot_tester/calibration.bin`.
 
 ## Notas del paquete
 
@@ -38,7 +43,11 @@ Comprobador de potenciómetros pasivos (pull-up PB2 + ADC PC3): dial de posició
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación e de Unleashed. Para añadirla a una compilación estándar o c, descarga el paquete Extra desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación <span class="ul-build-tag ul-build-e">e</span> de Unleashed. Para añadirla a una compilación **estándar** o <span class="ul-build-tag ul-build-c">c</span>, descarga el paquete Extra desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

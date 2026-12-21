@@ -17,6 +17,8 @@ original: ["https://github.com/jamisonderek/flipper-zero-tutorials/tree/main/sub
 
 Récepteur de codes tournants (version 1.5), conçu pour étudier les failles des codes tournants.
 
+![Capture d'écran de Subghz Rolling Flaws sur Flipper Zero](/pack/screens/rolling_flaws.png)
+
 | | |
 |---|---|
 | **Pack** | Pack Base |
@@ -27,13 +29,19 @@ Récepteur de codes tournants (version 1.5), conçu pour étudier les failles de
 
 ## Utilisation
 
-- Ouvrez `Apps → Sub-GHz → Subghz Rolling Flaws` et utilisez `Config` pour définir `Frequency`, `Protocol`, `Replay attack` et `Window [next]`/`Window [future]`.
-- Sélectionnez `Sync Remote` pour appairer une télécommande de test, puis ouvrez `Receive Signals` afin d'observer la réaction du récepteur simulé à chaque attaque.
-- Utilisez `Transmit Signal` ou `Reset count to 0` entre deux scénarios d'apprentissage.
+<p class="ul-pack-manual-src">Instructions résumées depuis la <a href="https://github.com/jamisonderek/flipper-zero-tutorials/tree/main/subghz/apps/rolling-flaws" target="_blank" rel="noopener">documentation officielle du dépôt</a>.</p>
+
+- Ouvrez `Apps → Sub-GHz → Subghz Rolling Flaws` (simulateur pédagogique de codes tournants) et allez dans `Config` pour régler `Frequency`, `Protocol`, `Replay attack`, `Window [next]` et `Window [future]`.
+- Sélectionnez `Sync Remote` pour appairer une télécommande de test, puis utilisez `Receive Signals` pour expérimenter les failles Replay, Clonage, Window-Next, Future (2 codes adjacents), Rollback, KGB et ENC00 KeeLoq.
+- Utilisez `Transmit Signal` ou `Reset count to 0` entre deux scénarios pédagogiques.
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed par défaut et le build e. Pour l'installer séparément, téléchargez le pack Base depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed **par défaut** et le build <span class="ul-build-tag ul-build-e">e</span>. Pour l'installer séparément, téléchargez le pack Base depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

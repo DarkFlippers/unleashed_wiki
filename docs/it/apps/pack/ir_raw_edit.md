@@ -17,6 +17,8 @@ original: ["https://github.com/Lechnio/IR-RAW-Edit", "https://github.com/xMaster
 
 Apre un segnale infrarossi .ir, mostra la forma d'onda, consente di scegliere inizio/fine con le frecce e salvare solo la parte ritagliata come segnale RAW.
 
+![Screenshot di IR RAW Edit su Flipper Zero](/pack/screens/ir_raw_edit.png)
+
 | | |
 |---|---|
 | **Pacchetto** | Pacchetto Extra |
@@ -28,9 +30,12 @@ Apre un segnale infrarossi .ir, mostra la forma d'onda, consente di scegliere in
 
 ## Come usarla
 
-- Apri `Apps → Infrared → IR RAW Edit` e scegli `Select .ir file` da `/ext/infrared` oppure `Merge .ir signals`.
-- Ispeziona la forma d'onda, imposta i punti di inizio e fine con le frecce per ritagliare o tagliare, e decodifica o salva come `.ir` raw o parsato.
-- Regola `Normalize jitter`, `Merge gap` e `Repeat` in `Config`.
+<p class="ul-pack-manual-src">Note d'uso riassunte dalla <a href="https://github.com/Lechnio/IR-RAW-Edit" target="_blank" rel="noopener">documentazione originale</a>.</p>
+
+- Apri `Apps → Infrared → IR RAW Edit` e scegli `Select .ir file` da `/ext/infrared` oppure `Merge .ir signals` (solo analisi/modifica, non trasmette mai IR).
+- Individua automaticamente il frame pulito più lungo con i marcatori `A`/`B`, passando dalla vista inviluppo (densità di fronti) all'onda quadra reale quando lo zoom supera ~`40 ms`, con una barra panoramica in alto.
+- Tieni premuto `OK` per il menu azioni: `Save` del tratto A..B come nuovo `.ir`, `Decode` dei frame con i decoder del firmware, taglio di segmenti centrali o annulla.
+- Configura `Normalize jitter`, `Merge gap` e `Repeat` in `Config`, oppure unisci pulsanti di più file `.ir` in un unico segnale RAW riproducibile.
 
 ## Note del pacchetto
 
@@ -38,7 +43,11 @@ Ritaglia, taglia, annulla e unisce segnali .ir salvati, normalizza il jitter, de
 
 ## Come ottenerla
 
-Preinstallata nella build e di Unleashed. Per aggiungerla a una build predefinita o c, scarica il pacchetto Extra dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build <span class="ul-build-tag ul-build-e">e</span> di Unleashed. Per aggiungerla a una build **predefinita** o <span class="ul-build-tag ul-build-c">c</span>, scarica il pacchetto Extra dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

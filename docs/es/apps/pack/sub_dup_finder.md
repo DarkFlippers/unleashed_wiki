@@ -17,6 +17,8 @@ original: ["https://github.com/Endika/flipper-sub-dup", "https://github.com/xMas
 
 Identifica y limpia archivos .sub duplicados en el almacenamiento.
 
+![Captura de pantalla de Sub Duplicate Finder en Flipper Zero](/pack/screens/sub_dup_finder.png)
+
 | | |
 |---|---|
 | **Paquete** | Paquete Extra |
@@ -29,12 +31,19 @@ Identifica y limpia archivos .sub duplicados en el almacenamiento.
 
 ## Cómo usarla
 
-- Abre `Apps → Sub-GHz → Files → Sub Duplicate Finder`, navega hasta una carpeta (por defecto `/ext/subghz`) y elige `[Use this folder]`.
-- Selecciona `Find Duplicates` para identificar y limpiar archivos `.sub` duplicados en ese directorio.
+<p class="ul-pack-manual-src">Instrucciones resumidas de la <a href="https://github.com/Endika/flipper-sub-dup" target="_blank" rel="noopener">documentación original</a>.</p>
+
+- Abre `Apps → Sub-GHz → Files → Sub Duplicate Finder`, elige `Folder:` (`..` sube un nivel) y selecciona `[Use this folder]` (se guarda entre sesiones; por defecto `/ext/subghz`).
+- Ejecuta `Find Duplicates` para escanear archivos `*.sub` un nivel dentro de la carpeta elegida (no escanea subcarpetas; máx. 128 archivos por escaneo).
+- Los candidatos se emparejan por CRC32 y tamaño, y luego se verifican byte a byte antes de que `Delete` elimine el archivo `.sub` seleccionado de la tarjeta SD.
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación e de Unleashed. Para añadirla a una compilación estándar o c, descarga el paquete Extra desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación <span class="ul-build-tag ul-build-e">e</span> de Unleashed. Para añadirla a una compilación **estándar** o <span class="ul-build-tag ul-build-c">c</span>, descarga el paquete Extra desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

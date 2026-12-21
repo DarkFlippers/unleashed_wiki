@@ -31,13 +31,20 @@ Jeu de Yahtzee pour Flipper Zero.
 
 ## Utilisation
 
-- Ouvrez `Apps → Games → Board → Yatzee` et appuyez sur `Up` pour lancer les dés (jusqu'à 3 lancers par tour).
-- Déplacez-vous avec `Left`/`Right` et appuyez sur `OK` pour conserver des dés entre deux lancers.
-- Déplacez le curseur au-delà des dés vers la feuille de score pour prévisualiser les points, puis appuyez sur `Down` pour valider.
+<p class="ul-pack-manual-src">Instructions résumées depuis la <a href="https://github.com/emfleak/flipperzero-yatzee" target="_blank" rel="noopener">documentation officielle du dépôt</a>.</p>
+
+- Ouvrez `Apps → Games → Board → Yatzee` et appuyez sur `Up` pour lancer (jusqu'à 3 lancers par tour, après quoi vous devez marquer).
+- Déplacez-vous entre les dés avec `Left`/`Right` et appuyez sur `OK` pour conserver des dés pour le lancer suivant.
+- Faites défiler `Left`/`Right` au-delà des dés vers la feuille de score pour prévisualiser les points, puis appuyez sur `Down` pour valider la catégorie soulignée.
+- Catégories : `1`–`6`, `3k`/`4k` (somme des dés), `Fh` (25), `Sm` (30), `Lg` (40), `Ch` (total) et `Yz` (50, plus +100 par Yahtzee supplémentaire ajouté au total).
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed e. Pour l'ajouter à un build par défaut ou c, téléchargez le pack Extra depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed <span class="ul-build-tag ul-build-e">e</span>. Pour l'ajouter à un build **par défaut** ou <span class="ul-build-tag ul-build-c">c</span>, téléchargez le pack Extra depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

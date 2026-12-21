@@ -17,6 +17,8 @@ original: ["https://github.com/alaviation/flipper-pulse", "https://github.com/xM
 
 Pulsa al ritmo del pulso para medir la frecuencia cardíaca; BPM en vivo y bloqueo tras 20 segundos.
 
+![Captura de pantalla de Pulse BPM en Flipper Zero](/pack/screens/pulse_bpm.png)
+
 | | |
 |---|---|
 | **Paquete** | Paquete Extra |
@@ -29,12 +31,19 @@ Pulsa al ritmo del pulso para medir la frecuencia cardíaca; BPM en vivo y bloqu
 
 ## Cómo usarla
 
-- Abre `Apps → Tools → Timers → Pulse BPM` mientras tomas el pulso.
-- Pulsa al ritmo de cada latido para ver las BPM en directo; la lectura se fija automáticamente tras 20 segundos.
+<p class="ul-pack-manual-src">Instrucciones resumidas de la <a href="https://github.com/alaviation/flipper-pulse" target="_blank" rel="noopener">documentación original</a>.</p>
+
+- Abre `Apps → Tools → Timers → Pulse BPM`, localiza el pulso en la muñeca o el cuello y pulsa `OK` en el primer latido para iniciar el temporizador de 20 segundos.
+- Toca `OK` en cada latido para actualizar los BPM en directo (los toques separados menos de 250 ms se ignoran como antirrebote); la lectura se bloquea automáticamente a los 20 segundos.
+- Una vez bloqueada, pulsa `OK` para empezar de nuevo o `Back`/`Left` para salir (solo ayuda de cronometraje, no es un dispositivo médico).
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación e de Unleashed. Para añadirla a una compilación estándar o c, descarga el paquete Extra desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación <span class="ul-build-tag ul-build-e">e</span> de Unleashed. Para añadirla a una compilación **estándar** o <span class="ul-build-tag ul-build-c">c</span>, descarga el paquete Extra desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

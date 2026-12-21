@@ -30,9 +30,12 @@ Sub-GHz BruteForcer iz Unleashed firmvera.
 
 ## Kako koristiti
 
-- Otvorite `Apps → Sub-GHz → Sub-GHz Bruteforcer`, odaberite protokol tipkama `Up`/`Down` i prilagodite ponavljanja tipkama `Left`/`Right`.
-- Pritisnite `OK` za pokretanje pretrage odabranog protokola ili podesite `TimeDelay`, `Repeats`, `Te`, `PT2262Code` i `Show Extra`.
-- Spremite pronađene kodove kao `.sub` datoteke u `/ext/subghz`; pritisnite `Back` za zatvaranje aplikacije.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/derskythe/flipperzero-subbrute" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Otvorite `Apps → Sub-GHz → Sub-GHz Bruteforcer`, odaberite protokol/frekvenciju tipkama `Up`/`Down` (zadano CAME 12-bit 433 MHz) i pritisnite `OK` za početak.
+- Podesite broj ponavljanja signala tipkama `Left`/`Right` (zadano 3 po kodu; veći broj pomaže tvrdoglavim prijamnicima, ali usporava pretragu).
+- Podržava CAME, NICE, Ansonic, Holtek HT12X, Chamberlain, Linear i UNILARM (DIP kombinacije), uz `TimeDelay`, `Repeats`, `Te`, `PT2262Code` i `Show Extra`.
+- Spremite pogođene kodove kao `.sub` datoteke u `/ext/subghz`; pritisnite `Back` za izlaz.
 
 ## Napomene paketa
 
@@ -44,7 +47,11 @@ izvorni autori Ganapati i xMasterX.
 
 ## Kako preuzeti
 
-Predinstalirano u zadanoj Unleashed inačici i e inačici. Za zasebnu instalaciju preuzmite paket Base iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u **zadanoj** Unleashed inačici i <span class="ul-build-tag ul-build-e">e</span> inačici. Za zasebnu instalaciju preuzmite paket Base iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

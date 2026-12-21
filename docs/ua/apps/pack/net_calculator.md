@@ -17,6 +17,8 @@ original: ["https://www.wolfror.com/products/netcalculator-for-flipper-zero", "h
 
 Офлайн-калькулятор підмереж IPv4 VLSM.
 
+![Скриншот Net Calculator на Flipper Zero](/pack/screens/net_calculator.png)
+
 | | |
 |---|---|
 | **Пакет** | Extra Pack |
@@ -28,8 +30,12 @@ original: ["https://www.wolfror.com/products/netcalculator-for-flipper-zero", "h
 
 ## Як користуватися
 
-- Відкрийте `Apps → Tools → Net Calculator` і через `Add host request` вкажіть потрібну кількість хостів для кожної підмережі.
-- Виберіть `Calculate` для розрахунку підмереж IPv4 VLSM або `Reset`, щоб очистити всі запити.
+<p class="ul-pack-manual-src">Коротку інструкцію складено за <a href="https://github.com/WolfRorDev/Net-Calculator-for-Flipper-Zero" target="_blank" rel="noopener">оригінальною документацією</a>.</p>
+
+- Відкрийте `Apps → Tools → Net Calculator`, задайте базову мережу `IP` (4 десяткові октети, автонормалізація до адреси мережі) і `Prefix` (від `/8` до `/30`).
+- Виберіть `Add host request`, щоб додати до 16 запитів на кількість хостів у підмережах (автоматично сортуються від найбільшого до найменшого з перевіркою переповнення).
+- Відкрийте `Requests` (`Up`/`Down` для вибору, `OK` для видалення), щоб змінити список, або виберіть `Reset` для очищення всіх записів.
+- Натисніть `Calculate` для офлайн-розрахунку адрес мережі IPv4 VLSM, першого й останнього доступного хоста та широкомовної адреси.
 
 ## Примітки пакету
 
@@ -37,7 +43,11 @@ original: ["https://www.wolfror.com/products/netcalculator-for-flipper-zero", "h
 
 ## Як отримати
 
-Попередньо встановлено у збірці Unleashed e. Щоб додати до стандартної збірки або збірки c, завантажте пакет Extra із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у збірці Unleashed <span class="ul-build-tag ul-build-e">e</span>. Щоб додати до **стандартної** збірки або збірки <span class="ul-build-tag ul-build-c">c</span>, завантажте пакет Extra із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

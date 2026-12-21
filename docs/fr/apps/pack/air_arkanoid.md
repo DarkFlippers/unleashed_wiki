@@ -17,6 +17,8 @@ original: ["https://github.com/flipperdevices/flipperzero-good-faps/pull/141/fil
 
 Jeu Arkanoid compatible avec le capteur de mouvement du Video Game Module.
 
+![Capture d'écran de Air Arkanoid sur Flipper Zero](/pack/screens/air_arkanoid.png)
+
 | | |
 |---|---|
 | **Pack** | Pack Base |
@@ -37,7 +39,11 @@ par DrZlo13.
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed par défaut et le build e. Pour l'installer séparément, téléchargez le pack Base depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed **par défaut** et le build <span class="ul-build-tag ul-build-e">e</span>. Pour l'installer séparément, téléchargez le pack Base depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

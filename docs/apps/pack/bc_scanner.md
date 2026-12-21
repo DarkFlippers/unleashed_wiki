@@ -27,12 +27,20 @@ Emulates a barcode scanner for testing cash registers. Why buy a scanner when yo
 
 ## How to use
 
-- Connect the Flipper Zero to a register or host over USB (or `UART (TX 13 / RX 14)`), then open `Apps → USB → BarCode ScannerE`.
-- Select or enter barcode values on screen to transmit emulated scanner reads for POS testing.
+<p class="ul-pack-manual-src">Usage notes distilled from the <a href="https://github.com/polarikus/flipper-zero_bc_scanner_emulator" target="_blank" rel="noopener">upstream documentation</a>.</p>
+
+- Connect the Flipper over USB (emulates a `19200` baud COM port) or `UART (TX 13 / RX 14)`, then open `Apps → USB → BarCode ScannerE`.
+- For file mode, save plain-text barcodes (including GS1/GS control characters) with a `.bc` extension in `/ext/bcscanner`.
+- Select a `.bc` file and press `Run` to transmit until the display hits `100%`; press `Run` again to resend or `Back` to exit.
+- Also supports an Android companion app (`flipper-zero_bc_scanner_emulator-Android-app`) that scans barcodes/QR via phone camera and relays them over BLE RPC without `.bc` files.
 
 ## How to get it
 
-Preinstalled in the Unleashed e build. To add it to a default or c build, download the Extra pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the Unleashed <span class="ul-build-tag ul-build-e">e</span> build. To add it to a **default** or <span class="ul-build-tag ul-build-c">c</span> build, download the Extra pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

@@ -31,9 +31,12 @@ Génère des notes de référence précises sur le haut-parleur du Flipper Zero 
 
 ## Utilisation
 
-- Ouvrez `Apps → Media → Instruments → Tuning Fork` pour jouer des fréquences de référence sur le haut-parleur.
-- Choisissez des fréquences de diapason (`440Hz`, `432Hz`), l'accordage scientifique (`256Hz`/`512Hz`/`1024Hz`) ou des préréglages guitare et basse.
-- Utilisez `OK` pour lancer ou arrêter une tonalité et `Back` pour revenir.
+<p class="ul-pack-manual-src">Instructions résumées depuis la <a href="https://github.com/besya/flipperzero-tuning-fork" target="_blank" rel="noopener">documentation officielle du dépôt</a>.</p>
+
+- Ouvrez `Apps → Media → Instruments → Tuning Fork` pour générer des notes de référence via le haut-parleur du Flipper.
+- Choisissez des préréglages pour guitare 6/7 cordes (Standard, Drop D/C/A, DADGAD), basse 4/5 cordes, ukulélé, banjo ou cigar box 3/4 cordes.
+- Inclut également des diapasons (`440Hz`, `436Hz`, `435Hz`, `423.5Hz`, `256Hz`) et le diapason scientifique (`C0` 16 Hz à `C11` 32 768 Hz).
+- Appuyez sur `OK` pour démarrer ou arrêter une note et sur `Back` pour revenir.
 
 ## Notes du pack
 
@@ -41,7 +44,11 @@ Correctifs par WillyJL.
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed e. Pour l'ajouter à un build par défaut ou c, téléchargez le pack Extra depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed <span class="ul-build-tag ul-build-e">e</span>. Pour l'ajouter à un build **par défaut** ou <span class="ul-build-tag ul-build-c">c</span>, téléchargez le pack Extra depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

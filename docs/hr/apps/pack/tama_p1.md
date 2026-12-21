@@ -17,6 +17,8 @@ original: ["https://github.com/GMMan/flipperzero-tamagotch-p1", "https://github.
 
 Za rad zahtijeva ROM datoteku u mapi `tama_p1` na SD kartici preimenovanu u `rom.bin`. Izmijenio DroomOne radi spremanja stanja igre; način bez zvuka i postavke dodao Round-Pi.
 
+![Snimka zaslona aplikacije TAMA P1 na Flipper Zero](/pack/screens/tama_p1.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Extra |
@@ -28,13 +30,19 @@ Za rad zahtijeva ROM datoteku u mapi `tama_p1` na SD kartici preimenovanu u `rom
 
 ## Kako koristiti
 
-- Kopirajte kompatibilan P1 ROM u `/ext/tama_p1/rom.bin` na SD kartici prije pokretanja.
-- Otvorite `Apps → Games → Simulation → TAMA P1` i koristite D-pad i `OK` za brigu o ljubimcu.
-- Prilagodite utišavanje i postavke unutar aplikacije; stanje se sprema u `/ext/tama_p1/save.bin`.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/GMMan/flipperzero-tamagotch-p1" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Postavite kompatibilni Tamagotchi P1 ROM na putanju `/ext/tama_p1/rom.bin` na SD kartici prije pokretanja.
+- Otvorite `Apps → Games → Simulation → TAMA P1` i upravljajte ljubimcem tipkama `Left` (A), `OK` (B) i `Right` (C).
+- Držite `Back` za izlaz; utišavanje i postavke podesite unutar aplikacije (stanje se sprema u `/ext/tama_p1/save.bin`).
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

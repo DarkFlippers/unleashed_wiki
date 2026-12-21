@@ -17,6 +17,8 @@ original: ["https://github.com/sokogen/flipperzero-htw-ac-remote", "https://gith
 
 Télécommande infrarouge pour climatiseur HTW.
 
+![Capture d'écran de HTW sur Flipper Zero](/pack/screens/htw_ac_remote.png)
+
 | | |
 |---|---|
 | **Pack** | Pack Extra |
@@ -29,13 +31,20 @@ Télécommande infrarouge pour climatiseur HTW.
 
 ## Utilisation
 
-- Ouvrez `Apps → Infrared → ACs → HTW` et pointez la LED IR du Flipper vers un climatiseur HTW.
-- Utilisez le D-pad et `OK` pour régler les paramètres et transmettre les commandes IR.
-- L'état de la télécommande est sauvegardé automatiquement dans `/ext/apps_data/htw_ac_remote/state.txt`.
+<p class="ul-pack-manual-src">Instructions résumées depuis la <a href="https://github.com/sokogen/flipperzero-htw-ac-remote" target="_blank" rel="noopener">documentation officielle du dépôt</a>.</p>
+
+- Ouvrez `Apps → Infrared → ACs → HTW` (affichage vertical) et pointez la LED IR du Flipper vers un climatiseur HTW.
+- Naviguez entre les lignes avec `Up`/`Down`, entre les boutons d'une ligne avec `Left`/`Right`, `OK` pour activer/sélectionner et `Back` pour revenir ou quitter.
+- Réglez `Mode` (`Off`/`Cool`/`Auto`/`Dry`/`Heat`/`Fan`), `Fan` (`Auto`/`Low`/`Med`/`High`), la température (`17–30°C` via `-`/`+`) et les options (`Swing`, `Turbo`, `Fresh`, `LED`, `Clean`).
+- Utilisez `Timer` (`Left`/`Right` de `0.5h` à `24h`, `OK` pour envoyer) pour l'allumage/arrêt automatique, et activez `Save state` dans `Setup` pour enregistrer dans `/ext/apps_data/htw_ac_remote/state.txt`.
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed e. Pour l'ajouter à un build par défaut ou c, téléchargez le pack Extra depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed <span class="ul-build-tag ul-build-e">e</span>. Pour l'ajouter à un build **par défaut** ou <span class="ul-build-tag ul-build-c">c</span>, téléchargez le pack Extra depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

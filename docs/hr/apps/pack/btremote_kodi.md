@@ -17,6 +17,8 @@ original: ["https://github.com/coded-with-claws/flipperzero-tools/tree/main/appl
 
 Bluetooth daljinski upravljač Keynote za Kodi (izvorna aplikacija + značajka: dugi pritisak na OK prebacuje između Space i Return za lakšu navigaciju izbornicima u Kodiju).
 
+![Snimka zaslona aplikacije BT Remote for Kodi na Flipper Zero](/pack/screens/btremote_kodi.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Extra |
@@ -32,7 +34,11 @@ Bluetooth daljinski upravljač Keynote za Kodi (izvorna aplikacija + značajka: 
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

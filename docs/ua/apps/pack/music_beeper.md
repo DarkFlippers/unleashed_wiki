@@ -17,6 +17,8 @@ original: ["https://github.com/qqmajikpp/", "https://github.com/xMasterX/all-the
 
 Відтворення музичних нот і простих мелодій на вбудованому п’єзодинаміку Flipper Zero.
 
+![Скриншот Music Beeper на Flipper Zero](/pack/screens/music_beeper.png)
+
 | | |
 |---|---|
 | **Пакет** | Extra Pack |
@@ -33,7 +35,11 @@ original: ["https://github.com/qqmajikpp/", "https://github.com/xMasterX/all-the
 
 ## Як отримати
 
-Попередньо встановлено у збірці Unleashed e. Щоб додати до стандартної збірки або збірки c, завантажте пакет Extra із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у збірці Unleashed <span class="ul-build-tag ul-build-e">e</span>. Щоб додати до **стандартної** збірки або збірки <span class="ul-build-tag ul-build-c">c</span>, завантажте пакет Extra із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

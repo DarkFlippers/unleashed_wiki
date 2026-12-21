@@ -17,6 +17,8 @@ original: ["https://github.com/ngxson/flipper-telink", "https://github.com/xMast
 
 Майстер Telink SWire (SWS): опитування, читання RAM/регістрів, дамп SPI-флешпам’яті.
 
+![Скриншот Telink SWS на Flipper Zero](/pack/screens/telink_sws.png)
+
 | | |
 |---|---|
 | **Пакет** | Extra Pack |
@@ -29,8 +31,12 @@ original: ["https://github.com/ngxson/flipper-telink", "https://github.com/xMast
 
 ## Як користуватися
 
-- Підключіть лінії Telink TLSR SWS до GPIO Flipper `C0` (пін 16), `C1` (пін 15), `C3` (пін 7) і GND.
-- Відкрийте `Apps → GPIO → Programmers → Telink SWS` і використовуйте CLI-команду `sws` для опитування чипів, читання RAM/регістрів і дампу SPI-флеш.
+<p class="ul-pack-manual-src">Коротку інструкцію складено за <a href="https://github.com/ngxson/flipper-telink" target="_blank" rel="noopener">оригінальною документацією</a>.</p>
+
+- Підключіть цільовий `SWS` до Flipper `C0` (`pin 16`), `C1` (`pin 15`) або `C3` (`pin 7`), `VCC` цілі до `3V3` (`pin 9`), а `GND` до `GND`.
+- Відкрийте `Apps → GPIO → Programmers → Telink SWS` і виконайте `sws help` у CLI Flipper, щоб переглянути команди та стан пінів/таймінгів.
+- Ініціалізуйте чип TLSR командами `sws power on`, `sws pin c0` і `sws act`, а потім визначте його через `sws id` і `sws jedec`.
+- Зробіть перевірений дамп SPI-флешу на SD-карту командами на кшталт `sws dump 0 0x80000 /ext/fw.bin`.
 
 ## Примітки пакету
 
@@ -38,7 +44,11 @@ original: ["https://github.com/ngxson/flipper-telink", "https://github.com/xMast
 
 ## Як отримати
 
-Попередньо встановлено у збірці Unleashed e. Щоб додати до стандартної збірки або збірки c, завантажте пакет Extra із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у збірці Unleashed <span class="ul-build-tag ul-build-e">e</span>. Щоб додати до **стандартної** збірки або збірки <span class="ul-build-tag ul-build-c">c</span>, завантажте пакет Extra із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

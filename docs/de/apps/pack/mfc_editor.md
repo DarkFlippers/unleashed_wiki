@@ -17,6 +17,8 @@ original: ["https://github.com/TollyH/flipper-apps/tree/main/mfc-editor", "https
 
 Anwendung zum Anzeigen und Bearbeiten von MIFARE Classic .nfc-Dateien.
 
+![MIFARE Classic Editor-Screenshot auf dem Flipper Zero](/pack/screens/mfc_editor.png)
+
 | | |
 |---|---|
 | **Pack** | Base-Pack |
@@ -29,8 +31,12 @@ Anwendung zum Anzeigen und Bearbeiten von MIFARE Classic .nfc-Dateien.
 
 ## Verwendung
 
-- Öffne `Apps → NFC → MIFARE → MIFARE Classic Editor` und lade einen gespeicherten MIFARE-Classic-`.nfc`-Dump.
-- Bearbeite `UID`, `BCC`, `Manufacturer Bytes`, `Key A`, `Key B`, `Access Bits` oder `User Byte` und speichere den geänderten Dump.
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/TollyH/flipper-apps/tree/main/mfc-editor" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Öffne `Apps → NFC → MIFARE → MIFARE Classic Editor` und lade einen gespeicherten MIFARE-Classic-Mini- (0.3K), 1K- oder 4K-`.nfc`-Dump (4- oder 7-Byte-UID).
+- Durchsuche Daten nach Sektor und Block, um Rohblöcke oder gezielte Felder (`UID`, `BCC`, `Manufacturer Bytes`, `Key A`, `Key B`, `Access Bits`, `User Byte`) zu bearbeiten.
+- Nutze bei 4-Byte-UID-Karten die integrierte `BCC`-Prüfung zum Erkennen und Korrigieren ungültiger BCC-Bytes; existiert eine `.shd`-Shadow-Datei, wähle zwischen Bearbeitung der `.nfc`- oder `.shd`-Datei.
+- Klammerwerte bei Zugriffsbits zeigen erwartete Prüfbits und korrigieren sich beim Bearbeiten automatisch; ungültige Prüfbits sperren auf echten Karten den gesamten Sektor, und ein lesbarer `Key B` kann nicht authentifizieren.
 
 ## Pack-Hinweise
 
@@ -38,7 +44,11 @@ Dumps direkt auf dem Flipper bearbeiten.
 
 ## Bezug & Installation
 
-Im Standard-Build und im e-Build von Unleashed vorinstalliert. Zur separaten Installation das Base-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im **Standard**-Build und im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Zur separaten Installation das Base-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

@@ -17,6 +17,8 @@ original: ["https://github.com/rdefeo/pinball0", "https://github.com/xMasterX/al
 
 Настольный пинбол с флипперами, бамперами и таблицей рекордов.
 
+![Скриншот Pinball0 на Flipper Zero](/pack/screens/pinball0.png)
+
 | | |
 |---|---|
 | **Пак** | Extra-пак |
@@ -29,13 +31,20 @@ original: ["https://github.com/rdefeo/pinball0", "https://github.com/xMasterX/al
 
 ## Как пользоваться
 
-- Откройте `Apps → Games → Arcade → Pinball0`, чтобы запустить настольный пинбол.
-- Используйте крестовину и `OK` для запуска шарика, управления флипперами и выбивания очков на бамперах.
-- Побейте свой рекорд и нажмите `Back`, чтобы выйти.
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/rdefeo/pinball0" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
+- Откройте `Apps → Games → Arcade → Pinball0` и выберите стол (стандартные и пользовательские JSON-столы хранятся в `/apps_assets/pinball0/tables`).
+- Управление: `OK` запускает шарик, `Left`/`Right` управляют флипперами, `Back` возвращает в меню или выходит, `Up` встряхивает стол (макс. 1 раз/с; 3-й толчок вызывает тильт и потерю шара при включённом `tilt_detect`).
+- Выберите `SETTINGS` (последний пункт в списке столов) для настройки звука, светодиода, вибрации и отладки (`Up`/`Down` навигация, `OK` переключение; сохраняется в `/data/.pinball0.conf`).
+- Меню автоматически закрывается через ~2 минуты бездействия для экономии заряда.
 
 ## Как установить
 
-Предустановлено в сборке Unleashed e. Чтобы добавить в стандартную сборку или сборку c, скачайте Extra-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в сборке Unleashed <span class="ul-build-tag ul-build-e">e</span>. Чтобы добавить в **стандартную** сборку или сборку <span class="ul-build-tag ul-build-c">c</span>, скачайте Extra-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

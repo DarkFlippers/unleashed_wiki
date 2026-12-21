@@ -27,12 +27,20 @@ Implémentation de clé de sécurité FIDO2 / WebAuthn pour l'authentification s
 
 ## Utilisation
 
-- Connectez le Flipper Zero à votre ordinateur en USB, puis ouvrez `Apps → Tools → ZeroFIDO`.
-- Inscrivez-vous ou connectez-vous sur un site FIDO2 / WebAuthn et confirmez votre présence sur le Flipper Zero lorsque demandé.
+<p class="ul-pack-manual-src">Instructions résumées depuis la <a href="https://github.com/MinorGlitch/zerofido" target="_blank" rel="noopener">documentation officielle du dépôt</a>.</p>
+
+- Connectez le Flipper Zero en USB (ou approchez-le en NFC si pris en charge) et ouvrez `Apps → Tools → ZeroFIDO`.
+- Enregistrez-vous ou connectez-vous sur des sites FIDO2/WebAuthn ou U2F hérités et approuvez les invites de présence utilisateur directement sur l'écran du Flipper.
+- Gérez `ClientPIN`, les clés d'accès découvrables enregistrées (voir les détails ou supprimer), les réglages et la réinitialisation de l'appareil dans l'application.
+- Avertissement : ZeroFIDO est expérimental — conservez toujours des méthodes de connexion de secours pour vos comptes.
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed e. Pour l'ajouter à un build par défaut ou c, téléchargez le pack Extra depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed <span class="ul-build-tag ul-build-e">e</span>. Pour l'ajouter à un build **par défaut** ou <span class="ul-build-tag ul-build-c">c</span>, téléchargez le pack Extra depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

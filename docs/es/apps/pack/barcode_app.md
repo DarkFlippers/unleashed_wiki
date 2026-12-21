@@ -30,9 +30,12 @@ Permite mostrar distintos códigos de barras en la pantalla del Flipper.
 
 ## Cómo usarla
 
-- Abre `Apps → Tools → Barcode App` y elige `Create Barcode` para generar códigos UPC-A, EAN-8/13, Code 39/128/128C, Codabar o QR.
-- Usa `Load Barcode` o `Edit Barcode` para abrir y actualizar archivos `.txt` de códigos guardados en `/ext/apps_data/barcodes`.
-- Consulta `Error Codes Info` si un código de barras falla la validación de entrada.
+<p class="ul-pack-manual-src">Instrucciones resumidas de la <a href="https://github.com/Kingal1337/flipper-barcode-generator" target="_blank" rel="noopener">documentación original</a>.</p>
+
+- Abre `Apps → Tools → Barcode App` y elige `Create Barcode` (`Left`/`Right` selecciona formato), `Load Barcode` o `Edit Barcode` (desplázate al final del formulario de edición para eliminar).
+- Admite `UPC-A` (11/12 dígitos), `EAN-8` (7/8), `EAN-13` (12/13), `Code 39`, `Codabar`, `Code 128` (Set B), `Code 128C` y `QR Code` versión 1 (hasta 41 dígitos, 25 alfanuméricos o 17 caracteres ASCII).
+- Los teclados de datos limitan las teclas a caracteres válidos del formato; UPC/EAN calculan automáticamente el dígito de control con la longitud corta, Code 128C rellena conteos impares y se ignoran espacios/guiones.
+- Las entradas `.txt` guardadas se almacenan en `/ext/apps_data/barcodes`; consulta `Error Codes Info` si falla la validación.
 
 ## Guía detallada
 
@@ -40,7 +43,11 @@ Permite mostrar distintos códigos de barras en la pantalla del Flipper.
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación estándar de Unleashed y en la compilación e. Para instalarla por separado, descarga el paquete Base desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación **estándar** de Unleashed y en la compilación <span class="ul-build-tag ul-build-e">e</span>. Para instalarla por separado, descarga el paquete Base desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

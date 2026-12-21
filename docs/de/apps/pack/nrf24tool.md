@@ -17,6 +17,8 @@ original: ["https://github.com/OuinOuin74/nrf24tool", "https://github.com/xMaste
 
 Hilfsprogramm für den nRF24L01.
 
+![NRF24 Tool-Screenshot auf dem Flipper Zero](/pack/screens/nrf24tool.png)
+
 | | |
 |---|---|
 | **Pack** | Extra-Pack |
@@ -29,13 +31,20 @@ Hilfsprogramm für den nRF24L01.
 
 ## Verwendung
 
-- Verbinde ein nRF24L01+-Modul mit Flipper-SPI (`A7` MOSI, `A6` MISO, `B3` SCK, `A4` CS) und `B2` (Pin 6).
-- Öffne `Apps → GPIO → NRF24 → NRF24 Tool` und wähle `Reception`, `Emission`, `Sniffer` oder `Bad Mouse`.
-- Adresslisten, Einstellungen und RX/TX-Logs liegen in `/ext/apps_data/nrf24tool/`; `Bad Mouse` nutzt `.txt`-Skripte und `.kl`-Layouts aus `/ext/badusb`.
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/OuinOuin74/nrf24tool" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Verbinde ein nRF24L01+-Modul mit Flipper-SPI (`A7` MOSI, `A6` MISO, `B3` SCK, `A4` CS) sowie `B2` (Pin 6) und öffne `Apps → GPIO → NRF24 → NRF24 Tool`.
+- Nutze `Emission` (TX), um eigene Pakete in Hex, ASCII oder per Batch aus einer Textdatei mit Logging zu senden, und `Reception` (RX) zum Empfangen (`OK` wechselt Hex/ASCII-Ansicht).
+- Nutze `Sniffer`, um Unifying-Empfängeradressen passiv zu erfassen und zu speichern, und starte anschließend `Bad Mouse` zum Injizieren von Tastaturskripten.
+- Adresslisten, Einstellungen und RX/TX-Logs werden in `/ext/apps_data/nrf24tool/` gespeichert; `Bad Mouse` nutzt `.txt`-Skripte und `.kl`-Layouts aus `/ext/badusb`.
 
 ## Bezug & Installation
 
-Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder <span class="ul-build-tag ul-build-c">c</span>-Build hinzuzufügen, das Extra-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

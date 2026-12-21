@@ -31,8 +31,11 @@ original: ["https://github.com/nmrr/flipperzero-geigercounter", "https://github.
 
 ## Як користуватися
 
-- Підключіть зовнішню плату лічильника Гейгера J305 до `5V` (пін 1), `GND` та імпульсного входу `A7` (пін 2).
-- Відкрийте `Apps → GPIO → Sensors → [J305] Geiger Counter`, щоб переглядати поточні показники; логи з мітками часу зберігаються як `/ext/geiger-*.csv`.
+<p class="ul-pack-manual-src">Коротку інструкцію складено за <a href="https://github.com/nmrr/flipperzero-geigercounter" target="_blank" rel="noopener">оригінальною документацією</a>.</p>
+
+- Підключіть зовнішню плату лічильника Гейгера J305 до `5V` (пін 1), `GND` та імпульсного входу `A7` (пін 2); замкніть `A4` на `A7`, щоб протестувати застосунок без плати Гейгера.
+- Відкрийте `Apps → GPIO → Sensors → [J305] Geiger Counter`, щоб переглядати поточні підрахунки, автомасштабовані графіки й кілька рівнів зуму; логи з часовими мітками зберігаються як `/ext/geiger-*.csv`.
+- Трубка J305 реєструє лише бета- та гамма-випромінювання (не альфа); показники `Sv`/`Rad` використовують коефіцієнт перерахунку гамма `0.0081` і є орієнтовними.
 
 ## Примітки пакету
 
@@ -40,7 +43,11 @@ original: ["https://github.com/nmrr/flipperzero-geigercounter", "https://github.
 
 ## Як отримати
 
-Попередньо встановлено у збірці Unleashed e. Щоб додати до стандартної збірки або збірки c, завантажте пакет Extra із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у збірці Unleashed <span class="ul-build-tag ul-build-e">e</span>. Щоб додати до **стандартної** збірки або збірки <span class="ul-build-tag ul-build-c">c</span>, завантажте пакет Extra із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

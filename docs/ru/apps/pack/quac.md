@@ -30,9 +30,12 @@ original: ["https://github.com/rdefeo/quac", "https://github.com/xMasterX/all-th
 
 ## Как пользоваться
 
-- Откройте `Apps → Tools → Quac!`, чтобы упорядочивать и запускать действия Sub-GHz, IR, NFC, RFID, iButton, Picopass и плейлисты из одного меню.
-- Удерживайте `Right` для управления элементами через `* IMPORT ALL *`, `Import Here`, `Import Link Here`, `Create Group`, `Rename` или `Delete`.
-- Нажмите на любую запись `.sub`, `.ir`, `.nfc`, `.rfid` или `.ibtn` для передачи или эмуляции и настройте отображение в `Settings`.
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/rdefeo/quac" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
+- Сначала запишите сигналы в штатных приложениях Flipper, затем откройте `Apps → Tools → Quac!`, чтобы запускать `.sub`, `.ir`, `.nfc`, `.rfid`, `.ibtn`, `.picopass` и плейлисты из одного меню.
+- Нажмите `OK`, чтобы открыть папку или отправить сигнал (синий светодиод мигает при передаче), `Up`/`Down` для навигации и `Back` для возврата на уровень выше.
+- Удерживайте `Right` на пункте для `* IMPORT ALL *`, `Import Here`, `Import Link Here`, `Create Group`, `Rename` или `Delete`.
+- Длительность эмуляции по умолчанию (`RFID` 2.5 с; `NFC`/`iButton`/`Picopass` 1 с) и отображение настраиваются в `Settings`; файлы `.sub` с динамическим кодом автоматически сохраняют счётчик после отправки.
 
 ## Заметки пака
 
@@ -40,7 +43,11 @@ original: ["https://github.com/rdefeo/quac", "https://github.com/xMasterX/all-th
 
 ## Как установить
 
-Предустановлено в стандартной сборке Unleashed и сборке e. Для отдельной установки скачайте Base-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в **стандартной** сборке Unleashed и сборке <span class="ul-build-tag ul-build-e">e</span>. Для отдельной установки скачайте Base-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

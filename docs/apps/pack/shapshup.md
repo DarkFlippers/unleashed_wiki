@@ -17,6 +17,8 @@ original: ["https://github.com/derskythe/flipperzero-shapshup", "https://github.
 
 RAW files preview (+fixed app exit).
 
+![ShapShup screenshot on Flipper Zero](/pack/screens/shapshup.png)
+
 | | |
 |---|---|
 | **Pack** | Extra Pack |
@@ -28,12 +30,19 @@ RAW files preview (+fixed app exit).
 
 ## How to use
 
-- Open `Apps → Sub-GHz → Files → ShapShup` and pick a RAW `.sub` capture from `/ext/subghz`.
-- Preview the captured signal waveform on screen to inspect pulses before transmitting or editing.
+<p class="ul-pack-manual-src">Usage notes distilled from the <a href="https://github.com/derskythe/flipperzero-shapshup" target="_blank" rel="noopener">upstream documentation</a>.</p>
+
+- Open `Apps → Sub-GHz → Files → ShapShup` and select a RAW `.sub` file from `/ext/subghz` to view its signal levels.
+- Use `Left`/`Right` to scroll backward and forward through the captured waveform.
+- Press `Down` to zoom in, `Up` to zoom out, `OK` to pick another file, and hold `Back` to exit.
 
 ## How to get it
 
-Preinstalled in the Unleashed e build. To add it to a default or c build, download the Extra pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the Unleashed <span class="ul-build-tag ul-build-e">e</span> build. To add it to a **default** or <span class="ul-build-tag ul-build-c">c</span> build, download the Extra pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

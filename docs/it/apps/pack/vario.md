@@ -17,6 +17,8 @@ original: ["https://github.com/xumbax/flipper-vario", "https://github.com/xMaste
 
 Variometro per parapendio ed escursionismo con sensore di pressione BME280.
 
+![Screenshot di [BME280] Vario su Flipper Zero](/pack/screens/vario.png)
+
 | | |
 |---|---|
 | **Pacchetto** | Pacchetto Extra |
@@ -28,12 +30,20 @@ Variometro per parapendio ed escursionismo con sensore di pressione BME280.
 
 ## Come usarla
 
-- Collega un sensore di pressione BME280 via I2C (`C0` SCL, `C1` SDA, `3.3V`, `GND`).
-- Apri `Apps → GPIO → Sensors → [BME280] Vario` per monitorare velocità di salita/discesa e altitudine; i log di sessione vengono salvati in `/ext/VarioLog.csv`.
+<p class="ul-pack-manual-src">Note d'uso riassunte dalla <a href="https://github.com/xumbax/flipper-vario" target="_blank" rel="noopener">documentazione originale</a>.</p>
+
+- Collega un BME280 o BMP280 via I2C (rilevamento automatico `0x76`/`0x77`): `pin 9` (`3.3V`)→`VCC`, `pin 11`→`GND`, `pin 16` (`C0`)→`SCL`, `pin 15` (`C1`)→`SDA`.
+- Apri `Apps → GPIO → Sensors → [BME280] Vario` per vedere altitudine, velocità verticale filtrata Kalman (barra `±5 m/s` e grafico ~228 s), temperatura e pressione.
+- Nella schermata principale premi `Up` per attivare/disattivare l'audio (`M` = muto), `Down` per la retroilluminazione fissa, `OK` per il menu e `Back` per uscire.
+- Usa `Correct Alt.` dal menu (`Up`/`Down` ±10 m, `OK` per applicare); `/ext/VarioLog.csv` registra ogni 30 s e si azzera a ogni avvio.
 
 ## Come ottenerla
 
-Preinstallata nella build e di Unleashed. Per aggiungerla a una build predefinita o c, scarica il pacchetto Extra dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build <span class="ul-build-tag ul-build-e">e</span> di Unleashed. Per aggiungerla a una build **predefinita** o <span class="ul-build-tag ul-build-c">c</span>, scarica il pacchetto Extra dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

@@ -17,6 +17,8 @@ original: ["https://github.com/bolknote/Flipper-Zero-Hangman-Game", "https://git
 
 Skupno izvršavanje nRF24L01+ naredbi za skeniranje, osluškivanje i ubacivanje paketa iz skripti pohranjenih na SD kartici.
 
+![Snimka zaslona aplikacije NRF24 Batch na Flipper Zero](/pack/screens/nrf24_batch.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Extra |
@@ -34,7 +36,11 @@ Skupno izvršavanje nRF24L01+ naredbi za skeniranje, osluškivanje i ubacivanje 
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

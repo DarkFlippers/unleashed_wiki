@@ -17,6 +17,8 @@ original: ["https://github.com/EstebanFuentealba/Flipper-Keyller.git", "https://
 
 Echo Keyller / Executor Keychain.
 
+![Скриншот Flipper Keyller на Flipper Zero](/pack/screens/executor_keychain.png)
+
 | | |
 |---|---|
 | **Пакет** | Extra Pack |
@@ -28,12 +30,18 @@ Echo Keyller / Executor Keychain.
 
 ## Як користуватися
 
-- Відкрийте `Apps → Media → Flipper Keyller`, щоб запустити застосунок Echo Keyller / Executor Keychain.
-- Запускайте екранні взаємодії хрестовиною та `OK`, а для виходу натисніть `Back`.
+<p class="ul-pack-manual-src">Коротку інструкцію складено за <a href="https://github.com/EstebanFuentealba/Flipper-Keyller.git" target="_blank" rel="noopener">оригінальною документацією</a>.</p>
+
+- Відкрийте `Apps → Media → Flipper Keyller`, щоб відтворювати 8 ретро-ефектів лазерного брелока Echo Keyller / Executor Keychain 1980-х років.
+- Керування: `Left`/`Right`/`Up`/`Down` перемикає між 8 типами звуків, утримання `OK` відтворює звук, а `Back` виходить.
 
 ## Як отримати
 
-Попередньо встановлено у збірці Unleashed e. Щоб додати до стандартної збірки або збірки c, завантажте пакет Extra із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у збірці Unleashed <span class="ul-build-tag ul-build-e">e</span>. Щоб додати до **стандартної** збірки або збірки <span class="ul-build-tag ul-build-c">c</span>, завантажте пакет Extra із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

@@ -17,6 +17,8 @@ original: ["https://www.wolfror.com/products/netcalculator-for-flipper-zero", "h
 
 Calcolatore offline di sottoreti IPv4 VLSM.
 
+![Screenshot di Net Calculator su Flipper Zero](/pack/screens/net_calculator.png)
+
 | | |
 |---|---|
 | **Pacchetto** | Pacchetto Extra |
@@ -28,8 +30,12 @@ Calcolatore offline di sottoreti IPv4 VLSM.
 
 ## Come usarla
 
-- Apri `Apps → Tools → Net Calculator` e usa `Add host request` per indicare il numero di host richiesti per ogni sottorete.
-- Seleziona `Calculate` per calcolare le sottoreti IPv4 VLSM, oppure `Reset` per cancellare tutte le richieste.
+<p class="ul-pack-manual-src">Note d'uso riassunte dalla <a href="https://github.com/WolfRorDev/Net-Calculator-for-Flipper-Zero" target="_blank" rel="noopener">documentazione originale</a>.</p>
+
+- Apri `Apps → Tools → Net Calculator`, imposta l'`IP` della rete padre (4 ottetti decimali, normalizzati automaticamente all'indirizzo di rete) e il `Prefix` (da `/8` a `/30`).
+- Seleziona `Add host request` per aggiungere fino a 16 richieste di host per sottorete (ordinate automaticamente dalla più grande alla più piccola con rilevamento overflow).
+- Apri `Requests` (`Up`/`Down` per selezionare, `OK` per rimuovere) per modificare l'elenco, oppure scegli `Reset` per svuotare tutto.
+- Seleziona `Calculate` per calcolare offline rete VLSM IPv4, primo/ultimo host utilizzabile e indirizzo di broadcast.
 
 ## Note del pacchetto
 
@@ -37,7 +43,11 @@ Calcolatore di sottoreti / reti IP.
 
 ## Come ottenerla
 
-Preinstallata nella build e di Unleashed. Per aggiungerla a una build predefinita o c, scarica il pacchetto Extra dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build <span class="ul-build-tag ul-build-e">e</span> di Unleashed. Per aggiungerla a una build **predefinita** o <span class="ul-build-tag ul-build-c">c</span>, scarica il pacchetto Extra dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

@@ -17,6 +17,8 @@ original: ["https://github.com/ezod/flipperzero-rc2014-coleco", "https://github.
 
 Interactúa con un ordenador retro RC2014 ColecoVision a través del conector GPIO de Flipper Zero.
 
+![Captura de pantalla de RC2014 ColecoVision en Flipper Zero](/pack/screens/coleco.png)
+
 | | |
 |---|---|
 | **Paquete** | Paquete Extra |
@@ -27,12 +29,19 @@ Interactúa con un ordenador retro RC2014 ColecoVision a través del conector GP
 
 ## Cómo usarla
 
-- Conecta tu interfaz RC2014 ColecoVision al cabezal GPIO del Flipper Zero (usa pines GPIO configurables y 5V en el pin 1).
-- Abre `Apps → GPIO → RC2014 ColecoVision` para comunicarte con el equipo retro conectado.
+<p class="ul-pack-manual-src">Instrucciones resumidas de la <a href="https://github.com/ezod/flipperzero-rc2014-coleco" target="_blank" rel="noopener">documentación original</a>.</p>
+
+- Requiere un RC2014 equipado con tarjeta de vídeo `TMS9918A`, tarjeta de sonido `SN76489`, un módulo RC2014 de puerto de mando ColecoVision (8 líneas de datos + selector de modo) y una placa multiplexora GPIO para Flipper.
+- Conecta la interfaz multiplexora GPIO al cabezal GPIO del Flipper Zero (usa pines GPIO configurables y `5V` en el pin 1); los módulos ROM paginables de serie deben modificarse para las direcciones de puerto de ColecoVision.
+- Abre `Apps → GPIO → RC2014 ColecoVision` para usar el Flipper Zero como mando de ColecoVision en el RC2014.
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación e de Unleashed. Para añadirla a una compilación estándar o c, descarga el paquete Extra desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación <span class="ul-build-tag ul-build-e">e</span> de Unleashed. Para añadirla a una compilación **estándar** o <span class="ul-build-tag ul-build-c">c</span>, descarga el paquete Extra desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

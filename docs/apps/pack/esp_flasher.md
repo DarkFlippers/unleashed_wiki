@@ -17,6 +17,8 @@ original: ["https://github.com/0xchocolate/flipperzero-esp-flasher", "https://gi
 
 QuickFlash mode and other changes by @WillyJL, Marauder firmware source, BlackMagic firmware source.
 
+![ESP Flasher screenshot on Flipper Zero](/pack/screens/esp_flasher.png)
+
 | | |
 |---|---|
 | **Pack** | Extra Pack |
@@ -28,12 +30,20 @@ QuickFlash mode and other changes by @WillyJL, Marauder firmware source, BlackMa
 
 ## How to use
 
-- Connect your ESP board to Flipper UART (`TX` 13 / `RX` 14), 5V (pin 1), and optional boot/reset GPIO pins.
-- Open `Apps → GPIO → ESP32 → ESP Flasher` to flash firmware (such as Marauder or BlackMagic) using standard or QuickFlash mode.
+<p class="ul-pack-manual-src">Usage notes distilled from the <a href="https://github.com/0xchocolate/flipperzero-esp-flasher" target="_blank" rel="noopener">upstream documentation</a>.</p>
+
+- Connect an ESP target (`ESP32`, `ESP8266`, `ESP32-S2`/`S3`, `ESP32-C2`/`C3`, `ESP32-H2`, or Wi-Fi Devboard) to Flipper UART (`TX` 13 / `RX` 14), `5V` (pin 1), and optional boot/reset pins.
+- Open `Apps → GPIO → ESP32 → ESP Flasher` to flash firmware directly from the SD card without a PC using standard or `QuickFlash` mode.
+- For Marauder on the Wi-Fi Devboard, copy the 3 binaries (`0x1000` bootloader, `0x8000` partitions, `0x10000` firmware; `Boot App` is not needed, while other ESP boards typically use all 4 files).
+- Use with care: flash memory offsets are hardcoded per ESP chip family.
 
 ## How to get it
 
-Preinstalled in the Unleashed e build. To add it to a default or c build, download the Extra pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the Unleashed <span class="ul-build-tag ul-build-e">e</span> build. To add it to a **default** or <span class="ul-build-tag ul-build-c">c</span> build, download the Extra pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

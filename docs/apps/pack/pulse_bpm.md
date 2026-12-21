@@ -17,6 +17,8 @@ original: ["https://github.com/alaviation/flipper-pulse", "https://github.com/xM
 
 Tap along a pulse to measure heart rate; live BPM, locks after 20 seconds.
 
+![Pulse BPM screenshot on Flipper Zero](/pack/screens/pulse_bpm.png)
+
 | | |
 |---|---|
 | **Pack** | Extra Pack |
@@ -29,12 +31,19 @@ Tap along a pulse to measure heart rate; live BPM, locks after 20 seconds.
 
 ## How to use
 
-- Open `Apps → Tools → Timers → Pulse BPM` while checking a pulse.
-- Tap in time with each heartbeat to view live BPM; the reading automatically locks after 20 seconds.
+<p class="ul-pack-manual-src">Usage notes distilled from the <a href="https://github.com/alaviation/flipper-pulse" target="_blank" rel="noopener">upstream documentation</a>.</p>
+
+- Open `Apps → Tools → Timers → Pulse BPM`, feel a pulse at the wrist or neck, and press `OK` on the first beat to start the 20-second timer.
+- Tap `OK` on each beat to update live BPM (taps closer than 250 ms are ignored for debounce); the reading locks automatically at 20 seconds.
+- Once locked, press `OK` to start over or `Back`/`Left` to exit (timing aid only, not a medical device).
 
 ## How to get it
 
-Preinstalled in the Unleashed e build. To add it to a default or c build, download the Extra pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the Unleashed <span class="ul-build-tag ul-build-e">e</span> build. To add it to a **default** or <span class="ul-build-tag ul-build-c">c</span> build, download the Extra pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

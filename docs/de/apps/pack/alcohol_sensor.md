@@ -17,6 +17,8 @@ original: ["https://github.com/serjantlk/MQ-3-Alcometer", "https://github.com/xM
 
 Alkoholtester mit MQ-3-Sensor, dynamischer Nullpunktkalibrierung und Alkoholpegel-Skala.
 
+![MQ-3 Alcometer-Screenshot auf dem Flipper Zero](/pack/screens/alcohol_sensor.png)
+
 | | |
 |---|---|
 | **Pack** | Extra-Pack |
@@ -29,9 +31,13 @@ Alkoholtester mit MQ-3-Sensor, dynamischer Nullpunktkalibrierung und Alkoholpege
 
 ## Verwendung
 
-- Verbinde ein externes MQ-3-Alkoholsensor-Modul mit Flipper 5V (Pin 1), GND und GPIO (`A7` Pin 2 / `C3` Pin 7).
-- Öffne `Apps → GPIO → Sensors → MQ-3 Alcometer`, warte die dynamische Nullkalibrierung ab und prüfe Atemwerte anhand der Skala.
-- Messwerte werden in `/ext/apps_data/alcohol_sensor/measuring.log` protokolliert.
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/serjantlk/MQ-3-Alcometer" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Verbinde ein MQ-3-Modul: `VCC` → Pin 1 (`5V`), `GND` → Pin 8 (`GND`), `HEATER` → `A7` (Pin 2), `AOUT` → `C3` (Pin 7, ADC; nutze einen Spannungsteiler, damit `AOUT` niemals `2.048V` überschreitet).
+- Öffne `Apps → GPIO → Sensors → MQ-3 Alcometer`, drücke `OK` für die 30-sekündige Aufwärmphase mit automatischer Nullkalibrierung, drücke erneut `OK` und puste während der 10-sekündigen Messung.
+- Die Ergebnisse zeigen die Spitzenkonzentration, eine 5-stufige Skala (`Sober` bis `Critical`) und die geschätzte Ausnüchterungszeit; die Heizung schaltet nach 60 s Inaktivität automatisch ab.
+- Steuerung: `OK` startet einen neuen Test, `Back` kehrt zurück/beendet, `Left` öffnet das Messprotokoll (`Up`/`Down` scrollen, `OK` löscht nach Bestätigung).
+- Messwerte werden an `/ext/apps_data/alcohol_sensor/measuring.log` im Format `DD.MM.YY HH:MM - X.XXX mg/l` angehängt.
 
 ## Pack-Hinweise
 
@@ -39,7 +45,11 @@ Alkoholtester, funktioniert mit externem MQ-3-Alkoholsensormodul.
 
 ## Bezug & Installation
 
-Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder <span class="ul-build-tag ul-build-c">c</span>-Build hinzuzufügen, das Extra-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

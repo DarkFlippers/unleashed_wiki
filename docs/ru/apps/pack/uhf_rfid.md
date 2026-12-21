@@ -31,9 +31,11 @@ original: ["https://github.com/frux-c/uhf_rfid", "https://github.com/xMasterX/al
 
 ## Как пользоваться
 
-- Подключите UHF RFID-модуль YRM100 к UART Flipper (`TX` 13 / `RX` 14), 5V (контакт 1) и `A7` (контакт 2).
-- Откройте `Apps → GPIO → UHF → [YRM100] UHF RFID` и выберите `Read Tag` или `Saved`, чтобы просмотреть банки EPC, TID и USER.
-- Используйте `Write` (`Write EPC`, `Write User` и др.) и настройте `Baudrate`, `Power(DBM)` и `Region` в параметрах модуля.
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/frux-c/uhf_rfid" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
+- Подключите UHF-модуль YRM100 к UART Flipper (`TX` контакт 13 / `RX` контакт 14), `5V` (`pin 1`) и `A7` (`pin 2`).
+- Откройте `Apps → GPIO → UHF → [YRM100] UHF RFID` и запускайте одиночное или групповое чтение меток (списком) для просмотра банков EPC, TID, USER и разблокированного RFU (банк 00).
+- Просматривайте дампы `Saved`, записывайте банки EPC, USER или RFU (TID нельзя перезаписать при блокировке) и настраивайте `Baudrate`, `Power(DBM)`, `Region` и перестройку частоты.
 
 ## Заметки пака
 
@@ -41,7 +43,11 @@ original: ["https://github.com/frux-c/uhf_rfid", "https://github.com/xMasterX/al
 
 ## Как установить
 
-Предустановлено в сборке Unleashed e. Чтобы добавить в стандартную сборку или сборку c, скачайте Extra-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в сборке Unleashed <span class="ul-build-tag ul-build-e">e</span>. Чтобы добавить в **стандартную** сборку или сборку <span class="ul-build-tag ul-build-c">c</span>, скачайте Extra-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

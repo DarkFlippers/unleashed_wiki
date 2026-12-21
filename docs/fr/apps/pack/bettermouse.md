@@ -28,8 +28,12 @@ Souris USB déportée dotée d'un véritable moteur de mouvement : accélératio
 
 ## Utilisation
 
-- Connectez le Flipper Zero en USB, ouvrez `Apps → USB → Better Mouse` et consultez `Controls` pour la correspondance des boutons.
-- Ouvrez `Mouse` pour bénéficier d'une accélération fluide, des diagonales et du mode défilement ; ajustez l'inertie dans `Settings` (enregistré dans `/ext/apps_data/bettermouse/bettermouse.settings`).
+<p class="ul-pack-manual-src">Instructions résumées depuis la <a href="https://github.com/Timon-sys/Bettermouse" target="_blank" rel="noopener">documentation officielle du dépôt</a>.</p>
+
+- Connectez le Flipper en USB et ouvrez `Apps → USB → Better Mouse` ; l'application démarre directement sur l'écran souris fluide à cadence fixe.
+- Commandes : le D-pad déplace (diagonales normalisées), `OK` clic gauche, maintenir `OK` bascule le verrouillage glisser-déposer (`OK` relâche), appui court `Back` clic droit, maintenir `Back` + `OK` bascule le mode défilement, maintenir `Back` `0.8s` ouvre le menu.
+- Réglez vitesses, rampe d'accélération, vitesse de défilement, taux de rapport (`50 Hz` par défaut ; augmentez pour dépasser la limite HID int8 d'environ `6350 px/s`), mode glace/glisse, inversion Y/défilement et vibration au clic dans `Settings`.
+- Les réglages sont enregistrés dans `/ext/apps_data/bettermouse/bettermouse.settings` ; appuyez sur `Back` depuis le menu pour quitter.
 
 ## Notes du pack
 
@@ -37,7 +41,11 @@ Souris USB déportée avec accélération, diagonales, défilement et inertie.
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed e. Pour l'ajouter à un build par défaut ou c, téléchargez le pack Extra depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed <span class="ul-build-tag ul-build-e">e</span>. Pour l'ajouter à un build **par défaut** ou <span class="ul-build-tag ul-build-c">c</span>, téléchargez le pack Extra depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

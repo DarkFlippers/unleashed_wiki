@@ -30,13 +30,19 @@ Direct file transfer between flippers via IR.
 
 ## How to use
 
-- On the receiving Flipper, open `Apps → Infrared → Flipper Share IR` and pick `Receive via IR`.
-- On the sending Flipper, pick `Send via IR`, choose a file, and press `OK`.
-- Keep both top-edge IR windows pointed at each other until MD5 verification finishes; received files save to `/ext/inbox/`.
+<p class="ul-pack-manual-src">Usage notes distilled from the <a href="https://github.com/lomalkin/flipper-zero-apps/blob/-/flipper_share_ir" target="_blank" rel="noopener">upstream documentation</a>.</p>
+
+- On the receiving Flipper, open `Apps → Infrared → Flipper Share IR` and pick `Receive via IR`; on the sender, pick `Send via IR`, choose a file, and press `OK`.
+- Keep both top-edge IR windows aimed at each other; transfers run half-duplex at ~130 B/s up to ~30 m line-of-sight without ambient IR interference.
+- Uses a resumable protocol with timings chosen to avoid triggering TVs or ACs; MD5-verified files save to `/ext/inbox/`.
 
 ## How to get it
 
-Preinstalled in the default Unleashed build and the e build. To install separately, download the Base pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the **default** Unleashed build and the <span class="ul-build-tag ul-build-e">e</span> build. To install separately, download the Base pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

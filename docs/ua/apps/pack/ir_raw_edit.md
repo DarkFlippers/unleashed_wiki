@@ -17,6 +17,8 @@ original: ["https://github.com/Lechnio/IR-RAW-Edit", "https://github.com/xMaster
 
 Відкрийте інфрачервоний файл .ir, перегляньте форму сигналу, виберіть початок і кінець стрілками та збережіть обрізану частину як RAW-сигнал.
 
+![Скриншот IR RAW Edit на Flipper Zero](/pack/screens/ir_raw_edit.png)
+
 | | |
 |---|---|
 | **Пакет** | Extra Pack |
@@ -28,9 +30,12 @@ original: ["https://github.com/Lechnio/IR-RAW-Edit", "https://github.com/xMaster
 
 ## Як користуватися
 
-- Відкрийте `Apps → Infrared → IR RAW Edit` і виберіть `Select .ir file` із `/ext/infrared` або `Merge .ir signals`.
-- Перегляньте осцилограму, позначте початок і кінець стрілками для обрізання чи вирізання та декодуйте або збережіть як raw чи parsed `.ir`.
-- Налаштуйте `Normalize jitter`, `Merge gap` і `Repeat` у розділі `Config`.
+<p class="ul-pack-manual-src">Коротку інструкцію складено за <a href="https://github.com/Lechnio/IR-RAW-Edit" target="_blank" rel="noopener">оригінальною документацією</a>.</p>
+
+- Відкрийте `Apps → Infrared → IR RAW Edit` і виберіть `Select .ir file` із `/ext/infrared` або `Merge .ir signals` (лише аналіз і редагування — ніколи не передає ІЧ).
+- Автоматично знаходить найдовший чистий кадр маркерами `A`/`B`, перемикаючись із режиму огинаючої (щільності фронтів) на реальний прямокутний сигнал при збільшенні понад ~`40 ms`, із верхньою оглядовою смужкою.
+- Утримуйте `OK` для меню дій: `Save` фрагмент A..B як новий `.ir`, `Decode` кадри декодерами прошивки, вирізати середні сегменти або скасувати дію.
+- Налаштуйте `Normalize jitter`, `Merge gap` і `Repeat` у `Config` або об'єднайте кнопки з кількох `.ir`-файлів в один відтворюваний RAW-сигнал.
 
 ## Примітки пакету
 
@@ -38,7 +43,11 @@ original: ["https://github.com/Lechnio/IR-RAW-Edit", "https://github.com/xMaster
 
 ## Як отримати
 
-Попередньо встановлено у збірці Unleashed e. Щоб додати до стандартної збірки або збірки c, завантажте пакет Extra із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у збірці Unleashed <span class="ul-build-tag ul-build-e">e</span>. Щоб додати до **стандартної** збірки або збірки <span class="ul-build-tag ul-build-c">c</span>, завантажте пакет Extra із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

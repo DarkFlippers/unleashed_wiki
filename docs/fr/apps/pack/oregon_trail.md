@@ -17,6 +17,8 @@ original: ["https://github.com/jlaughter/flipper_oregon_trail", "https://github.
 
 Portage en aventure textuelle du classique jeu de survie pionnier Oregon Trail.
 
+![Capture d'écran de Oregon Trail sur Flipper Zero](/pack/screens/oregon_trail.png)
+
 | | |
 |---|---|
 | **Pack** | Pack Extra |
@@ -28,12 +30,20 @@ Portage en aventure textuelle du classique jeu de survie pionnier Oregon Trail.
 
 ## Utilisation
 
-- Ouvrez `Apps → Games → Simulation → Oregon Trail`.
-- Utilisez le D-pad et `OK` pour faire vos choix, gérer vos provisions et survivre au voyage des pionniers ; appuyez sur `Back` pour quitter.
+<p class="ul-pack-manual-src">Instructions résumées depuis la <a href="https://github.com/jlaughter/flipper_oregon_trail" target="_blank" rel="noopener">documentation officielle du dépôt</a>.</p>
+
+- Ouvrez `Apps → Games → Simulation → Oregon Trail` pour mener un groupe de deux joueurs sur 2 000 miles vers l'ouest.
+- Sur la piste : `OK` avance d'un jour, maintenir `OK` accélère (1 jour/800 ms), `Right` part chasser (tirez au passage des animaux), `Left` repose (+0,5 PV, consomme des vivres) et `Back` quitte.
+- Appuyez sur `Down` pour l'écran en 3 pages Carte/Progression/Réglages afin de vérifier les repères et régler l'allure (`Steady`/`Strenuous`/`Grueling`) et les rations (`Filling`/`Meager`/`Bare Bones`).
+- Surveillez la fatigue des bœufs : 5 jours consécutifs à l'allure `Grueling` imposent 2 jours de repos obligatoires.
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed e. Pour l'ajouter à un build par défaut ou c, téléchargez le pack Extra depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed <span class="ul-build-tag ul-build-e">e</span>. Pour l'ajouter à un build **par défaut** ou <span class="ul-build-tag ul-build-c">c</span>, téléchargez le pack Extra depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

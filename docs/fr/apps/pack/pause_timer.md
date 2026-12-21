@@ -17,6 +17,8 @@ original: ["https://github.com/Matt-London/pause_timer", "https://github.com/xMa
 
 Met votre programme en pause dès la fin de la coupure publicitaire.
 
+![Capture d'écran de Pause Timer sur Flipper Zero](/pack/screens/pause_timer.png)
+
 | | |
 |---|---|
 | **Pack** | Pack Extra |
@@ -28,13 +30,19 @@ Met votre programme en pause dès la fin de la coupure publicitaire.
 
 ## Utilisation
 
-- Ouvrez `Apps → Infrared → Pause Timer` et réglez la durée du compte à rebours pour la coupure publicitaire.
-- Pointez la LED IR du Flipper vers votre téléviseur ou lecteur multimédia afin qu'il envoie une commande pause à la fin du décompte.
-- Prend en charge l'alimentation GPIO 5V (`pin 1`) lorsqu'un émetteur IR externe est connecté.
+<p class="ul-pack-manual-src">Instructions résumées depuis la <a href="https://github.com/Matt-London/pause_timer" target="_blank" rel="noopener">documentation officielle du dépôt</a>.</p>
+
+- Ouvrez `Apps → Infrared → Pause Timer` et appuyez sur `LEARN` pour enregistrer une commande IR (comme pause ou arrêt) depuis votre télécommande (non conservée après fermeture).
+- Saisissez la durée du compte à rebours et appuyez sur `START` ; gardez la LED IR du Flipper pointée vers votre TV/appareil multimédia afin qu'elle émette à l'expiration du délai.
+- Prend en charge l'alimentation GPIO `5V` (broche 1) lors de l'utilisation d'un émetteur IR externe.
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed e. Pour l'ajouter à un build par défaut ou c, téléchargez le pack Extra depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed <span class="ul-build-tag ul-build-e">e</span>. Pour l'ajouter à un build **par défaut** ou <span class="ul-build-tag ul-build-c">c</span>, téléchargez le pack Extra depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

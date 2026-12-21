@@ -17,6 +17,8 @@ original: ["https://github.com/MassivDash/flipper-tracker", "https://github.com/
 
 Aplikacija za praćenje vremena na Flipper Zero koja korisniku omogućuje istovremeno praćenje više zadataka.
 
+![Snimka zaslona aplikacije Flipper Time Tracker na Flipper Zero](/pack/screens/trackerflipx.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Extra |
@@ -28,13 +30,19 @@ Aplikacija za praćenje vremena na Flipper Zero koja korisniku omogućuje istovr
 
 ## Kako koristiti
 
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/MassivDash/flipper-tracker" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
 - Otvorite `Apps → Tools → Timers → Flipper Time Tracker` i odaberite `Create a new task` (`Name`, `Description`, `Price per Hour`) ili `Continue last task`.
-- Koristite `View tasks` za `Start`, `Stop`, `Edit`, `Mark as done` ili pregled `Stats` za istodobne zadatke.
-- Zapisi zadataka i trajanja spremaju se u `/ext/apps_data/trackerflipx/data.csv`.
+- Koristite `View tasks` za `Start`, `Stop`, `Edit`, `Mark as done` ili pregled `Stats` kroz više istovremenih zadataka.
+- Aktivni mjerači nastavljaju brojati čak i u pozadini ili kada je Flipper isključen; izvezite CSV zapise iz `/ext/apps_data/trackerflipx/data.csv`.
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

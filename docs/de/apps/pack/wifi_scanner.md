@@ -17,6 +17,8 @@ original: ["https://github.com/SequoiaSan/FlipperZero-WiFi-Scanner_Module", "htt
 
 Oberfläche für ein Wi-Fi-Scanner-Modul auf ESP8266-Basis.
 
+![[WiFi] Scanner-Screenshot auf dem Flipper Zero](/pack/screens/wifi_scanner.png)
+
 | | |
 |---|---|
 | **Pack** | Base-Pack |
@@ -29,8 +31,12 @@ Oberfläche für ein Wi-Fi-Scanner-Modul auf ESP8266-Basis.
 
 ## Verwendung
 
-- Verbinde ein kompatibles ESP8266-WiFi-Scanner-Modul über UART (`TX 13` / `RX 14`) und `5V` GPIO (Pin 1).
-- Öffne `Apps → GPIO → ESP32 → [WiFi] Scanner`, um WLANs in der Umgebung zu scannen und anzuzeigen.
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/SequoiaSan/FlipperZero-WiFi-Scanner_Module" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Verbinde ein ESP8266 (z. B. Wemos D1 Mini, empfohlen) oder ESP32 mit WiFi-Scanner-Firmware über UART (`TX` Pin 13 / `RX` Pin 14) und `5V` (`pin 1`).
+- Öffne `Apps → GPIO → ESP32 → [WiFi] Scanner` und durchsuche mit `Up`/`Down` die Scanliste der Access Points in der Nähe.
+- Drücke kurz `OK` für den Monitor-Modus zum Orten eines bestimmten APs, halte `OK` zum erneuten Scannen oder drücke `Back` zum Beenden.
+- Halte im Monitor-Modus `OK` zum erneuten Scannen, drücke kurz `Back` für die Scanliste oder halte `Back` zum Beenden.
 
 ## Ausführliche Anleitung
 
@@ -38,7 +44,11 @@ Oberfläche für ein Wi-Fi-Scanner-Modul auf ESP8266-Basis.
 
 ## Bezug & Installation
 
-Im Standard-Build und im e-Build von Unleashed vorinstalliert. Zur separaten Installation das Base-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im **Standard**-Build und im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Zur separaten Installation das Base-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

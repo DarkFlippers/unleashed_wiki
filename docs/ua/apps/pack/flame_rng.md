@@ -17,6 +17,8 @@ original: ["https://github.com/OrionW06/Flame-RNG", "https://github.com/xMasterX
 
 Генератор випадкових чисел (RNG) для використання з полум’ям та іншими джерелами ІЧ-випромінювання.
 
+![Скриншот Flame RNG на Flipper Zero](/pack/screens/flame_rng.png)
+
 | | |
 |---|---|
 | **Пакет** | Extra Pack |
@@ -28,13 +30,19 @@ original: ["https://github.com/OrionW06/Flame-RNG", "https://github.com/xMasterX
 
 ## Як користуватися
 
-- Відкрийте `Apps → Infrared → Flame RNG` і спрямуйте ІЧ-приймач Flipper на полум'я або змінне ІЧ-джерело.
-- Збирайте коливання ІЧ-сигналу екранними елементами керування, щоб згенерувати випадкові значення.
-- Згенеровані дані записуються у `/ext/random_gen` на SD-карті.
+<p class="ul-pack-manual-src">Коротку інструкцію складено за <a href="https://github.com/OrionW06/Flame-RNG" target="_blank" rel="noopener">оригінальною документацією</a>.</p>
+
+- Відкрийте `Apps → Infrared → Flame RNG` і спрямуйте ІЧ-приймач Flipper на полум'я (наприклад, запальнички) або інше мінливе ІЧ-джерело.
+- Зчитуйте коливання ІЧ-сигналу за допомогою екранних елементів керування для генерації випадкових значень, які записуються в `/ext/random_gen`.
+- Лише демонстраційний інструмент: ІЧ-ентропія полум'я занадто обмежена для криптографії чи критичних до безпеки задач.
 
 ## Як отримати
 
-Попередньо встановлено у збірці Unleashed e. Щоб додати до стандартної збірки або збірки c, завантажте пакет Extra із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у збірці Unleashed <span class="ul-build-tag ul-build-e">e</span>. Щоб додати до **стандартної** збірки або збірки <span class="ul-build-tag ul-build-c">c</span>, завантажте пакет Extra із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

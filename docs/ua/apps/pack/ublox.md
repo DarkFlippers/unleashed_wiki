@@ -17,6 +17,8 @@ original: ["https://github.com/liamhays/ublox", "https://github.com/xMasterX/all
 
 Застосунок для відображення та логування даних із GPS-модулів u-blox через I2C.
 
+![Скриншот u-blox GPS на Flipper Zero](/pack/screens/ublox.png)
+
 | | |
 |---|---|
 | **Пакет** | Extra Pack |
@@ -28,13 +30,20 @@ original: ["https://github.com/liamhays/ublox", "https://github.com/xMasterX/all
 
 ## Як користуватися
 
-- Відкрийте `Apps → GPIO → GPS → u-blox GPS` і перегляньте `Wiring`, щоб підключити GPS-модуль u-blox через I2C (`C0` SCL / `C1` SDA).
-- Виберіть `Data Display` для телеметрії наживо, `Sync Time to GPS` для синхронізації годинника Flipper або налаштуйте `Refresh Rate`, `Display Mode`, `Platform Model` і `Odo Mode`.
-- Записані GPS-треки зберігаються у форматі `.kml`.
+<p class="ul-pack-manual-src">Коротку інструкцію складено за <a href="https://github.com/liamhays/ublox" target="_blank" rel="noopener">оригінальною документацією</a>.</p>
+
+- Підключіть u-blox GPS із підтримкою UBX v15+ (наприклад, SAM-M8Q, NEO-M9N, MAX-M10S) через I2C: `3V3` (червоний), `GND` (чорний), `C1` `SDA` (синій) і `C0` `SCL` (жовтий).
+- Відкрийте `Apps → GPIO → GPS → u-blox GPS` і виберіть `Data Display` для живої телеметрії (повний екран `Handheld` або великий шрифт `Car` із метричними/імперськими одиницями Flipper).
+- Натисніть `Right` на екрані даних, щоб перемкнути запис треку `.kml`, або скористайтеся `Sync Time to GPS` у меню для синхронізації годинника Flipper.
+- Налаштуйте `Refresh Rate`, `Display Mode`, `Platform Model` і `Odo Mode` у застосунку (перевіряйте розпіновку в `Wiring` у будь-який момент).
 
 ## Як отримати
 
-Попередньо встановлено у збірці Unleashed e. Щоб додати до стандартної збірки або збірки c, завантажте пакет Extra із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у збірці Unleashed <span class="ul-build-tag ul-build-e">e</span>. Щоб додати до **стандартної** збірки або збірки <span class="ul-build-tag ul-build-c">c</span>, завантажте пакет Extra із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

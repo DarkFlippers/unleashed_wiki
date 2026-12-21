@@ -17,6 +17,8 @@ original: ["https://github.com/koloideal/FlipJump", "https://github.com/xMasterX
 
 Адаптація Doodle Jump для Flipper Zero.
 
+![Скриншот FlipJump на Flipper Zero](/pack/screens/flipjump.png)
+
 | | |
 |---|---|
 | **Пакет** | Extra Pack |
@@ -29,9 +31,11 @@ original: ["https://github.com/koloideal/FlipJump", "https://github.com/xMasterX
 
 ## Як користуватися
 
-- Відкрийте `Apps → Games → Arcade → FlipJump`.
-- Використовуйте `Left`/`Right`, щоб стрибати по платформах, уникати ворогів і відкрити до 10 скінів; натисніть `Back` для виходу.
-- Прогрес і відкриті скіни зберігаються у `/ext/apps_data/flipjump/save.txt`.
+<p class="ul-pack-manual-src">Коротку інструкцію складено за <a href="https://github.com/koloideal/FlipJump" target="_blank" rel="noopener">оригінальною документацією</a>.</p>
+
+- Відкрийте `Apps → Games → Arcade → FlipJump` і тримайте Flipper вертикально (повернутим за годинниковою стрілкою).
+- Натискайте `Left`/`Right`, щоб стрибати по нерухомих, рухомих і крихких платформах, відштовхуватися від пружин, ухилятися або стріляти у ворогів у польоті (броньовані вороги на високих рахунках потребують двох влучань), і `Back` для виходу.
+- Збирайте монети, щоб купувати до 10 скінів у крамниці; рекорд, монети, скіни й параметри звуку/вібро зберігаються в `/ext/apps_data/flipjump/save.txt`.
 
 ## Примітки пакету
 
@@ -39,7 +43,11 @@ original: ["https://github.com/koloideal/FlipJump", "https://github.com/xMasterX
 
 ## Як отримати
 
-Попередньо встановлено у збірці Unleashed e. Щоб додати до стандартної збірки або збірки c, завантажте пакет Extra із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у збірці Unleashed <span class="ul-build-tag ul-build-e">e</span>. Щоб додати до **стандартної** збірки або збірки <span class="ul-build-tag ul-build-c">c</span>, завантажте пакет Extra із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

@@ -17,6 +17,8 @@ original: ["https://github.com/koloideal/FlipJump", "https://github.com/xMasterX
 
 Adaptation de Doodle Jump pour Flipper Zero.
 
+![Capture d'écran de FlipJump sur Flipper Zero](/pack/screens/flipjump.png)
+
 | | |
 |---|---|
 | **Pack** | Pack Extra |
@@ -29,9 +31,11 @@ Adaptation de Doodle Jump pour Flipper Zero.
 
 ## Utilisation
 
-- Ouvrez `Apps → Games → Arcade → FlipJump`.
-- Utilisez `Left`/`Right` pour sauter de plateforme en plateforme, éviter les ennemis et débloquer jusqu'à 10 apparences ; appuyez sur `Back` pour quitter.
-- La progression et les apparences débloquées sont enregistrées dans `/ext/apps_data/flipjump/save.txt`.
+<p class="ul-pack-manual-src">Instructions résumées depuis la <a href="https://github.com/koloideal/FlipJump" target="_blank" rel="noopener">documentation officielle du dépôt</a>.</p>
+
+- Ouvrez `Apps → Games → Arcade → FlipJump` et tenez le Flipper à la verticale (tourné dans le sens horaire).
+- Utilisez `Left`/`Right` pour sauter de plateforme en plateforme (fixes, mobiles, cassables), rebondir sur les ressorts, esquiver ou tirer sur les ennemis en vol (les ennemis blindés encaissent deux coups à haut score) et appuyez sur `Back` pour quitter.
+- Collectez des pièces pour acheter jusqu'à 10 apparences en boutique ; meilleur score, pièces, apparences et réglages son/vibration sont sauvegardés dans `/ext/apps_data/flipjump/save.txt`.
 
 ## Notes du pack
 
@@ -39,7 +43,11 @@ Adaptation verticale de Doodle Jump avec difficulté progressive, ennemis, 10 sk
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed e. Pour l'ajouter à un build par défaut ou c, téléchargez le pack Extra depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed <span class="ul-build-tag ul-build-e">e</span>. Pour l'ajouter à un build **par défaut** ou <span class="ul-build-tag ul-build-c">c</span>, téléchargez le pack Extra depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

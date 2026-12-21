@@ -30,12 +30,19 @@ original: ["https://github.com/wh00hw/MorseCodeFAP", "https://github.com/xMaster
 
 ## Как пользоваться
 
-- Откройте `Apps → Media → Morse Code`, чтобы запустить встроенный декодер азбуки Морзе.
-- Набирайте точки и тире кнопками Flipper, чтобы расшифровывать последовательности Морзе в текст на экране; нажмите `Back` для выхода.
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/wh00hw/MorseCodeFAP" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
+- Откройте `Apps → Media → Morse Code`, чтобы запустить встроенный декодер и тональный ключ Морзе.
+- Коротко нажимайте `OK` для точки (Dit), удерживайте `OK` для тире (Dah), регулируйте длительность точки в мс кнопками `Left`/`Right` и громкость кнопками `Up`/`Down`.
+- Расшифрованный текст выводится на экран; нажмите `Back` для выхода.
 
 ## Как установить
 
-Предустановлено в стандартной сборке Unleashed и сборке e. Для отдельной установки скачайте Base-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в **стандартной** сборке Unleashed и сборке <span class="ul-build-tag ul-build-e">e</span>. Для отдельной установки скачайте Base-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

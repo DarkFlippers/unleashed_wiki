@@ -30,9 +30,12 @@ Universal-Fernbedienung für Schnellaktionen: Organisiere und starte Sub-GHz-, I
 
 ## Verwendung
 
-- Öffne `Apps → Tools → Quac!`, um Sub-GHz-, IR-, NFC-, RFID-, iButton-, Picopass- und Playlist-Aktionen in einem Menü zu organisieren und auszulösen.
-- Halte `Right` gedrückt, um Einträge über `* IMPORT ALL *`, `Import Here`, `Import Link Here`, `Create Group`, `Rename` oder `Delete` zu verwalten.
-- Klicke auf einen `.sub`-, `.ir`-, `.nfc`-, `.rfid`- oder `.ibtn`-Eintrag zum Senden oder Emulieren und passe das Layout in `Settings` an.
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/rdefeo/quac" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Zeichne Signale zuerst in den nativen Flipper-Apps auf und öffne dann `Apps → Tools → Quac!`, um `.sub`-, `.ir`-, `.nfc`-, `.rfid`-, `.ibtn`-, `.picopass`- und Playlist-Dateien aus einem Menü zu starten.
+- Drücke `OK`, um einen Ordner zu öffnen oder ein Signal zu senden (blaue LED blinkt beim Senden), `Up`/`Down` zum Navigieren und `Back` für eine Ebene höher.
+- Halte `Right` auf einem Eintrag gedrückt für `* IMPORT ALL *`, `Import Here`, `Import Link Here`, `Create Group`, `Rename` oder `Delete`.
+- Standard-Emulationsdauern (`RFID` 2,5 s; `NFC`/`iButton`/`Picopass` 1 s) und Layoutoptionen lassen sich unter `Settings` anpassen; Rolling-Code-`.sub`-Dateien sichern den Zählerstand nach dem Senden automatisch neu.
 
 ## Pack-Hinweise
 
@@ -40,7 +43,11 @@ Diverse Korrekturen von @WillyJL, Korrekturen für „Last SubGHz“ und Link-Da
 
 ## Bezug & Installation
 
-Im Standard-Build und im e-Build von Unleashed vorinstalliert. Zur separaten Installation das Base-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im **Standard**-Build und im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Zur separaten Installation das Base-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

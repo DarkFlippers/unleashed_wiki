@@ -17,6 +17,8 @@ original: ["https://github.com/regaly/flipperzero-lidar_emulator", "https://gith
 
 Генерация серий ИК-импульсов, эмулирующих сигналы лидаров (LIDAR) / лазерных измерителей скорости через ИК-передатчик.
 
+![Скриншот LIDAR Emulator на Flipper Zero](/pack/screens/lidar_emulator.png)
+
 | | |
 |---|---|
 | **Пак** | Extra-пак |
@@ -28,13 +30,19 @@ original: ["https://github.com/regaly/flipperzero-lidar_emulator", "https://gith
 
 ## Как пользоваться
 
-- Откройте `Apps → Infrared → LIDAR Emulator` и выберите шаблон в разделе `Predefined GUNs`.
-- Откройте `Settings`, чтобы выбрать `IR Output` (встроенный ИК-диод или внешний GPIO `A7`, контакт 2) и переключить `5V on GPIO`.
-- Направьте ИК-передатчик на тестовую цель и нажмите `OK` для генерации импульсов.
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/regaly/flipperzero-lidar_emulator" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
+- Откройте `Apps → Infrared → LIDAR Emulator`, выберите шаблон в `Predefined GUNs` или откройте `Settings`, чтобы задать `IR Output` (встроенный ИК-светодиод или внешний GPIO `A7`, контакт 2) и `5V on GPIO`.
+- Наведите на тестовую цель и удерживайте `OK` для непрерывной передачи (во время работы горит синий светодиод); нажмите `Back` для выхода.
+- Предназначено для проверки срабатывания лидар-джаммеров (не способно глушить полицейские лидары; минимальный импульс встроенного ИК составляет ~`2 µs` против `10–30 ns` у настоящих лидаров).
 
 ## Как установить
 
-Предустановлено в сборке Unleashed e. Чтобы добавить в стандартную сборку или сборку c, скачайте Extra-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в сборке Unleashed <span class="ul-build-tag ul-build-e">e</span>. Чтобы добавить в **стандартную** сборку или сборку <span class="ul-build-tag ul-build-c">c</span>, скачайте Extra-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

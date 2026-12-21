@@ -17,6 +17,8 @@ original: ["https://github.com/flipperdevices/flipperzero-good-faps/pull/127/fil
 
 Outil autonome de mise à jour et d'installation du firmware pour le Video Game Module.
 
+![Capture d'écran de [VGM] Video Game Module Tool sur Flipper Zero](/pack/screens/video_game_module_tool.png)
+
 | | |
 |---|---|
 | **Pack** | Pack Base |
@@ -41,7 +43,11 @@ par gsurkov.
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed par défaut et le build e. Pour l'installer séparément, téléchargez le pack Base depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed **par défaut** et le build <span class="ul-build-tag ul-build-e">e</span>. Pour l'installer séparément, téléchargez le pack Base depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

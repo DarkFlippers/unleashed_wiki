@@ -28,9 +28,12 @@ Scripts BadUSB y unidad aislada de almacenamiento masivo USB.
 
 ## Cómo usarla
 
-- Coloca scripts Ducky `.txt` en `/ext/badusb` y abre `Apps → USB → BadUSB MSC` para ejecutar BadUSB junto a una unidad USB de almacenamiento masivo FAT16 aislada.
-- Configura `Connection`, `Keyboard Layout (global)` (`.kl`), `Storage Name`, descriptores USB (`Set Manufacturer/Product Name`) u opciones BLE en los ajustes.
-- Gestiona archivos en la unidad FAT16 aislada con el gestor de archivos integrado; los datos de la app están en `/ext/apps_data/badusb_msc`.
+<p class="ul-pack-manual-src">Instrucciones resumidas de la <a href="https://github.com/ZombieDolphin/BadUSB_MSC" target="_blank" rel="noopener">documentación original</a>.</p>
+
+- Coloca payloads DuckyScript `.txt` en `/ext/badusb` y abre `Apps → USB → BadUSB MSC` para ejecutar un teclado HID junto con un disco virtual FAT16 persistente de 8 MiB (`drive.img`, etiquetado `BADUSBMSC` en Windows).
+- Usa `BadUSB` para elegir un script y configurar la distribución de teclado (55 distribuciones `.kl` se autoinstalan sin sobrescribir las personalizadas), identidad USB o transporte USB/BLE HID (la unidad MSC es solo USB).
+- Usa `Files` para explorar y gestionar archivos locales en el volumen FAT16 aislado; los datos de la app residen en `/ext/apps_data/badusb_msc`.
+- Expulsa de forma segura `BADUSBMSC` en el equipo antes de cerrar la app o desconectar el USB para evitar corrupción del disco virtual.
 
 ## Notas del paquete
 
@@ -38,7 +41,11 @@ Dispositivo compuesto USB HID BadUSB + unidad aislada de almacenamiento masivo U
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación e de Unleashed. Para añadirla a una compilación estándar o c, descarga el paquete Extra desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación <span class="ul-build-tag ul-build-e">e</span> de Unleashed. Para añadirla a una compilación **estándar** o <span class="ul-build-tag ul-build-c">c</span>, descarga el paquete Extra desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

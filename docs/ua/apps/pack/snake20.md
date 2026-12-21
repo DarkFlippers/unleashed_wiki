@@ -31,13 +31,20 @@ original: ["https://github.com/Willzvul/Snake_2.0", "https://github.com/xMasterX
 
 ## Як користуватися
 
-- Відкрийте `Apps → Games → Arcade → Snake 2.0` і спрямовуйте змійку хрестовиною до яблук.
-- Утримуйте кнопку напрямку для прискорення, ставте гру на паузу за потреби й стежте за шкалою проходження.
-- Дані збереження зберігаються у `/ext/apps_data/snake20/snake2.save`.
+<p class="ul-pack-manual-src">Коротку інструкцію складено за <a href="https://github.com/Willzvul/Snake_2.0" target="_blank" rel="noopener">оригінальною документацією</a>.</p>
+
+- Відкрийте `Apps → Games → Arcade → Snake 2.0` і керуйте змійкою хрестовиною, збираючи яблука та стежачи за таймером і шкалою прогресу `%`.
+- Утримуйте напрямок руху для прискорення, утримуйте протилежну стрілку для гальмування або ставте гру на паузу.
+- Увімкніть режим Endless, щоб продовжувати гру навіть після зіткнення з хвостом чи межею.
+- Прогрес автозберігається при виході та відновлюється при запуску через `/ext/apps_data/snake20/snake2.save`.
 
 ## Як отримати
 
-Попередньо встановлено у збірці Unleashed e. Щоб додати до стандартної збірки або збірки c, завантажте пакет Extra із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у збірці Unleashed <span class="ul-build-tag ul-build-e">e</span>. Щоб додати до **стандартної** збірки або збірки <span class="ul-build-tag ul-build-c">c</span>, завантажте пакет Extra із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

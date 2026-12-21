@@ -17,6 +17,8 @@ original: ["https://github.com/apfxtech/FlipperMysticBalloon.git", "https://gith
 
 Spiel Mystic Balloon, portiert vom Arduboy.
 
+![Mystic Balloon-Screenshot auf dem Flipper Zero](/pack/screens/myblab.png)
+
 | | |
 |---|---|
 | **Pack** | Extra-Pack |
@@ -28,13 +30,20 @@ Spiel Mystic Balloon, portiert vom Arduboy.
 
 ## Verwendung
 
-- Öffne `Apps → Games → Mystic Balloon`.
-- Spiele dich mit Steuerkreuz und `OK` durch die Arduboy-Platformer-Level; drücke `Back` zum Beenden.
-- Der Fortschritt wird in `/ext/apps_data/myblab/eeprom.bin` gespeichert.
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/apfxtech/FlipperMysticBalloon.git" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Öffne `Apps → Games → Mystic Balloon`, um 39 Plattform-Level zu spielen, jeweils mit 3 Ballons zu starten, alle Münzen einzusammeln und Ventilator-Aufwinde zu nutzen.
+- Im Spiel: `Left`/`Right` laufen oder in der Luft steuern, `Up` schaut hoch oder betritt Türen, `Down` schaut herunter und `OK` springt oder schwebt bei Halten am Ballon.
+- Halte `Back` gedrückt, um nahe Münzen und Gegner einzusaugen, drücke `Back` + `Down` zum Pausieren und `Back` im Hauptmenü zum Beenden.
+- Freigeschaltete Level und Punktestände werden in `/ext/apps_data/myblab/eeprom.bin` gespeichert.
 
 ## Bezug & Installation
 
-Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder <span class="ul-build-tag ul-build-c">c</span>-Build hinzuzufügen, das Extra-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

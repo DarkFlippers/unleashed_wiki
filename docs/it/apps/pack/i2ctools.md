@@ -17,6 +17,8 @@ original: ["https://github.com/NaejEL/flipperzero-i2ctools", "https://github.com
 
 Raccolta di strumenti I2C per Flipper Zero.
 
+![Screenshot di [GPIO] i2c Tools su Flipper Zero](/pack/screens/i2ctools.png)
+
 | | |
 |---|---|
 | **Pacchetto** | Pacchetto Base |
@@ -28,8 +30,10 @@ Raccolta di strumenti I2C per Flipper Zero.
 
 ## Come usarla
 
-- Collega il dispositivo I2C a 3.3V ai pin `C0` (`SCL`, pin 16), `C1` (`SDA`, pin 15) e `GND`; usa un isolatore I2C se i livelli di tensione non sono certi.
-- Apri `Apps → GPIO → [GPIO] i2c Tools` per scansionare gli indirizzi, fare sniffing del traffico sul bus o ispezionare i dispositivi I2C collegati.
+<p class="ul-pack-manual-src">Note d'uso riassunte dalla <a href="https://github.com/NaejEL/flipperzero-i2ctools" target="_blank" rel="noopener">documentazione originale</a>.</p>
+
+- Collega il dispositivo I2C a `3.3V` ai pin `C0` (`SCL`, pin 16), `C1` (`SDA`, pin 15) e `GND`; usa un isolatore I2C come `ISO1541` se la tensione logica del target non è certa.
+- Apri `Apps → GPIO → [GPIO] i2c Tools` per eseguire `Scanner` (trova gli indirizzi delle periferiche), `Sender` (invia comandi e legge risposte) o fare sniffing del traffico sul bus.
 
 ## Note del pacchetto
 
@@ -37,7 +41,11 @@ C0 -> SCL / C1 -> SDA / GND -> GND.
 
 ## Come ottenerla
 
-Preinstallata nella build predefinita di Unleashed e nella build e. Per installarla separatamente, scarica il pacchetto Base dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build **predefinita** di Unleashed e nella build <span class="ul-build-tag ul-build-e">e</span>. Per installarla separatamente, scarica il pacchetto Base dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

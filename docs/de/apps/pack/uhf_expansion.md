@@ -17,6 +17,8 @@ original: ["https://github.com/mtoolstec/fz-uhf-expansion", "https://github.com/
 
 UHF-RFID-Inventarleser über GPIO-UART.
 
+![UHF Expansion-Screenshot auf dem Flipper Zero](/pack/screens/uhf_expansion.png)
+
 | | |
 |---|---|
 | **Pack** | Extra-Pack |
@@ -29,9 +31,12 @@ UHF-RFID-Inventarleser über GPIO-UART.
 
 ## Verwendung
 
-- Verbinde ein MTools-UHF-Erweiterungsboard mit Flipper-UART (`TX` 13 / `RX` 14) sowie den Steuerpins `A7` (Pin 2) und `C0` (Pin 16).
-- Öffne `Apps → GPIO → UHF → UHF Expansion` für Inventur-Scans, EPC-Filter, Lesen/Schreiben von Tag-Speicher und Regions-Presets (FCC, ETSI, CHN, benutzerdefiniert).
-- Gespeicherte Tag-Bibliotheken liegen unter `/ext/apps_data/uhf_expansion/`.
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/mtoolstec/fz-uhf-expansion" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Verbinde die MTools-UHF-Erweiterung über USART (115200 Baud): `pin 13` (`TX`)→`RX`, `pin 14` (`RX`)→`TX`, `pin 16` (`C0`)→Active-Low `RST`, `3.3V`→`VCC`, `pin 18` (`GND`)→`GND`.
+- Öffne `Apps → GPIO → UHF → UHF Expansion` für `Inventory Scan` (inkl. Tags ohne EPC per TID), `TID Decoder`, `EPC Fuzzing` und `EPC ASCII` (12-Zeichen-96-Bit-EPC-Editor).
+- Nutze `EPC Filter`, um groß-/kleinschreibungsunabhängige ASCII-Treffer per Piepton/Anzeige zu melden (`Back` bearbeitet den Filter, `Right` schaltet Nur-Liste um) und lies/schreibe gezielt EPC-, TID- oder User-Bänke.
+- Konfiguriere Regionspresets (`FCC`, `ETSI`, `CHN`, benutzerdefiniert) und `0`–`20 dBm` Sendeleistung; gespeicherte Tag-Bibliotheken liegen in `/ext/apps_data/uhf_expansion/`.
 
 ## Pack-Hinweise
 
@@ -39,7 +44,11 @@ UHF-RFID-Inventarisierung, Tag-Speicher lesen/schreiben, EPC-Filterung, Regions-
 
 ## Bezug & Installation
 
-Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder <span class="ul-build-tag ul-build-c">c</span>-Build hinzuzufügen, das Extra-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

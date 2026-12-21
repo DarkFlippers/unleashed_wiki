@@ -28,9 +28,12 @@ Read RFID/NFC tags and type their UIDs as HID keyboard input via USB or Bluetoot
 
 ## How to use
 
-- Open `Apps → Tools → Flipper Wedge`, enter `Settings`, and pick `Output:` (USB or Bluetooth via `Pair Bluetooth...`) plus `KB Layout:`.
-- Select one of the 5 scan modes (`Start Mode:`) and tap an NFC or RFID tag to type its UID or NDEF text record as HID keyboard input.
-- Adjust `Byte Delimiter:`, `Append Enter:`, `NDEF Max Len:`, and `Log to SD:` (logs save to `/ext/apps_data/flipper_wedge/scan_log.txt`; layouts in `layouts/`).
+<p class="ul-pack-manual-src">Usage notes distilled from the <a href="https://github.com/DangerousThings/flipper-wedge" target="_blank" rel="noopener">upstream documentation</a>.</p>
+
+- Open `Apps → Tools → Flipper Wedge`, enter `Settings`, and choose `Output:` (USB HID, Bluetooth via `Pair Bluetooth...`, or simultaneous dual output) plus international `KB Layout:` (from `layouts/`).
+- Pick one of 5 `Start Mode:` options (`NFC Only`, `RFID Only`, `NDEF Mode`, `NFC + RFID`, or `RFID + NFC`) and tap a tag to type its UID or NDEF text record.
+- Supports `125 kHz` RFID (EM4100, HID Prox, Indala) and `13.56 MHz` NFC (ISO14443A/B, MIFARE Classic/Ultralight, NTAG, NDEF Type 2/4/5).
+- Configure `Byte Delimiter:` (space, colon, dash, none), `Append Enter:`, `NDEF Max Len:` (`250`/`500`/`1000`), vibration level, and `Log to SD:` (`/ext/apps_data/flipper_wedge/scan_log.txt`).
 
 ## Pack notes
 
@@ -38,7 +41,11 @@ Read NFC/RFID tags and type UIDs as HID keyboard via USB or BT.
 
 ## How to get it
 
-Preinstalled in the Unleashed e build. To add it to a default or c build, download the Extra pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the Unleashed <span class="ul-build-tag ul-build-e">e</span> build. To add it to a **default** or <span class="ul-build-tag ul-build-c">c</span> build, download the Extra pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

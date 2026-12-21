@@ -17,6 +17,8 @@ original: ["https://github.com/dogtopus/flipperzero-hitachi-ac-remote", "https:/
 
 Hitachi Air Conditioner remote controller.
 
+![Hitachi screenshot on Flipper Zero](/pack/screens/hitachi_ac_remote.png)
+
 | | |
 |---|---|
 | **Pack** | Extra Pack |
@@ -29,13 +31,19 @@ Hitachi Air Conditioner remote controller.
 
 ## How to use
 
-- Open `Apps → Infrared → ACs → Hitachi` and aim the Flipper IR LED at a Hitachi air conditioner.
+<p class="ul-pack-manual-src">Usage notes distilled from the <a href="https://github.com/dogtopus/flipperzero-hitachi-ac-remote" target="_blank" rel="noopener">upstream documentation</a>.</p>
+
+- Open `Apps → Infrared → ACs → Hitachi` and aim the Flipper IR LED at a Hitachi AC using a `PC-LHxx` series protocol (`PC-LH3` series and `PC-LH6Q` variants).
 - Use the D-pad and `OK` to send commands, or configure `Side`, `Timer step`, `Allow auto`, and `Reset settings`.
-- Preferences are saved to `/ext/apps_data/hitachi_ac_remote/settings.txt`.
+- Preferences save automatically to `/ext/apps_data/hitachi_ac_remote/settings.txt`.
 
 ## How to get it
 
-Preinstalled in the Unleashed e build. To add it to a default or c build, download the Extra pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the Unleashed <span class="ul-build-tag ul-build-e">e</span> build. To add it to a **default** or <span class="ul-build-tag ul-build-c">c</span> build, download the Extra pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

@@ -17,6 +17,8 @@ original: ["https://git.mbirth.uk/flipper_zero/sonicare", "https://github.com/xM
 
 NFC-Leser für Philips-Sonicare-Bürstenköpfe inklusive Zurücksetzen des Nutzungszählers.
 
+![Sonicare Head ID-Screenshot auf dem Flipper Zero](/pack/screens/uk_mbirth_sonicare.png)
+
 | | |
 |---|---|
 | **Pack** | Extra-Pack |
@@ -33,7 +35,11 @@ NFC-Leser für Philips-Sonicare-Bürstenköpfe inklusive Zurücksetzen des Nutzu
 
 ## Bezug & Installation
 
-Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder <span class="ul-build-tag ul-build-c">c</span>-Build hinzuzufügen, das Extra-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

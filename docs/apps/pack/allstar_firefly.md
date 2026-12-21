@@ -17,6 +17,8 @@ original: ["https://github.com/bolknote/Flipper-Zero-Hangman-Game", "https://git
 
 Allstar Firefly 318ALD31K gate remote - 9-bit trinary OOK decoder/emulator.
 
+![Allstar Firefly screenshot on Flipper Zero](/pack/screens/allstar_firefly.png)
+
 | | |
 |---|---|
 | **Pack** | Extra Pack |
@@ -33,7 +35,11 @@ Allstar Firefly 318ALD31K gate remote - 9-bit trinary OOK decoder/emulator.
 
 ## How to get it
 
-Preinstalled in the Unleashed e build. To add it to a default or c build, download the Extra pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the Unleashed <span class="ul-build-tag ul-build-e">e</span> build. To add it to a **default** or <span class="ul-build-tag ul-build-c">c</span> build, download the Extra pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

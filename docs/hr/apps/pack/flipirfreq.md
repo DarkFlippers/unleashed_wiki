@@ -17,6 +17,8 @@ original: ["https://github.com/jsammarco/FlipIRFreq", "https://github.com/xMaste
 
 Odašilje IR signale u nosivom ili niskofrekventnom impulsnom načinu s isprekidanim ili neprekidnim izlazom.
 
+![Snimka zaslona aplikacije FlipIRFreq na Flipper Zero](/pack/screens/flipirfreq.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Extra |
@@ -28,9 +30,12 @@ Odašilje IR signale u nosivom ili niskofrekventnom impulsnom načinu s isprekid
 
 ## Kako koristiti
 
-- Otvorite `Apps → Infrared → FlipIRFreq` i odaberite način nosivog signala ili niskofrekventnih impulsa.
-- Postavite frekvenciju, radni ciklus te impulsni ili neprekidni izlaz, zatim odašiljite putem ugrađenog IR-a ili GPIO pina `A7` (pin 2).
-- Postavke se spremaju u `/ext/apps_data/flipirfreq/flipirfreq.settings`.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/jsammarco/FlipIRFreq" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Otvorite `Apps → Infrared → FlipIRFreq` i postavite `Signal Type` na `CARR` (`10 kHz`–`1 MHz`) ili `PULSE` (`10.0 Hz`–`500.0 Hz`).
+- Podesite `Frequency` tipkama `Left`/`Right` (`CARR`: kratak pritisak ±`100 Hz`, držanje ±`1 kHz`; `PULSE`: kratak pritisak ±`0.1 Hz`, držanje ±`1.0 Hz`), `Duty Cycle` (`1%`–`99%`) i `Burst Time` (`1 ms`–`5000 ms` u `BURST` naspram `CONT`).
+- Odaberite `IR Output` (`AUTO`, `INT` ili `EXT` na GPIO `PA7` pin 2) i aktivirajte `Transmit` (mijenja se u `STOP` tijekom odašiljanja).
+- Postavke se čuvaju između pokretanja u `/ext/apps_data/flipirfreq/flipirfreq.settings`.
 
 ## Napomene paketa
 
@@ -38,7 +43,11 @@ Odašilje IR signale u nosivom ili niskofrekventnom impulsnom načinu s isprekid
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

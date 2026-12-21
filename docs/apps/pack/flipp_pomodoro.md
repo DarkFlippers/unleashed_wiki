@@ -31,12 +31,19 @@ Boost Your Productivity with the Pomodoro Timer.
 
 ## How to use
 
-- Open `Apps → Tools → Timers → Flipp Pomodoro` to run timed focus and break intervals.
-- Follow the on-screen controls to start or advance stages; settings persist in `/ext/apps_data/flipp_pomodoro/flipp_pomodoro.conf`.
+<p class="ul-pack-manual-src">Usage notes distilled from the <a href="https://github.com/Th3Un1q3/flipp_pomodoro" target="_blank" rel="noopener">upstream documentation</a>.</p>
+
+- Open `Apps → Tools → Timers → Flipp Pomodoro` to run timed `Focus` and `Rest` intervals (short and long breaks) with on-screen controls.
+- Configure Focus time, Short break, Long break, and Notification mode (`Buzz Mode`) in the settings menu; entering settings pauses any active timer.
+- Settings auto-save to `/ext/apps_data/flipp_pomodoro/flipp_pomodoro.conf` and reload on restart, or exit settings without saving to discard changes.
 
 ## How to get it
 
-Preinstalled in the Unleashed e build. To add it to a default or c build, download the Extra pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the Unleashed <span class="ul-build-tag ul-build-e">e</span> build. To add it to a **default** or <span class="ul-build-tag ul-build-c">c</span> build, download the Extra pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

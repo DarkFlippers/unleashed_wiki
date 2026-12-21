@@ -17,6 +17,8 @@ original: ["https://github.com/Hong5489/ir_remote", "https://github.com/xMasterX
 
 Belegt jede Taste des Flipper-Steuerkreuzes mit einer beliebigen Taste einer Infrarot-Fernbedienung – eine alternative Art, den Flipper als Infrarot-Fernbedienung zu nutzen.
 
+![IR Remote-Screenshot auf dem Flipper Zero](/pack/screens/ir_remote.png)
+
 | | |
 |---|---|
 | **Pack** | Extra-Pack |
@@ -28,9 +30,11 @@ Belegt jede Taste des Flipper-Steuerkreuzes mit einer beliebigen Taste einer Inf
 
 ## Verwendung
 
-- Lege `.txt`-Tastenbelegungsdateien in `/ext/infrared/remote` auf der SD-Karte ab.
-- Öffne `Apps → Infrared → IR Remote`, wähle eine Belegung und drücke oder halte die Steuerkreuz-Tasten zum Senden der zugewiesenen IR-/RAW-Signale.
-- Unterstützt 5V-GPIO-Versorgung (`pin 1`) bei Verwendung eines externen IR-Senders.
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/Hong5489/ir_remote" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Lege `.txt`-Zuordnungen in `/ext/infrared/remote` (oder `/ext/ir_remote`) ab: `REMOTE: /ext/infrared/<file>.ir` mit Kurz- (`UP`/`DOWN`/`LEFT`/`RIGHT`/`OK`/`BACK`) und Halte-Signalnamen (`UPHOLD`..`OKHOLD`).
+- Ergänze `REPEATSIGNAL: false`, um Wiederholungen beim Halten zu deaktivieren, trenne bis zu 11 Fernbedienungen in einer Datei durch Leerzeilen und wähle optional internes oder externes IR (`5V` Pin 1 unterstützt).
+- Öffne `Apps → Infrared → IR Remote`, wähle eine `.txt`-Konfiguration, drücke/halte Tasten zum Senden und halte `Back` zum Beenden gedrückt.
 
 ## Pack-Hinweise
 
@@ -38,7 +42,11 @@ Verbesserungen von friebel – Haltefunktion (Hold) und RAW-Unterstützung von d
 
 ## Bezug & Installation
 
-Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder <span class="ul-build-tag ul-build-c">c</span>-Build hinzuzufügen, das Extra-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

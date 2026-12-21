@@ -28,12 +28,20 @@ original: ["https://github.com/piersroberts/flippercd", "https://github.com/xMas
 
 ## Как пользоваться
 
-- Поместите образы дисков `.iso` на SD-карту, подключите Flipper Zero по USB и откройте `Apps → USB → USB CD-ROM`.
-- При необходимости выберите `Disc type` и нажмите `Insert disc`, чтобы смонтировать образ `.iso` как USB CD/DVD-ROM привод.
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/piersroberts/flippercd" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
+- Поместите стандартные образы `.iso` с сектором 2048 байт размером до 4 ГБ на SD-карту (`.bin`/`.cue`, `.nrg`, `.mdf` и Audio CD не поддерживаются).
+- Откройте `Apps → USB → USB CD-ROM`, при желании смените `Disc type` (образы >912 МБ по умолчанию определяются как DVD-ROM), выберите `Insert disc` и подключитесь по USB.
+- Нажмите `OK` для извлечения (или удерживайте `OK` для принудительного извлечения при статусе `Locked` от BIOS/DOS), снова `OK` для смены `.iso` на лету и `Back` для отключения.
+- Для загрузки ПК сначала выберите `.iso`, подключите Flipper напрямую к заднему USB-порту (без хабов) и выберите `USB CDROM` или `USB CD/DVD` в меню загрузки.
 
 ## Как установить
 
-Предустановлено в сборке Unleashed e. Чтобы добавить в стандартную сборку или сборку c, скачайте Extra-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в сборке Unleashed <span class="ul-build-tag ul-build-e">e</span>. Чтобы добавить в **стандартную** сборку или сборку <span class="ul-build-tag ul-build-c">c</span>, скачайте Extra-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

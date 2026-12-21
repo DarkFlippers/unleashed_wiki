@@ -30,9 +30,12 @@ original: ["https://github.com/shalebridge/flipper-subghz-scheduler", "https://g
 
 ## Kako koristiti
 
-- Otvorite `Apps → Sub-GHz → Sub-GHz Scheduler` i odaberite `New Schedule` (ili `Load Schedule` za `.sch` datoteke u `/ext/subghz_scheduler`).
-- Izaberite `.sub` datoteku ili `.txt` popis i postavite interval `H:M:S` (`Left`/`Right` polje, `Up`/`Down` vrijednost, `OK` spremi).
-- Konfigurirajte tempiranje (`Relative`/`Precise`), način rada (`Normal`/`Immediate`/`One-Shot`), broj TX ponavljanja (`x1`–`x6`) i kašnjenje prije pokretanja.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/shalebridge/flipper-subghz-scheduler" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Otvorite `Apps → Sub-GHz → Sub-GHz Scheduler` i odaberite `New Schedule` ili `Load Schedule` (`.sch` datoteke u `/ext/subghz_scheduler`).
+- Odaberite `.sub` datoteku ili `.txt` popis i postavite `H:M:S` (`00:00:01`–`99:59:59`): `Left`/`Right` bira polje, `Up`/`Down` mijenja vrijednost, `OK` sprema, `Back` otkazuje.
+- Postavite tempiranje (`Relative` od kraja do početka ili `Precise` od početka do početka), način (`Normal`/`Immediate`/`One-Shot`), broj TX slanja (`x1`–`x6`), kašnjenje (`0–1000 ms`, koraci po `50 ms`) i radio.
+- Za `.txt` popise postavite `Step` na `All` ili `One` uz `Uniform`, `Per Line` (`00:00:00` grupira retke) ili dnevne `Time` (`HH:MM:SS`) rasporede.
 
 ## Napomene paketa
 
@@ -40,7 +43,11 @@ Prerada za podršku svim vrstama ključeva autora @xMasterX.
 
 ## Kako preuzeti
 
-Predinstalirano u zadanoj Unleashed inačici i e inačici. Za zasebnu instalaciju preuzmite paket Base iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u **zadanoj** Unleashed inačici i <span class="ul-build-tag ul-build-e">e</span> inačici. Za zasebnu instalaciju preuzmite paket Base iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

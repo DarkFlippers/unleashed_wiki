@@ -31,12 +31,19 @@ Steigere deine Produktivität mit dem Pomodoro-Timer.
 
 ## Verwendung
 
-- Öffne `Apps → Tools → Timers → Flipp Pomodoro` für zeitgesteuerte Fokus- und Pausenintervalle.
-- Folge der Bildschirmsteuerung zum Starten oder Weiterschalten der Phasen; Einstellungen werden in `/ext/apps_data/flipp_pomodoro/flipp_pomodoro.conf` gespeichert.
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/Th3Un1q3/flipp_pomodoro" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Öffne `Apps → Tools → Timers → Flipp Pomodoro`, um zeitgesteuerte `Focus`- und `Rest`-Intervalle (kurze und lange Pausen) über die Bildschirmsteuerung zu nutzen.
+- Konfiguriere Fokuszeit, kurze Pause, lange Pause und Benachrichtigungsmodus (`Buzz Mode`) im Einstellungsmenü; das Öffnen der Einstellungen pausiert einen aktiven Timer.
+- Einstellungen speichern automatisch in `/ext/apps_data/flipp_pomodoro/flipp_pomodoro.conf` und laden beim Neustart erneut, oder verlasse die Einstellungen ohne Speichern zum Verwerfen.
 
 ## Bezug & Installation
 
-Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder <span class="ul-build-tag ul-build-c">c</span>-Build hinzuzufügen, das Extra-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

@@ -17,6 +17,8 @@ original: ["https://github.com/RocketGod-Git/Flipper-Zero-SubGHz-Signal-Generato
 
 Générateur de signaux Sub-GHz pour Flipper Zero.
 
+![Capture d'écran de SubGHz Signal Generator sur Flipper Zero](/pack/screens/subghz_signal_gen.png)
+
 | | |
 |---|---|
 | **Pack** | Pack Extra |
@@ -28,12 +30,20 @@ Générateur de signaux Sub-GHz pour Flipper Zero.
 
 ## Utilisation
 
-- Ouvrez `Apps → Sub-GHz → SubGHz Signal Generator` pour configurer les paramètres de signal RF de test à l'écran.
-- Démarrez ou arrêtez l'émission selon vos besoins (`5V GPIO (pin 1)` est pris en charge pour les modules RF externes).
+<p class="ul-pack-manual-src">Instructions résumées depuis la <a href="https://github.com/RocketGod-Git/Flipper-Zero-SubGHz-Signal-Generator" target="_blank" rel="noopener">documentation officielle du dépôt</a>.</p>
+
+- Si vous utilisez un module CC1101 externe (prend en charge `5V` sur `pin 1`), branchez-le sur le connecteur GPIO avant de lancer l'application.
+- Ouvrez `Apps → Sub-GHz → SubGHz Signal Generator` et choisissez une fréquence dans `300–348 MHz`, `387–464 MHz` ou `779–928 MHz`.
+- Appuyez sur `Left`/`Right` pour vous déplacer entre les chiffres de fréquence et sur `Up`/`Down` pour ajuster le chiffre sélectionné (les valeurs hors bande sont corrigées automatiquement).
+- Choisissez un mode de modulation/motif (comme une porteuse continue OOK 650 kHz) puis démarrez ou arrêtez la transmission à l'écran.
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed e. Pour l'ajouter à un build par défaut ou c, téléchargez le pack Extra depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed <span class="ul-build-tag ul-build-e">e</span>. Pour l'ajouter à un build **par défaut** ou <span class="ul-build-tag ul-build-c">c</span>, téléchargez le pack Extra depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

@@ -17,6 +17,8 @@ original: ["https://github.com/i12bp8/TagTinker", "https://github.com/xMasterX/a
 
 Herramienta educativa de estudio de etiquetas electrónicas (ESL) para hardware propio.
 
+![Captura de pantalla de TagTinker en Flipper Zero](/pack/screens/tagtinker.png)
+
 | | |
 |---|---|
 | **Paquete** | Paquete Extra |
@@ -28,14 +30,21 @@ Herramienta educativa de estudio de etiquetas electrónicas (ESL) para hardware 
 
 ## Cómo usarla
 
-- Abre `Apps → Infrared → TagTinker` para experimentar con comandos IR en hardware ESL propio.
-- Elige `Change Page` o `Diagnostic Page`, ajusta `Page`, `Duration`/`Forever` y `Repeats`, y selecciona `>> Transmit <<`.
-- Configura `Width`, `Height` y `Color` con `>> Save <<`; los archivos de la app se guardan en `/ext/apps_data/tagtinker`.
-- Opcionalmente conecta un módulo auxiliar UART en `TX` (pin 13) / `RX` (pin 14).
+<p class="ul-pack-manual-src">Instrucciones resumidas de la <a href="https://github.com/i12bp8/TagTinker" target="_blank" rel="noopener">documentación original</a>.</p>
+
+- Abre `Apps → Infrared → TagTinker` para enviar comandos IR (`Change Page`, `Diagnostic Page`) o imágenes `.bmp` tramadas (mediante el preparador web) a etiquetas electrónicas IR propias.
+- Fija `Page`, `Duration`/`Forever` y `Repeats`, y elige `>> Transmit <<`; configura `Width`, `Height` y `Color` (`>> Save <<`, guardado en `/ext/apps_data/tagtinker`).
+- Solo funcionan etiquetas ESL infrarrojas que coincidan con los dígitos 13–16 del código de barras de 17 caracteres (las RF de 2.4 GHz como VUSION/Hanshow no son compatibles; `+ Scan NFC` no distingue IR de RF).
+- Advertencia: muchas ESL infrarrojas guardan firmware y dirección en RAM volátil; retirar o agotar la pila puede borrar permanentemente la etiqueta.
+- Opcionalmente conecta un módulo complementario UART en `TX` (`pin 13`) / `RX` (`pin 14`).
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación e de Unleashed. Para añadirla a una compilación estándar o c, descarga el paquete Extra desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación <span class="ul-build-tag ul-build-e">e</span> de Unleashed. Para añadirla a una compilación **estándar** o <span class="ul-build-tag ul-build-c">c</span>, descarga el paquete Extra desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

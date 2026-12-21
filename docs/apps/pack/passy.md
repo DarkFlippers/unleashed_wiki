@@ -17,6 +17,8 @@ original: ["https://github.com/bettse/passy", "https://github.com/xMasterX/all-t
 
 Read electronic passports and eMRTD travel documents over NFC using BAC authentication.
 
+![Passport Reader screenshot on Flipper Zero](/pack/screens/passy.png)
+
 | | |
 |---|---|
 | **Pack** | Extra Pack |
@@ -28,12 +30,19 @@ Read electronic passports and eMRTD travel documents over NFC using BAC authenti
 
 ## How to use
 
-- Open `Apps → NFC → Passport Reader` and enter the required BAC authentication details for your travel document.
-- Hold the back of the Flipper Zero flat against the electronic passport or eMRTD chip to authenticate and read it over NFC.
+<p class="ul-pack-manual-src">Usage notes distilled from the <a href="https://github.com/bettse/passy" target="_blank" rel="noopener">upstream documentation</a>.</p>
+
+- Open `Apps → NFC → Passport Reader` and enter the passport's MRZ BAC credentials: passport number, date of birth, and date of expiry.
+- Hold the back of the Flipper Zero flat against the ePassport / eMRTD NFC chip to authenticate and read its data.
+- Enable Flipper `Debug` mode to unlock the hidden `Advanced` menu for inspecting additional Data Groups (DGs).
 
 ## How to get it
 
-Preinstalled in the Unleashed e build. To add it to a default or c build, download the Extra pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the Unleashed <span class="ul-build-tag ul-build-e">e</span> build. To add it to a **default** or <span class="ul-build-tag ul-build-c">c</span> build, download the Extra pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

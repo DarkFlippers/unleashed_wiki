@@ -17,6 +17,8 @@ original: ["https://github.com/snowsign/fdxb-maker", "https://github.com/xMaster
 
 Створення файлів у форматі FDX-B для мікрочипів тварин.
 
+![Скриншот FDX-B Maker на Flipper Zero](/pack/screens/fdxb_maker.png)
+
 | | |
 |---|---|
 | **Пакет** | Extra Pack |
@@ -28,12 +30,20 @@ original: ["https://github.com/snowsign/fdxb-maker", "https://github.com/xMaster
 
 ## Як користуватися
 
-- Відкрийте `Apps → RFID → FDX-B Maker` і виберіть `New`, щоб створити файл мікрочипа тварини, або `Edit` для відкриття наявного `.rfid`-файлу.
-- Налаштуйте `Animal bit`, `Retagging`, `RUDI bit`, `Data block`, `Visual start digit` і `Set user info`, потім натисніть `Next` для збереження у `/ext/lfrfid`.
+<p class="ul-pack-manual-src">Коротку інструкцію складено за <a href="https://github.com/snowsign/fdxb-maker" target="_blank" rel="noopener">оригінальною документацією</a>.</p>
+
+- Відкрийте `Apps → RFID → FDX-B Maker` і виберіть `New` або `Edit`, щоб створити чи змінити сумісні з ISO файли FDX-B `.rfid` у `/ext/lfrfid` (готові до запису на чипи `T5577` або `EM4305`).
+- Задайте `Country Code` (`0`–`999` ISO 3166; `900`–`998` виробник, `999` тест; `1000`–`1023` нестандартний) та 12-значний `National Identification Code` (`0`–`274877906943`).
+- Налаштуйте `Animal bit`, `Retagging` (`0`–`7`), `User info` (`0`–`31`), `Visual start digit` (`0`–`7`) та `RUDI bit` (залишайте `No` для стандартного FDX-B).
+- Використовуйте 3-байтний `Data block` для власних байтів, `Off` або режим `Temp` для кодування температури від `74°F` до `125°F`.
 
 ## Як отримати
 
-Попередньо встановлено у збірці Unleashed e. Щоб додати до стандартної збірки або збірки c, завантажте пакет Extra із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у збірці Unleashed <span class="ul-build-tag ul-build-e">e</span>. Щоб додати до **стандартної** збірки або збірки <span class="ul-build-tag ul-build-c">c</span>, завантажте пакет Extra із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

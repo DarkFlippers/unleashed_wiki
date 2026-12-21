@@ -17,6 +17,8 @@ original: ["https://github.com/0xchocolate/flipperzero-esp-flasher", "https://gi
 
 Mode QuickFlash et autres améliorations par @WillyJL, sources des firmwares Marauder et BlackMagic.
 
+![Capture d'écran de ESP Flasher sur Flipper Zero](/pack/screens/esp_flasher.png)
+
 | | |
 |---|---|
 | **Pack** | Pack Extra |
@@ -28,12 +30,20 @@ Mode QuickFlash et autres améliorations par @WillyJL, sources des firmwares Mar
 
 ## Utilisation
 
-- Connectez votre carte ESP à l'UART du Flipper (`TX` 13 / `RX` 14), au 5V (broche 1) et aux broches GPIO boot/reset en option.
-- Ouvrez `Apps → GPIO → ESP32 → ESP Flasher` pour flasher un firmware (comme Marauder ou BlackMagic) en mode standard ou QuickFlash.
+<p class="ul-pack-manual-src">Instructions résumées depuis la <a href="https://github.com/0xchocolate/flipperzero-esp-flasher" target="_blank" rel="noopener">documentation officielle du dépôt</a>.</p>
+
+- Connectez une cible ESP (`ESP32`, `ESP8266`, `ESP32-S2`/`S3`, `ESP32-C2`/`C3`, `ESP32-H2` ou Wi-Fi Devboard) à l'UART du Flipper (`TX` 13 / `RX` 14), au `5V` (broche 1) et aux broches boot/reset en option.
+- Ouvrez `Apps → GPIO → ESP32 → ESP Flasher` pour flasher un firmware directement depuis la carte SD sans PC en mode standard ou `QuickFlash`.
+- Pour Marauder sur la Wi-Fi Devboard, copiez les 3 binaires (`0x1000` bootloader, `0x8000` partitions, `0x10000` firmware ; `Boot App` n'est pas nécessaire, alors que d'autres cartes ESP utilisent généralement les 4 fichiers).
+- Utilisez avec prudence : les adresses de décalage en mémoire flash sont codées en dur par famille de puce ESP.
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed e. Pour l'ajouter à un build par défaut ou c, téléchargez le pack Extra depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed <span class="ul-build-tag ul-build-e">e</span>. Pour l'ajouter à un build **par défaut** ou <span class="ul-build-tag ul-build-c">c</span>, téléchargez le pack Extra depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

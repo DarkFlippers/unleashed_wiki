@@ -28,9 +28,12 @@ original: ["https://github.com/ZombieDolphin/BadUSB_MSC", "https://github.com/xM
 
 ## Как пользоваться
 
-- Поместите Ducky-скрипты `.txt` в `/ext/badusb` и откройте `Apps → USB → BadUSB MSC`, чтобы запускать BadUSB одновременно с изолированным USB-накопителем FAT16.
-- Задайте `Connection`, `Keyboard Layout (global)` (`.kl`), `Storage Name`, USB-дескрипторы (`Set Manufacturer/Product Name`) или параметры BLE в настройках.
-- Управляйте файлами на изолированном диске FAT16 через встроенный файловый менеджер; данные приложения хранятся в `/ext/apps_data/badusb_msc`.
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/ZombieDolphin/BadUSB_MSC" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
+- Поместите DuckyScript-скрипты `.txt` в `/ext/badusb` и откройте `Apps → USB → BadUSB MSC`, чтобы запускать HID-клавиатуру одновременно с постоянным виртуальным диском FAT16 на 8 МиБ (`drive.img`, метка `BADUSBMSC` в Windows).
+- В разделе `BadUSB` выберите скрипт и настройте раскладку клавиатуры (55 раскладок `.kl` устанавливаются автоматически без перезаписи пользовательских), USB-идентификатор или транспорт USB/BLE HID (MSC-диск работает только по USB).
+- Используйте `Files` для просмотра и управления локальными файлами на изолированном томе FAT16; данные приложения хранятся в `/ext/apps_data/badusb_msc`.
+- Безопасно извлеките `BADUSBMSC` на хосте перед закрытием приложения или отключением USB, чтобы не повредить виртуальный диск.
 
 ## Заметки пака
 
@@ -38,7 +41,11 @@ original: ["https://github.com/ZombieDolphin/BadUSB_MSC", "https://github.com/xM
 
 ## Как установить
 
-Предустановлено в сборке Unleashed e. Чтобы добавить в стандартную сборку или сборку c, скачайте Extra-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в сборке Unleashed <span class="ul-build-tag ul-build-e">e</span>. Чтобы добавить в **стандартную** сборку или сборку <span class="ul-build-tag ul-build-c">c</span>, скачайте Extra-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

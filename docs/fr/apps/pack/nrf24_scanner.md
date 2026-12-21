@@ -17,6 +17,8 @@ original: ["https://github.com/vad7/nrf24scan", "https://github.com/xMasterX/all
 
 Balaye les canaux nRF24L01+ à 2,4 GHz pour découvrir les appareils sans fil actifs et consigner leurs adresses.
 
+![Capture d'écran de NRF24 Scanner sur Flipper Zero](/pack/screens/nrf24_scanner.png)
+
 | | |
 |---|---|
 | **Pack** | Pack Extra |
@@ -28,13 +30,20 @@ Balaye les canaux nRF24L01+ à 2,4 GHz pour découvrir les appareils sans fil ac
 
 ## Utilisation
 
-- Connectez un module radio nRF24L01+ au SPI du Flipper (`A7` MOSI, `A6` MISO, `B3` SCK, `A4` CS), à `B2` (broche 6) et au 5V (broche 1) si besoin.
-- Ouvrez `Apps → GPIO → NRF24 → NRF24 Scanner` pour balayer les canaux 2,4 GHz à la recherche d'émetteurs nRF24 actifs.
-- Les adresses détectées sont enregistrées sous forme de fichiers `.txt` dans `/ext/nrf24scan`.
+<p class="ul-pack-manual-src">Instructions résumées depuis la <a href="https://github.com/vad7/nrf24scan" target="_blank" rel="noopener">documentation officielle du dépôt</a>.</p>
+
+- Câblez un module nRF24L01+ au GPIO du Flipper : `2/A7`→MOSI, `3/A6`→MISO, `4/A4`→CSN, `5/B3`→SCK, `6/B2`→CE, `8/GND`→GND, `9/3V3`→VCC (laissez IRQ non connecté ; ajoutez un condensateur 3,3–10 µF entre VCC et GND en cas d'instabilité).
+- Ouvrez `Apps → GPIO → NRF24 → NRF24 Scanner` ; il démarre en mode `sniff` à la recherche de paquets Enhanced ShockBurst valides ou bruts (charge utile RAW de 23 octets max).
+- Utilisez `Up`/`Down` pour naviguer dans les menus, `Left`/`Right` pour régler les options (CRC 1/2 octets, ESB, charge min) ou la vue liste, appui court `OK` pour choisir le mode et appui long `OK` pour les actions secondaires.
+- Les adresses détectées et journaux sont enregistrés en fichiers `.txt` dans `/ext/nrf24scan` et peuvent être réémis.
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed e. Pour l'ajouter à un build par défaut ou c, téléchargez le pack Extra depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed <span class="ul-build-tag ul-build-e">e</span>. Pour l'ajouter à un build **par défaut** ou <span class="ul-build-tag ul-build-c">c</span>, téléchargez le pack Extra depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

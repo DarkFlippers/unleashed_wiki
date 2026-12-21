@@ -17,6 +17,8 @@ original: ["https://github.com/profelis/fz-sudoku", "https://github.com/xMasterX
 
 Класичне судоку 9x9 із кількома рівнями складності та збереженням прогресу.
 
+![Скриншот Sudoku на Flipper Zero](/pack/screens/sudoku.png)
+
 | | |
 |---|---|
 | **Пакет** | Extra Pack |
@@ -35,7 +37,11 @@ original: ["https://github.com/profelis/fz-sudoku", "https://github.com/xMasterX
 
 ## Як отримати
 
-Попередньо встановлено у збірці Unleashed e. Щоб додати до стандартної збірки або збірки c, завантажте пакет Extra із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у збірці Unleashed <span class="ul-build-tag ul-build-e">e</span>. Щоб додати до **стандартної** збірки або збірки <span class="ul-build-tag ul-build-c">c</span>, завантажте пакет Extra із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

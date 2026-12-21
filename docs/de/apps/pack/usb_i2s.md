@@ -28,9 +28,12 @@ USB-Audio-Class-1-Soundkarte: Stereo 16 Bit bis 96 kHz / 24 Bit bis 48 kHz, I2S 
 
 ## Verwendung
 
-- Öffne `Apps → USB → USB I2S Audio` und prüfe `Wiring`, um einen externen I2S-DAC (und optional MCLK) an die GPIO-Leiste anzuschließen.
-- Konfiguriere `Clock` und `Settings` und verbinde den Flipper per USB mit dem Host, um 16-Bit/96-kHz- oder 24-Bit/48-kHz-Audio zu streamen.
-- Überwache aktive Abtastrate, Host-Lautstärke und Stummschaltung in der `Status`-Ansicht.
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/xMasterX/flipper_i2s" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Verbinde einen 3,3V-Philips-I2S-DAC: `pin 5` (`PB3`)→`BCK`, `pin 4` (`PA4`)→`LRCK`/`WS`, `pin 7` (`PC3`)→`DIN`, `pin 9` (`3V3`)→`VCC`, `pin 8`→`GND`.
+- Für den Standardtakt `Internal` (ohne MCLK): verdrahte `PCM5102A` (`SCK`/`FMT`/`FLT`/`DEMP`→`GND`, `XSMT`→`3V3`) oder `MAX98357A` (`SD`→`VIN`); `TDA1541A` benötigt 16-Bit-Modus und externe Stromversorgung.
+- Öffne `Apps → USB → USB I2S Audio`, konfiguriere `Clock` (`Internal`, MCLK-Ausgang oder externer Oszillator) und `Settings` und verbinde dann per USB (treiberloses UAC1).
+- Streamt Stereo 16-Bit (`32–96 kHz`) oder 24-Bit (`32–48 kHz`); prüfe unter `Status` Abtastrate, Pufferfüllstand, Aussetzer, Host-Lautstärke/Mute und L/R-Pegel.
 
 ## Pack-Hinweise
 
@@ -38,7 +41,11 @@ USB-Audio-Class-1-Soundkarte für einen I2S-DAC am GPIO-Header – Stereo 16 Bit
 
 ## Bezug & Installation
 
-Im Standard-Build und im e-Build von Unleashed vorinstalliert. Zur separaten Installation das Base-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im **Standard**-Build und im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Zur separaten Installation das Base-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

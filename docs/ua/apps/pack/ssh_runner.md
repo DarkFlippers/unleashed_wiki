@@ -29,9 +29,12 @@ original: ["https://scx.tw/links", "https://github.com/xMasterX/all-the-plugins/
 
 ## Як користуватися
 
-- Підключіть плату розширення ESP32-S3 + W5500 (LAN/Wi-Fi) через UART (`TX` 13 / `RX` 14).
-- Відкрийте `Apps → GPIO → ESP32 → SSH Runner`, налаштуйте `Transport`, `Protocol`, `Auth` і `Host Key` / `Trusted Keys`, а потім виберіть `Connect`.
-- Зберігайте `.conf`-профілі хостів і скрипти з SD-карти у `/ext/apps_data/ssh_runner` або запустіть `Link Test 1 MiB` для перевірки пропускної здатності.
+<p class="ul-pack-manual-src">Коротку інструкцію складено за <a href="https://github.com/SeanChangX/flipper-ssh-runner" target="_blank" rel="noopener">оригінальною документацією</a>.</p>
+
+- Підключіть модуль ESP32-S3 + W5500 (або Waveshare ESP32-S3-ETH) із прошивкою SSH Runner через UART (`TX` пін 13 / `RX` пін 14).
+- Відкрийте `Apps → GPIO → ESP32 → SSH Runner` і налаштуйте Ethernet або 2.4 ГГц Wi-Fi (`Transport`, DHCP/статика), `Auth` та закріплення ключів хоста `Host Key` (`prompt`/`strict`/`off`).
+- Автентифікуйтеся паролем або ключами Ed25519/ECDSA/RSA (згенерованими на пристрої чи з SD-карти) і виконуйте однорядкові команди, збережені команди або скрипти з SD.
+- Зберігайте профілі хостів `.conf` і скрипти в `/ext/apps_data/ssh_runner` (або редагуйте через USB-компаньйон `sshrunner`); запускайте `Link Test 1 MiB` для перевірки пропускної здатності.
 
 ## Примітки пакету
 
@@ -39,7 +42,11 @@ SSH-клієнт через LAN або Wi-Fi 2,4 ГГц за допомогою 
 
 ## Як отримати
 
-Попередньо встановлено у збірці Unleashed e. Щоб додати до стандартної збірки або збірки c, завантажте пакет Extra із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у збірці Unleashed <span class="ul-build-tag ul-build-e">e</span>. Щоб додати до **стандартної** збірки або збірки <span class="ul-build-tag ul-build-c">c</span>, завантажте пакет Extra із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

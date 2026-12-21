@@ -17,6 +17,8 @@ original: ["https://github.com/dlvoy/flipper-zero-vexed", "https://github.com/xM
 
 Vexed — классическая головоломка с Palm OS.
 
+![Скриншот Vexed на Flipper Zero](/pack/screens/game_vexed.png)
+
 | | |
 |---|---|
 | **Пак** | Extra-пак |
@@ -29,13 +31,20 @@ Vexed — классическая головоломка с Palm OS.
 
 ## Как пользоваться
 
-- Откройте `Apps → Games → Puzzle → Vexed`, чтобы сыграть в классическую головоломку сопоставления блоков с Palm OS.
-- Сдвигайте одинаковые блоки друг к другу крестовиной и `OK`, пока поле не очистится.
-- Добавляйте свои уровни в `/ext/apps_data/game_vexed/extra_levels`; рекорды сохраняются в `/ext/apps_data/game_vexed/scores`.
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/dlvoy/flipper-zero-vexed" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
+- Откройте `Apps → Games → Puzzle → Vexed`, чтобы убрать все блоки за минимум ходов (свои уровни добавляются в `/ext/apps_data/game_vexed/extra_levels`; очки сохраняются в `/ext/apps_data/game_vexed/scores`).
+- Выбирайте блоки кнопками `Left`/`Right` (перебор по горизонтали) и `Up`/`Down` (ближайший блок выше/ниже).
+- Если блок может сдвинуться только в одну сторону (пульсирующая рамка со стрелкой), нажмите `OK` для немедленного сдвига; если в обе стороны — сначала `OK`, затем `Left`/`Right`.
+- Блоки без опоры падают под действием гравитации, а соприкасающиеся одинаковые блоки исчезают; любой одиночный или заблокированный блок ведёт к поражению.
 
 ## Как установить
 
-Предустановлено в сборке Unleashed e. Чтобы добавить в стандартную сборку или сборку c, скачайте Extra-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в сборке Unleashed <span class="ul-build-tag ul-build-e">e</span>. Чтобы добавить в **стандартную** сборку или сборку <span class="ul-build-tag ul-build-c">c</span>, скачайте Extra-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

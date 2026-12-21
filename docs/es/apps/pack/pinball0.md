@@ -17,6 +17,8 @@ original: ["https://github.com/rdefeo/pinball0", "https://github.com/xMasterX/al
 
 Juego de pinball de mesa con paletas, rebotadores y registro de récords.
 
+![Captura de pantalla de Pinball0 en Flipper Zero](/pack/screens/pinball0.png)
+
 | | |
 |---|---|
 | **Paquete** | Paquete Extra |
@@ -29,13 +31,20 @@ Juego de pinball de mesa con paletas, rebotadores y registro de récords.
 
 ## Cómo usarla
 
-- Abre `Apps → Games → Arcade → Pinball0` para iniciar la máquina de pinball de mesa.
-- Usa la cruceta y `OK` para lanzar la bola, accionar las paletas y golpear parachoques para sumar puntos.
-- Supera tu puntuación máxima entre rondas y pulsa `Back` para salir.
+<p class="ul-pack-manual-src">Instrucciones resumidas de la <a href="https://github.com/rdefeo/pinball0" target="_blank" rel="noopener">documentación original</a>.</p>
+
+- Abre `Apps → Games → Arcade → Pinball0` y elige una mesa (las mesas JSON predeterminadas y personalizadas están en `/apps_assets/pinball0/tables`).
+- Controles: `OK` lanza la bola, `Left`/`Right` accionan las paletas, `Back` vuelve al menú o sale y `Up` golpea la mesa (máx. 1/s; un tercer golpe hace falta y pierde la bola si `tilt_detect` está activado).
+- Selecciona `SETTINGS` (última entrada de la lista de mesas) para alternar sonido, LED, vibración y modo depuración (`Up`/`Down` navegan, `OK` alterna; guardado en `/data/.pinball0.conf`).
+- El menú se cierra automáticamente tras ~2 minutos de inactividad para ahorrar batería.
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación e de Unleashed. Para añadirla a una compilación estándar o c, descarga el paquete Extra desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación <span class="ul-build-tag ul-build-e">e</span> de Unleashed. Para añadirla a una compilación **estándar** o <span class="ul-build-tag ul-build-c">c</span>, descarga el paquete Extra desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

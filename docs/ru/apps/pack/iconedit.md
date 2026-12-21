@@ -17,6 +17,8 @@ original: ["https://github.com/rdefeo/iconedit", "https://github.com/xMasterX/al
 
 Рисование и редактирование 1-битных пиксельных иконок прямо на Flipper Zero с сохранением на SD-карту.
 
+![Скриншот IconEdit на Flipper Zero](/pack/screens/iconedit.png)
+
 | | |
 |---|---|
 | **Пак** | Extra-пак |
@@ -29,12 +31,20 @@ original: ["https://github.com/rdefeo/iconedit", "https://github.com/xMasterX/al
 
 ## Как пользоваться
 
-- Откройте `Apps → Tools → Editors → IconEdit`, чтобы создать новую 1-битную пиксельную иконку или отредактировать существующую.
-- Расставляйте пиксели кнопками Flipper и сохраните готовую иконку прямо на SD-карту.
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/rdefeo/iconedit" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
+- Откройте `Apps → Tools → Editors → IconEdit`, чтобы создавать и редактировать статические и анимированные 1-битные иконки до `128×64` (прокручиваемый холст при >32 пикс.) с помощью пикселей, линий, кругов и прямоугольников.
+- Управляйте кадрами анимации (вставка, дублирование, удаление, частота кадров) и просматривайте предпросмотр с паузой, масштабированием и покадровым шагом.
+- Открывайте файлы `.png` или `.bmx` и сохраняйте как `.png`, многокадровый `.c`, `.bmx` или `.xbm` в `/ext/apps_data/iconedit/` (анимации экспортируются пронумерованными файлами `.png`/`.xbm` в подпапку).
+- Передавайте `.c`-иконки прямо на ПК по USB (или принимайте бинарные `.png`/`.bmx` через Python-скрипт из репозитория), не вынимая SD-карту.
 
 ## Как установить
 
-Предустановлено в сборке Unleashed e. Чтобы добавить в стандартную сборку или сборку c, скачайте Extra-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в сборке Unleashed <span class="ul-build-tag ul-build-e">e</span>. Чтобы добавить в **стандартную** сборку или сборку <span class="ul-build-tag ul-build-c">c</span>, скачайте Extra-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

@@ -17,6 +17,8 @@ original: ["https://github.com/GMMan/flipperzero-vb-migrate", "https://github.co
 
 Упрощает перенос персонажей в приложении VB Lab.
 
+![Скриншот VB Migration Assistant на Flipper Zero](/pack/screens/vb_migrate.png)
+
 | | |
 |---|---|
 | **Пак** | Extra-пак |
@@ -28,12 +30,19 @@ original: ["https://github.com/GMMan/flipperzero-vb-migrate", "https://github.co
 
 ## Как пользоваться
 
-- Откройте `Apps → NFC → Gaming → VB Migration Assistant` и выберите `Register Vital Bracelet`, чтобы сохранить ваше устройство по NFC.
-- Выберите сохранённый профиль `.nfc` через `Select Vital Bracelet` и следуйте подсказкам для упрощения переноса персонажей в VB Lab.
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/GMMan/flipperzero-vb-migrate" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
+- Перед регистрацией перенесите активного персонажа с Vital Bracelet в VB Lab/Arena, чтобы активный слот браслета остался пустым.
+- Откройте `Apps → NFC → Gaming → VB Migration Assistant`, выберите `Register Vital Bracelet`, нажмите `Right` и следуйте подсказкам NFC-сканирования для сохранения шаблона.
+- Используйте `Select Vital Bracelet` для выбора сохранённого профиля `.nfc`, чтобы хранить и переносить персонажей на Flipper без постоянной загрузки карт Dim/VBM.
 
 ## Как установить
 
-Предустановлено в сборке Unleashed e. Чтобы добавить в стандартную сборку или сборку c, скачайте Extra-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в сборке Unleashed <span class="ul-build-tag ul-build-e">e</span>. Чтобы добавить в **стандартную** сборку или сборку <span class="ul-build-tag ul-build-c">c</span>, скачайте Extra-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

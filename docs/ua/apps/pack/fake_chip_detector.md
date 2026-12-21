@@ -17,6 +17,8 @@ original: ["https://github.com/hleserg/flipper-fake-chip-detector", "https://git
 
 Перевіряє, чи справді I2C-датчик є тією мікросхемою, під виглядом якої його продали, ще до впаювання.
 
+![Скриншот Fake Chip Detector на Flipper Zero](/pack/screens/fake_chip_detector.png)
+
 | | |
 |---|---|
 | **Пакет** | Extra Pack |
@@ -29,9 +31,12 @@ original: ["https://github.com/hleserg/flipper-fake-chip-detector", "https://git
 
 ## Як користуватися
 
-- Підключіть I2C-датчик (спочатку землю, лише 3.3V): пін 8 → GND, пін 9 → 3V3, пін 15 → SDA, пін 16 → SCL.
-- Відкрийте `Apps → GPIO → Programmers → Fake Chip Detector` і виберіть `Scan I2C bus` або `Scan 1-Wire` (підказки див. у `How to wire`).
-- Використовуйте `Live tests`, `UART self-test` і `Settings`, щоб налаштувати швидкість опитування, сповіщення й автозбереження логів.
+<p class="ul-pack-manual-src">Коротку інструкцію складено за <a href="https://github.com/hleserg/flipper-fake-chip-detector" target="_blank" rel="noopener">оригінальною документацією</a>.</p>
+
+- Підключіть I2C-датчик (лише `3.3V`, спочатку земля): пін 8 → `GND`, пін 9 → `3V3`, пін 15 → `SDA`, пін 16 → `SCL`; пункт `How to wire` показує живий стан ліній і виявляє помилкові підтяжки `SDA` на інших пінах.
+- Відкрийте `Apps → GPIO → Programmers → Fake Chip Detector` і запустіть `Scan I2C bus` або `Scan 1-Wire`, щоб ідентифікувати 82 підтримувані мікросхеми за ID регістра та зрозумілим описом ролі (наприклад, BMP280 проти BME280, MPU6500 проти MPU9250).
+- Запустіть `Live tests` (включно з власними тестами з SD-карти), щоб перевірити фактичну роботу датчика й сформувати звіт на екрані.
+- Використовуйте `UART self-test` і `Settings` для налаштування швидкості опитування, сповіщень та автозбереження логів.
 
 ## Примітки пакету
 
@@ -39,7 +44,11 @@ original: ["https://github.com/hleserg/flipper-fake-chip-detector", "https://git
 
 ## Як отримати
 
-Попередньо встановлено у збірці Unleashed e. Щоб додати до стандартної збірки або збірки c, завантажте пакет Extra із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у збірці Unleashed <span class="ul-build-tag ul-build-e">e</span>. Щоб додати до **стандартної** збірки або збірки <span class="ul-build-tag ul-build-c">c</span>, завантажте пакет Extra із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

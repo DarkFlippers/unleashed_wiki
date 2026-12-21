@@ -17,6 +17,8 @@ original: ["https://github.com/regaly/flipperzero-lidar_emulator", "https://gith
 
 Emit infrared pulse patterns emulating LIDAR / laser speed gun signals via the IR transmitter.
 
+![LIDAR Emulator screenshot on Flipper Zero](/pack/screens/lidar_emulator.png)
+
 | | |
 |---|---|
 | **Pack** | Extra Pack |
@@ -28,13 +30,19 @@ Emit infrared pulse patterns emulating LIDAR / laser speed gun signals via the I
 
 ## How to use
 
-- Open `Apps → Infrared → LIDAR Emulator` and choose a pattern under `Predefined GUNs`.
-- Open `Settings` to select `IR Output` (built-in IR LED or external GPIO `A7`, pin 2) and toggle `5V on GPIO`.
-- Aim the IR transmitter at your test target and press `OK` to emit pulses.
+<p class="ul-pack-manual-src">Usage notes distilled from the <a href="https://github.com/regaly/flipperzero-lidar_emulator" target="_blank" rel="noopener">upstream documentation</a>.</p>
+
+- Open `Apps → Infrared → LIDAR Emulator`, pick a pattern under `Predefined GUNs`, or open `Settings` to choose `IR Output` (internal IR LED or external GPIO `A7`, pin 2) and `5V on GPIO`.
+- Aim at your test target and press and hold `OK` to transmit continuously (blue LED lights while active); press `Back` to exit.
+- Designed to test LIDAR jammer responsiveness (cannot jam police LIDARs; internal IR minimum pulse is ~`2 µs` vs `10–30 ns` on real LIDAR guns).
 
 ## How to get it
 
-Preinstalled in the Unleashed e build. To add it to a default or c build, download the Extra pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the Unleashed <span class="ul-build-tag ul-build-e">e</span> build. To add it to a **default** or <span class="ul-build-tag ul-build-c">c</span> build, download the Extra pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

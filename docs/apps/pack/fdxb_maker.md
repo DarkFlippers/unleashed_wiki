@@ -17,6 +17,8 @@ original: ["https://github.com/snowsign/fdxb-maker", "https://github.com/xMaster
 
 FDX-B format file maker for animal microchips.
 
+![FDX-B Maker screenshot on Flipper Zero](/pack/screens/fdxb_maker.png)
+
 | | |
 |---|---|
 | **Pack** | Extra Pack |
@@ -28,12 +30,20 @@ FDX-B format file maker for animal microchips.
 
 ## How to use
 
-- Open `Apps → RFID → FDX-B Maker` and choose `New` to create an animal microchip tag file or `Edit` to load an existing `.rfid` file.
-- Configure `Animal bit`, `Retagging`, `RUDI bit`, `Data block`, `Visual start digit`, and `Set user info`, then follow `Next` to save to `/ext/lfrfid`.
+<p class="ul-pack-manual-src">Usage notes distilled from the <a href="https://github.com/snowsign/fdxb-maker" target="_blank" rel="noopener">upstream documentation</a>.</p>
+
+- Open `Apps → RFID → FDX-B Maker` and choose `New` or `Edit` to create or update ISO-compliant FDX-B `.rfid` files in `/ext/lfrfid` (ready to write to `T5577` or `EM4305` chips).
+- Set `Country Code` (`0`–`999` ISO 3166; `900`–`998` manufacturer, `999` test; `1000`–`1023` non-standard) and 12-digit `National Identification Code` (`0`–`274877906943`).
+- Configure `Animal bit`, `Retagging` (`0`–`7`), `User info` (`0`–`31`), `Visual start digit` (`0`–`7`), and `RUDI bit` (keep `No` for standard FDX-B).
+- Use the 3-byte `Data block` for custom bytes, `Off`, or `Temp` mode to encode temperatures from `74°F` to `125°F`.
 
 ## How to get it
 
-Preinstalled in the Unleashed e build. To add it to a default or c build, download the Extra pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the Unleashed <span class="ul-build-tag ul-build-e">e</span> build. To add it to a **default** or <span class="ul-build-tag ul-build-c">c</span> build, download the Extra pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

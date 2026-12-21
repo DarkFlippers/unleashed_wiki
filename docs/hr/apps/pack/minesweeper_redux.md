@@ -17,6 +17,8 @@ original: ["https://github.com/squee72564/F0_Minesweeper_Fap", "https://github.c
 
 Implementacija igre Minesweeper za Flipper Zero.
 
+![Snimka zaslona aplikacije Mine Sweeper na Flipper Zero](/pack/screens/minesweeper_redux.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Base |
@@ -29,9 +31,12 @@ Implementacija igre Minesweeper za Flipper Zero.
 
 ## Kako koristiti
 
-- Otvorite `Apps → Games → Puzzle → Mine Sweeper` za pokretanje ploče ili otvaranje postavki igre.
-- Konfigurirajte `Difficulty`, `Board Width`, `Board Height`, `Ensure Solvable`, `Wrap`, `Feedback` i `Right For Info`.
-- Pomičite se po poljima pomoću D-pada, koristite `OK` za otkrivanje ili označavanje mina i pritisnite `Back` za izbornik ili izlaz.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/squee72564/F0_Minesweeper_Fap" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Otvorite `Apps → Games → Puzzle → Mine Sweeper` za igru; kutovi su sigurni za početak, a uz uključenu opciju `Ensure Solvable` polje `(0,0)` jamči rješivost bez pogađanja.
+- Koristite D-pad (držite za neprekidno kretanje) za navigaciju, pritisnite `OK` za otkrivanje polja i držite `OK` na otkrivenom broju s odgovarajućim zastavicama za čišćenje okolnih polja.
+- Držite `Back` na neotkrivenom polju za postavljanje ili uklanjanje zastavice, ili držite `Back` na otkrivenom polju za skok prema obližnjim neotkrivenim poljima.
+- Pritisnite `Back` za otvaranje postavki i podešavanje opcija `Difficulty`, `Board Width`, `Board Height`, `Ensure Solvable`, `Wrap`, `Feedback` i `Right For Info`.
 
 ## Napomene paketa
 
@@ -39,7 +44,11 @@ Stara verzija autora @panki27 objavljena je u službenom katalogu i bit će zami
 
 ## Kako preuzeti
 
-Predinstalirano u zadanoj Unleashed inačici i e inačici. Za zasebnu instalaciju preuzmite paket Base iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u **zadanoj** Unleashed inačici i <span class="ul-build-tag ul-build-e">e</span> inačici. Za zasebnu instalaciju preuzmite paket Base iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

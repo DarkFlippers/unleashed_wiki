@@ -17,6 +17,8 @@ original: ["https://github.com/bettse/weebo", "https://github.com/xMasterX/all-t
 
 Парсер, программатор, эмулятор, ремиксер и дубликатор меток NTAG215.
 
+![Скриншот Weebo на Flipper Zero](/pack/screens/weebo.png)
+
 | | |
 |---|---|
 | **Пак** | Extra-пак |
@@ -29,12 +31,19 @@ original: ["https://github.com/bettse/weebo", "https://github.com/xMasterX/all-t
 
 ## Как пользоваться
 
-- Поместите `.bin`- или `.nfc`-файлы NTAG215 в `/ext/nfc` (или `/ext/nfc/amiibo`), затем откройте `Apps → NFC → Gaming → Weebo`.
-- Выберите дамп в `Saved`, затем используйте `Emulate`, `Write`, `Duplicate` или `Info` для просмотра, изменения или клонирования метки.
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/bettse/weebo" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
+- Скопируйте свой файл `key_retail.bin` в `/ext/apps_data/weebo/` на SD-карте, чтобы открыть полный набор функций NTAG215.
+- Поместите дампы NTAG215 `.bin` или `.nfc` в `/ext/nfc` (или `/ext/nfc/amiibo`) и откройте `Apps → NFC → Gaming → Weebo`.
+- Выберите `Saved` для загрузки дампа, затем используйте `Emulate`, `Write`, `Duplicate` или `Info` для просмотра, модификации или клонирования меток.
 
 ## Как установить
 
-Предустановлено в сборке Unleashed e. Чтобы добавить в стандартную сборку или сборку c, скачайте Extra-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в сборке Unleashed <span class="ul-build-tag ul-build-e">e</span>. Чтобы добавить в **стандартную** сборку или сборку <span class="ul-build-tag ul-build-c">c</span>, скачайте Extra-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

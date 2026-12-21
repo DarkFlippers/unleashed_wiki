@@ -27,12 +27,20 @@ original: ["https://github.com/polarikus/flipper-zero_bc_scanner_emulator", "htt
 
 ## Как пользоваться
 
-- Подключите Flipper Zero к кассе или хосту по USB (или `UART (TX 13 / RX 14)`), затем откройте `Apps → USB → BarCode ScannerE`.
-- Выберите или введите значения штрихкодов на экране, чтобы передавать эмулированные считывания сканера для тестирования POS.
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/polarikus/flipper-zero_bc_scanner_emulator" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
+- Подключите Flipper по USB (эмулирует COM-порт на `19200` бод) или через `UART (TX 13 / RX 14)`, затем откройте `Apps → USB → BarCode ScannerE`.
+- Для файлового режима сохраните текстовые штрихкоды (включая управляющие символы GS1/GS) с расширением `.bc` в `/ext/bcscanner`.
+- Выберите файл `.bc` и нажмите `Run`, чтобы передавать данные до достижения `100%` на экране; нажмите `Run` снова для повторной отправки или `Back` для выхода.
+- Также поддерживается Android-приложение (`flipper-zero_bc_scanner_emulator-Android-app`), сканирующее штрихкоды и QR камерой телефона и пересылающее их по BLE RPC без файлов `.bc`.
 
 ## Как установить
 
-Предустановлено в сборке Unleashed e. Чтобы добавить в стандартную сборку или сборку c, скачайте Extra-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в сборке Unleashed <span class="ul-build-tag ul-build-e">e</span>. Чтобы добавить в **стандартную** сборку или сборку <span class="ul-build-tag ul-build-c">c</span>, скачайте Extra-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

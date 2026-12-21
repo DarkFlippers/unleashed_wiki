@@ -17,6 +17,8 @@ original: ["https://github.com/aaronjamt/saflip", "https://github.com/xMasterX/a
 
 Strumento SaFlip per il settore alberghiero (hospitality) su Flipper Zero.
 
+![Screenshot di SaFlip su Flipper Zero](/pack/screens/saflip.png)
+
 | | |
 |---|---|
 | **Pacchetto** | Pacchetto Extra |
@@ -29,13 +31,19 @@ Strumento SaFlip per il settore alberghiero (hospitality) su Flipper Zero.
 
 ## Come usarla
 
-- Apri `Apps → NFC → Access → SaFlip` e scegli `Read Card` per leggere una keycard, `Create` per crearne una o `Saved` per aprire un file `.nfc`.
-- Usa `Edit`, `Change UID` o `Info` per ispezionare e modificare i campi, poi seleziona `Emulate` o `Write`.
-- Salva i risultati in `/ext/nfc` con `Save` o `Save as NFC`.
+<p class="ul-pack-manual-src">Note d'uso riassunte dalla <a href="https://github.com/aaronjamt/saflip" target="_blank" rel="noopener">documentazione originale</a>.</p>
+
+- Apri `Apps → NFC → Access → SaFlip` per lavorare con credenziali e serrature MIFARE Classic (MFC) Saflok (`Read Card`, `Create` o file `.nfc` in `Saved`).
+- Ispeziona o modifica dati Basic Access, chiavi variabili, UID (`Edit`, `Change UID`, `Info`) oppure leggi in tempo reale i log della serratura o della carta.
+- Usa `Emulate`, `Write`, `Save` o `Save as NFC` (in `/ext/nfc`); nota che `Write` formatta automaticamente per la carta presentata (ignorando il tipo di carta in `Edit`/`Create`) e `Optional Function` delle chiavi variabili non è testata.
 
 ## Come ottenerla
 
-Preinstallata nella build e di Unleashed. Per aggiungerla a una build predefinita o c, scarica il pacchetto Extra dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build <span class="ul-build-tag ul-build-e">e</span> di Unleashed. Per aggiungerla a una build **predefinita** o <span class="ul-build-tag ul-build-c">c</span>, scarica il pacchetto Extra dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

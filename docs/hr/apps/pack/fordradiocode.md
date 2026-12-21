@@ -17,6 +17,8 @@ original: ["https://github.com/DavidB445/fz_fordradiocodes", "https://github.com
 
 Generator kodova za otključavanje Ford auto-radija serija 'M' i 'V'!
 
+![Snimka zaslona aplikacije Ford Radio Codes na Flipper Zero](/pack/screens/fordradiocode.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Extra |
@@ -29,8 +31,11 @@ Generator kodova za otključavanje Ford auto-radija serija 'M' i 'V'!
 
 ## Kako koristiti
 
-- Kopirajte `radiocodes.bin` iz izvornog repozitorija u `apps_data/fordradiocodes/radiocodes.bin` (ili `/ext/apps_data/fordradiocode` ako je potrebno).
-- Otvorite `Apps → Tools → Calculators → Ford Radio Codes` i unesite serijski broj `M` ili `V` vašeg Ford radija za generiranje koda za otključavanje.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/DavidB445/fz_fordradiocodes" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Pokrenite `Apps → Tools → Calculators → Ford Radio Codes` jednom radi stvaranja mape `/ext/apps_data/fordradiocode/`, zatim kopirajte `radiocodes.bin` iz repozitorija u tu mapu.
+- Koristite `Up` i `Down` za unos serijskog broja serije `M` ili `V` vašeg Ford radija.
+- Očitajte generirani 4-znamenkasti kod za otključavanje izravno na zaslonu.
 
 ## Napomene paketa
 
@@ -38,7 +43,11 @@ Zahtijeva apps_data/fordradiocodes/radiocodes.bin (dostupno u izvornom repozitor
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

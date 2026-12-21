@@ -17,6 +17,8 @@ original: ["https://github.com/RogueMaster/GTA_VI_Companion", "https://github.co
 
 GTA VI vodiči, tajne, vozila i popisi za prikupljanje.
 
+![Snimka zaslona aplikacije GTA VI Companion na Flipper Zero](/pack/screens/gta_vi_companion.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Extra |
@@ -28,8 +30,11 @@ GTA VI vodiči, tajne, vozila i popisi za prikupljanje.
 
 ## Kako koristiti
 
-- Otvorite `Apps → Games → GTA VI Companion` za pregled vodiča, PS5/Xbox šifri, kodova za sefove/vrata, tajnih misija i pozadinskih zaslona.
-- Označavajte vozila i kolekcionarske predmete (spremljeno u `/ext/apps_data/gta_vi_cheats`) ili dijelite stavke putem NFC URL oznaka.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/RogueMaster/GTA_VI_Companion" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Otvorite `Apps → Games → GTA VI Companion` za izvanmrežni vodič i praćenje napretka u Story Modeu (ne spaja se s igrom niti mijenja spremljene pozicije).
+- Pregledajte 16 izbornika s ikonama na 2 stranice: Glitches, PS5/Xbox šifre, kolekcije, 74 koda za sefove/vrata, 38 tajnih misija, lista želja, dostave, vozila, garaže, kuće, dispečer, probni učitavači i brzi vodič.
+- Označavajte prikupljene predmete i vozila (sprema se u `/ext/apps_data/gta_vi_cheats`) ili dijelite stavke putem NFC URL oznaka.
 
 ## Napomene paketa
 
@@ -37,7 +42,11 @@ GTA VI vodiči, šifre za PS5/Xbox, kodovi za sefove/vrata, tajne misije, popisi
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

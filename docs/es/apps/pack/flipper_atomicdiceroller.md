@@ -17,6 +17,8 @@ original: ["https://github.com/Ka3u6y6a/flipper-zero-dice", "https://github.com/
 
 Lanzador de dados verdaderamente aleatorio por hardware impulsado por pulsos de radiación de un módulo externo con tubo Geiger J305.
 
+![Captura de pantalla de [J305] Atomic Dice Roller en Flipper Zero](/pack/screens/flipper_atomicdiceroller.png)
+
 | | |
 |---|---|
 | **Paquete** | Paquete Extra |
@@ -27,12 +29,19 @@ Lanzador de dados verdaderamente aleatorio por hardware impulsado por pulsos de 
 
 ## Cómo usarla
 
-- Conecta un módulo externo con tubo Geiger J305 a `5V` (pin 1), `GND` y el pin de señal `A7` (pin 2).
-- Abre `Apps → GPIO → [J305] Atomic Dice Roller` para lanzar dados aleatorios verdaderos impulsados por pulsos de radiación entrantes.
+<p class="ul-pack-manual-src">Instrucciones resumidas de la <a href="https://github.com/Ka3u6y6a/flipper-zero-dice" target="_blank" rel="noopener">documentación original</a>.</p>
+
+- Conecta un módulo externo de tubo Geiger J305 a `5V` (pin 1), `GND` y el pin de señal `A7` (pin 2).
+- Abre `Apps → GPIO → [J305] Atomic Dice Roller` para tirar dados verdaderamente aleatorios impulsados por pulsos de radiación entrantes.
+- Admite los tipos de dado `Coin`, `d4`, `d6`, `d8`, `d10`, `d12`, `d20` y `d100`.
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación e de Unleashed. Para añadirla a una compilación estándar o c, descarga el paquete Extra desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación <span class="ul-build-tag ul-build-e">e</span> de Unleashed. Para añadirla a una compilación **estándar** o <span class="ul-build-tag ul-build-c">c</span>, descarga el paquete Extra desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

@@ -17,6 +17,8 @@ original: ["https://github.com/dappermint/samsung-ac-remote-flipper-app", "https
 
 Mando a distancia para aires acondicionados Samsung Electric.
 
+![Captura de pantalla de Samsung (Old) en Flipper Zero](/pack/screens/samsung_ac_remote_old.png)
+
 | | |
 |---|---|
 | **Paquete** | Paquete Extra |
@@ -35,7 +37,11 @@ Mando a distancia para aires acondicionados Samsung Electric.
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación e de Unleashed. Para añadirla a una compilación estándar o c, descarga el paquete Extra desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación <span class="ul-build-tag ul-build-e">e</span> de Unleashed. Para añadirla a una compilación **estándar** o <span class="ul-build-tag ul-build-c">c</span>, descarga el paquete Extra desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

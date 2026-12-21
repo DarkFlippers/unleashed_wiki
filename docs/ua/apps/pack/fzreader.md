@@ -17,6 +17,8 @@ original: ["https://github.com/Leptopt1los/fzreader", "https://github.com/xMaste
 
 Читалка електронних книг у форматі EPUB.
 
+![Скриншот FZReader на Flipper Zero](/pack/screens/fzreader.png)
+
 | | |
 |---|---|
 | **Пакет** | Extra Pack |
@@ -28,8 +30,12 @@ original: ["https://github.com/Leptopt1los/fzreader", "https://github.com/xMaste
 
 ## Як користуватися
 
-- Скопіюйте книги у форматі `.epub` на SD-карту, а потім відкрийте `Apps → Tools → FZReader` і виберіть книгу (підтримуються латиниця та кирилиця).
-- Змінюйте розмір шрифту або переходьте за розділами/сторінками під час читання; позиція автоматично зберігається в `/ext/apps_data/fzreader/state.txt`.
+<p class="ul-pack-manual-src">Коротку інструкцію складено за <a href="https://github.com/Leptopt1los/fzreader" target="_blank" rel="noopener">оригінальною документацією</a>.</p>
+
+- Розмістіть незашифровані книги `.epub` на SD-карті, відкрийте `Apps → Tools → FZReader` і виберіть книгу (підтримує латиницю та кирилицю; без ZIP64, зображень і табличної верстки).
+- Керування читанням: `Left`/`Right` перегортає сторінки, утримання `Up`/`Down` змінює розмір шрифту, `OK` відкриває інформацію про книгу й перехід на сторінку, `Back` вибирає іншу книгу, а утримання `Back` зберігає позицію і виходить.
+- На екрані інформації/переходу натискайте `Left`/`Right` для кроку в 1 сторінку або утримуйте для прискорення (`1`→`2`→`4`→...→`64` сторінок), `OK` для переходу, `Back` для скасування або утримання `Back` для збереження і виходу.
+- Позиція читання та розмір шрифту зберігаються у `/ext/apps_data/fzreader/state.txt`, автоматично відкриваючи останню книгу, якщо шлях і розмір файлу збігаються.
 
 ## Примітки пакету
 
@@ -37,7 +43,11 @@ original: ["https://github.com/Leptopt1los/fzreader", "https://github.com/xMaste
 
 ## Як отримати
 
-Попередньо встановлено у збірці Unleashed e. Щоб додати до стандартної збірки або збірки c, завантажте пакет Extra із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у збірці Unleashed <span class="ul-build-tag ul-build-e">e</span>. Щоб додати до **стандартної** збірки або збірки <span class="ul-build-tag ul-build-c">c</span>, завантажте пакет Extra із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

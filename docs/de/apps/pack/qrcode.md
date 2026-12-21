@@ -17,6 +17,8 @@ original: ["https://github.com/bmatcuk/flipperzero-qrcode", "https://github.com/
 
 Erzeugt und zeigt QR-Codes aus gespeicherten Textdateien auf der SD-Karte auf dem Display des Flipper Zero an.
 
+![QR Code-Screenshot auf dem Flipper Zero](/pack/screens/qrcode.png)
+
 | | |
 |---|---|
 | **Pack** | Extra-Pack |
@@ -27,12 +29,19 @@ Erzeugt und zeigt QR-Codes aus gespeicherten Textdateien auf der SD-Karte auf de
 
 ## Verwendung
 
-- Speichere Textdateien mit dem gewünschten Inhalt in `/ext/qrcodes` auf deiner SD-Karte.
-- Öffne `Apps → Tools → QR Code` und wähle eine Datei, um ihren QR-Code auf dem Flipper-Zero-Display anzuzeigen.
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/bmatcuk/flipperzero-qrcode" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Erstelle `.qrcode`-Textdateien in `/ext/qrcodes` mit `Filetype: QRCode`, `Version: 0` (schneller) und `Message: <text>`.
+- Nutze für mehrzeiligen Text oder manuelle Kodierung `Version: 1` mit mehreren `Message:`-Zeilen sowie optional `QRMode` (`N` numerisch usw.), `QRVersion` und `QRECC` in dieser Reihenfolge (bei Weglassen automatisch gewählt).
+- Öffne `Apps → Tools → QR Code` und wähle eine `.qrcode`-Datei zur Anzeige auf dem Display.
 
 ## Bezug & Installation
 
-Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder <span class="ul-build-tag ul-build-c">c</span>-Build hinzuzufügen, das Extra-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

@@ -31,9 +31,12 @@ original: ["https://github.com/DarkFlippers/filter-scout", "https://github.com/x
 
 ## Як користуватися
 
-- Відкрийте `Apps → NFC → Access → Filter Scout` і виберіть `Scan reader` (вбудований ключ) або `Advanced scan` (ваш дамп `.nfc` із `/ext/nfc`).
-- Прикладіть Flipper до зчитувача Vizit (Ultralight EV1) або Iron Logic (MIFARE Classic), щоб дізнатися, які фільтри проти клонування активні.
-- Натисніть `OK` для деталей перевірки або `Right` для списку сумісних заготовок; використайте `Test tag`, щоб перевірити фізичну мітку на фільтрах зчитувача.
+<p class="ul-pack-manual-src">Коротку інструкцію складено за <a href="https://github.com/DarkFlippers/filter-scout" target="_blank" rel="noopener">оригінальною документацією</a>.</p>
+
+- Відкрийте `Apps → NFC → Access → Filter Scout` і виберіть `Scan reader` (вбудований ключ) або `Advanced scan` (власний дамп `.nfc` із `/ext/nfc`; Ultralight автоматично вибирає Vizit, MIFARE Classic — Iron Logic).
+- Прикладіть Flipper до зчитувача домофона Vizit (MIFARE Ultralight EV1) або Iron Logic (MIFARE Classic), щоб побачити, які перевірки проти клонів виконуються.
+- Виявляє фільтри, як-от Vizit `Gen1 backdoor` (`40`), перевірки байта виробника `GET_VERSION` (`60`) (`34` Mikron проти `04` NXP) і тест запису сторінки 3 `OTP write test`; натисніть `OK` для деталей або `Right` для сумісних заготовок.
+- Використовуйте `Test tag`, щоб вибрати Vizit або Iron Logic і перевірити фізичну мітку, прикладену до задньої панелі Flipper, фільтрами цього зчитувача.
 
 ## Примітки пакету
 
@@ -41,7 +44,11 @@ original: ["https://github.com/DarkFlippers/filter-scout", "https://github.com/x
 
 ## Як отримати
 
-Попередньо встановлено у стандартній збірці Unleashed та збірці e. Для окремого встановлення завантажте пакет Base із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у **стандартній** збірці Unleashed та збірці <span class="ul-build-tag ul-build-e">e</span>. Для окремого встановлення завантажте пакет Base із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

@@ -17,6 +17,8 @@ original: ["https://github.com/ngxson/flipper-telink", "https://github.com/xMast
 
 Мастер шины Telink SWire (SWS): определение чипа, чтение ОЗУ/регистров, снятие дампа SPI-флеш.
 
+![Скриншот Telink SWS на Flipper Zero](/pack/screens/telink_sws.png)
+
 | | |
 |---|---|
 | **Пак** | Extra-пак |
@@ -29,8 +31,12 @@ original: ["https://github.com/ngxson/flipper-telink", "https://github.com/xMast
 
 ## Как пользоваться
 
-- Подключите линии SWS микроконтроллера Telink TLSR к GPIO Flipper `C0` (контакт 16), `C1` (контакт 15) и `C3` (контакт 7), а также GND.
-- Откройте `Apps → GPIO → Programmers → Telink SWS` и используйте CLI-команду `sws` для опроса чипов, чтения ОЗУ/регистров и дампа SPI-флеша.
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/ngxson/flipper-telink" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
+- Подключите линию `SWS` целевого чипа к Flipper `C0` (`pin 16`), `C1` (`pin 15`) или `C3` (`pin 7`), `VCC` к `3V3` (`pin 9`) и `GND` к `GND`.
+- Откройте `Apps → GPIO → Programmers → Telink SWS` и выполните `sws help` через CLI Flipper, чтобы посмотреть команды и состояние пинов/таймингов.
+- Инициализируйте чип TLSR командами `sws power on`, `sws pin c0` и `sws act`, затем определите его через `sws id` и `sws jedec`.
+- Снимите проверенный дамп SPI-флеш на SD-карту командой вроде `sws dump 0 0x80000 /ext/fw.bin`.
 
 ## Заметки пака
 
@@ -38,7 +44,11 @@ original: ["https://github.com/ngxson/flipper-telink", "https://github.com/xMast
 
 ## Как установить
 
-Предустановлено в сборке Unleashed e. Чтобы добавить в стандартную сборку или сборку c, скачайте Extra-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в сборке Unleashed <span class="ul-build-tag ul-build-e">e</span>. Чтобы добавить в **стандартную** сборку или сборку <span class="ul-build-tag ul-build-c">c</span>, скачайте Extra-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

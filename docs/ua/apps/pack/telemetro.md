@@ -17,6 +17,8 @@ original: ["https://github.com/alaviation/flipper-telemeter", "https://github.co
 
 Вимірювання відстані за затримкою між спалахом блискавки та громом або спалахом пострілу та звуком.
 
+![Скриншот Telemeter на Flipper Zero](/pack/screens/telemetro.png)
+
 | | |
 |---|---|
 | **Пакет** | Extra Pack |
@@ -29,8 +31,12 @@ original: ["https://github.com/alaviation/flipper-telemeter", "https://github.co
 
 ## Як користуватися
 
-- Відкрийте `Apps → Tools → Calculators → Telemeter` і запустіть відлік, коли побачите спалах блискавки або пострілу.
-- Зупиніть відлік, коли почуєте грім або вибух, щоб обчислити орієнтовну відстань за затримкою звуку.
+<p class="ul-pack-manual-src">Коротку інструкцію складено за <a href="https://github.com/alaviation/flipper-telemeter" target="_blank" rel="noopener">оригінальною документацією</a>.</p>
+
+- Відкрийте `Apps → Tools → Calculators → Telemeter` і кнопками `Up`/`Down` виберіть `Storm` або `Cannon`.
+- Задайте температуру повітря (`-10` до `40 °C`) кнопками `Left`/`Right` для корекції формули швидкості звуку, а потім натисніть `OK` для готовності.
+- Натисніть `OK` під час спалаху/вогню і ще раз `OK` під час грому/вибуху, щоб побачити відстань у метрах, кілометрах і секундах.
+- Натисніть `OK` для нового вимірювання або `Back` для повернення в меню та виходу (оцінка не враховує вітер, вологість і час реакції).
 
 ## Примітки пакету
 
@@ -38,7 +44,11 @@ original: ["https://github.com/alaviation/flipper-telemeter", "https://github.co
 
 ## Як отримати
 
-Попередньо встановлено у збірці Unleashed e. Щоб додати до стандартної збірки або збірки c, завантажте пакет Extra із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у збірці Unleashed <span class="ul-build-tag ul-build-e">e</span>. Щоб додати до **стандартної** збірки або збірки <span class="ul-build-tag ul-build-c">c</span>, завантажте пакет Extra із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

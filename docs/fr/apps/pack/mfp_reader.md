@@ -17,6 +17,8 @@ original: ["https://github.com/Defensor7/flipperzero-mfp-reader", "https://githu
 
 Lecteur, extracteur et émulateur MIFARE Plus SL3.
 
+![Capture d'écran de MFP Reader sur Flipper Zero](/pack/screens/mfp_reader.png)
+
 | | |
 |---|---|
 | **Pack** | Pack Extra |
@@ -28,13 +30,20 @@ Lecteur, extracteur et émulateur MIFARE Plus SL3.
 
 ## Utilisation
 
-- Ouvrez `Apps → NFC → MIFARE → MFP Reader` et sélectionnez `Read card` tout en maintenant une carte MIFARE Plus SL3 contre le Flipper.
-- Consultez `Card Info` ou `View dump`, utilisez `Save` vers `/ext/apps_data/mfp_reader`, ou ouvrez `Saved cards` pour `Emulate` ou `Delete`.
-- Choisissez une émulation `Writable` ou `Read-only (discard)` ; les dumps destinés uniquement à l'émulation peuvent aussi être placés dans `/ext/mfp_emuonly`.
+<p class="ul-pack-manual-src">Instructions résumées depuis la <a href="https://github.com/Defensor7/flipperzero-mfp-reader" target="_blank" rel="noopener">documentation officielle du dépôt</a>.</p>
+
+- Ouvrez `Apps → NFC → MIFARE → MFP Reader`, sélectionnez `Read card` et plaquez une carte MIFARE Plus SL3 au dos du Flipper pour voir `Card Info` (UID, SAK, ATQA, ATS, BCC).
+- Appuyez sur `Right` (`Dump`) pour lancer une attaque par dictionnaire avec les clés intégrées et les fichiers `.dic` supplémentaires de la carte SD ; une grille en direct marque les secteurs dont `KeyA` et `KeyB` sont toutes deux récupérées.
+- Inspectez les blocs dans `View dump`, enregistrez des dumps `.mfp` versionnés dans `/ext/apps_data/mfp_reader` ou ouvrez `Saved cards` pour `Emulate` ou `Delete`.
+- Choisissez `Writable` (conserve les écritures du lecteur) ou `Read-only (discard)` pour une émulation SL3 complète ; les dumps d'émulation seule peuvent aussi être placés dans `/ext/mfp_emuonly`.
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed e. Pour l'ajouter à un build par défaut ou c, téléchargez le pack Extra depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed <span class="ul-build-tag ul-build-e">e</span>. Pour l'ajouter à un build **par défaut** ou <span class="ul-build-tag ul-build-c">c</span>, téléchargez le pack Extra depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

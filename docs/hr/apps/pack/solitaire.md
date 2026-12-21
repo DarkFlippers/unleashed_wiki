@@ -31,13 +31,20 @@ Kartaška igra pasijans (Klondike Solitaire).
 
 ## Kako koristiti
 
-- Otvorite `Apps → Games → Board → Solitaire` za dijeljenje partije Klondike pasijansa.
-- Pomičite se između hrpa pomoću D-pada i pritisnite `OK` za podizanje ili polaganje karata u izmjenične stupce i temeljne hrpe po bojama.
-- Pokrenite Auto-Solve kada sve karte na stolu budu okrenute licem prema gore kako biste dovršili špil i vidjeli vrijeme rješavanja.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/doofy-dev/flipper_solitaire" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Otvorite `Apps → Games → Board → Solitaire` za dijeljenje Klondike pasijansa uz praćenje vremena rješavanja.
+- Kretanje po hrpama obavljajte D-padom, a tipkom `OK` podižite ili polažite karte (naizmjenične padajuće kolone, uzlazni temelji po boji).
+- Držite bilo koju strelicu za skok na najdalju hrpu u tom smjeru, držite `OK` za automatsko slanje karte na temelj i držite `Back` za izlaz.
+- Koristite Auto-Solve čim su sve karte na ploči okrenute licem prema gore kako biste automatski dovršili špil.
 
 ## Kako preuzeti
 
-Predinstalirano u zadanoj Unleashed inačici i e inačici. Za zasebnu instalaciju preuzmite paket Base iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u **zadanoj** Unleashed inačici i <span class="ul-build-tag ul-build-e">e</span> inačici. Za zasebnu instalaciju preuzmite paket Base iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

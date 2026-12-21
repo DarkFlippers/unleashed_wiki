@@ -17,6 +17,8 @@ original: ["https://github.com/bmstr-ru/furious-birds", "https://github.com/xMas
 
 Fizikalna arkadna igra praćkom nadahnuta igrom Angry Birds: naciljajte i ispalite ptice kako biste srušili građevine.
 
+![Snimka zaslona aplikacije Furious Birds na Flipper Zero](/pack/screens/furious_birds.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Extra |
@@ -34,7 +36,11 @@ Fizikalna arkadna igra praćkom nadahnuta igrom Angry Birds: naciljajte i ispali
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

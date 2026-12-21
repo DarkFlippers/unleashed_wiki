@@ -30,9 +30,12 @@ Liest MIFARE-Classic-Authentifizierungsspuren aus, die eine Super-Sniffer-Karte 
 
 ## Verwendung
 
-- Öffne `Apps → NFC → Sniffer Card`, wähle `Set Sniffer UID` und übertrage eine 4- oder 7-Byte-Ziel-UID (vom Tag, `.nfc`-Dump oder manuell) auf eine passende Super-Sniffer-Karte.
-- Halte die Sniffer-Karte mindestens zweimal pro Sektor an den Zielleser, um MIFARE-Classic-Authentifizierungsdaten aufzuzeichnen.
-- Wähle `Read Sniffer Card`, um die Nonces zur Schlüsselwiederherstellung mit der MFKey-App nach `/ext/nfc/.mfkey32.log` zu schreiben.
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/DarkFlippers/super-sniffer-card" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Öffne `Apps → NFC → Sniffer Card` und wähle `Set Sniffer UID`, um eine Ziel-UID von einem Tag, einem gespeicherten `.nfc`-Dump oder per manueller Eingabe zu laden.
+- Halte eine passende 4-Byte- oder 7-Byte-Super-Sniffer-Karte an den Flipper, um die UID zu schreiben und zu verifizieren (jede Karte akzeptiert nur ihre physische UID-Länge).
+- Halte die Sniffer-Karte mindestens zweimal pro Sektor an den Ziel-MIFARE-Classic-Leser, um Authentifizierungs-Nonces mitzuschneiden.
+- Starte `Read Sniffer Card`, um erfasste Sektoren, Schlüsseltypen und Nonces zu prüfen und sie für MFKey nach `/ext/nfc/.mfkey32.log` zu speichern.
 
 ## Pack-Hinweise
 
@@ -40,7 +43,11 @@ Liest von einer Super-Sniffer-Karte erfasste MIFARE-Classic-Authentifizierungen 
 
 ## Bezug & Installation
 
-Im Standard-Build und im e-Build von Unleashed vorinstalliert. Zur separaten Installation das Base-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im **Standard**-Build und im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Zur separaten Installation das Base-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

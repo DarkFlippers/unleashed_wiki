@@ -17,6 +17,8 @@ original: ["https://github.com/Matt-London/pause_timer", "https://github.com/xMa
 
 Pauzirajte emisiju kada završi blok reklama.
 
+![Snimka zaslona aplikacije Pause Timer na Flipper Zero](/pack/screens/pause_timer.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Extra |
@@ -28,13 +30,19 @@ Pauzirajte emisiju kada završi blok reklama.
 
 ## Kako koristiti
 
-- Otvorite `Apps → Infrared → Pause Timer` i podesite trajanje odbrojavanja za reklamnu stanku.
-- Usmjerite IR LED Flippera prema TV-u ili medijskom uređaju kako bi poslao naredbu za pauzu kada tajmer istekne.
-- Podržava 5V GPIO (`pin 1`) napajanje kada je spojen vanjski IR odašiljač.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/Matt-London/pause_timer" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Otvorite `Apps → Infrared → Pause Timer` i pritisnite `LEARN` za snimanje IR naredbe (npr. pauza ili gašenje) s daljinskog upravljača (ne čuva se između pokretanja).
+- Unesite trajanje odbrojavanja i pritisnite `START`; držite IR LED Flippera usmjeren prema TV-u ili medijskom uređaju kako bi poslao signal po isteku vremena.
+- Podržava `5V` GPIO (pin 1) napajanje pri korištenju vanjskog IR odašiljača.
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

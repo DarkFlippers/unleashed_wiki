@@ -31,9 +31,12 @@ original: ["https://github.com/besya/flipperzero-tuning-fork", "https://github.c
 
 ## Как пользоваться
 
-- Откройте `Apps → Media → Instruments → Tuning Fork`, чтобы воспроизводить эталонные тоны настройки через динамик.
-- Выберите частоты камертона (`440Hz`, `432Hz`), научный строй (`256Hz`/`512Hz`/`1024Hz`) или пресеты для гитары и баса.
-- Нажмите `OK` для запуска/остановки тона и `Back` для возврата.
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/besya/flipperzero-tuning-fork" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
+- Откройте `Apps → Media → Instruments → Tuning Fork` для генерации эталонных тонов через динамик Flipper.
+- Выбирайте пресеты для 6/7-струнной гитары (Standard, Drop D/C/A, DADGAD), 4/5-струнного баса, укулеле, банджо или 3/4-струнной сигар-бокс гитары.
+- Также доступны камертоны (`440Hz`, `436Hz`, `435Hz`, `423.5Hz`, `256Hz`) и научная шкала высот (от `C0` 16 Гц до `C11` 32768 Гц).
+- Нажмите `OK` для запуска или остановки тона и `Back` для возврата.
 
 ## Заметки пака
 
@@ -41,7 +44,11 @@ original: ["https://github.com/besya/flipperzero-tuning-fork", "https://github.c
 
 ## Как установить
 
-Предустановлено в сборке Unleashed e. Чтобы добавить в стандартную сборку или сборку c, скачайте Extra-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в сборке Unleashed <span class="ul-build-tag ul-build-e">e</span>. Чтобы добавить в **стандартную** сборку или сборку <span class="ul-build-tag ul-build-c">c</span>, скачайте Extra-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

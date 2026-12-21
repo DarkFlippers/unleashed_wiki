@@ -17,6 +17,8 @@ original: ["https://www.wolfror.com/products/netcalculator-for-flipper-zero", "h
 
 Izvanmrežni IPv4 VLSM kalkulator podmreža.
 
+![Snimka zaslona aplikacije Net Calculator na Flipper Zero](/pack/screens/net_calculator.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Extra |
@@ -28,8 +30,12 @@ Izvanmrežni IPv4 VLSM kalkulator podmreža.
 
 ## Kako koristiti
 
-- Otvorite `Apps → Tools → Net Calculator` i koristite `Add host request` za unos potrebnog broja uređaja u svakoj podmreži.
-- Odaberite `Calculate` za izračun IPv4 VLSM podmreža ili `Reset` za brisanje svih zahtjeva.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/WolfRorDev/Net-Calculator-for-Flipper-Zero" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Otvorite `Apps → Tools → Net Calculator`, postavite nadređenu mrežnu `IP` adresu (4 decimalna okteta, automatski normalizirana na mrežnu adresu) i `Prefix` (`/8` do `/30`).
+- Odaberite `Add host request` za dodavanje do 16 brojeva hostova podmreža (automatski poredano od najvećeg prema najmanjem uz otkrivanje prekoračenja).
+- Otvorite `Requests` (`Up`/`Down` za odabir, `OK` za uklanjanje) radi uređivanja popisa ili odaberite `Reset` za brisanje svih unosa.
+- Odaberite `Calculate` za izvanmrežni izračun IPv4 VLSM mreže, prvog/zadnjeg iskoristivog hosta i broadcast adrese.
 
 ## Napomene paketa
 
@@ -37,7 +43,11 @@ Kalkulator IP podmreža i mreža.
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

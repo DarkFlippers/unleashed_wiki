@@ -17,6 +17,8 @@ original: ["https://github.com/bolknote/Flipper-Zero-Hangman-Game", "https://git
 
 Lee valores de inclinación y aceleración en dos ejes de un acelerómetro térmico Memsic Mx2125 conectado por GPIO.
 
+![Captura de pantalla de [Mx2125] Accelerometer en Flipper Zero](/pack/screens/memsic_2125.png)
+
 | | |
 |---|---|
 | **Paquete** | Paquete Extra |
@@ -33,7 +35,11 @@ Lee valores de inclinación y aceleración en dos ejes de un acelerómetro térm
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación e de Unleashed. Para añadirla a una compilación estándar o c, descarga el paquete Extra desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación <span class="ul-build-tag ul-build-e">e</span> de Unleashed. Para añadirla a una compilación **estándar** o <span class="ul-build-tag ul-build-c">c</span>, descarga el paquete Extra desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

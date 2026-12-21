@@ -17,6 +17,8 @@ original: ["https://github.com/Next-Flip/Momentum-Apps/tree/dev/nfc_maker", "htt
 
 Crea file NFC per indirizzi MAC Bluetooth, contatti, link, email, numeri di telefono, testo e reti Wi-Fi.
 
+![Screenshot di NFC Maker su Flipper Zero](/pack/screens/nfc_maker.png)
+
 | | |
 |---|---|
 | **Pacchetto** | Pacchetto Base |
@@ -28,9 +30,12 @@ Crea file NFC per indirizzi MAC Bluetooth, contatti, link, email, numeri di tele
 
 ## Come usarla
 
-- Apri `Apps → NFC → NFC Maker` e scegli un modello (`HTTPS Link`, `Plain URL`, `WiFi Login`, `Contact Vcard`, `Bluetooth MAC`, `Text Note`, ecc.).
-- Compila i campi (scegliendo `Open`, `WPA 2 Personal` o `WPA 2 Enterprise` per il Wi-Fi) e salva il file `.nfc` in `/ext/nfc`.
-- Emula o scrivi il file `.nfc` generato usando l'app NFC di Flipper.
+<p class="ul-pack-manual-src">Note d'uso riassunte dalla <a href="https://github.com/Next-Flip/Momentum-Apps/tree/dev/nfc_maker" target="_blank" rel="noopener">documentazione originale</a>.</p>
+
+- Apri `Apps → NFC → NFC Maker` e scegli un modello NDEF (`HTTPS Link`, `Plain URL`, `WiFi Login`, `Contact Vcard`, `Bluetooth MAC`, `Mail Address`, `Text Note` o `Empty`).
+- Scegli il tipo di tag target: `NTAG 203/213/215/216`, `NTAG I2C 1K/2K`, `MIFARE Classic 0.3K/1K/4K` o `SLIX`/`SLIX-S`/`SLIX-L`/`SLIX2`.
+- Compila i campi (`Open`, `WPA 2 Personal` o `WPA 2 Enterprise` per il Wi-Fi) e salva il file `.nfc` generato in `/ext/nfc`.
+- Emula o scrivi il file salvato da `NFC → Saved`; nota che iOS/iPhone non supporta alcuni tipi NDEF come `Contact Vcard` e `WiFi Login`.
 
 ## Note del pacchetto
 
@@ -38,7 +43,11 @@ crea tag con URL, Wi-Fi e altro.
 
 ## Come ottenerla
 
-Preinstallata nella build predefinita di Unleashed e nella build e. Per installarla separatamente, scarica il pacchetto Base dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build **predefinita** di Unleashed e nella build <span class="ul-build-tag ul-build-e">e</span>. Per installarla separatamente, scarica il pacchetto Base dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

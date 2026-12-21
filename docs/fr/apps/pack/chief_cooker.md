@@ -27,12 +27,20 @@ Utilitaire Sub-GHz pour interagir avec des thermoplongeurs / appareils de cuisin
 
 ## Utilisation
 
-- Ouvrez `Apps → Sub-GHz → Chief Cooker` pour communiquer avec les appareils compatibles de cuisson sous vide et télécommandes RF de cuisine.
-- Les données de station et réglages sont stockés dans `/ext/apps_data/chief_cooker/stations` et `config.fff` ; `5V GPIO (pin 1)` est pris en charge pour les modules RF externes.
+<p class="ul-pack-manual-src">Instructions résumées depuis la <a href="https://github.com/denr01/FZ-ChiefCooker" target="_blank" rel="noopener">documentation officielle du dépôt</a>.</p>
+
+- Ouvrez `Apps → Sub-GHz → Chief Cooker` pour recevoir, décoder, modifier et transmettre des signaux de bipeurs de restaurant (ex. Retekess T111, iBells ZJ-68).
+- Les signaux capturés décodent le numéro de station, le numéro de bipeur et l'action (`Ring`/`Mute`/etc.) ; changez d'encodage en temps réel si la détection automatique échoue.
+- Modifiez le numéro de bipeur ou l'action pour renvoyer vers un seul bipeur ou faire sonner tous les bipeurs à la fois, et enregistrez des stations nommées par catégorie.
+- Les stations et réglages sont stockés dans `/ext/apps_data/chief_cooker/stations` et `config.fff` ; prend en charge un module `CC1101` externe (`5V GPIO` broche 1) pour une portée accrue.
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed e. Pour l'ajouter à un build par défaut ou c, téléchargez le pack Extra depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed <span class="ul-build-tag ul-build-e">e</span>. Pour l'ajouter à un build **par défaut** ou <span class="ul-build-tag ul-build-c">c</span>, téléchargez le pack Extra depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

@@ -30,9 +30,12 @@ Telecomando universale rapido: organizza e invia azioni Sub-GHz, Infrarossi, NFC
 
 ## Come usarla
 
-- Apri `Apps → Tools → Quac!` per organizzare e avviare azioni Sub-GHz, IR, NFC, RFID, iButton, Picopass e playlist da un unico menu.
-- Tieni premuto `Right` per gestire gli elementi tramite `* IMPORT ALL *`, `Import Here`, `Import Link Here`, `Create Group`, `Rename` o `Delete`.
-- Clicca su qualsiasi voce `.sub`, `.ir`, `.nfc`, `.rfid` o `.ibtn` per trasmetterla o emularla e personalizza il layout in `Settings`.
+<p class="ul-pack-manual-src">Note d'uso riassunte dalla <a href="https://github.com/rdefeo/quac" target="_blank" rel="noopener">documentazione originale</a>.</p>
+
+- Registra prima i segnali nelle app native di Flipper, poi apri `Apps → Tools → Quac!` per avviare file `.sub`, `.ir`, `.nfc`, `.rfid`, `.ibtn`, `.picopass` e playlist da un unico menu.
+- Premi `OK` per aprire una cartella o riprodurre un segnale (il LED blu lampeggia durante la trasmissione), `Up`/`Down` per navigare e `Back` per salire di cartella.
+- Tieni premuto `Right` su una voce per `* IMPORT ALL *`, `Import Here`, `Import Link Here`, `Create Group`, `Rename` o `Delete`.
+- Le durate predefinite di emulazione (`RFID` 2.5 s; `NFC`/`iButton`/`Picopass` 1 s) e il layout sono configurabili in `Settings`; i file `.sub` rolling-code salvano automaticamente lo stato del contatore dopo la riproduzione.
 
 ## Note del pacchetto
 
@@ -40,7 +43,11 @@ Varie correzioni di @WillyJL, correzioni a Last SubGHz e ai file Link di @xMaste
 
 ## Come ottenerla
 
-Preinstallata nella build predefinita di Unleashed e nella build e. Per installarla separatamente, scarica il pacchetto Base dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build **predefinita** di Unleashed e nella build <span class="ul-build-tag ul-build-e">e</span>. Per installarla separatamente, scarica il pacchetto Base dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

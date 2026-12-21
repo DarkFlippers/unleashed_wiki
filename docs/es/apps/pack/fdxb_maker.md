@@ -17,6 +17,8 @@ original: ["https://github.com/snowsign/fdxb-maker", "https://github.com/xMaster
 
 Creador de archivos en formato FDX-B para microchips de animales.
 
+![Captura de pantalla de FDX-B Maker en Flipper Zero](/pack/screens/fdxb_maker.png)
+
 | | |
 |---|---|
 | **Paquete** | Paquete Extra |
@@ -28,12 +30,20 @@ Creador de archivos en formato FDX-B para microchips de animales.
 
 ## Cómo usarla
 
-- Abre `Apps → RFID → FDX-B Maker` y elige `New` para crear un archivo de microchip animal o `Edit` para cargar un archivo `.rfid` existente.
-- Configura `Animal bit`, `Retagging`, `RUDI bit`, `Data block`, `Visual start digit` y `Set user info`, y sigue con `Next` para guardar en `/ext/lfrfid`.
+<p class="ul-pack-manual-src">Instrucciones resumidas de la <a href="https://github.com/snowsign/fdxb-maker" target="_blank" rel="noopener">documentación original</a>.</p>
+
+- Abre `Apps → RFID → FDX-B Maker` y elige `New` o `Edit` para crear o actualizar archivos `.rfid` FDX-B conformes a ISO en `/ext/lfrfid` (listos para escribir en chips `T5577` o `EM4305`).
+- Ajusta `Country Code` (`0`–`999` ISO 3166; `900`–`998` fabricante, `999` prueba; `1000`–`1023` no estándar) y `National Identification Code` de 12 dígitos (`0`–`274877906943`).
+- Configura `Animal bit`, `Retagging` (`0`–`7`), `User info` (`0`–`31`), `Visual start digit` (`0`–`7`) y `RUDI bit` (déjalo en `No` para FDX-B estándar).
+- Usa `Data block` de 3 bytes para bytes personalizados, `Off` o modo `Temp` para codificar temperaturas de `74°F` a `125°F`.
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación e de Unleashed. Para añadirla a una compilación estándar o c, descarga el paquete Extra desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación <span class="ul-build-tag ul-build-e">e</span> de Unleashed. Para añadirla a una compilación **estándar** o <span class="ul-build-tag ul-build-c">c</span>, descarga el paquete Extra desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

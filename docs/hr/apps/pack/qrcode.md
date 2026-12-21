@@ -17,6 +17,8 @@ original: ["https://github.com/bmatcuk/flipperzero-qrcode", "https://github.com/
 
 Generirajte i prikažite QR kodove na zaslonu Flipper Zero iz spremljenih tekstualnih datoteka na SD kartici.
 
+![Snimka zaslona aplikacije QR Code na Flipper Zero](/pack/screens/qrcode.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Extra |
@@ -27,12 +29,19 @@ Generirajte i prikažite QR kodove na zaslonu Flipper Zero iz spremljenih tekstu
 
 ## Kako koristiti
 
-- Spremite tekstualne datoteke sa sadržajem koji želite kodirati u `/ext/qrcodes` na svojoj SD kartici.
-- Otvorite `Apps → Tools → QR Code` i odaberite datoteku za prikaz njezina QR koda na zaslonu Flippera Zero.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/bmatcuk/flipperzero-qrcode" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Izradite tekstualne `.qrcode` datoteke u `/ext/qrcodes` pomoću zaglavlja `Filetype: QRCode`, `Version: 0` (brže) i `Message: <text>`.
+- Za višelinijski tekst ili ručno kodiranje koristite `Version: 1` s više redaka `Message:` te opcijskim poljima `QRMode` (`N` numerički itd.), `QRVersion` i `QRECC` tim redoslijedom (automatski se biraju ako izostanu).
+- Otvorite `Apps → Tools → QR Code` i odaberite `.qrcode` datoteku za prikaz na zaslonu.
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

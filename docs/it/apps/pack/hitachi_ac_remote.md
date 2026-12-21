@@ -17,6 +17,8 @@ original: ["https://github.com/dogtopus/flipperzero-hitachi-ac-remote", "https:/
 
 Telecomando IR per condizionatori Hitachi.
 
+![Screenshot di Hitachi su Flipper Zero](/pack/screens/hitachi_ac_remote.png)
+
 | | |
 |---|---|
 | **Pacchetto** | Pacchetto Extra |
@@ -29,13 +31,19 @@ Telecomando IR per condizionatori Hitachi.
 
 ## Come usarla
 
-- Apri `Apps → Infrared → ACs → Hitachi` e punta il LED IR di Flipper verso un climatizzatore Hitachi.
-- Usa il D-pad e `OK` per inviare comandi, oppure configura `Side`, `Timer step`, `Allow auto` e `Reset settings`.
-- Le preferenze vengono salvate in `/ext/apps_data/hitachi_ac_remote/settings.txt`.
+<p class="ul-pack-manual-src">Note d'uso riassunte dalla <a href="https://github.com/dogtopus/flipperzero-hitachi-ac-remote" target="_blank" rel="noopener">documentazione originale</a>.</p>
+
+- Apri `Apps → Infrared → ACs → Hitachi` e punta il LED IR di Flipper verso un condizionatore Hitachi con protocollo serie `PC-LHxx` (serie `PC-LH3` e varianti `PC-LH6Q`).
+- Usa il D-pad e `OK` per inviare comandi oppure configura `Side`, `Timer step`, `Allow auto` e `Reset settings`.
+- Le preferenze vengono salvate automaticamente in `/ext/apps_data/hitachi_ac_remote/settings.txt`.
 
 ## Come ottenerla
 
-Preinstallata nella build e di Unleashed. Per aggiungerla a una build predefinita o c, scarica il pacchetto Extra dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build <span class="ul-build-tag ul-build-e">e</span> di Unleashed. Per aggiungerla a una build **predefinita** o <span class="ul-build-tag ul-build-c">c</span>, scarica il pacchetto Extra dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

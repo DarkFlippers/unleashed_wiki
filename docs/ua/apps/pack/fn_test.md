@@ -17,6 +17,8 @@ original: ["https://github.com/polarikus/flipper-zero_fn_tester", "https://githu
 
 Тестер фіскальних накопичувачів (ФН/ФН-М) російських касових апаратів.
 
+![Скриншот FN Tester на Flipper Zero](/pack/screens/fn_test.png)
+
 | | |
 |---|---|
 | **Пакет** | Extra Pack |
@@ -28,8 +30,12 @@ original: ["https://github.com/polarikus/flipper-zero_fn_tester", "https://githu
 
 ## Як користуватися
 
-- Відкрийте `Apps → GPIO → Testers → FN Tester` і за схемою на екрані підключіть фіскальний накопичувач ФН/ФН-М через UART (`TX` 13 / `RX` 14) або LPUART (`C0`/`C1`).
-- Перевіряйте ідентифікатор накопичувача, фіскальний статус і лічильники ресурсу на екрані; налаштування зберігаються у `/ext/apps_data/fn_test/settings.txt`.
+<p class="ul-pack-manual-src">Коротку інструкцію складено за <a href="https://github.com/polarikus/flipper-zero_fn_tester" target="_blank" rel="noopener">оригінальною документацією</a>.</p>
+
+- Підключіть фіскальний накопичувач ФН/ФН-М до UART Flipper: `TX` (пін 13), `RX` (пін 14), `GND` і `+3.3V` (або LPUART `C0`/`C1`); визначення модулів розширення вимкнено під час роботи, а USB-логування залишається активним.
+- Відкрийте `Apps → GPIO → Testers → FN Tester` (виберіть EN/RU при першому запуску або через `Language / Язык`; зберігається в `/ext/apps_data/fn_test/settings.txt`) та за потреби перегляньте вбудовану схему розпіновки.
+- Зчитуйте серійний номер ФН, етап життєвого циклу, номери змін/чеків, статус ОФД, версії ФФД, тип МГМ чи серійний, залишок ресурсу пам'яті (5 років / 30 днів) та прапори попереджень.
+- Навігація по результатах: `Up`/`Down` (рядки), `Left`/`Right` (сторінки або кнопки підтвердження), `OK` (відкрити/підтвердити), `Back` (назад); очищення тестового МГМ (`60 16`) потребує підтвердження і не скасовується (~30 с).
 
 ## Примітки пакету
 
@@ -37,7 +43,11 @@ original: ["https://github.com/polarikus/flipper-zero_fn_tester", "https://githu
 
 ## Як отримати
 
-Попередньо встановлено у збірці Unleashed e. Щоб додати до стандартної збірки або збірки c, завантажте пакет Extra із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у збірці Unleashed <span class="ul-build-tag ul-build-e">e</span>. Щоб додати до **стандартної** збірки або збірки <span class="ul-build-tag ul-build-c">c</span>, завантажте пакет Extra із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

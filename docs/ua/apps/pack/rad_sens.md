@@ -17,6 +17,8 @@ original: ["https://github.com/sionyx/flipper_radsens", "https://github.com/xMas
 
 Працює із зовнішнім модулем дозиметра RadSens.
 
+![Скриншот Radiation Sensor на Flipper Zero](/pack/screens/rad_sens.png)
+
 | | |
 |---|---|
 | **Пакет** | Extra Pack |
@@ -29,8 +31,11 @@ original: ["https://github.com/sionyx/flipper_radsens", "https://github.com/xMas
 
 ## Як користуватися
 
-- Підключіть зовнішній модуль датчика радіації RadSens до I2C-пінів Flipper (`C0` SCL / `C1` SDA).
-- Відкрийте `Apps → GPIO → Sensors → Radiation Sensor`, щоб відстежувати рівень радіації в реальному часі.
+<p class="ul-pack-manual-src">Коротку інструкцію складено за <a href="https://github.com/sionyx/flipper_radsens" target="_blank" rel="noopener">оригінальною документацією</a>.</p>
+
+- Підключіть модуль дозиметра RadSens із трубкою Гейгера до I2C-пінів Flipper (`C0` SCL / `C1` SDA) і відкрийте `Apps → GPIO → Sensors → Radiation Sensor`.
+- Натисніть `Up`, щоб увімкнути або вимкнути віброімпульс на кожну зафіксовану частинку, `Right` для переходу в режим графіка (Plot Mode) і `Left` для повернення в режим вимірювань.
+- RadSens продовжує рахувати частинки, поки подано живлення, а застосунок зберігає накопичені показники між запусками.
 
 ## Примітки пакету
 
@@ -38,7 +43,11 @@ original: ["https://github.com/sionyx/flipper_radsens", "https://github.com/xMas
 
 ## Як отримати
 
-Попередньо встановлено у збірці Unleashed e. Щоб додати до стандартної збірки або збірки c, завантажте пакет Extra із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у збірці Unleashed <span class="ul-build-tag ul-build-e">e</span>. Щоб додати до **стандартної** збірки або збірки <span class="ul-build-tag ul-build-c">c</span>, завантажте пакет Extra із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

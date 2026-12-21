@@ -17,6 +17,8 @@ original: ["https://github.com/Sladkisnovraper/Wave-game-for-Flipper-Zero", "htt
 
 Увлекательная игра про волну, уклоняющуюся от препятствий.
 
+![Скриншот Wave на Flipper Zero](/pack/screens/wave.png)
+
 | | |
 |---|---|
 | **Пак** | Extra-пак |
@@ -29,13 +31,19 @@ original: ["https://github.com/Sladkisnovraper/Wave-game-for-Flipper-Zero", "htt
 
 ## Как пользоваться
 
-- Откройте `Apps → Games → Arcade → Wave` и выберите сложность: Easy, Medium или Hard.
-- Проводите волну между препятствиями, чтобы побить рекорд.
-- Рекорды по сложностям и выбор языка сохраняются в `/ext/wave_game`.
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/Sladkisnovraper/Wave-game-for-Flipper-Zero" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
+- Откройте `Apps → Games → Arcade → Wave` и выберите сложность Easy, Medium или Hard (удерживайте `Up` в главном меню для смены языка).
+- Удерживайте `OK` или `Up`, чтобы подниматься вверх, и отпускайте для снижения, облетая препятствия.
+- Нажмите `Back` в игре для паузы, `OK` для рестарта и `Back` в меню для выхода; рекорды и настройки сохраняются в `/ext/wave_game`.
 
 ## Как установить
 
-Предустановлено в сборке Unleashed e. Чтобы добавить в стандартную сборку или сборку c, скачайте Extra-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в сборке Unleashed <span class="ul-build-tag ul-build-e">e</span>. Чтобы добавить в **стандартную** сборку или сборку <span class="ul-build-tag ul-build-c">c</span>, скачайте Extra-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

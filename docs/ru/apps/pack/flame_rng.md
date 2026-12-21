@@ -17,6 +17,8 @@ original: ["https://github.com/OrionW06/Flame-RNG", "https://github.com/xMasterX
 
 Генератор случайных чисел (ГСЧ), использующий шум от пламени и других ИК-источников.
 
+![Скриншот Flame RNG на Flipper Zero](/pack/screens/flame_rng.png)
+
 | | |
 |---|---|
 | **Пак** | Extra-пак |
@@ -28,13 +30,19 @@ original: ["https://github.com/OrionW06/Flame-RNG", "https://github.com/xMasterX
 
 ## Как пользоваться
 
-- Откройте `Apps → Infrared → Flame RNG` и направьте ИК-приёмник Flipper на пламя или переменный источник ИК-излучения.
-- Считывайте колебания ИК-сигнала с помощью элементов управления на экране для генерации случайных чисел.
-- Выходные данные записываются в `/ext/random_gen` на SD-карте.
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/OrionW06/Flame-RNG" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
+- Откройте `Apps → Infrared → Flame RNG` и направьте ИК-приёмник Flipper на пламя (например, зажигалки) или другой переменный источник ИК-излучения.
+- Снимайте флуктуации ИК-сигнала с помощью элементов на экране для генерации случайных значений, сохраняемых в `/ext/random_gen`.
+- Только демонстрационный инструмент: ИК-энтропии пламени недостаточно для криптографии и критичных к безопасности задач.
 
 ## Как установить
 
-Предустановлено в сборке Unleashed e. Чтобы добавить в стандартную сборку или сборку c, скачайте Extra-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в сборке Unleashed <span class="ul-build-tag ul-build-e">e</span>. Чтобы добавить в **стандартную** сборку или сборку <span class="ul-build-tag ul-build-c">c</span>, скачайте Extra-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

@@ -17,6 +17,8 @@ original: ["https://github.com/dok2d/fz-W5500-lan-analyse", "https://github.com/
 
 Портативний LAN-тестер та аналізатор безпеки через W5500: ARP, ping, TCP ping, DHCP, LLDP/CDP, сканування портів, SNMP, синхронізація NTP, IPMI, TFTP, PXE-завантаження, 802.1X, VLAN, виявлення підроблених DHCP/RA.
 
+![Скриншот [W5500] LAN Tester на Flipper Zero](/pack/screens/lan_tester.png)
+
 | | |
 |---|---|
 | **Пакет** | Extra Pack |
@@ -29,13 +31,20 @@ original: ["https://github.com/dok2d/fz-W5500-lan-analyse", "https://github.com/
 
 ## Як користуватися
 
-- Підключіть Ethernet-модуль W5500 через SPI (`A7` MOSI, `A6` MISO, `B3` SCK, `A4` CS) і приєднайте мережевий кабель RJ45.
-- Відкрийте `Apps → GPIO → Testers → [W5500] LAN Tester`, щоб запускати `Host Info`, `Ping`, `Traceroute`, `Port Scan`, `SNMP GET`, `IPMI Query` або `Wake-on-LAN`.
-- Логи сканування (`.txt`), захоплення (`/ext/apps_data/lan_tester/pcap`) і налаштування зберігаються у `/ext/apps_data/lan_tester/`.
+<p class="ul-pack-manual-src">Коротку інструкцію складено за <a href="https://github.com/dok2d/fz-W5500-lan-analyse" target="_blank" rel="noopener">оригінальною документацією</a>.</p>
+
+- Підключіть Ethernet-модуль W5500 Lite через SPI (`A7` MOSI, `A6` MISO, `B3` SCK, `A4` CS) і вставте кабель RJ45.
+- Відкрийте `Apps → GPIO → Testers → [W5500] LAN Tester`; у заголовку відображаються стан лінку `UP`/`DOWN`, швидкість і дуплекс, а `Auto Test` виконує Link → DHCP → GW Ping → DNS → Internet → LLDP/CDP → ARP (автоперезапуск при перепідключенні кабелю).
+- Інструменти: `Link Info`, `DHCP Analyzer`, `ARP Scanner`, `Ping`/`Continuous Ping` (графік RTT), `Ping Sweep`, `DNS`, `Traceroute`, `Port Scan` (Top-20/100/власний), `LLDP/CDP`, `mDNS/SSDP`, `SNMP`, `IPMI`, `WOL`.
+- Логи сканування (`.txt`), захоплення (`/ext/apps_data/lan_tester/pcap`) та налаштування зберігаються у `/ext/apps_data/lan_tester/`.
 
 ## Як отримати
 
-Попередньо встановлено у збірці Unleashed e. Щоб додати до стандартної збірки або збірки c, завантажте пакет Extra із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у збірці Unleashed <span class="ul-build-tag ul-build-e">e</span>. Щоб додати до **стандартної** збірки або збірки <span class="ul-build-tag ul-build-c">c</span>, завантажте пакет Extra із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

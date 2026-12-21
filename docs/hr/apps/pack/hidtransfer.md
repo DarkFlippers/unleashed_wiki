@@ -27,12 +27,20 @@ Preuzmite klijentsku aplikaciju u izvornom repozitoriju.
 
 ## Kako koristiti
 
-- Spojite se putem USB-a, preuzmite prateći klijent iz izvornog repozitorija (ili koristite `Send Client`) i otvorite `Apps → USB → HID File Transfer`.
-- Odaberite `Send File` ili `Receive File` za prijenos datoteka putem USB HID-a, ili koristite `Debug Send` / `Debug Receive` za testiranje.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/Kavakuo/HID-File-Transfer" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Prenosi datoteke putem USB HID-a (~260 KB/s kroz 6 krajnjih točaka) bez pristupa USB masovnoj pohrani; zahtijeva Windows (PowerShell, dovoljne su osnovne ovlasti) ili Linux (potreban root).
+- Faza 1: Otvorite uređivač teksta na računalu, pokrenite BadUSB payload `HIDMinimalClient` (~3 min), spremite i pokrenite dobivenu PowerShell/Bash skriptu, zatim raspakirajte i pokrenite stvoreni `.zip`.
+- Faza 2: Otvorite `Apps → USB → HID File Transfer`, odaberite `Send Client` za slanje `HIDFullClient.zip`/`HIDFullClient.exe.zip` (~60 KB/s), zatim pokrenite `HIDFullClient` na računalu.
+- Koristite `Send File` ili `Receive File` (ili `Debug Send`/`Debug Receive`) za razmjenu datoteka s računalom.
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

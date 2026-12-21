@@ -17,6 +17,8 @@ original: ["https://github.com/anders-dc/timed-remote", "https://github.com/xMas
 
 Отправка ИК-команд по таймеру.
 
+![Скриншот Timed Remote на Flipper Zero](/pack/screens/timed_remote.png)
+
 | | |
 |---|---|
 | **Пак** | Extra-пак |
@@ -28,13 +30,19 @@ original: ["https://github.com/anders-dc/timed-remote", "https://github.com/xMas
 
 ## Как пользоваться
 
-- Откройте `Apps → Infrared → Timed Remote` и выберите `.ir`-файл и команду из `/ext/infrared`.
-- Задайте `Mode`, время таймера и `Repeat`, затем выберите `>> Start Timer <<`.
-- Держите Flipper направленным на целевое устройство, пока обратный отсчёт не запустит передачу.
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/anders-dc/timed-remote" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
+- Откройте `Apps → Infrared → Timed Remote` и выберите сохранённый файл `.ir` и сигнал из `/ext/infrared/`.
+- Выберите `Countdown` (задержка `HH:MM:SS`) или `Scheduled` (точное время суток) и настройте `Repeat` (`Off`, `Unlimited` или `1`–`99` в режиме таймера).
+- Нажмите `>> Start Timer <<` и держите ИК-светодиод направленным на цель; нажмите `Back` в любой момент для отмены.
 
 ## Как установить
 
-Предустановлено в сборке Unleashed e. Чтобы добавить в стандартную сборку или сборку c, скачайте Extra-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в сборке Unleashed <span class="ul-build-tag ul-build-e">e</span>. Чтобы добавить в **стандартную** сборку или сборку <span class="ul-build-tag ul-build-c">c</span>, скачайте Extra-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

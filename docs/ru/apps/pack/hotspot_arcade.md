@@ -17,6 +17,8 @@ original: ["https://github.com/tarikbc/hotspot-arcade", "https://github.com/xMas
 
 Поднятие офлайн-точки доступа для сетевых мини-игр на плате ESP32 Wi-Fi (официальная плата S2, WROOM или C5).
 
+![Скриншот Hotspot Arcade на Flipper Zero](/pack/screens/hotspot_arcade.png)
+
 | | |
 |---|---|
 | **Пак** | Extra-пак |
@@ -29,13 +31,19 @@ original: ["https://github.com/tarikbc/hotspot-arcade", "https://github.com/xMas
 
 ## Как пользоваться
 
-- Подключите поддерживаемую плату ESP32 (Official Dev Board, WROOM или C5) по UART (`TX` 13 / `RX` 14) и 5V (контакт 1).
-- Откройте `Apps → GPIO → ESP32 → Hotspot Arcade`, выберите модель платы и запустите офлайн-точку доступа для мультиплеерных игр.
-- Запускайте игры для компании: `Trivia`, `Would You Rather`, `Word Scramble`, `Spectrum`, `Kiss Marry Kill` и `Secrets`.
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/tarikbc/hotspot-arcade" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
+- Подключите поддерживаемую плату ESP32 (официальная WiFi Dev Board `ESP32-S2`, `ESP32 WROOM` или `ESP32-C5`) к UART (`TX` 13 / `RX` 14) и `5V` (контакт 1).
+- Откройте `Apps → GPIO → ESP32 → Hotspot Arcade`, выберите модель платы и запустите открытую точку доступа Wi-Fi; ближайшие телефоны подключаются через captive-портал в браузере без интернета и установки приложений.
+- Flipper ведёт лобби и таблицу очков, пока ESP32 запускает 20 игр на телефонах (`Trivia` из пакетов на SD, `Would You Rather`, `Word Scramble`, `Spectrum`, `Kiss Marry Kill`, `Secrets`) с эмодзи-аватарами и реакциями.
 
 ## Как установить
 
-Предустановлено в сборке Unleashed e. Чтобы добавить в стандартную сборку или сборку c, скачайте Extra-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в сборке Unleashed <span class="ul-build-tag ul-build-e">e</span>. Чтобы добавить в **стандартную** сборку или сборку <span class="ul-build-tag ul-build-c">c</span>, скачайте Extra-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

@@ -17,6 +17,8 @@ original: ["https://github.com/gbhobbytech/ssd1306_test", "https://github.com/xM
 
 Diagnostic tool for SH1106 128x64 I2C OLED displays.
 
+![SH1106 Test screenshot on Flipper Zero](/pack/screens/gbhobbytech_sh1106_test.png)
+
 | | |
 |---|---|
 | **Pack** | Extra Pack |
@@ -29,9 +31,11 @@ Diagnostic tool for SH1106 128x64 I2C OLED displays.
 
 ## How to use
 
-- Connect an SH1106 128x64 I2C OLED display to Flipper I2C pins (`C0` SCL / `C1` SDA).
-- Open `Apps → GPIO → Displays → SH1106 Test` to run the I2C scanner, test patterns, FPS benchmark, clock/status board, and scrolling demos.
-- Saved state is stored under `/ext/apps_data/gbhobbytech_sh1106_test`.
+<p class="ul-pack-manual-src">Usage notes distilled from the <a href="https://github.com/gbhobbytech/ssd1306_test" target="_blank" rel="noopener">upstream documentation</a>.</p>
+
+- Wire an SH1106 128×64 I2C OLED to `GND` (pin 18), `3.3V` (pin 9), `SCL` `C0` (pin 16), and `SDA` `C1` (pin 15); keep I2C data lines at `3.3V` logic (avoid `5V` unless required for VCC only).
+- Open `Apps → GPIO → Displays → SH1106 Test` to run the I2C scanner/auto-detect, FPS benchmark, Clock + Status Board (battery/date/device name, yellow-bar aware), and dead-pixel/grid/color-zone test patterns.
+- Adjust contrast (`0`–`255`), invert, H/V flip, force-all-on, power, mono/yellow-bar mode, or 8-speed horizontal/diagonal hardware scroll; saves to `/ext/apps_data/gbhobbytech_sh1106_test`.
 
 ## Pack notes
 
@@ -39,7 +43,11 @@ SH1106 128x64 I2C OLED diagnostics - clock/status board, test patterns, I2C scan
 
 ## How to get it
 
-Preinstalled in the Unleashed e build. To add it to a default or c build, download the Extra pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the Unleashed <span class="ul-build-tag ul-build-e">e</span> build. To add it to a **default** or <span class="ul-build-tag ul-build-c">c</span> build, download the Extra pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

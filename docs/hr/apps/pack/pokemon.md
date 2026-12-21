@@ -17,6 +17,8 @@ original: ["https://github.com/kbembedded/Flipper-Zero-Game-Boy-Pokemon-Trading"
 
 Razmjena Pokemona između Flipper Zero i Game Boya; podržava nejapanske igre I. i II. generacije.
 
+![Snimka zaslona aplikacije Pokemon Trade Tool na Flipper Zero](/pack/screens/pokemon.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Extra |
@@ -28,9 +30,12 @@ Razmjena Pokemona između Flipper Zero i Game Boya; podržava nejapanske igre I.
 
 ## Kako koristiti
 
-- Spojite Game Boy link kabel na podesive Flipper GPIO pinove i dodijelite `SI`/`SO` pod `Select EXT Pinout`.
-- Otvorite `Apps → GPIO → Pokemon Trade Tool`, odaberite `Gen I (R/B/Y non-JPN)` ili `Gen II (G/S/C non-JPN)` te postavite `Select Types`, `Select Moves` i spol.
-- Odaberite `Trade PKMN` za razmjenu s Game Boyem ili `Reset Connection` ako je vezu potrebno ponovno pokrenuti.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/kbembedded/Flipper-Zero-Game-Boy-Pokemon-Trading" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Spojite Game Boy Color link kabel (ili GB Link modul) na Flipper GPIO i dodijelite `SI`/`SO` pod `Select EXT Pinout`.
+- Otvorite `Apps → GPIO → Pokemon Trade Tool` i odaberite `Gen I (R/B/Y non-JPN)` ili `Gen II (G/S/C non-JPN)` — NEMOJTE razmjenjivati s japanskim kartridžima jer to može oštetiti ili obrisati spremljenu igru.
+- Prilagodite Pokemona, nadimak, razinu, poteze, EV/IV, OT ime/ID, Gen I tipove ili Gen II predmet, Shiny status, spol, Pokerus i Unown oblik.
+- Pokrenite `Trade PKMN` (razmijenjeni Pokemoni ostaju u memoriji Flippera pa možete izaći, urediti ih i vratiti natrag) ili koristite `Reset Connection` za ponovno pokretanje veze.
 
 ## Napomene paketa
 
@@ -38,7 +43,11 @@ Ažuriranja autora R4g3D.
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

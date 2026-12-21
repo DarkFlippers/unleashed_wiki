@@ -31,9 +31,11 @@ original: ["https://github.com/cool4uma/UART_Terminal/tree/main", "https://githu
 
 ## Как пользоваться
 
-- Подключите последовательное устройство к UART Flipper (`TX 13` / `RX 14` или альтернативной паре контактов UART) и `GND`.
-- Откройте `Apps → GPIO → UART → UART Terminal`, выберите скорость обмена и контакты UART, чтобы просматривать данные в текстовом или HEX-режиме.
-- Отправляйте текстовые команды, AT-команды, быстрые команды или сырые бинарные HEX-пакеты прямо из терминала.
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/cool4uma/UART_Terminal/tree/main" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
+- Подключите UART крест-накрест: `pin 13` (`TX`) Flipper → `RX` устройства, `pin 14` (`RX`) → `TX` устройства и `pin 8`/`18` (`GND`) → `GND` (избегайте горячего подключения питания к `3V3` `pin 9`).
+- Откройте `Apps → GPIO → UART → UART Terminal`, задайте скорость обмена и контакты UART и просматривайте входящие логи в текстовом или hex-режиме.
+- Отправляйте текстовые, AT-, быстрые или сырые hex-команды через встроенную консольную клавиатуру (удерживайте клавиши для ввода доп. символов).
 
 ## Заметки пака
 
@@ -41,7 +43,11 @@ original: ["https://github.com/cool4uma/UART_Terminal/tree/main", "https://githu
 
 ## Как установить
 
-Предустановлено в стандартной сборке Unleashed и сборке e. Для отдельной установки скачайте Base-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в **стандартной** сборке Unleashed и сборке <span class="ul-build-tag ul-build-e">e</span>. Для отдельной установки скачайте Base-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

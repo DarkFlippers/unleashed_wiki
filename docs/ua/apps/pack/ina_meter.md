@@ -17,6 +17,8 @@ original: ["https://github.com/cepetr/flipper-tina", "https://github.com/xMaster
 
 Застосунок для зчитування показників із датчиків TI INAxxx.
 
+![Скриншот [INA2xx] INA Meter на Flipper Zero](/pack/screens/ina_meter.png)
+
 | | |
 |---|---|
 | **Пакет** | Extra Pack |
@@ -29,13 +31,20 @@ original: ["https://github.com/cepetr/flipper-tina", "https://github.com/xMaster
 
 ## Як користуватися
 
-- Відкрийте `Apps → GPIO → Sensors → [INA2xx] INA Meter` і перегляньте `Wiring info`, щоб підключити датчик TI INA2xx через I2C (`C0` SCL / `C1` SDA).
-- Налаштуйте `Sensor Type`, `I2C Address`, `Shunt Resistor`, `V Precision`, `I Precision` і `Averaging` (зберігається в `/ext/apps_data/ina_meter/config.ini`).
-- Відстежуйте поточні показники напруги, струму та потужності на екрані.
+<p class="ul-pack-manual-src">Коротку інструкцію складено за <a href="https://github.com/cepetr/flipper-tina" target="_blank" rel="noopener">оригінальною документацією</a>.</p>
+
+- Підключіть I2C-датчик TI `INA219`, `INA226` або `INA228` до `C0` (`SCL`, пін 16) і `C1` (`SDA`, пін 15) (перевірте `Wiring info` у застосунку).
+- Відкрийте `Apps → GPIO → Sensors → [INA2xx] INA Meter`; натисніть `Left` для налаштувань (`Sensor Type`, `I2C Address`, `Shunt`, `V/I Precision`, `Averaging` у `/ext/apps_data/ina_meter/config.ini`) і `Back` для шкали вимірювань.
+- Утримуйте `Down` на екрані вимірювань для швидкого перемикання між двома номіналами шунтового резистора без повторного входу в налаштування.
+- Вибирайте пресети точності `Low`/`Medium`/`High`/`Max` (`Averaging` `256`/`1024` на INA226/INA228) і записуйте CSV-логи з часовими мітками в `/ext/apps_data/ina_meter/logs/`.
 
 ## Як отримати
 
-Попередньо встановлено у збірці Unleashed e. Щоб додати до стандартної збірки або збірки c, завантажте пакет Extra із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у збірці Unleashed <span class="ul-build-tag ul-build-e">e</span>. Щоб додати до **стандартної** збірки або збірки <span class="ul-build-tag ul-build-c">c</span>, завантажте пакет Extra із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

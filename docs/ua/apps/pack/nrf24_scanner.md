@@ -17,6 +17,8 @@ original: ["https://github.com/vad7/nrf24scan", "https://github.com/xMasterX/all
 
 Сканування каналів nRF24L01+ на частоті 2,4 ГГц для виявлення активних бездротових пристроїв і логування їхніх адрес.
 
+![Скриншот NRF24 Scanner на Flipper Zero](/pack/screens/nrf24_scanner.png)
+
 | | |
 |---|---|
 | **Пакет** | Extra Pack |
@@ -28,13 +30,20 @@ original: ["https://github.com/vad7/nrf24scan", "https://github.com/xMasterX/all
 
 ## Як користуватися
 
-- Підключіть радіомодуль nRF24L01+ до SPI Flipper (`A7` MOSI, `A6` MISO, `B3` SCK, `A4` CS), `B2` (пін 6) і за потреби 5V (пін 1).
-- Відкрийте `Apps → GPIO → NRF24 → NRF24 Scanner`, щоб сканувати канали 2.4 GHz у пошуках активних передавачів nRF24.
-- Виявлені адреси зберігаються як `.txt`-файли в `/ext/nrf24scan`.
+<p class="ul-pack-manual-src">Коротку інструкцію складено за <a href="https://github.com/vad7/nrf24scan" target="_blank" rel="noopener">оригінальною документацією</a>.</p>
+
+- Підключіть модуль nRF24L01+ до GPIO Flipper: `2/A7`→MOSI, `3/A6`→MISO, `4/A4`→CSN, `5/B3`→SCK, `6/B2`→CE, `8/GND`→GND, `9/3V3`→VCC (IRQ залиште непідключеним; додайте конденсатор 3.3–10 мкФ між VCC/GND у разі нестабільності).
+- Відкрийте `Apps → GPIO → NRF24 → NRF24 Scanner`; він запускається в режимі `sniff`, шукаючи валідні пакети Enhanced ShockBurst або сирі пакети (макс. 23 байти RAW-даних).
+- Використовуйте `Up`/`Down` для навігації меню, `Left`/`Right` для зміни параметрів (1/2-байтний CRC, ESB, мін. розмір) або перегляду списку, коротке `OK` для вибору режиму й довге `OK` для додаткових дій.
+- Виявлені адреси та логи зберігаються у `.txt`-файлах в `/ext/nrf24scan` і можуть бути повторно надіслані.
 
 ## Як отримати
 
-Попередньо встановлено у збірці Unleashed e. Щоб додати до стандартної збірки або збірки c, завантажте пакет Extra із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у збірці Unleashed <span class="ul-build-tag ul-build-e">e</span>. Щоб додати до **стандартної** збірки або збірки <span class="ul-build-tag ul-build-c">c</span>, завантажте пакет Extra із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

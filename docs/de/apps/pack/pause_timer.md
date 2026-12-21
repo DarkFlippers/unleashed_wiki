@@ -17,6 +17,8 @@ original: ["https://github.com/Matt-London/pause_timer", "https://github.com/xMa
 
 Pausiert deine Sendung, sobald die Werbepause endet.
 
+![Pause Timer-Screenshot auf dem Flipper Zero](/pack/screens/pause_timer.png)
+
 | | |
 |---|---|
 | **Pack** | Extra-Pack |
@@ -28,13 +30,19 @@ Pausiert deine Sendung, sobald die Werbepause endet.
 
 ## Verwendung
 
-- Öffne `Apps → Infrared → Pause Timer` und stelle die Countdown-Dauer für die Werbepause ein.
-- Richte die IR-LED des Flippers auf deinen Fernseher oder dein Mediengerät, damit nach Ablauf des Timers Pause gesendet wird.
-- Unterstützt 5V-GPIO-Versorgung (`pin 1`), wenn ein externer IR-Sender angeschlossen ist.
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/Matt-London/pause_timer" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Öffne `Apps → Infrared → Pause Timer` und drücke `LEARN`, um einen IR-Befehl (z. B. Pause oder Ausschalten) deiner Fernbedienung aufzuzeichnen (wird nicht dauerhaft gespeichert).
+- Gib die Countdown-Dauer ein und drücke `START`; richte die Flipper-IR-LED auf TV/Mediengerät, damit der Befehl nach Ablauf gesendet wird.
+- Unterstützt `5V`-GPIO-Versorgung (Pin 1) bei Verwendung eines externen IR-Senders.
 
 ## Bezug & Installation
 
-Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder <span class="ul-build-tag ul-build-c">c</span>-Build hinzuzufügen, das Extra-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

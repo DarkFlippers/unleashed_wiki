@@ -17,6 +17,8 @@ original: ["https://github.com/0xchocolate/flipperzero-esp-flasher", "https://gi
 
 Način rada QuickFlash i druge izmjene autora @WillyJL, izvori za Marauder i BlackMagic firmver.
 
+![Snimka zaslona aplikacije ESP Flasher na Flipper Zero](/pack/screens/esp_flasher.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Extra |
@@ -28,12 +30,20 @@ Način rada QuickFlash i druge izmjene autora @WillyJL, izvori za Marauder i Bla
 
 ## Kako koristiti
 
-- Spojite svoju ESP ploču na Flipper UART (`TX` 13 / `RX` 14), 5V (pin 1) i opcijske boot/reset GPIO pinove.
-- Otvorite `Apps → GPIO → ESP32 → ESP Flasher` za zapisivanje firmvera (kao što su Marauder ili BlackMagic) u standardnom ili QuickFlash načinu.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/0xchocolate/flipperzero-esp-flasher" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Spojite ciljni ESP (`ESP32`, `ESP8266`, `ESP32-S2`/`S3`, `ESP32-C2`/`C3`, `ESP32-H2` ili Wi-Fi Devboard) na Flipper UART (`TX` 13 / `RX` 14), `5V` (pin 1) i opcijske boot/reset pinove.
+- Otvorite `Apps → GPIO → ESP32 → ESP Flasher` za zapisivanje firmvera izravno sa SD kartice bez računala u standardnom ili `QuickFlash` načinu.
+- Za Marauder na Wi-Fi Devboardu kopirajte 3 binarne datoteke (`0x1000` bootloader, `0x8000` particije, `0x10000` firmver; `Boot App` nije potreban, dok ostale ESP ploče obično koriste sve 4 datoteke).
+- Koristite oprezno: memorijski pomaci (offsets) flash memorije fiksno su zadani po obitelji ESP čipova.
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

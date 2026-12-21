@@ -17,6 +17,8 @@ original: ["https://github.com/gbhobbytech/flipper-pot-tester", "https://github.
 
 Teste les potentiomètres passifs et analyse leur réponse électrique.
 
+![Capture d'écran de Pot Tester sur Flipper Zero](/pack/screens/gbhobbytech_pot_tester.png)
+
 | | |
 |---|---|
 | **Pack** | Pack Extra |
@@ -28,9 +30,12 @@ Teste les potentiomètres passifs et analyse leur réponse électrique.
 
 ## Utilisation
 
-- Connectez un potentiomètre passif aux broches `B2` (broche 6, pull-up), `C3` (broche 7, ADC) et GND du Flipper.
-- Ouvrez `Apps → GPIO → Testers → Pot Tester` pour afficher la position en direct, lancer une analyse par balayage en 3 passes et identifier résistance et courbe.
-- Étalonnez avec une résistance de référence ; les données d'étalonnage sont enregistrées dans `/ext/apps_data/gbhobbytech_pot_tester/calibration.bin`.
+<p class="ul-pack-manual-src">Instructions résumées depuis la <a href="https://github.com/gbhobbytech/flipper-pot-tester" target="_blank" rel="noopener">documentation officielle du dépôt</a>.</p>
+
+- Connectez un potentiomètre isolé et hors tension aux broches `6` (`PB2`, extrémité/VCC), `7` (`PC3`, curseur) et `8` (`GND`, extrémité/GND) — n'appliquez jamais de tension externe et ne branchez aucun module alimenté ou numérique.
+- Ouvrez `Apps → GPIO → Testers → Pot Tester` et appuyez deux fois sur `OK` dans le menu principal pour le guide de câblage (`Left`/`Right` naviguent dans l'aide).
+- Choisissez `Live Test` (capture des butées, position/ADC en direct ; maintenir `OK` pour recalibrer), `Sweep Analysis` (3 balayages réguliers de 3–5 s pour repérer les zones suspectes) ou `Identify Pot` (butées + point milieu pour résistance/courbe).
+- Pour `Calibration`, retirez le potentiomètre, reliez une résistance de `4.7`, `10`, `22` ou `47 kΩ` entre les broches `6`+`7` (reliées) et la broche `8`, puis capturez ; enregistré dans `/ext/apps_data/gbhobbytech_pot_tester/calibration.bin`.
 
 ## Notes du pack
 
@@ -38,7 +43,11 @@ Testeur de potentiomètres passifs (pull-up PB2 + ADC PC3) : cadran de position 
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed e. Pour l'ajouter à un build par défaut ou c, téléchargez le pack Extra depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed <span class="ul-build-tag ul-build-e">e</span>. Pour l'ajouter à un build **par défaut** ou <span class="ul-build-tag ul-build-c">c</span>, téléchargez le pack Extra depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

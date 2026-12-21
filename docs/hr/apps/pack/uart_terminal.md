@@ -31,9 +31,11 @@ Upravljajte raznim uređajima putem Flipper Zero UART sučelja.
 
 ## Kako koristiti
 
-- Spojite svoj serijski uređaj na Flipper UART (`TX 13` / `RX 14` ili zamjenski par UART pinova) i `GND`.
-- Otvorite `Apps → GPIO → UART → UART Terminal`, odaberite brzinu prijenosa i UART pinove te čitajte podatke uživo u tekstualnom ili heksadecimalnom načinu.
-- Šaljite tekstualne naredbe, AT naredbe, brze naredbe ili sirove heksadecimalne binarne pakete izravno iz terminala.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/cool4uma/UART_Terminal/tree/main" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Spojite križni UART: Flipper `pin 13` (`TX`) → `RX` uređaja, `pin 14` (`RX`) → `TX` uređaja i `pin 8`/`18` (`GND`) → `GND` (izbjegavajte spajanje napajanja pod naponom s `3V3` `pin 9`).
+- Otvorite `Apps → GPIO → UART → UART Terminal`, konfigurirajte brzinu prijenosa i UART pinove te pratite dolazne zapise u tekstualnom ili heksadecimalnom načinu.
+- Šaljite tekstualne, AT, brze ili sirove heksadecimalne naredbe pomoću ugrađene konzolne tipkovnice (držite tipke za unos dodatnih simbola).
 
 ## Napomene paketa
 
@@ -41,7 +43,11 @@ Novi način rada i druga poboljšanja autora @rnadyrshin.
 
 ## Kako preuzeti
 
-Predinstalirano u zadanoj Unleashed inačici i e inačici. Za zasebnu instalaciju preuzmite paket Base iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u **zadanoj** Unleashed inačici i <span class="ul-build-tag ul-build-e">e</span> inačici. Za zasebnu instalaciju preuzmite paket Base iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

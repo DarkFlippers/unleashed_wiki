@@ -28,12 +28,20 @@ original: ["https://github.com/kidbomb/flipper-ccid-app", "https://github.com/xM
 
 ## Как пользоваться
 
-- Подключите Flipper Zero к хосту по USB и откройте `Apps → USB → CCID Emu` для эмуляции USB CCID-считывателя смарт-карт.
-- Выберите `Insert smartcard`, чтобы имитировать вставку карты ISO7816 T=0, и `Remove smartcard`, чтобы извлечь её.
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/kidbomb/flipper-ccid-app" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
+- Подключите Flipper по USB-C и откройте `Apps → USB → CCID Emu`; устройство определится как USB CCID-ридер смарт-карт (`VID 0x076B`, `PID 0x3A21`) с автоматически вставленной виртуальной картой ISO7816 `T=0` (`ATR 3B 00`).
+- Взаимодействуйте с ним через PC/SC-клиент на хосте, например `pcsc_scan` или `opensc-tool` (в Linux требуется запущенный `pcscd`; поддерживаются короткие APDU до 255 байт).
+- Выбирайте `Insert smartcard` или `Remove smartcard` для имитации событий карты и нажмите `Back` для выхода и возврата обычного режима USB Flipper.
+- Эмулятор предназначен только для разработки и тестирования: он отвечает на тестовые APDU, не умеет читать или клонировать физические карты, а USB-консоль недоступна во время работы.
 
 ## Как установить
 
-Предустановлено в сборке Unleashed e. Чтобы добавить в стандартную сборку или сборку c, скачайте Extra-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в сборке Unleashed <span class="ul-build-tag ul-build-e">e</span>. Чтобы добавить в **стандартную** сборку или сборку <span class="ul-build-tag ul-build-c">c</span>, скачайте Extra-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

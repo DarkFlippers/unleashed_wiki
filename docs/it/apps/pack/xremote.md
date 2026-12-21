@@ -17,6 +17,8 @@ original: ["https://github.com/leedave/flipper-zero-cross-remote", "https://gith
 
 Invia più comandi con un solo clic.
 
+![Screenshot di Cross Remote su Flipper Zero](/pack/screens/xremote.png)
+
 | | |
 |---|---|
 | **Pacchetto** | Pacchetto Extra |
@@ -28,10 +30,12 @@ Invia più comandi con un solo clic.
 
 ## Come usarla
 
-- Apri `Apps → Infrared → Cross Remote` e seleziona `New Command Chain` per creare una macro multi-passo.
-- Aggiungi passaggi `Infrared` (`.ir` da `/ext/infrared`), `SubGhz` (`.sub`) e `Pause`, regola `Set Timing` e fai `Save`.
-- Usa `Run Saved Command` o `Edit / Delete Command` per rieseguire o gestire le macro in `/ext/apps_data/xremote`.
-- Supporta l'alimentazione 5V GPIO (`pin 1`) quando trasmetti con moduli IR o Sub-GHz esterni.
+<p class="ul-pack-manual-src">Note d'uso riassunte dalla <a href="https://github.com/leedave/flipper-zero-cross-remote" target="_blank" rel="noopener">documentazione originale</a>.</p>
+
+- Apri `Apps → Infrared → Cross Remote`, scegli `New Command Chain` e concatena passi `Infrared` (`.ir` da `/ext/infrared`), `SubGhz` (`.sub`) e `Pause`.
+- Esegui o gestisci le catene salvate in `/ext/apps_data/xremote` tramite `Run Saved Command` o `Edit / Delete Command`.
+- Configura `IR time ms`, `SubG. time ms` (solo segnali codificati; i RAW vengono riprodotti per intero), `Loop transmit`, `LED FX` ed `External IR & 5V on GPIO` (`pin 1`) nelle impostazioni.
+- Attenzione: spostare, rinominare o eliminare i file `.sub` referenziati interrompe i passi Sub-GHz nelle catene di comandi esistenti.
 
 ## Note del pacchetto
 
@@ -39,7 +43,11 @@ Telecomando macro a un clic: invia più comandi IR/Sub-GHz.
 
 ## Come ottenerla
 
-Preinstallata nella build e di Unleashed. Per aggiungerla a una build predefinita o c, scarica il pacchetto Extra dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build <span class="ul-build-tag ul-build-e">e</span> di Unleashed. Per aggiungerla a una build **predefinita** o <span class="ul-build-tag ul-build-c">c</span>, scarica il pacchetto Extra dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

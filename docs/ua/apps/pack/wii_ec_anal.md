@@ -17,6 +17,8 @@ original: ["https://github.com/csBlueChip/FlipperZero_WiiEC", "https://github.co
 
 Застосунок для тестування контролерів розширення Wii (Wii Extension Controllers).
 
+![Скриншот Wii EC Analyser на Flipper Zero](/pack/screens/wii_ec_anal.png)
+
 | | |
 |---|---|
 | **Пакет** | Extra Pack |
@@ -29,12 +31,20 @@ original: ["https://github.com/csBlueChip/FlipperZero_WiiEC", "https://github.co
 
 ## Як користуватися
 
-- Підключіть адаптер Wii Extension Controller до роз'єму GPIO Flipper Zero.
-- Відкрийте `Apps → GPIO → Testers → Wii EC Analyser`, щоб переглядати поточні показники кнопок, джойстика та датчиків.
+<p class="ul-pack-manual-src">Коротку інструкцію складено за <a href="https://github.com/csBlueChip/FlipperZero_WiiEC" target="_blank" rel="noopener">оригінальною документацією</a>.</p>
+
+- Підключіть контролер Wii Extension Controller (через адаптер WiiChuck/Nunchucky) до I2C Flipper: `+3V3`→`pin 9`, `SCL`→`C0` (`pin 16`), `SDA`→`C1` (`pin 15`), `GND`→`pin 18`.
+- Увага: адаптери WiiChuck/Nunchucky не мають ключа поляризації — двічі перевірте орієнтацію пінів перед підключенням, щоб уникнути зворотної полярності.
+- Відкрийте `Apps → GPIO → Testers → Wii EC Analyser` (заставка зникає після будь-якої кнопки або за 3.5 с), щоб тестувати й калібрувати офіційні Nunchuck і Classic Controller.
+- Працюють лише контролери з підтримкою ініціалізації в обхід шифрування; на екрані очікування натисніть `Left` для заставки або `Back` для виходу.
 
 ## Як отримати
 
-Попередньо встановлено у збірці Unleashed e. Щоб додати до стандартної збірки або збірки c, завантажте пакет Extra із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у збірці Unleashed <span class="ul-build-tag ul-build-e">e</span>. Щоб додати до **стандартної** збірки або збірки <span class="ul-build-tag ul-build-c">c</span>, завантажте пакет Extra із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

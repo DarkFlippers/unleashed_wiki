@@ -17,6 +17,8 @@ original: ["https://github.com/apfxtech/FlipperATM", "https://github.com/xMaster
 
 ATM glazbeni reproduktor iz igre Arduventure.
 
+![Snimka zaslona aplikacije ATM player na Flipper Zero](/pack/screens/atm.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Extra |
@@ -29,12 +31,20 @@ ATM glazbeni reproduktor iz igre Arduventure.
 
 ## Kako koristiti
 
-- Otvorite `Apps → Media → Players → ATM player` za reprodukciju Arduventure ATM chiptune glazbe.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/apfxtech/FlipperATM" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Otvorite `Apps → Media → Players → ATM player` za reprodukciju 4-kanalnih ATMsynth chiptune skladbi.
+- Postavite tekstualne `.atm` DSL datoteke u `/ext/apps_assets/ATM/`; reproduktor ih pri učitavanju prevodi u ATM bajtkod.
+- Sintaksa zapisa koristi `ATM1`, neobavezni `NAME`, `ENTRY a b c d`, `TRACK ... ENDTRACK` i `END` (uz `#` komentare, `NOTE 0..63`, `DELAY`, petlje, tempo/glasnoću/vibrato i sirove bajtove `DB`).
 - Koristite D-pad i `OK` za upravljanje reprodukcijom te pritisnite `Back` za izlaz.
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

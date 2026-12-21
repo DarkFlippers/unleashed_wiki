@@ -17,6 +17,8 @@ original: ["https://github.com/bolknote/Flipper-Zero-Hangman-Game", "https://git
 
 Attiva webhook IFTTT via Wi-Fi utilizzando una scheda esterna ESP8266 collegata ai GPIO.
 
+![Screenshot di IFTTT Btn su Flipper Zero](/pack/screens/esp8266_ifttt_virtual_button.png)
+
 | | |
 |---|---|
 | **Pacchetto** | Pacchetto Extra |
@@ -33,7 +35,11 @@ Attiva webhook IFTTT via Wi-Fi utilizzando una scheda esterna ESP8266 collegata 
 
 ## Come ottenerla
 
-Preinstallata nella build e di Unleashed. Per aggiungerla a una build predefinita o c, scarica il pacchetto Extra dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build <span class="ul-build-tag ul-build-e">e</span> di Unleashed. Per aggiungerla a una build **predefinita** o <span class="ul-build-tag ul-build-c">c</span>, scarica il pacchetto Extra dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

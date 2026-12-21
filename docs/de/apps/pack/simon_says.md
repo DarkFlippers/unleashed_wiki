@@ -17,6 +17,8 @@ original: ["https://github.com/SimplyMinimal/FlipperZero-SimonSays", "https://gi
 
 Merkspiel mit Sequenzen: beobachte die Richtungsfolge und wiederhole immer längere Muster.
 
+![Simon Says-Screenshot auf dem Flipper Zero](/pack/screens/simon_says.png)
+
 | | |
 |---|---|
 | **Pack** | Extra-Pack |
@@ -28,13 +30,19 @@ Merkspiel mit Sequenzen: beobachte die Richtungsfolge und wiederhole immer läng
 
 ## Verwendung
 
-- Öffne `Apps → Games → Puzzle → Simon Says` und merke dir jede Richtungsfolge.
-- Wiederhole die Sequenz mit dem Steuerkreuz, während sie jede Runde länger wird.
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/SimplyMinimal/FlipperZero-SimonSays" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Öffne `Apps → Games → Puzzle → Simon Says` und merke dir jede Richtungsfolge (die LED leuchtet rot, während Simon abspielt).
+- Wiederhole das Muster mit dem Steuerkreuz, während die Sequenz jede Runde länger wird.
 - Drücke `Back` zum Beenden.
 
 ## Bezug & Installation
 
-Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder <span class="ul-build-tag ul-build-c">c</span>-Build hinzuzufügen, das Extra-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

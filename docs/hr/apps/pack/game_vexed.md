@@ -17,6 +17,8 @@ original: ["https://github.com/dlvoy/flipper-zero-vexed", "https://github.com/xM
 
 Vexed — klasična slagalica s platforme Palm OS.
 
+![Snimka zaslona aplikacije Vexed na Flipper Zero](/pack/screens/game_vexed.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Extra |
@@ -29,13 +31,20 @@ Vexed — klasična slagalica s platforme Palm OS.
 
 ## Kako koristiti
 
-- Otvorite `Apps → Games → Puzzle → Vexed` za igranje klasične Palm OS slagalice spajanja blokova.
-- Koristite D-pad i `OK` za pomicanje istih blokova jednog uz drugi dok se ploča ne isprazni.
-- Dodajte prilagođene razine u `/ext/apps_data/game_vexed/extra_levels`; rezultati se spremaju u `/ext/apps_data/game_vexed/scores`.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/dlvoy/flipper-zero-vexed" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Otvorite `Apps → Games → Puzzle → Vexed` i očistite sve cigle u najmanjem broju poteza (prilagođene razine dodajte u `/ext/apps_data/game_vexed/extra_levels`; rezultati se spremaju u `/ext/apps_data/game_vexed/scores`).
+- Birajte cigle tipkama `Left`/`Right` (bočno prebacivanje) i `Up`/`Down` (najbliža cigla iznad/ispod).
+- Ako se cigla može pomaknuti samo u jednom smjeru (pulsirajući okvir + strelica), pritisnite `OK` za trenutačni pomak; ako može u oba smjera, najprije pritisnite `OK`, zatim `Left`/`Right`.
+- Cigle bez oslonca padaju pod gravitacijom, a iste cigle koje se dodirnu eksplodiraju; ostavljanje usamljene ili blokirane cigle znači gubitak razine.
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

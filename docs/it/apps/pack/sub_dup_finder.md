@@ -17,6 +17,8 @@ original: ["https://github.com/Endika/flipper-sub-dup", "https://github.com/xMas
 
 Identifica ed elimina i file .sub duplicati nella memoria.
 
+![Screenshot di Sub Duplicate Finder su Flipper Zero](/pack/screens/sub_dup_finder.png)
+
 | | |
 |---|---|
 | **Pacchetto** | Pacchetto Extra |
@@ -29,12 +31,19 @@ Identifica ed elimina i file .sub duplicati nella memoria.
 
 ## Come usarla
 
-- Apri `Apps → Sub-GHz → Files → Sub Duplicate Finder`, naviga fino a una cartella (predefinita `/ext/subghz`) e scegli `[Use this folder]`.
-- Seleziona `Find Duplicates` per individuare ed eliminare i file `.sub` duplicati in quella cartella.
+<p class="ul-pack-manual-src">Note d'uso riassunte dalla <a href="https://github.com/Endika/flipper-sub-dup" target="_blank" rel="noopener">documentazione originale</a>.</p>
+
+- Apri `Apps → Sub-GHz → Files → Sub Duplicate Finder`, scegli `Folder:` (`..` sale di livello) e seleziona `[Use this folder]` (salvata tra gli avvii, predefinita `/ext/subghz`).
+- Avvia `Find Duplicates` per scansionare i file `*.sub` a un solo livello nella cartella scelta (le sottocartelle non vengono scansionate; max 128 file per scansione).
+- I candidati vengono confrontati per CRC32 e dimensione, poi verificati byte per byte prima che `Delete` rimuova il file `.sub` selezionato dalla scheda SD.
 
 ## Come ottenerla
 
-Preinstallata nella build e di Unleashed. Per aggiungerla a una build predefinita o c, scarica il pacchetto Extra dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build <span class="ul-build-tag ul-build-e">e</span> di Unleashed. Per aggiungerla a una build **predefinita** o <span class="ul-build-tag ul-build-c">c</span>, scarica il pacchetto Extra dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

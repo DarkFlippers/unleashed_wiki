@@ -31,13 +31,19 @@ Jeu de réflexion zen pour Flipper Zero créé lors de la GlobalGameJam23 (thèm
 
 ## Utilisation
 
-- Ouvrez `Apps → Games → Simulation → Roots of Life` pour commencer ce casse-tête zen de croissance racinaire.
-- Utilisez le D-pad et `OK` pour interagir avec les tuiles et résoudre chaque niveau à votre rythme.
-- Appuyez sur `Back` pour quitter.
+<p class="ul-pack-manual-src">Instructions résumées depuis la <a href="https://github.com/Xorboo/root-of-life" target="_blank" rel="noopener">documentation officielle du dépôt</a>.</p>
+
+- Ouvrez `Apps → Games → Simulation → Roots of Life` et appuyez sur `OK` pour lancer ce puzzle zen de croissance racinaire.
+- Déplacez les pièces de racines 3×3 avec le D-pad (`✔️` ou `❌` en haut à droite indique une connexion valide) et collectez les gouttes d'eau tournoyantes pour des points bonus.
+- Appuyez sur `OK` pour poser une pièce valide ou relancer une pièce impossible à placer (les relances sont limitées et leur épuisement termine la partie) ; appuyez sur `Back` pour quitter.
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed e. Pour l'ajouter à un build par défaut ou c, téléchargez le pack Extra depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed <span class="ul-build-tag ul-build-e">e</span>. Pour l'ajouter à un build **par défaut** ou <span class="ul-build-tag ul-build-c">c</span>, téléchargez le pack Extra depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

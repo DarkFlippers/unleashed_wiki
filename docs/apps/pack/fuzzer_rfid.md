@@ -30,8 +30,11 @@ Fuzzer for lfrfid readers.
 
 ## How to use
 
-- Open `Apps → RFID → RFID Fuzzer` and pick a 125 kHz protocol plus a built-in UID list or custom `.txt` dictionary from `/ext/rfidfuzzer`.
-- Hold the Flipper to your RFID reader to test default/frequent UIDs and evaluate reader behavior.
+<p class="ul-pack-manual-src">Usage notes distilled from the <a href="https://github.com/DarkFlippers/Multi_Fuzzer" target="_blank" rel="noopener">upstream documentation</a>.</p>
+
+- Open `Apps → RFID → RFID Fuzzer`; pick a `125 kHz` protocol (EM4100, HIDProx, PAC/Stanley, H10301, IoProxXSF, Paradox, Indala26, Viking, Pyramid, Keri, Jablotron, Electra, Idteck, Gallagher, Nexwatch).
+- Choose `Default Values`, `Load UIDs from file` (`.txt` in `/ext/rfidfuzzer`), `Load file` (FlipperFormat key byte iteration), or `BFCustomer ID` (single-byte brute-force).
+- Tune Time Delay (`TD`) and Emulation Time (`EmT`) across `0.00`–`8.00s` (short press `±0.01s`, long press `±0.10s`); drives RFID hardware directly, so very low timings may stop readers from detecting the field.
 
 ## Pack notes
 
@@ -43,7 +46,11 @@ original by Ganapati & xMasterX.
 
 ## How to get it
 
-Preinstalled in the default Unleashed build and the e build. To install separately, download the Base pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the **default** Unleashed build and the <span class="ul-build-tag ul-build-e">e</span> build. To install separately, download the Base pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

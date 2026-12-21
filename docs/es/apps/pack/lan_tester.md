@@ -17,6 +17,8 @@ original: ["https://github.com/dok2d/fz-W5500-lan-analyse", "https://github.com/
 
 Comprobador portátil de redes LAN y analizador de seguridad: ARP, ping, TCP ping, DHCP, LLDP/CDP, escaneo de puertos, SNMP, sincronización NTP, IPMI, TFTP, arranque/descarga PXE, 802.1X, VLAN y detección de DHCP/RA no autorizados mediante W5500.
 
+![Captura de pantalla de [W5500] LAN Tester en Flipper Zero](/pack/screens/lan_tester.png)
+
 | | |
 |---|---|
 | **Paquete** | Paquete Extra |
@@ -29,13 +31,20 @@ Comprobador portátil de redes LAN y analizador de seguridad: ARP, ping, TCP pin
 
 ## Cómo usarla
 
-- Conecta un módulo Ethernet W5500 por SPI (`A7` MOSI, `A6` MISO, `B3` SCK, `A4` CS) y conecta un cable de red RJ45.
-- Abre `Apps → GPIO → Testers → [W5500] LAN Tester` para ejecutar `Host Info`, `Ping`, `Traceroute`, `Port Scan`, `SNMP GET`, `IPMI Query` o `Wake-on-LAN`.
-- Los registros de escaneo (`.txt`), las capturas (`/ext/apps_data/lan_tester/pcap`) y los ajustes se guardan en `/ext/apps_data/lan_tester/`.
+<p class="ul-pack-manual-src">Instrucciones resumidas de la <a href="https://github.com/dok2d/fz-W5500-lan-analyse" target="_blank" rel="noopener">documentación original</a>.</p>
+
+- Conecta un módulo Ethernet W5500 Lite por SPI (`A7` MOSI, `A6` MISO, `B3` SCK, `A4` CS) y enchufa un cable RJ45.
+- Abre `Apps → GPIO → Testers → [W5500] LAN Tester`; la cabecera muestra enlace `UP`/`DOWN`, velocidad y dúplex, mientras `Auto Test` ejecuta Link → DHCP → GW Ping → DNS → Internet → LLDP/CDP → ARP (se reinicia al reconectar).
+- Herramientas: `Link Info`, `DHCP Analyzer`, `ARP Scanner`, `Ping`/`Continuous Ping` (gráfico RTT), `Ping Sweep`, `DNS`, `Traceroute`, `Port Scan` (Top-20/100/personalizado), `LLDP/CDP`, `mDNS/SSDP`, `SNMP`, `IPMI`, `WOL`.
+- Los registros de escaneo (`.txt`), capturas (`/ext/apps_data/lan_tester/pcap`) y ajustes se guardan en `/ext/apps_data/lan_tester/`.
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación e de Unleashed. Para añadirla a una compilación estándar o c, descarga el paquete Extra desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación <span class="ul-build-tag ul-build-e">e</span> de Unleashed. Para añadirla a una compilación **estándar** o <span class="ul-build-tag ul-build-c">c</span>, descarga el paquete Extra desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

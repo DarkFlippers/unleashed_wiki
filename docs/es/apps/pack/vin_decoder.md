@@ -17,6 +17,8 @@ original: ["https://github.com/evillero/vin_decoder", "https://github.com/xMaste
 
 Decodificador de números de identificación de vehículos (VIN).
 
+![Captura de pantalla de VIN decoder en Flipper Zero](/pack/screens/vin_decoder.png)
+
 | | |
 |---|---|
 | **Paquete** | Paquete Extra |
@@ -34,7 +36,11 @@ Decodificador de números de identificación de vehículos (VIN).
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación e de Unleashed. Para añadirla a una compilación estándar o c, descarga el paquete Extra desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación <span class="ul-build-tag ul-build-e">e</span> de Unleashed. Para añadirla a una compilación **estándar** o <span class="ul-build-tag ul-build-c">c</span>, descarga el paquete Extra desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

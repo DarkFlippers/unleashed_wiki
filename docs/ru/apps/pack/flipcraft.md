@@ -17,6 +17,8 @@ original: ["https://github.com/apfxtech/Flipcraft.git", "https://github.com/xMas
 
 Воксельная мини-игра про выживание и крафт для Flipper Zero.
 
+![Скриншот Flipcraft на Flipper Zero](/pack/screens/flipcraft.png)
+
 | | |
 |---|---|
 | **Пак** | Extra-пак |
@@ -29,12 +31,20 @@ original: ["https://github.com/apfxtech/Flipcraft.git", "https://github.com/xMas
 
 ## Как пользоваться
 
-- Откройте `Apps → Games → Simulation → Flipcraft` и зайдите в `Worlds`, чтобы выбрать `Create` (задав `Name`, `Seed`, `Gamemode` или `Templates`) или открыть существующий мир.
-- Выберите `Play` для исследования и крафта крестовиной и `OK`, либо управляйте мирами через `Info`, `Settings`, `Rename` и `Delete`.
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/apfxtech/Flipcraft.git" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
+- Откройте `Apps → Games → Simulation → Flipcraft` и перейдите в `Worlds`, чтобы выполнить `Create` нового мира (`Name`, `Seed`, `Gamemode`, `Terrain`, `Templates`), `Play` или управлять мирами (`Info`, `Settings`, `Rename`, `Delete`).
+- Миры подгружаются потоково из единых файлов `.fcw` на SD-карте в 4 размерах (от `128x128` до `1024x1024` блоков) с детерминированной генерацией по текстовому сиду.
+- Выберите `Gamemode` (`Survival` возрождает после смерти, `Hardmode` удаляет мир при смерти, `Creative` — бесконечные блоки без урона) и `Terrain` (`Normal`, `Flat` с деревьями/домом или пустой `Superflat`).
+- Исследуйте мир, добывайте 17 видов блоков, крафтите на верстаках, переплавляйте в печах, храните вещи в сундуках, приручайте волков и спасайтесь от криперов и динамита крестовиной и `OK`.
 
 ## Как установить
 
-Предустановлено в сборке Unleashed e. Чтобы добавить в стандартную сборку или сборку c, скачайте Extra-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в сборке Unleashed <span class="ul-build-tag ul-build-e">e</span>. Чтобы добавить в **стандартную** сборку или сборку <span class="ul-build-tag ul-build-c">c</span>, скачайте Extra-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

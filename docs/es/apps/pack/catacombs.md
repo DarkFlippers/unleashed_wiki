@@ -17,6 +17,8 @@ original: ["https://github.com/apfxtech/FlipperCatacombs", "https://github.com/x
 
 Explorador de mazmorras 3D en primera persona portado de Arduboy: recorre catacumbas y combate monstruos.
 
+![Captura de pantalla de Catacombs Of The Damned! en Flipper Zero](/pack/screens/catacombs.png)
+
 | | |
 |---|---|
 | **Paquete** | Paquete Extra |
@@ -29,12 +31,20 @@ Explorador de mazmorras 3D en primera persona portado de Arduboy: recorre catacu
 
 ## Cómo usarla
 
-- Abre `Apps → Games → Arcade → Catacombs Of The Damned!`.
-- Usa la cruceta para explorar la mazmorra 3D, `OK` para combatir monstruos y `Back` para salir; el progreso se guarda en `/ext/apps_data/catacombs/eeprom.bin`.
+<p class="ul-pack-manual-src">Instrucciones resumidas de la <a href="https://github.com/apfxtech/FlipperCatacombs" target="_blank" rel="noopener">documentación original</a>.</p>
+
+- Abre `Apps → Games → Arcade → Catacombs Of The Damned!` y usa el menú nativo para la pantalla de título, récord y sonido/retroiluminación.
+- Desciende 10 pisos de mazmorra 3D generados proceduralmente (hasta 24 monstruos y 8 tesoros —pociones, oro, cofres, coronas, pergaminos— por piso) para alcanzar la salida del piso 10.
+- Gestiona `100` de salud y `100` de maná: las bolas de fuego cuestan `20` de maná (`10` de daño) y el maná se regenera lentamente y se recarga al descender, mientras que la salud se arrastra entre pisos.
+- Usa la cruceta para moverte, `OK` para lanzar bolas de fuego/interactuar y `Back` para menú/salir; el progreso se guarda en `/ext/apps_data/catacombs/eeprom.bin`.
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación e de Unleashed. Para añadirla a una compilación estándar o c, descarga el paquete Extra desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación <span class="ul-build-tag ul-build-e">e</span> de Unleashed. Para añadirla a una compilación **estándar** o <span class="ul-build-tag ul-build-c">c</span>, descarga el paquete Extra desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

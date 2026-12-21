@@ -17,6 +17,8 @@ original: ["https://github.com/janwiesemann/flipper-spi-terminal", "https://gith
 
 Applicazione terminale per l'interfaccia SPI.
 
+![Screenshot di [SPI] Terminal su Flipper Zero](/pack/screens/flipper_spi_terminal.png)
+
 | | |
 |---|---|
 | **Pacchetto** | Pacchetto Extra |
@@ -34,7 +36,11 @@ Applicazione terminale per l'interfaccia SPI.
 
 ## Come ottenerla
 
-Preinstallata nella build e di Unleashed. Per aggiungerla a una build predefinita o c, scarica il pacchetto Extra dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build <span class="ul-build-tag ul-build-e">e</span> di Unleashed. Per aggiungerla a una build **predefinita** o <span class="ul-build-tag ul-build-c">c</span>, scarica il pacchetto Extra dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

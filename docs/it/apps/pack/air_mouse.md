@@ -17,6 +17,8 @@ original: ["https://github.com/ginkage/FlippAirMouse/", "https://github.com/xMas
 
 Controlla il cursore del mouse inclinando Flipper Zero con un sensore IMU esterno BMI160 o LSM6DS3 collegato via GPIO.
 
+![Screenshot di [BMI/LSM] Air Mouse su Flipper Zero](/pack/screens/air_mouse.png)
+
 | | |
 |---|---|
 | **Pacchetto** | Pacchetto Extra |
@@ -29,13 +31,20 @@ Controlla il cursore del mouse inclinando Flipper Zero con un sensore IMU estern
 
 ## Come usarla
 
-- Collega un sensore IMU esterno BMI160 o LSM6DS3 via I2C (`C0` SCL, `C1` SDA, `3.3V`, `GND`), poi apri `Apps → GPIO → VGM → [BMI/LSM] Air Mouse`.
-- Esegui prima `Calibration` (salvata in `/ext/apps_data/air_mouse/calibration.data`), quindi seleziona `Bluetooth` o `USB` per muovere il cursore inclinando Flipper.
-- Usa `Clear Bluetooth Pairings` quando devi associare un nuovo host.
+<p class="ul-pack-manual-src">Note d'uso riassunte dalla <a href="https://github.com/ginkage/FlippAirMouse" target="_blank" rel="noopener">documentazione originale</a>.</p>
+
+- Collega una IMU I2C supportata (`BMI160` su `0x69`, `LSM6DS3` su `0x6A` o `LSM6DSO` su `0x6B`) a `C0` (`SCL`), `C1` (`SDA`), `3.3V` e `GND`, poi apri `Apps → GPIO → VGM → [BMI/LSM] Air Mouse`.
+- Appoggia Flipper fermo in piano, esegui `Calibration` (2 secondi, salvata in `/ext/apps_data/air_mouse/calibration.data`), poi scegli `USB` o `Bluetooth` (`Clear Bluetooth Pairings` per riassociare).
+- Tieni Flipper con i pulsanti rivolti verso lo schermo e muovilo in aria per spostare il cursore.
+- Controlli: `Up` clic sinistro, `Down` clic destro, `OK` clic centrale e `Left`/`Right` scorrimento.
 
 ## Come ottenerla
 
-Preinstallata nella build e di Unleashed. Per aggiungerla a una build predefinita o c, scarica il pacchetto Extra dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build <span class="ul-build-tag ul-build-e">e</span> di Unleashed. Per aggiungerla a una build **predefinita** o <span class="ul-build-tag ul-build-c">c</span>, scarica il pacchetto Extra dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

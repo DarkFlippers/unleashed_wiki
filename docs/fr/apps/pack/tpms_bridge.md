@@ -17,6 +17,8 @@ original: ["https://github.com/VishovVladimir/flipper-zero-tpms", "https://githu
 
 Lit les capteurs de pression des pneus automobiles : 39 protocoles, pression, température et signal.
 
+![Capture d'écran de TPMS Bridge sur Flipper Zero](/pack/screens/tpms_bridge.png)
+
 | | |
 |---|---|
 | **Pack** | Pack Extra |
@@ -29,8 +31,12 @@ Lit les capteurs de pression des pneus automobiles : 39 protocoles, pression, te
 
 ## Utilisation
 
-- Ouvrez `Apps → Sub-GHz → Sensors → TPMS Bridge` pour écouter les émissions de capteurs de pression de pneus automobiles sur 39 protocoles pris en charge.
-- Suivez les relevés entrants de pression des pneus, de température et de puissance du signal.
+<p class="ul-pack-manual-src">Instructions résumées depuis la <a href="https://github.com/VishovVladimir/flipper-zero-tpms" target="_blank" rel="noopener">documentation officielle du dépôt</a>.</p>
+
+- Ouvrez `Apps → Sub-GHz → Sensors → TPMS Bridge` pour scanner simultanément 39 protocoles TPMS automobiles via le CC1101.
+- Consultez les capteurs détectés avec leurs niveaux de signal à l'écran et ouvrez toute entrée pour lire pression, température et détails.
+- Les trames décodées sont aussi diffusées en JSON ligne par ligne sur la CLI USB pour le traçage sur ordinateur et l'export CSV.
+- Note : Jeep/Citroën et Schrader 3039/Subaru SMD3MA4 partagent des formats de trames proches pouvant modifier l'échelle de la pression affichée.
 
 ## Notes du pack
 
@@ -38,7 +44,11 @@ Lit les capteurs de pression des pneus TPMS.
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed e. Pour l'ajouter à un build par défaut ou c, téléchargez le pack Extra depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed <span class="ul-build-tag ul-build-e">e</span>. Pour l'ajouter à un build **par défaut** ou <span class="ul-build-tag ul-build-c">c</span>, téléchargez le pack Extra depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

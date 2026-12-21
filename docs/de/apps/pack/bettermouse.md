@@ -28,8 +28,12 @@ USB-Maus-Fernbedienung mit echter Bewegungs-Engine: sanfte Beschleunigung, echte
 
 ## Verwendung
 
-- Verbinde den Flipper Zero per USB, öffne `Apps → USB → Better Mouse` und prüfe `Controls` für die Tastenbelegung.
-- Öffne `Mouse` für sanfte Beschleunigung, Diagonalbewegungen und Scroll-Modus; passe die Trägheit unter `Settings` an (gespeichert in `/ext/apps_data/bettermouse/bettermouse.settings`).
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/Timon-sys/Bettermouse" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Verbinde den Flipper per USB und öffne `Apps → USB → Better Mouse`; die App startet direkt in den flüssigen Mausmodus mit fester Abtastrate.
+- Steuerung: Steuerkreuz bewegt den Zeiger (vektorskaliert bei Diagonalen), `OK` für Linksklick, `OK` halten schaltet Drag-Lock um (erneutes `OK` lässt los), kurzes `Back` für Rechtsklick, `Back` + `OK` halten schaltet Scroll-Modus um, `Back` `0.8s` halten öffnet das Menü.
+- Passe Geschwindigkeiten, Beschleunigungsrampe, Scrolltempo, Report-Rate (Standard `50 Hz`; erhöhen hebt das ~`6350 px/s`-int8-HID-Limit an), Eismodus/Gleiten, Y-/Scroll-Invertierung und Klick-Vibration in `Settings` an.
+- Einstellungen werden in `/ext/apps_data/bettermouse/bettermouse.settings` gespeichert; drücke im Menü `Back` zum Beenden.
 
 ## Pack-Hinweise
 
@@ -37,7 +41,11 @@ USB-Maus-Fernbedienung mit Beschleunigung, Diagonalen, Scrollen & Schwung.
 
 ## Bezug & Installation
 
-Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder <span class="ul-build-tag ul-build-c">c</span>-Build hinzuzufügen, das Extra-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

@@ -28,9 +28,12 @@ BadUSB-Skripte und isolierter USB-Massenspeicher.
 
 ## Verwendung
 
-- Lege Ducky-`.txt`-Skripte in `/ext/badusb` ab und öffne `Apps → USB → BadUSB MSC`, um BadUSB parallel zu einem isolierten FAT16-USB-Massenspeicher auszuführen.
-- Stelle `Connection`, `Keyboard Layout (global)` (`.kl`), `Storage Name`, USB-Deskriptoren (`Set Manufacturer/Product Name`) oder BLE-Optionen in den Einstellungen ein.
-- Verwalte Dateien auf dem isolierten FAT16-Laufwerk im integrierten Dateimanager; App-Daten liegen in `/ext/apps_data/badusb_msc`.
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/ZombieDolphin/BadUSB_MSC" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Lege DuckyScript-`.txt`-Payloads in `/ext/badusb` ab und öffne `Apps → USB → BadUSB MSC`, um eine HID-Tastatur zusammen mit einem persistenten virtuellen 8-MiB-FAT16-Laufwerk (`drive.img`, unter Windows als `BADUSBMSC` bezeichnet) bereitzustellen.
+- Wähle unter `BadUSB` ein Skript und konfiguriere Tastaturlayout (55 `.kl`-Layouts werden automatisch ohne Überschreiben eigener Layouts installiert), USB-Identität oder USB/BLE-HID-Transport (MSC-Laufwerk nur über USB).
+- Verwalte unter `Files` lokale Dateien auf dem isolierten FAT16-Volume; App-Daten liegen in `/ext/apps_data/badusb_msc`.
+- Wirf `BADUSBMSC` am Host sicher aus, bevor du die App schließt oder USB abziehst, um Beschädigungen des virtuellen Laufwerks zu vermeiden.
 
 ## Pack-Hinweise
 
@@ -38,7 +41,11 @@ Kombiniertes USB-HID-BadUSB + isoliertes FAT16-USB-Massenspeicherlaufwerk mit in
 
 ## Bezug & Installation
 
-Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder <span class="ul-build-tag ul-build-c">c</span>-Build hinzuzufügen, das Extra-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

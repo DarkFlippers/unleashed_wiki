@@ -17,6 +17,8 @@ original: ["https://github.com/RogueMaster/GTA_VI_Companion", "https://github.co
 
 Гайды, секреты, транспорт и чек-листы коллекционирования по GTA VI.
 
+![Скриншот GTA VI Companion на Flipper Zero](/pack/screens/gta_vi_companion.png)
+
 | | |
 |---|---|
 | **Пак** | Extra-пак |
@@ -28,8 +30,11 @@ original: ["https://github.com/RogueMaster/GTA_VI_Companion", "https://github.co
 
 ## Как пользоваться
 
-- Откройте `Apps → Games → GTA VI Companion`, чтобы просматривать гайды, чит-коды для PS5/Xbox, коды сейфов/дверей, секретные миссии и заставки.
-- Отмечайте транспорт и коллекционные предметы (сохраняются в `/ext/apps_data/gta_vi_cheats`) или делитесь записями через NFC URL-метки.
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/RogueMaster/GTA_VI_Companion" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
+- Откройте `Apps → Games → GTA VI Companion` для офлайн-справочника по сюжетному режиму и трекера прогресса (не подключается к игре и не изменяет сохранения).
+- Просматривайте 16 разделов с иконками на 2 страницах: глитчи, читы PS5/Xbox, коллекции, 74 кода сейфов/дверей, 38 секретных миссий, список желаемого, точки сброса, транспорт, гаражи, дома, диспетчер, заглушки загрузок и быстрое руководство.
+- Отмечайте найденные предметы и транспорт (сохраняется в `/ext/apps_data/gta_vi_cheats`) или делитесь записями через NFC URL-метки.
 
 ## Заметки пака
 
@@ -37,7 +42,11 @@ original: ["https://github.com/RogueMaster/GTA_VI_Companion", "https://github.co
 
 ## Как установить
 
-Предустановлено в сборке Unleashed e. Чтобы добавить в стандартную сборку или сборку c, скачайте Extra-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в сборке Unleashed <span class="ul-build-tag ul-build-e">e</span>. Чтобы добавить в **стандартную** сборку или сборку <span class="ul-build-tag ul-build-c">c</span>, скачайте Extra-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

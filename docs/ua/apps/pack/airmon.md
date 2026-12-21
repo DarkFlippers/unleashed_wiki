@@ -31,12 +31,19 @@ original: ["https://github.com/3cky/flipperzero-airmon", "https://github.com/xMa
 
 ## Як користуватися
 
-- Підключіть датчик Plantower PMS5003/PMS7003/PMS9003: пін 1 (5V) Flipper → 5V, пін 11 → GND, пін 13 (TX) → RX датчика, пін 14 (RX) → TX датчика.
-- Відкрийте `Apps → GPIO → Sensors → [PMSx003] Airmon`, щоб подати живлення 5V на GPIO і переглядати показники якості повітря через UART.
+<p class="ul-pack-manual-src">Коротку інструкцію складено за <a href="https://github.com/3cky/flipperzero-airmon" target="_blank" rel="noopener">оригінальною документацією</a>.</p>
+
+- Підключіть датчик Plantower `PMS5003`/`PMS7003`/`PMS9003`: пін 1 Flipper (`5V`) → пін 1 датчика (`5V`), пін 11 (`GND`) → пін 2 (`GND`), пін 13 (`TX`) → пін 4 (`RX`), пін 14 (`RX`) → пін 5 (`TX`).
+- Відкрийте `Apps → GPIO → Sensors → [PMSx003] Airmon`, щоб увімкнути живлення 5V GPIO й відстежувати концентрації PM1.0/PM2.5/PM10 та розрахований AQI наживо.
+- Натискайте `Left`/`Right` для перемикання між режимами відображення PM і AQI; світлодіод Flipper блимає під час кожного зчитування кольором, що відповідає поточному AQI.
 
 ## Як отримати
 
-Попередньо встановлено у збірці Unleashed e. Щоб додати до стандартної збірки або збірки c, завантажте пакет Extra із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у збірці Unleashed <span class="ul-build-tag ul-build-e">e</span>. Щоб додати до **стандартної** збірки або збірки <span class="ul-build-tag ul-build-c">c</span>, завантажте пакет Extra із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

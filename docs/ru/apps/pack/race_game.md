@@ -17,6 +17,8 @@ original: ["https://github.com/mrc19056/flipper-race-game", "https://github.com/
 
 Трёхполосная гонка с бонусами, комбо и ночным режимом.
 
+![Скриншот Race Game на Flipper Zero](/pack/screens/race_game.png)
+
 | | |
 |---|---|
 | **Пак** | Extra-пак |
@@ -28,13 +30,20 @@ original: ["https://github.com/mrc19056/flipper-race-game", "https://github.com/
 
 ## Как пользоваться
 
-- Откройте `Apps → Games → Arcade → Race Game`, чтобы начать гонку по 3 полосам.
-- Перестраивайтесь крестовиной и `OK`, собирайте бонусы, набирайте комбо и проходите ночной режим.
-- Рекорды сохраняются автоматически в `/ext/apps_data/race_game/highscore.dat`.
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/mrc19056/flipper-race-game" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
+- Откройте `Apps → Games → Arcade → Race Game` и с помощью `Up`/`Down` и `OK` в меню настройте `SOUND`, `NIGHT` (инверсия цветов) и `EASY`/`NORMAL`/`HARD`, затем выберите `START`.
+- Перестраивайтесь между 3 полосами кнопками `Left`/`Right`, уклоняясь от мотоциклов, легковушек и двухполосных грузовиков-боссов, имея 3 жизни (`Back` ставит на паузу или выходит из меню).
+- Собирайте монеты для множителя комбо, а также бонусы щита (неуязвимость), магнита (автосбор монет) и топлива (+1 жизнь).
+- Рекорды автоматически сохраняются в `/ext/apps_data/race_game/highscore.dat`.
 
 ## Как установить
 
-Предустановлено в сборке Unleashed e. Чтобы добавить в стандартную сборку или сборку c, скачайте Extra-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в сборке Unleashed <span class="ul-build-tag ul-build-e">e</span>. Чтобы добавить в **стандартную** сборку или сборку <span class="ul-build-tag ul-build-c">c</span>, скачайте Extra-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

@@ -17,6 +17,8 @@ original: ["https://github.com/alaviation/flipper-telemeter", "https://github.co
 
 Misura la distanza dal ritardo tra lampo e tuono o tra bagliore e detonazione.
 
+![Screenshot di Telemeter su Flipper Zero](/pack/screens/telemetro.png)
+
 | | |
 |---|---|
 | **Pacchetto** | Pacchetto Extra |
@@ -29,8 +31,12 @@ Misura la distanza dal ritardo tra lampo e tuono o tra bagliore e detonazione.
 
 ## Come usarla
 
-- Apri `Apps → Tools → Calculators → Telemeter` e avvia il cronometro quando vedi un fulmine o un lampo di sparo.
-- Ferma il cronometro quando senti il tuono o il boato per calcolare la distanza stimata dal ritardo tra lampo e suono.
+<p class="ul-pack-manual-src">Note d'uso riassunte dalla <a href="https://github.com/alaviation/flipper-telemeter" target="_blank" rel="noopener">documentazione originale</a>.</p>
+
+- Apri `Apps → Tools → Calculators → Telemeter` e usa `Up`/`Down` per scegliere `Storm` o `Cannon`.
+- Imposta la temperatura ambiente (`-10` fino a `40 °C`) con `Left`/`Right` per adattare la formula della velocità del suono, poi premi `OK` per armare.
+- Premi `OK` al lampo/fiammata e premi di nuovo `OK` al tuono/boato per visualizzare la distanza in metri, chilometri e secondi.
+- Premi `OK` per un'altra misurazione o `Back` per tornare al menu e uscire (la stima ignora vento, umidità e tempo di reazione).
 
 ## Note del pacchetto
 
@@ -38,7 +44,11 @@ distanza da un temporale o da un colpo in base al ritardo tra bagliore e suono.
 
 ## Come ottenerla
 
-Preinstallata nella build e di Unleashed. Per aggiungerla a una build predefinita o c, scarica il pacchetto Extra dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build <span class="ul-build-tag ul-build-e">e</span> di Unleashed. Per aggiungerla a una build **predefinita** o <span class="ul-build-tag ul-build-c">c</span>, scarica il pacchetto Extra dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

@@ -31,9 +31,12 @@ original: ["https://github.com/DarkFlippers/filter-scout", "https://github.com/x
 
 ## Как пользоваться
 
-- Откройте `Apps → NFC → Access → Filter Scout` и выберите `Scan reader` (встроенный ключ) или `Advanced scan` (свой дамп `.nfc` из `/ext/nfc`).
-- Поднесите Flipper к считывателю Vizit (Ultralight EV1) или Iron Logic (MIFARE Classic), чтобы узнать, какие фильтры антиклонирования активны.
-- Нажмите `OK` для подробностей проверки или `Right` для списка совместимых заготовок; `Test tag` проверяет физическую метку фильтрами считывателя.
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/DarkFlippers/filter-scout" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
+- Откройте `Apps → NFC → Access → Filter Scout` и выберите `Scan reader` (встроенный ключ) или `Advanced scan` (свой `.nfc`-дамп из `/ext/nfc`; Ultralight автоматически выбирает Vizit, MIFARE Classic — Iron Logic).
+- Поднесите Flipper к считывателю домофона Vizit (MIFARE Ultralight EV1) или Iron Logic (MIFARE Classic), чтобы проверить, какие фильтры антиклонирования срабатывают.
+- Выявляет фильтры Vizit вроде `Gen1 backdoor` (`40`), проверки байта производителя `GET_VERSION` (`60`) (`34` Микрон против `04` NXP) и `OTP write test` страницы 3; нажмите `OK` для подробностей или `Right` для списка совместимых заготовок.
+- Используйте `Test tag`, чтобы выбрать Vizit или Iron Logic и прогнать фильтры этого считывателя по физической метке на задней стороне Flipper.
 
 ## Заметки пака
 
@@ -41,7 +44,11 @@ original: ["https://github.com/DarkFlippers/filter-scout", "https://github.com/x
 
 ## Как установить
 
-Предустановлено в стандартной сборке Unleashed и сборке e. Для отдельной установки скачайте Base-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в **стандартной** сборке Unleashed и сборке <span class="ul-build-tag ul-build-e">e</span>. Для отдельной установки скачайте Base-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

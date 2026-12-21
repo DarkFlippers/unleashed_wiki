@@ -17,6 +17,8 @@ original: ["https://github.com/Play2BReal/NFC-Login", "https://github.com/xMaste
 
 Вход на ПК по NFC-метке через USB HID или BLE HID.
 
+![Скриншот NFC Login на Flipper Zero](/pack/screens/nfc_login.png)
+
 | | |
 |---|---|
 | **Пак** | Extra-пак |
@@ -28,13 +30,20 @@ original: ["https://github.com/Play2BReal/NFC-Login", "https://github.com/xMaste
 
 ## Как пользоваться
 
-- Подключите Flipper Zero к компьютеру по USB HID или BLE HID, затем откройте `Apps → NFC → NFC Login`.
-- Используйте `Add NFC Card` для добавления метки, просматривайте список в `List Cards` и выбирайте `Start Scan` для входа при прикладывании зарегистрированной метки.
-- Настройте поведение в `Settings`; раскладки клавиатуры `.kl` загружаются из `/ext/badusb/assets/layouts`, а данные приложения хранятся в `/ext/apps_data/nfc_login`.
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/Play2BReal/NFC-Login" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
+- Подключите Flipper к компьютеру по USB HID или BLE HID и откройте `Apps → NFC → NFC Login` (при первом запуске можно задать пароль AES-256-CBC, привязанный к защищённому анклаву Flipper).
+- Выберите `Add NFC Card` (или импорт из `.nfc`), задайте имя, приложите метку и укажите пароль; сохранённые записи управляются в `List Cards` (хранятся в `/ext/apps_data/nfc_login`).
+- Выберите `Start Scan` и приложите зарегистрированную метку для автоввода пароля; нажмите `Back` для остановки сканирования.
+- В `Settings` настройте режим USB/BLE, задержки, нажатие Enter, раскладки `.kl` (`/ext/badusb/assets/layouts`) и `Active Scan` (`ON` держит поле включённым; `OFF` требует нажатия `OK` для каждого скана).
 
 ## Как установить
 
-Предустановлено в сборке Unleashed e. Чтобы добавить в стандартную сборку или сборку c, скачайте Extra-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в сборке Unleashed <span class="ul-build-tag ul-build-e">e</span>. Чтобы добавить в **стандартную** сборку или сборку <span class="ul-build-tag ul-build-c">c</span>, скачайте Extra-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

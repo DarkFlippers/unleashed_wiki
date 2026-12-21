@@ -17,6 +17,8 @@ original: ["https://github.com/Wet-wr-Labs/claupper", "https://github.com/xMaste
 
 Jednoručni Bluetooth daljinski upravljač za AI agente za programiranje (Claude Code). Upravljanje D-padom s 5 tipki, makroi, izvanmrežni priručnik i kviz.
 
+![Snimka zaslona aplikacije Agentic Remote na Flipper Zero](/pack/screens/claude_remote_ble.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Extra |
@@ -28,13 +30,20 @@ Jednoručni Bluetooth daljinski upravljač za AI agente za programiranje (Claude
 
 ## Kako koristiti
 
-- Otvorite `Apps → Bluetooth → Agentic Remote` i uparite Flipper putem Bluetootha s računalom na kojem radi Claude Code.
-- Koristite 5-smjerni D-pad za jednoručno upravljanje svojim AI agentom za kodiranje ili pregledajte ugrađeni izvanmrežni priručnik i kviz.
-- Prilagodite makronaredbe uređivanjem datoteke `/ext/apps_data/claude_remote_ble/macros.txt`.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/Wet-wr-Labs/claupper" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Otvorite `Apps → Bluetooth → Agentic Remote`, uparite uređaj putem Bluetootha s računalom ili telefonom i odaberite `Mac`, `Windows` ili `Linux` u `Settings` kako bi prečaci odgovarali vašem OS-u.
+- Upravljajte alatom Claude Code jednom rukom: opcije `1`/`2`/`3` odobravaju/odbijaju/biraju alternative, `OK` potvrđuje, `Down` pokreće glasovni diktat, dvostruki klik `Up`/`Down` pomiče prikaz, a dvostruki klik `OK` prebacuje prozore terminala.
+- Držite `Left`+`Down` za otvaranje prilagođenih makronaredbi uređenih u `/ext/apps_data/claude_remote_ble/macros.txt` ili pregledajte ugrađeni izvanmrežni priručnik i kviz.
+- Po želji pokrenite `npx github:Wet-wr-Labs/claupper` na računalu za instalaciju vještine `/claupper` s 3 opcije i 7 prilagodljivih makro predložaka za kopiranje na SD karticu.
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

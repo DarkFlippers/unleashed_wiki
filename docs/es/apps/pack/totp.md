@@ -17,6 +17,8 @@ original: ["https://github.com/akopachov/flipper-zero_authenticator", "https://g
 
 Autenticador TOTP/HOTP por software para Flipper Zero.
 
+![Captura de pantalla de Authenticator en Flipper Zero](/pack/screens/totp.png)
+
 | | |
 |---|---|
 | **Paquete** | Paquete Base |
@@ -34,7 +36,11 @@ Autenticador TOTP/HOTP por software para Flipper Zero.
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación estándar de Unleashed y en la compilación e. Para instalarla por separado, descarga el paquete Base desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación **estándar** de Unleashed y en la compilación <span class="ul-build-tag ul-build-e">e</span>. Para instalarla por separado, descarga el paquete Base desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

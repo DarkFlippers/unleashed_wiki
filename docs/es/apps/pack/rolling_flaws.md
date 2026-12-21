@@ -17,6 +17,8 @@ original: ["https://github.com/jamisonderek/flipper-zero-tutorials/tree/main/sub
 
 Receptor de códigos variables (versión 1.5), pensado para aprender sobre fallos en sistemas rolling code.
 
+![Captura de pantalla de Subghz Rolling Flaws en Flipper Zero](/pack/screens/rolling_flaws.png)
+
 | | |
 |---|---|
 | **Paquete** | Paquete Base |
@@ -27,13 +29,19 @@ Receptor de códigos variables (versión 1.5), pensado para aprender sobre fallo
 
 ## Cómo usarla
 
-- Abre `Apps → Sub-GHz → Subghz Rolling Flaws` y usa `Config` para fijar `Frequency`, `Protocol`, `Replay attack` y `Window [next]`/`Window [future]`.
-- Selecciona `Sync Remote` para emparejar un mando de prueba y luego abre `Receive Signals` para observar cómo responde el receptor simulado a cada ataque.
+<p class="ul-pack-manual-src">Instrucciones resumidas de la <a href="https://github.com/jamisonderek/flipper-zero-tutorials/tree/main/subghz/apps/rolling-flaws" target="_blank" rel="noopener">documentación original</a>.</p>
+
+- Abre `Apps → Sub-GHz → Subghz Rolling Flaws` (simulador educativo de códigos rodantes) y entra en `Config` para ajustar `Frequency`, `Protocol`, `Replay attack`, `Window [next]` y `Window [future]`.
+- Selecciona `Sync Remote` para emparejar un mando de prueba y usa `Receive Signals` para probar fallos Replay, Cloning, Window-Next, Future (2 códigos adyacentes), Rollback, KGB y ENC00 KeeLoq.
 - Usa `Transmit Signal` o `Reset count to 0` entre escenarios de aprendizaje.
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación estándar de Unleashed y en la compilación e. Para instalarla por separado, descarga el paquete Base desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación **estándar** de Unleashed y en la compilación <span class="ul-build-tag ul-build-e">e</span>. Para instalarla por separado, descarga el paquete Base desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

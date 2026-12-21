@@ -28,9 +28,12 @@ BadUSB skripte i izolirana USB masovna pohrana.
 
 ## Kako koristiti
 
-- Spremite Ducky `.txt` skripte u `/ext/badusb` i otvorite `Apps → USB → BadUSB MSC` za pokretanje BadUSB-a uz izolirani FAT16 USB Mass Storage pogon.
-- Postavite `Connection`, `Keyboard Layout (global)` (`.kl`), `Storage Name`, USB deskriptore (`Set Manufacturer/Product Name`) ili BLE opcije u postavkama.
-- Upravljajte datotekama na izoliranom FAT16 pogonu pomoću ugrađenog upravitelja datoteka; podaci aplikacije nalaze se u `/ext/apps_data/badusb_msc`.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/ZombieDolphin/BadUSB_MSC" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Postavite DuckyScript `.txt` skripte u `/ext/badusb` i otvorite `Apps → USB → BadUSB MSC` za pokretanje HID tipkovnice uz trajni virtualni FAT16 disk od 8 MiB (`drive.img`, na Windowsu označen kao `BADUSBMSC`).
+- Koristite `BadUSB` za odabir skripte i konfiguraciju rasporeda tipkovnice (55 `.kl` rasporeda instalira se automatski bez prepisivanja prilagođenih), USB identiteta ili USB/BLE HID prijenosa (MSC pogon radi samo putem USB-a).
+- Koristite `Files` za pregledavanje i upravljanje lokalnim datotekama na izoliranom FAT16 volumenu; podaci aplikacije spremaju se u `/ext/apps_data/badusb_msc`.
+- Sigurno izbacite `BADUSBMSC` na računalu prije zatvaranja aplikacije ili odspajanja USB-a kako biste spriječili oštećenje virtualnog diska.
 
 ## Napomene paketa
 
@@ -38,7 +41,11 @@ Kompozitni USB HID BadUSB + izolirani FAT16 USB pogon za masovnu pohranu s uprav
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

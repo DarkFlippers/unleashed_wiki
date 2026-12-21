@@ -30,12 +30,19 @@ Compositore DTMF (Dual-Tone Multi-Frequency), Bluebox e Redbox.
 
 ## Come usarla
 
-- Apri `Apps → Tools → DTMF Dolphin` e seleziona `Dialer`, `Bluebox`, `Redbox (US)`/`(UK)`/`(CA)` o `Misc`.
-- Usa il D-pad e `OK` per riprodurre le sequenze di toni selezionate sull'altoparlante di Flipper o sul pin GPIO `A6` (pin 3).
+<p class="ul-pack-manual-src">Note d'uso riassunte dalla <a href="https://github.com/litui/dtmf_dolphin" target="_blank" rel="noopener">documentazione originale</a>.</p>
+
+- Apri `Apps → Tools → DTMF Dolphin` e scegli `Dialer`, `Bluebox`, `Redbox (US)`/`(UK)`/`(CA)` o `Misc`.
+- Usa il D-pad e `OK` per riprodurre sequenze di toni dallo speaker di Flipper o dal pin GPIO `A6` (pin 3).
+- Nota hardware: il tono `2600 Hz` risulta crescente di ~`33 Hz` per limiti di frequenza di campionamento, e il buzzer PWM di Flipper degrada la purezza sinusoidale, quindi i decoder DTMF più severi potrebbero non riconoscere l'audio dallo speaker.
 
 ## Come ottenerla
 
-Preinstallata nella build predefinita di Unleashed e nella build e. Per installarla separatamente, scarica il pacchetto Base dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build **predefinita** di Unleashed e nella build <span class="ul-build-tag ul-build-e">e</span>. Per installarla separatamente, scarica il pacchetto Base dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

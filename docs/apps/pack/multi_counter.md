@@ -17,6 +17,8 @@ original: ["https://github.com/JadePossible/Flipper-Multi-Counter", "https://git
 
 Counter App with 4 counter for tabletop games.
 
+![Multi Counter screenshot on Flipper Zero](/pack/screens/multi_counter.png)
+
 | | |
 |---|---|
 | **Pack** | Extra Pack |
@@ -29,12 +31,19 @@ Counter App with 4 counter for tabletop games.
 
 ## How to use
 
-- Open `Apps → Tools → Timers → Multi Counter` to manage up to 4 separate counters for tabletop games.
-- Switch between the 4 slots and increment or decrement each tally directly on screen.
+<p class="ul-pack-manual-src">Usage notes distilled from the <a href="https://github.com/JadePossible/Flipper-Multi-Counter" target="_blank" rel="noopener">upstream documentation</a>.</p>
+
+- Open `Apps → Tools → Timers → Multi Counter` to track up to 4 separate player scores on screen.
+- Press `Left`/`Right` to switch between the 4 player slots and `Up`/`Down` to add or subtract 1 from the selected counter.
+- Press `OK` to toggle sound feedback on or off, and `Back` to exit.
 
 ## How to get it
 
-Preinstalled in the Unleashed e build. To add it to a default or c build, download the Extra pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the Unleashed <span class="ul-build-tag ul-build-e">e</span> build. To add it to a **default** or <span class="ul-build-tag ul-build-c">c</span> build, download the Extra pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

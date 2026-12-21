@@ -28,12 +28,19 @@ Emuliert ein USB-Diskettenlaufwerk (UFI) aus einem 720K- oder 1,44M-Diskettenabb
 
 ## Verwendung
 
-- Lege 720K- oder 1,44M-`.img`-Diskettenabbilder auf deiner SD-Karte ab, verbinde den Flipper per USB und öffne `Apps → USB → USB Floppy`.
-- Stelle `Transport` und `Write protect` ein und wähle über `Select disk image` die `.img`-Datei als USB-UFI-Diskettenlaufwerk.
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/piersroberts/flipperfloppy" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Lege exakt große `.img`-Diskettenabbilder (`1,474,560` Bytes für 1,44M oder `737,280` Bytes für 720K) auf der SD-Karte ab.
+- Öffne `Apps → USB → USB Floppy`, stelle `Transport` (`CBI` zuerst, oder `Bulk-Only`, falls das BIOS das Laufwerk nicht erkennt) und `Write protect` (schreibgeschützt) ein und wähle dann `Select disk image`.
+- Lade zum Booten älterer PCs zuerst das Image, stecke direkt in einen rückseitigen USB-Port (keine Hubs), aktiviere USB-Legacy-Unterstützung und boote von `USB-FDD` oder `USB Floppy`.
 
 ## Bezug & Installation
 
-Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder <span class="ul-build-tag ul-build-c">c</span>-Build hinzuzufügen, das Extra-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

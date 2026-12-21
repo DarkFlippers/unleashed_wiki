@@ -30,13 +30,20 @@ original: ["https://github.com/twisted-pear/esubghz_chat", "https://github.com/x
 
 ## Как пользоваться
 
-- Откройте `Apps → Sub-GHz → Enhanced Sub-Ghz Chat`, выберите режим ключа (`No encryption`, `Password`, `Hex Key`, `Generate Key` или `Read Key from NFC`) и введите частоту в Гц.
-- Введите сообщение (или оставьте пустым, чтобы сразу открыть окно чата); нажмите `Back` для нового ввода и `Right` для показа HEX-ключа при подключении второго Flipper.
-- В окне чата удерживайте `OK` для блокировки клавиатуры и быстро нажмите `Back` три раза для разблокировки (поддерживается `5V GPIO (pin 1)` для внешних RF-плат).
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/twisted-pear/esubghz_chat" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
+- Откройте `Apps → Sub-GHz → Enhanced Sub-Ghz Chat`, выберите режим ключа (`No encryption`, `Password`, `Hex Key`, `Generate Key` или `Read Key from NFC`) и введите частоту в `Hz`.
+- Введите сообщение (или оставьте пустым, чтобы сразу открыть чат); нажмите `Back` для нового ввода и `Right`, чтобы показать hex-ключ или передать его по NFC на другой Flipper.
+- В окне чата удерживайте `OK` для блокировки клавиатуры и быстро нажмите `Back` трижды для разблокировки (поддерживается `5V GPIO` контакт 1 для внешних RF-модулей).
+- В режиме `No encryption` чат совместим со встроенным Sub-GHz чатом CLI Flipper (в чате будут видны сырые escape-последовательности CLI).
 
 ## Как установить
 
-Предустановлено в сборке Unleashed e. Чтобы добавить в стандартную сборку или сборку c, скачайте Extra-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в сборке Unleashed <span class="ul-build-tag ul-build-e">e</span>. Чтобы добавить в **стандартную** сборку или сборку <span class="ul-build-tag ul-build-c">c</span>, скачайте Extra-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

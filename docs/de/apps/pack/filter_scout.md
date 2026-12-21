@@ -31,9 +31,12 @@ Emuliert einen Schlüssel aus einem .nfc-Dump und zeigt an, welche Anti-Klon-Fil
 
 ## Verwendung
 
-- Öffne `Apps → NFC → Access → Filter Scout` und wähle `Scan reader` (integrierter Schlüssel) oder `Advanced scan` (eigener `.nfc`-Dump aus `/ext/nfc`).
-- Halte den Flipper an einen Vizit- (Ultralight EV1) oder Iron-Logic-Leser (MIFARE Classic), um aktive Anti-Klon-Filter zu erkennen.
-- Drücke `OK` für Prüfdetails oder `Right` für kompatible Rohlinge; nutze `Test tag`, um die Filter eines Lesers gegen einen physischen Tag zu testen.
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/DarkFlippers/filter-scout" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Öffne `Apps → NFC → Access → Filter Scout` und wähle `Scan reader` (mitgelieferter Schlüssel) oder `Advanced scan` (eigener `.nfc`-Dump aus `/ext/nfc`; Ultralight wählt automatisch Vizit, MIFARE Classic wählt Iron Logic).
+- Halte den Flipper an einen Vizit- (MIFARE Ultralight EV1) oder Iron-Logic-Gegensprechanlagen-Leser (MIFARE Classic), um zu sehen, welche Anti-Klon-Prüfungen laufen.
+- Erkennt Filter wie Vizit `Gen1 backdoor` (`40`), `GET_VERSION` (`60`) Hersteller-Byte-Prüfungen (`34` Mikron vs. `04` NXP) und Page-3-`OTP write test`; drücke `OK` für Details oder `Right` für kompatible Rohlinge.
+- Nutze `Test tag`, um Vizit oder Iron Logic auszuwählen und die Filter dieses Lesers gegen einen physischen Tag an der Flipper-Rückseite zu testen.
 
 ## Pack-Hinweise
 
@@ -41,7 +44,11 @@ Emuliert einen Schlüssel aus einem .nfc-Dump und zeigt an, welche Anti-Klon-Fil
 
 ## Bezug & Installation
 
-Im Standard-Build und im e-Build von Unleashed vorinstalliert. Zur separaten Installation das Base-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im **Standard**-Build und im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Zur separaten Installation das Base-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

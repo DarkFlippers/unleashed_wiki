@@ -17,6 +17,8 @@ original: ["https://github.com/molodos/dcf77-clock-spoof", "https://github.com/x
 
 Имитация сигнала точного времени DCF77 с задаваемым временем через RFID-антенну и пин GPIO A4.
 
+![Скриншот DCF77 Clock Spoof на Flipper Zero](/pack/screens/dcf77_clock_spoof.png)
+
 | | |
 |---|---|
 | **Пак** | Extra-пак |
@@ -29,8 +31,12 @@ original: ["https://github.com/molodos/dcf77-clock-spoof", "https://github.com/x
 
 ## Как пользоваться
 
-- Откройте `Apps → Tools → Clocks → DCF77 Clock Spoof` и установите время, которое хотите передать.
-- Поместите радиочасы DCF77 рядом с RFID-антенной Flipper Zero либо снимите выходной сигнал с GPIO `A4 (pin 4)`.
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/molodos/dcf77-clock-spoof" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
+- Откройте `Apps → Tools → Clocks → DCF77 Clock Spoof`; расположите часы с DCF77 в пределах `50 cm` от RFID-антенны (синхронизация занимает 2–5 мин) или используйте ШИМ `77.5 kHz` на GPIO `A4` (контакт 4).
+- Базовое управление: `OK` переключает мигание светодиода, `Up`/`Down` меняет `CEST` (летнее время) и `CET`, `Left`/`Right` открывает режим редактирования.
+- В режиме редактирования: `Left`/`Right` выбирает часы/минуты/секунды, `Up`/`Down` изменяет значение (при переполнении меняется дата), `OK` сохраняет, `Back` отменяет.
+- Для выхода GPIO `A4` подключите ферритовую антенну через резистор `330 Ω` и конденсатор к `GND` (или маленький наушник/пищалку); держите малую дальность для локальных тестов.
 
 ## Заметки пака
 
@@ -38,7 +44,11 @@ original: ["https://github.com/molodos/dcf77-clock-spoof", "https://github.com/x
 
 ## Как установить
 
-Предустановлено в сборке Unleashed e. Чтобы добавить в стандартную сборку или сборку c, скачайте Extra-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в сборке Unleashed <span class="ul-build-tag ul-build-e">e</span>. Чтобы добавить в **стандартную** сборку или сборку <span class="ul-build-tag ul-build-c">c</span>, скачайте Extra-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

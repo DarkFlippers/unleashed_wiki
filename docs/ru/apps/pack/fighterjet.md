@@ -17,6 +17,8 @@ original: ["https://github.com/Erbonator3000/flipper-fighter-jet", "https://gith
 
 Аркадный shoot-em-up: пилотируйте истребитель, уклоняйтесь от огня и сбивайте врагов.
 
+![Скриншот Fighter Jet на Flipper Zero](/pack/screens/fighterjet.png)
+
 | | |
 |---|---|
 | **Пак** | Extra-пак |
@@ -28,12 +30,18 @@ original: ["https://github.com/Erbonator3000/flipper-fighter-jet", "https://gith
 
 ## Как пользоваться
 
-- Откройте `Apps → Games → Arcade → Fighter Jet`.
-- Управляйте истребителем крестовиной и уклоняйтесь от вражеского огня, стреляйте кнопкой `OK` и выходите по `Back`.
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/Erbonator3000/flipper-fighter-jet" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
+- Откройте `Apps → Games → Arcade → Fighter Jet`, чтобы управлять истребителем и сбивать врагов, сохраняя здоровье.
+- Управление: `Left`/`Right` — поворот, `Down` — торможение, `OK` — стрельба, удержание `Back` — выход.
 
 ## Как установить
 
-Предустановлено в сборке Unleashed e. Чтобы добавить в стандартную сборку или сборку c, скачайте Extra-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в сборке Unleashed <span class="ul-build-tag ul-build-e">e</span>. Чтобы добавить в **стандартную** сборку или сборку <span class="ul-build-tag ul-build-c">c</span>, скачайте Extra-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

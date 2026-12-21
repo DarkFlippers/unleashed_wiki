@@ -17,6 +17,8 @@ original: ["https://github.com/bettse/weebo", "https://github.com/xMasterX/all-t
 
 Parser, Schreiber, Emulator, Remixer und Duplizierer für NTAG215.
 
+![Weebo-Screenshot auf dem Flipper Zero](/pack/screens/weebo.png)
+
 | | |
 |---|---|
 | **Pack** | Extra-Pack |
@@ -29,12 +31,19 @@ Parser, Schreiber, Emulator, Remixer und Duplizierer für NTAG215.
 
 ## Verwendung
 
-- Lege NTAG215-`.bin`- oder `.nfc`-Dateien in `/ext/nfc` (oder `/ext/nfc/amiibo`) ab und öffne `Apps → NFC → Gaming → Weebo`.
-- Wähle unter `Saved` einen Dump und nutze `Emulate`, `Write`, `Duplicate` oder `Info` zum Prüfen, Anpassen oder Klonen des Tags.
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/bettse/weebo" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Kopiere deine `key_retail.bin`-Datei in `/ext/apps_data/weebo/` auf der SD-Karte, um alle NTAG215-Funktionen freizuschalten.
+- Lege NTAG215-`.bin`- oder `.nfc`-Dumps in `/ext/nfc` (oder `/ext/nfc/amiibo`) ab und öffne `Apps → NFC → Gaming → Weebo`.
+- Wähle `Saved`, um einen Dump zu laden, und nutze dann `Emulate`, `Write`, `Duplicate` oder `Info` zum Prüfen, Anpassen oder Klonen von Tags.
 
 ## Bezug & Installation
 
-Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder <span class="ul-build-tag ul-build-c">c</span>-Build hinzuzufügen, das Extra-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

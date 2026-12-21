@@ -28,9 +28,12 @@ Tarjeta de sonido USB Audio Class 1: estéreo de 16 bits hasta 96 kHz / 24 bits 
 
 ## Cómo usarla
 
-- Abre `Apps → USB → USB I2S Audio` y consulta `Wiring` para conectar un DAC I2S externo (y MCLK opcional) al cabezal GPIO.
-- Configura `Clock` y `Settings`, y luego conecta el Flipper a un equipo por USB para transmitir audio de 16 bits/96 kHz o 24 bits/48 kHz.
-- Supervisa la frecuencia de muestreo activa, el volumen del equipo y el estado de silencio desde la vista `Status`.
+<p class="ul-pack-manual-src">Instrucciones resumidas de la <a href="https://github.com/xMasterX/flipper_i2s" target="_blank" rel="noopener">documentación original</a>.</p>
+
+- Conecta un DAC Philips I2S de 3.3V: `pin 5` (`PB3`)→`BCK`, `pin 4` (`PA4`)→`LRCK`/`WS`, `pin 7` (`PC3`)→`DIN`, `pin 9` (`3V3`)→`VCC`, `pin 8`→`GND`.
+- Para el reloj `Internal` por defecto (sin MCLK): conecta `PCM5102A` (`SCK`/`FMT`/`FLT`/`DEMP`→`GND`, `XSMT`→`3V3`) o `MAX98357A` (`SD`→`VIN`); `TDA1541A` requiere modo de 16 bits y alimentación externa.
+- Abre `Apps → USB → USB I2S Audio`, configura `Clock` (`Internal`, salida MCLK u oscilador externo) y `Settings`, y conecta por USB (UAC1 sin controladores).
+- Transmite estéreo de 16 bits (`32–96 kHz`) o 24 bits (`32–48 kHz`); revisa `Status` para frecuencia de muestreo, llenado de búfer, cortes, volumen/silencio del host y medidores L/R.
 
 ## Notas del paquete
 
@@ -38,7 +41,11 @@ Tarjeta de sonido USB Audio Class 1 hacia un DAC I2S en el conector GPIO: estér
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación estándar de Unleashed y en la compilación e. Para instalarla por separado, descarga el paquete Base desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación **estándar** de Unleashed y en la compilación <span class="ul-build-tag ul-build-e">e</span>. Para instalarla por separado, descarga el paquete Base desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

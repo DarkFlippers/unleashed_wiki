@@ -31,12 +31,19 @@ Migliora la produttività con il timer Pomodoro.
 
 ## Come usarla
 
-- Apri `Apps → Tools → Timers → Flipp Pomodoro` per eseguire intervalli temporizzati di concentrazione e pausa.
-- Segui i controlli sullo schermo per avviare o avanzare tra le fasi; le impostazioni si salvano in `/ext/apps_data/flipp_pomodoro/flipp_pomodoro.conf`.
+<p class="ul-pack-manual-src">Note d'uso riassunte dalla <a href="https://github.com/Th3Un1q3/flipp_pomodoro" target="_blank" rel="noopener">documentazione originale</a>.</p>
+
+- Apri `Apps → Tools → Timers → Flipp Pomodoro` per eseguire intervalli temporizzati `Focus` e `Rest` (pause brevi e lunghe) tramite i controlli su schermo.
+- Configura durata Focus, pausa breve, pausa lunga e modalità di notifica (`Buzz Mode`) nel menu impostazioni; aprire le impostazioni mette in pausa il timer attivo.
+- Le impostazioni si salvano automaticamente in `/ext/apps_data/flipp_pomodoro/flipp_pomodoro.conf` e vengono ricaricate al riavvio, oppure esci senza salvare per annullare le modifiche.
 
 ## Come ottenerla
 
-Preinstallata nella build e di Unleashed. Per aggiungerla a una build predefinita o c, scarica il pacchetto Extra dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build <span class="ul-build-tag ul-build-e">e</span> di Unleashed. Per aggiungerla a una build **predefinita** o <span class="ul-build-tag ul-build-c">c</span>, scarica il pacchetto Extra dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

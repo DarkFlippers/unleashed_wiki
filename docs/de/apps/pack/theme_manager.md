@@ -17,6 +17,8 @@ original: ["https://github.com/Hoasker/flipper-theme-manager", "https://github.c
 
 Verwaltet Delfin-Animations-Themes von der SD-Karte.
 
+![Theme Manager-Screenshot auf dem Flipper Zero](/pack/screens/theme_manager.png)
+
 | | |
 |---|---|
 | **Pack** | Extra-Pack |
@@ -27,12 +29,20 @@ Verwaltet Delfin-Animations-Themes von der SD-Karte.
 
 ## Verwendung
 
-- Lege Delfin-Animations-Themes in `/ext/animation_packs` oder `/ext/my_anims` ab und öffne `Apps → Tools → Theme Manager`.
-- Wähle ein Theme zur Installation nach `/ext/dolphin` oder wähle `>> Restore Previous <<` zum Wiederherstellen aus `/ext/dolphin_backup`.
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/Hoasker/flipper-theme-manager" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Lege Theme-Ordner in `/ext/animation_packs/` ab (Pack `[P]` mit `manifest.txt`, Anim Pack `[A]` mit `Anims/` oder Single `[S]` mit `meta.txt` + `frame_*.bm`).
+- Öffne `Apps → Tools → Theme Manager`, um animierte Vorschauen, Größe und Validierung zu prüfen (ungültige Packs zeigen `[!P]` und können nicht angewendet werden).
+- Drücke auf der Info-Seite eines Themes `Up` zum Favorisieren (`*`), lösche unerwünschte Packs oder wende ein Theme auf `/ext/dolphin/` an.
+- Das Anwenden sichert `/ext/dolphin/` automatisch und startet einen 5-Sekunden-Neustart-Countdown (`Later` bricht ab); mit `Restore Previous` stellst du den vorigen Stand wieder her.
 
 ## Bezug & Installation
 
-Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder <span class="ul-build-tag ul-build-c">c</span>-Build hinzuzufügen, das Extra-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

@@ -17,6 +17,8 @@ original: ["https://github.com/apfxtech/FlipperTowerDefense.git", "https://githu
 
 Tower defense game ported from Arduboy.
 
+![Tower Defense screenshot on Flipper Zero](/pack/screens/microtd.png)
+
 | | |
 |---|---|
 | **Pack** | Extra Pack |
@@ -29,13 +31,20 @@ Tower defense game ported from Arduboy.
 
 ## How to use
 
-- Open `Apps → Games → Arcade → Tower Defense` to launch the Arduboy-ported defense game.
-- Use the D-pad and `OK` to place and manage towers against incoming waves.
-- Game saves are stored under `/ext/apps_data/microtd` on the SD card.
+<p class="ul-pack-manual-src">Usage notes distilled from the <a href="https://github.com/apfxtech/FlipperTowerDefense.git" target="_blank" rel="noopener">upstream documentation</a>.</p>
+
+- Open `Apps → Games → Arcade → Tower Defense` and pick one of 5 endless maps (single, dual, or forking paths; 10–30 lives; $8–$22 starting cash).
+- Use the D-pad and `OK` between waves to place and upgrade towers: `Guard`, `Cannon` (splash, cannot hit bats), `Ice` (freezes), `Electro` (damage/shock), and `Sniper`.
+- Survive escalating waves (up to 50 creeps with respawning wave leaders) until lives run out; your highest round is your score.
+- Game records and saves are stored under `/ext/apps_data/microtd`.
 
 ## How to get it
 
-Preinstalled in the Unleashed e build. To add it to a default or c build, download the Extra pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the Unleashed <span class="ul-build-tag ul-build-e">e</span> build. To add it to a **default** or <span class="ul-build-tag ul-build-c">c</span> build, download the Extra pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

@@ -17,6 +17,8 @@ original: ["https://github.com/tomxposed/flipper-bounce", "https://github.com/xM
 
 Bounce in stile Nokia: rotola, salta, raccogli tutti gli anelli e raggiungi l'uscita.
 
+![Screenshot di Bounce su Flipper Zero](/pack/screens/bounce.png)
+
 | | |
 |---|---|
 | **Pacchetto** | Pacchetto Extra |
@@ -29,9 +31,12 @@ Bounce in stile Nokia: rotola, salta, raccogli tutti gli anelli e raggiungi l'us
 
 ## Come usarla
 
-- Apri `Apps → Games → Arcade → Bounce`.
-- Usa il D-pad e `OK` per rotolare e saltare nei livelli, raccogliendo tutti gli anelli prima di raggiungere l'uscita; premi `Back` per uscire.
-- I progressi vengono salvati in `/ext/apps_data/bounce/bounce.save`.
+<p class="ul-pack-manual-src">Note d'uso riassunte dalla <a href="https://github.com/tomxposed/flipper-bounce" target="_blank" rel="noopener">documentazione originale</a>.</p>
+
+- Apri `Apps → Games → Arcade → Bounce`; nella schermata iniziale usa `Left`/`Right` per scegliere un livello sbloccato, `Up`/`Down` per passare tra livello e audio e `Back` per uscire.
+- Controlli in gioco: `Left`/`Right` rotola, `Up` o `OK` salta (tieni premuto per continuare a rimbalzare), `Down` si immerge in acqua e `Back` mette in pausa (`Resume`, `Restart level`, `Title screen`).
+- Attraversa tutti gli anelli per aprire il cancello d'uscita evitando punte e nemici; tocca le bandiere checkpoint per il respawn, usa le molle per salti di 5 caselle e raccogli i cuori per sfere extra (si parte con 3).
+- Livelli sbloccati, record e impostazioni audio vengono salvati in `/ext/apps_data/bounce/bounce.save`.
 
 ## Note del pacchetto
 
@@ -39,7 +44,11 @@ Bounce in stile Nokia: rotola, salta, raccogli tutti gli anelli e raggiungi l'us
 
 ## Come ottenerla
 
-Preinstallata nella build e di Unleashed. Per aggiungerla a una build predefinita o c, scarica il pacchetto Extra dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build <span class="ul-build-tag ul-build-e">e</span> di Unleashed. Per aggiungerla a una build **predefinita** o <span class="ul-build-tag ul-build-c">c</span>, scarica il pacchetto Extra dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

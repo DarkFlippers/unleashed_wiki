@@ -17,6 +17,8 @@ original: ["https://github.com/quen0n/unitemp-flipperzero", "https://github.com/
 
 Lector universal de sensores de temperatura.
 
+![Captura de pantalla de Temp sensors reader en Flipper Zero](/pack/screens/unitemp.png)
+
 | | |
 |---|---|
 | **Paquete** | Paquete Base |
@@ -29,9 +31,12 @@ Lector universal de sensores de temperatura.
 
 ## Cómo usarla
 
-- Conecta un sensor digital compatible (DHT11/22, DS18B20, BMP280, HTU21x, etc.) por I2C, SPI, 1-Wire o un pin GPIO configurable.
+<p class="ul-pack-manual-src">Instrucciones resumidas de la <a href="https://github.com/quen0n/unitemp-flipperzero" target="_blank" rel="noopener">documentación original</a>.</p>
+
+- Conecta sensores a `3V3` (`pin 9`) y `GND` (`8`/`11`/`18`): `Data` Single/1-Wire a GPIO (preferiblemente `pin 17` `1W`); SPI `MOSI` `A7`/`2`, `MISO` `A6`/`3`, `SCK` `B3`/`5`, `CS` GPIO; o I2C.
 - Abre `Apps → GPIO → Sensors → Temp sensors reader`, elige `Add a new sensor`, configura `Model`, `Name` y pin o `I2C address`, y pulsa `Save`.
-- Cambia las unidades de temperatura y presión en `Settings`; las definiciones de sensores se guardan en `/ext/unitemp/sensors.cfg`.
+- Lee en vivo temperatura, humedad, presión, CO2, sensación térmica, punto de rocío e indicadores de calidad ambiental.
+- Cambia las unidades (`°C`/`°F`, `mmHg`/`inHg`/`kPa`/`hPa`) en `Settings`; los sensores guardados se almacenan en `/ext/unitemp/sensors.cfg`.
 
 ## Notas del paquete
 
@@ -39,7 +44,11 @@ DHT11/22, DS18B20, BMP280, HTU21x y más.
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación estándar de Unleashed y en la compilación e. Para instalarla por separado, descarga el paquete Base desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación **estándar** de Unleashed y en la compilación <span class="ul-build-tag ul-build-e">e</span>. Para instalarla por separado, descarga el paquete Base desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

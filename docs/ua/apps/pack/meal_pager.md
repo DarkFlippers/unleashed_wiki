@@ -17,6 +17,8 @@ original: ["https://github.com/leedave/flipper-zero-meal-pager", "https://github
 
 Викликає ресторанні пейджери методом перебору — корисно для перевірки працездатності пристроїв.
 
+![Скриншот Restaurant Pager Trigger на Flipper Zero](/pack/screens/meal_pager.png)
+
 | | |
 |---|---|
 | **Пакет** | Extra Pack |
@@ -28,13 +30,19 @@ original: ["https://github.com/leedave/flipper-zero-meal-pager", "https://github
 
 ## Як користуватися
 
-- Відкрийте `Apps → Sub-GHz → Restaurant Pager Trigger` і задайте `Pager Type:`, `Signal Repeat`, `Set First/Last Station` та `Set First/Last Pager` у `Settings`.
-- Виберіть `Send Data`, щоб надіслати тестові виклики по вибраному діапазону (`5V GPIO (pin 1)` підтримується для зовнішніх RF-плат).
-- Дані застосунку та `.sub`-файли зберігаються в `/ext/apps_data/meal_pager` і `/ext/subghz`.
+<p class="ul-pack-manual-src">Коротку інструкцію складено за <a href="https://github.com/leedave/flipper-zero-meal-pager" target="_blank" rel="noopener">оригінальною документацією</a>.</p>
+
+- Відкрийте `Apps → Sub-GHz → Restaurant Pager Trigger`; у `Settings` виберіть один `Pager Type:`, `Signal Repeat` (`1`–`10`; `0` нічого не надсилає), `First/Last Station` (рекомендовано ≤10) і `First/Last Pager` (зазвичай `0`–`31`).
+- Виберіть `Send Data`, щоб надіслати виклики по всьому діапазону (підтримується `5V` GPIO пін 1 для зовнішніх RF-плат); блимає жовтий світлодіод — генерація кодів, блимає фіолетовий — передача.
+- Тримайте діапазони станцій і пейджерів невеликими, щоб згенеровані сигнали не вичерпали ОЗП; дані застосунку й `.sub`-файли зберігаються у `/ext/apps_data/meal_pager` і `/ext/subghz`.
 
 ## Як отримати
 
-Попередньо встановлено у збірці Unleashed e. Щоб додати до стандартної збірки або збірки c, завантажте пакет Extra із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у збірці Unleashed <span class="ul-build-tag ul-build-e">e</span>. Щоб додати до **стандартної** збірки або збірки <span class="ul-build-tag ul-build-c">c</span>, завантажте пакет Extra із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

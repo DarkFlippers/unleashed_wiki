@@ -17,6 +17,8 @@ original: ["https://github.com/Negenii/flipper-stack-attack", "https://github.co
 
 Schiebe Kisten, fülle Reihen, lass dich nicht zerquetschen. Ein Remake des legendären Siemens-Handyspiels.
 
+![Stack Attack-Screenshot auf dem Flipper Zero](/pack/screens/stack_attack.png)
+
 | | |
 |---|---|
 | **Pack** | Extra-Pack |
@@ -29,13 +31,20 @@ Schiebe Kisten, fülle Reihen, lass dich nicht zerquetschen. Ein Remake des lege
 
 ## Verwendung
 
-- Öffne `Apps → Games → Arcade → Stack Attack` für das Kisten-Spiel im Siemens-Stil.
-- Laufe, springe und schiebe Kisten mit Steuerkreuz und `OK`, um volle Reihen abzuräumen, ohne zerquetscht zu werden.
-- Highscores werden in `/ext/apps_data/stack_attack/hiscore.bin` gespeichert.
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/Negenii/flipper-stack-attack" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Öffne `Apps → Games → Arcade → Stack Attack` und wähle `Original` (15 FPS, 1 Kran) oder `Fast` (20 FPS, 2 Kräne; abgeräumte Reihen fügen bis zu 5 Kräne hinzu).
+- Laufe und schiebe Kisten mit `Left`/`Right` und springe mit `Up` oder `OK`, um volle Reihen abzuräumen, ohne zerquetscht zu werden.
+- Drücke `Back` zum Pausieren (`Continue`, `Options` für Ton/LED/Vibro, `Menu`) oder halte `Back` zum Beenden gedrückt.
+- Einstellungen und Highscores werden unter `/ext/apps_data/stack_attack/` (`hiscore.bin`) gespeichert.
 
 ## Bezug & Installation
 
-Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder <span class="ul-build-tag ul-build-c">c</span>-Build hinzuzufügen, das Extra-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

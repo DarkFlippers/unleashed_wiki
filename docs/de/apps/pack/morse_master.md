@@ -17,6 +17,8 @@ original: ["https://github.com/w84death/morse-master", "https://github.com/xMast
 
 Lerne Morsecode mit diesem Toolkit.
 
+![Morse Master-Screenshot auf dem Flipper Zero](/pack/screens/morse_master.png)
+
 | | |
 |---|---|
 | **Pack** | Extra-Pack |
@@ -28,13 +30,20 @@ Lerne Morsecode mit diesem Toolkit.
 
 ## Verwendung
 
-- Öffne `Apps → Media → Morse Master`, um das Morsecode-Lerntool zu starten.
-- Wähle Modi mit Steuerkreuz und `OK` und übe Morsecode-Sequenzen.
-- Drücke `Back`, um ins Menü zurückzukehren oder die App zu beenden.
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/w84death/morse-master" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Öffne `Apps → Media → Morse Master` und wähle `Learning Mode` oder `Practice Mode` (`Up`/`Down` navigieren Menüs, `OK` wählt aus, `Back` kehrt zurück).
+- Im `Learning Mode`: `Left` für Buchstaben (`A-Z`), `Right` für Ziffern (`0-9`), `Up`/`Down` zum Durchblättern der Zeichen und `OK` zum Abspielen des Morse-Tons.
+- Im `Practice Mode`: kurzes `OK` für einen Punkt (rote LED) und langes `OK` für einen Strich (blaue LED) zum Live-Dekodieren von Morsecode.
+- Im `Practice Mode`: `Left` fügt ein Leerzeichen ein, `Right` löscht die Eingabe und `Up`/`Down` regeln die Lautstärke.
 
 ## Bezug & Installation
 
-Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder <span class="ul-build-tag ul-build-c">c</span>-Build hinzuzufügen, das Extra-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

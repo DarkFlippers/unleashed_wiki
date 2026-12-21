@@ -17,6 +17,8 @@ original: ["https://github.com/gbhobbytech/flipper-pot-tester", "https://github.
 
 Ispituje pasivne potenciometre i analizira njihov električni odziv.
 
+![Snimka zaslona aplikacije Pot Tester na Flipper Zero](/pack/screens/gbhobbytech_pot_tester.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Extra |
@@ -28,9 +30,12 @@ Ispituje pasivne potenciometre i analizira njihov električni odziv.
 
 ## Kako koristiti
 
-- Spojite pasivni potenciometar na Flipper `B2` (pin 6, pull-up), `C3` (pin 7, ADC) i GND.
-- Otvorite `Apps → GPIO → Testers → Pot Tester` za prikaz položaja uživo, pokretanje analize u 3 prolaza te prepoznavanje otpora i karakteristike.
-- Kalibrirajte pomoću referentnog otpornika; podaci kalibracije spremaju se u `/ext/apps_data/gbhobbytech_pot_tester/calibration.bin`.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/gbhobbytech/flipper-pot-tester" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Spojite izolirani potenciometar bez napajanja na pin `6` (`PB2`, vanjski/VCC), pin `7` (`PC3`, klizač) i pin `8` (`GND`, vanjski/GND) — nikada ne dovodite vanjski napon niti spajajte napajane/digitalne module.
+- Otvorite `Apps → GPIO → Testers → Pot Tester` i dvaput pritisnite `OK` u glavnom izborniku za vodič za ožičenje (`Left`/`Right` lista pomoć).
+- Odaberite `Live Test` (snima krajnje položaje, poziciju/ADC uživo; držite `OK` za ponovnu kalibraciju), `Sweep Analysis` (3 ravnomjerna pomaka od 3–5 s za otkrivanje sumnjivih zona) ili `Identify Pot` (krajnji položaji + sredina za otpor/karakteristiku).
+- Za `Calibration` uklonite potenciometar, spojite otpornik od `4.7`, `10`, `22` ili `47 kΩ` između spojenih pinova `6`+`7` i pina `8` te snimite; sprema se u `/ext/apps_data/gbhobbytech_pot_tester/calibration.bin`.
 
 ## Napomene paketa
 
@@ -38,7 +43,11 @@ Tester pasivnih potenciometara (PB2 pull-up + PC3 ADC) — prikaz položaja uži
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

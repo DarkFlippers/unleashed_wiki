@@ -17,6 +17,8 @@ original: ["https://github.com/antitree/nfc_canary", "https://github.com/xMaster
 
 Détecteur passif de lecture NFC illicite : déclenche une alarme lorsqu'un lecteur interroge l'appareil.
 
+![Capture d'écran de NFC Canary sur Flipper Zero](/pack/screens/nfc_canary.png)
+
 | | |
 |---|---|
 | **Pack** | Pack Extra |
@@ -28,8 +30,12 @@ Détecteur passif de lecture NFC illicite : déclenche une alarme lorsqu'un lect
 
 ## Utilisation
 
-- Ouvrez `Apps → NFC → NFC Canary` et placez le Flipper Zero là où vous souhaitez détecter des lecteurs NFC actifs.
-- Attendez une alerte dès qu'un lecteur externe interroge l'appareil ; les événements sont enregistrés dans `/ext/apps_data/nfc_canary/events.csv`.
+<p class="ul-pack-manual-src">Instructions résumées depuis la <a href="https://github.com/antitree/nfc_canary" target="_blank" rel="noopener">documentation officielle du dépôt</a>.</p>
+
+- Ouvrez `Apps → NFC → NFC Canary` pour détecter passivement les lecteurs NFC 13,56 MHz actifs (n'émet jamais ; les cartes/tags passifs ne le déclenchent pas).
+- Au lancement, appuyez sur `OK` → `OK` pour tester l'alerte, puis sur `Back` pour armer et garder le Flipper en poche ou dans un sac.
+- Testez la détection en plaquant un téléphone NFC déverrouillé contre le dos du Flipper.
+- Les événements de lecteurs détectés sont journalisés automatiquement dans `/ext/apps_data/nfc_canary/events.csv`.
 
 ## Notes du pack
 
@@ -37,7 +43,11 @@ Détecteur passif de skimming NFC : déclenche une alarme lorsqu'un lecteur inte
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed e. Pour l'ajouter à un build par défaut ou c, téléchargez le pack Extra depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed <span class="ul-build-tag ul-build-e">e</span>. Pour l'ajouter à un build **par défaut** ou <span class="ul-build-tag ul-build-c">c</span>, téléchargez le pack Extra depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

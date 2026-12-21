@@ -17,6 +17,8 @@ original: ["https://github.com/Z4urce/flipper-camera", "https://github.com/xMast
 
 ESP32-CAM live feed and photo capture.
 
+![Camera screenshot on Flipper Zero](/pack/screens/camera.png)
+
 | | |
 |---|---|
 | **Pack** | Extra Pack |
@@ -28,13 +30,19 @@ ESP32-CAM live feed and photo capture.
 
 ## How to use
 
-- Connect an ESP32-CAM module to Flipper UART (`TX` 13 / `RX` 14).
-- Open `Apps → GPIO → ESP32 → Camera` to view the live feed and capture photos.
-- Captured `.bmp` images are saved to `/ext/DCIM`.
+<p class="ul-pack-manual-src">Usage notes distilled from the <a href="https://github.com/Z4urce/flipper-camera" target="_blank" rel="noopener">upstream documentation</a>.</p>
+
+- Connect an `ESP32-CAM` module to Flipper UART (`TX` 13 / `RX` 14) and open `Apps → GPIO → ESP32 → Camera` for a live preview.
+- Controls: `Up`/`Down` adjust contrast, `Left` inverts colors, `Right` toggles dithering, `OK` captures a photo, and `Back` closes the app.
+- Captured `.bmp` photos are saved to `/ext/DCIM`.
 
 ## How to get it
 
-Preinstalled in the Unleashed e build. To add it to a default or c build, download the Extra pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the Unleashed <span class="ul-build-tag ul-build-e">e</span> build. To add it to a **default** or <span class="ul-build-tag ul-build-c">c</span> build, download the Extra pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

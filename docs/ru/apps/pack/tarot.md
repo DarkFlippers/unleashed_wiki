@@ -17,6 +17,8 @@ original: ["https://github.com/pionaiki/fz-tarot", "https://github.com/xMasterX/
 
 Вытягивание и чтение раскладов карт Таро прямо на экране Flipper Zero.
 
+![Скриншот Tarot на Flipper Zero](/pack/screens/tarot.png)
+
 | | |
 |---|---|
 | **Пак** | Extra-пак |
@@ -34,7 +36,11 @@ original: ["https://github.com/pionaiki/fz-tarot", "https://github.com/xMasterX/
 
 ## Как установить
 
-Предустановлено в сборке Unleashed e. Чтобы добавить в стандартную сборку или сборку c, скачайте Extra-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в сборке Unleashed <span class="ul-build-tag ul-build-e">e</span>. Чтобы добавить в **стандартную** сборку или сборку <span class="ul-build-tag ul-build-c">c</span>, скачайте Extra-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

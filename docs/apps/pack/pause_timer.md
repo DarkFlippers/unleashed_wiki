@@ -17,6 +17,8 @@ original: ["https://github.com/Matt-London/pause_timer", "https://github.com/xMa
 
 Pause your show when the ad break ends.
 
+![Pause Timer screenshot on Flipper Zero](/pack/screens/pause_timer.png)
+
 | | |
 |---|---|
 | **Pack** | Extra Pack |
@@ -28,13 +30,19 @@ Pause your show when the ad break ends.
 
 ## How to use
 
-- Open `Apps → Infrared → Pause Timer` and configure the countdown length for the ad break.
-- Aim the Flipper IR LED at your TV or media device so it sends pause when the timer expires.
-- Supports 5V GPIO (`pin 1`) power when an external IR transmitter is attached.
+<p class="ul-pack-manual-src">Usage notes distilled from the <a href="https://github.com/Matt-London/pause_timer" target="_blank" rel="noopener">upstream documentation</a>.</p>
+
+- Open `Apps → Infrared → Pause Timer` and press `LEARN` to record an IR command (such as pause or power off) from your remote (not persisted across runs).
+- Enter the countdown duration and press `START`; keep the Flipper IR LED aimed at your TV/media device so it transmits when the timer expires.
+- Supports `5V` GPIO (pin 1) power when using an external IR transmitter.
 
 ## How to get it
 
-Preinstalled in the Unleashed e build. To add it to a default or c build, download the Extra pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the Unleashed <span class="ul-build-tag ul-build-e">e</span> build. To add it to a **default** or <span class="ul-build-tag ul-build-c">c</span> build, download the Extra pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

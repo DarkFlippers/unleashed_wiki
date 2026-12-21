@@ -31,9 +31,12 @@ Emula una chiave da un dump .nfc e mostra quali filtri anti-clone esegue il lett
 
 ## Come usarla
 
-- Apri `Apps → NFC → Access → Filter Scout` e scegli `Scan reader` (chiave inclusa) o `Advanced scan` (un tuo dump `.nfc` da `/ext/nfc`).
-- Avvicina Flipper a un lettore Vizit (Ultralight EV1) o Iron Logic (MIFARE Classic) per vedere quali filtri anti-clonazione vengono eseguiti.
-- Premi `OK` per i dettagli dei controlli o `Right` per i tag vergini compatibili; usa `Test tag` per provare i filtri di un lettore su un tag fisico.
+<p class="ul-pack-manual-src">Note d'uso riassunte dalla <a href="https://github.com/DarkFlippers/filter-scout" target="_blank" rel="noopener">documentazione originale</a>.</p>
+
+- Apri `Apps → NFC → Access → Filter Scout` e scegli `Scan reader` (chiave integrata) o `Advanced scan` (un tuo dump `.nfc` da `/ext/nfc`; Ultralight seleziona automaticamente Vizit, MIFARE Classic seleziona Iron Logic).
+- Avvicina Flipper a un lettore citofonico Vizit (MIFARE Ultralight EV1) o Iron Logic (MIFARE Classic) per verificare quali controlli anti-clone esegue.
+- Rileva filtri come Vizit `Gen1 backdoor` (`40`), controlli vendor-byte `GET_VERSION` (`60`) (`34` Mikron vs `04` NXP) e `OTP write test` su pagina 3; premi `OK` per i dettagli o `Right` per i blank compatibili.
+- Usa `Test tag` per scegliere Vizit o Iron Logic ed eseguire i filtri di quel lettore su un tag fisico appoggiato al retro di Flipper.
 
 ## Note del pacchetto
 
@@ -41,7 +44,11 @@ Emula una chiave da un dump .nfc e mostra quali filtri anti-clone applica un let
 
 ## Come ottenerla
 
-Preinstallata nella build predefinita di Unleashed e nella build e. Per installarla separatamente, scarica il pacchetto Base dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build **predefinita** di Unleashed e nella build <span class="ul-build-tag ul-build-e">e</span>. Per installarla separatamente, scarica il pacchetto Base dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

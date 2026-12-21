@@ -17,6 +17,8 @@ original: ["https://github.com/apfxtech/FlipperMysticBalloon.git", "https://gith
 
 Igra Mystic Balloon prenesena s Arduboya.
 
+![Snimka zaslona aplikacije Mystic Balloon na Flipper Zero](/pack/screens/myblab.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Extra |
@@ -28,13 +30,20 @@ Igra Mystic Balloon prenesena s Arduboya.
 
 ## Kako koristiti
 
-- Otvorite `Apps → Games → Mystic Balloon`.
-- Koristite D-pad i `OK` za igranje kroz razine ove Arduboy platformerske igre; pritisnite `Back` za izlaz.
-- Napredak se sprema u `/ext/apps_data/myblab/eeprom.bin`.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/apfxtech/FlipperMysticBalloon.git" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Otvorite `Apps → Games → Mystic Balloon` i prođite kroz 39 platformskih razina, počevši svaku s 3 balona dok skupljate sve novčiće i lebdite na strujama ventilatora.
+- U igri: `Left`/`Right` za hodanje ili upravljanje u zraku, `Up` gleda gore ili ulazi u vrata, `Down` gleda dolje, a `OK` skače ili drži za lebdenje s balonom.
+- Držite `Back` za usisavanje obližnjih novčića i neprijatelja, pritisnite `Back` + `Down` za pauzu, a pritisnite `Back` u glavnom izborniku za izlaz.
+- Otključane razine i rezultati spremaju se u `/ext/apps_data/myblab/eeprom.bin`.
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

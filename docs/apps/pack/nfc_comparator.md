@@ -17,6 +17,8 @@ original: ["https://github.com/acegoal07/FlipperZero_NFC_Comparator", "https://g
 
 A tool to check if a physical NFC card is the same as a saved digital one.
 
+![NFC Comparator screenshot on Flipper Zero](/pack/screens/nfc_comparator.png)
+
 | | |
 |---|---|
 | **Pack** | Extra Pack |
@@ -28,13 +30,20 @@ A tool to check if a physical NFC card is the same as a saved digital one.
 
 ## How to use
 
+<p class="ul-pack-manual-src">Usage notes distilled from the <a href="https://github.com/acegoal07/FlipperZero_NFC_Comparator" target="_blank" rel="noopener">upstream documentation</a>.</p>
+
 - Open `Apps → NFC → NFC Comparator` and choose `Compare Tools` or `Finder Tools`.
-- Use `Select NFC Card` to pick a saved `.nfc` file from `/ext/nfc`, then run `Start Physical` or `Start Digital` to test for a match.
-- Enable `Recursive Search` and adjust options in `Settings` when scanning subfolders under `/ext/nfc`.
+- Use `Select NFC Card` to pick a `.nfc` file from `/ext/nfc`, then run `Start Physical` (checks UID, UID length, protocol) or `Start Digital` (also compares NFC data).
+- Use `Finder Tools` to locate matching saved `.nfc` files for a scanned physical card or find digital duplicates (including partial matches with matching UID and >80% data match).
+- Open `Settings` to toggle `Recursive Search` (enabled by default) for scanning subfolders under `/ext/nfc`.
 
 ## How to get it
 
-Preinstalled in the Unleashed e build. To add it to a default or c build, download the Extra pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the Unleashed <span class="ul-build-tag ul-build-e">e</span> build. To add it to a **default** or <span class="ul-build-tag ul-build-c">c</span> build, download the Extra pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

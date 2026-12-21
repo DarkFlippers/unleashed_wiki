@@ -17,6 +17,8 @@ original: ["https://github.com/rdefeo/pinball0", "https://github.com/xMasterX/al
 
 Настільний пінбол із фліперами, бамперами та таблицею рекордів.
 
+![Скриншот Pinball0 на Flipper Zero](/pack/screens/pinball0.png)
+
 | | |
 |---|---|
 | **Пакет** | Extra Pack |
@@ -29,13 +31,20 @@ original: ["https://github.com/rdefeo/pinball0", "https://github.com/xMasterX/al
 
 ## Як користуватися
 
-- Відкрийте `Apps → Games → Arcade → Pinball0`, щоб запустити настільний пінбол.
-- Використовуйте хрестовину та `OK`, щоб запускати кульку, керувати фліперами та вибивати бампери для набору очок.
-- Побийте власний рекорд за кілька раундів і натисніть `Back` для виходу.
+<p class="ul-pack-manual-src">Коротку інструкцію складено за <a href="https://github.com/rdefeo/pinball0" target="_blank" rel="noopener">оригінальною документацією</a>.</p>
+
+- Відкрийте `Apps → Games → Arcade → Pinball0` і виберіть стіл (стандартні та власні JSON-столи зберігаються у `/apps_assets/pinball0/tables`).
+- Керування: `OK` запускає кульку, `Left`/`Right` керує фліперами, `Back` повертає в меню або виходить, а `Up` штовхає стіл (макс. 1/с; третій поштовх викликає tilt і втрату кульки, якщо ввімкнено `tilt_detect`).
+- Виберіть `SETTINGS` (останній пункт у списку столів), щоб перемикати Sound, LED, Vibration і Debug mode (`Up`/`Down` — навігація, `OK` — перемикання; зберігається у `/data/.pinball0.conf`).
+- Меню автоматично закривається після ~2 хвилин бездіяльності для економії заряду.
 
 ## Як отримати
 
-Попередньо встановлено у збірці Unleashed e. Щоб додати до стандартної збірки або збірки c, завантажте пакет Extra із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у збірці Unleashed <span class="ul-build-tag ul-build-e">e</span>. Щоб додати до **стандартної** збірки або збірки <span class="ul-build-tag ul-build-c">c</span>, завантажте пакет Extra із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

@@ -17,6 +17,8 @@ original: ["https://github.com/polarikus/flipper-zero_fn_tester", "https://githu
 
 Tester for fiscal drives (FN/FN-M) of Russian cash registers.
 
+![FN Tester screenshot on Flipper Zero](/pack/screens/fn_test.png)
+
 | | |
 |---|---|
 | **Pack** | Extra Pack |
@@ -28,8 +30,12 @@ Tester for fiscal drives (FN/FN-M) of Russian cash registers.
 
 ## How to use
 
-- Open `Apps → GPIO → Testers → FN Tester` and follow the on-screen wiring diagram to connect an FN/FN-M fiscal drive over UART (`TX` 13 / `RX` 14) or LPUART (`C0`/`C1`).
-- Inspect drive identity, fiscal status, and lifetime counters on screen; settings save to `/ext/apps_data/fn_test/settings.txt`.
+<p class="ul-pack-manual-src">Usage notes distilled from the <a href="https://github.com/polarikus/flipper-zero_fn_tester" target="_blank" rel="noopener">upstream documentation</a>.</p>
+
+- Connect an FN/FN-M fiscal drive to Flipper UART: `TX` (pin 13), `RX` (pin 14), `GND`, and `+3.3V` (or LPUART `C0`/`C1`); expansion detection is disabled while running while USB logging stays active.
+- Open `Apps → GPIO → Testers → FN Tester` (choose EN/RU on first run or via `Language / Язык`; saved in `/ext/apps_data/fn_test/settings.txt`) and view the built-in pinout diagram if needed.
+- Read FN serial, lifecycle stage, shift/receipt numbers, OFD status, FFD versions, MGM vs production type, 5-year/30-day memory remaining, and warning flags.
+- Navigate results with `Up`/`Down` (lines), `Left`/`Right` (pages or confirm buttons), `OK` (open/confirm), and `Back` (return); MGM test-drive wipe (`60 16`) requires confirmation and cannot be aborted (~30 s).
 
 ## Pack notes
 
@@ -37,7 +43,11 @@ Bench tester for fiscal drives (FN/FN-M) of Russian cash registers over UART - i
 
 ## How to get it
 
-Preinstalled in the Unleashed e build. To add it to a default or c build, download the Extra pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the Unleashed <span class="ul-build-tag ul-build-e">e</span> build. To add it to a **default** or <span class="ul-build-tag ul-build-c">c</span> build, download the Extra pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

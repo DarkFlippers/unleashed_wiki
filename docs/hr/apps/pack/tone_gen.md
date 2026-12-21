@@ -17,6 +17,8 @@ original: ["https://github.com/GEMISIS/tone_gen", "https://github.com/xMasterX/a
 
 Jednostavna aplikacija za generiranje zvučnih tonova.
 
+![Snimka zaslona aplikacije Tone Generator na Flipper Zero](/pack/screens/tone_gen.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Extra |
@@ -33,7 +35,11 @@ Jednostavna aplikacija za generiranje zvučnih tonova.
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

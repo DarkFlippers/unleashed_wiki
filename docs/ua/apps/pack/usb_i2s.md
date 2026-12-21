@@ -28,9 +28,12 @@ original: ["https://github.com/xMasterX/flipper_i2s", "https://github.com/xMaste
 
 ## Як користуватися
 
-- Відкрийте `Apps → USB → USB I2S Audio` і перегляньте `Wiring`, щоб підключити зовнішній I2S ЦАП (і за потреби MCLK) до роз'єму GPIO.
-- Налаштуйте `Clock` і `Settings`, а потім підключіть Flipper до хоста через USB для потокової передачі аудіо 16-біт/96 kHz або 24-біт/48 kHz.
-- Відстежуйте активну частоту потоку, гучність хоста та стан вимкнення звуку на екрані `Status`.
+<p class="ul-pack-manual-src">Коротку інструкцію складено за <a href="https://github.com/xMasterX/flipper_i2s" target="_blank" rel="noopener">оригінальною документацією</a>.</p>
+
+- Підключіть 3.3V ЦАП Philips I2S: `pin 5` (`PB3`)→`BCK`, `pin 4` (`PA4`)→`LRCK`/`WS`, `pin 7` (`PC3`)→`DIN`, `pin 9` (`3V3`)→`VCC`, `pin 8`→`GND`.
+- Для типового тактування `Internal` (без MCLK): підключіть `PCM5102A` (`SCK`/`FMT`/`FLT`/`DEMP`→`GND`, `XSMT`→`3V3`) або `MAX98357A` (`SD`→`VIN`); `TDA1541A` потребує 16-бітного режиму й зовнішнього живлення.
+- Відкрийте `Apps → USB → USB I2S Audio`, налаштуйте `Clock` (`Internal`, вихід MCLK або зовнішній генератор) і `Settings`, а потім підключіться через USB (UAC1 без драйверів).
+- Передає стерео 16-біт (`32–96 kHz`) або 24-біт (`32–48 kHz`); у `Status` перевіряйте частоту дискретизації, заповнення буфера, випадіння, гучність/mute хоста та індикатори L/R.
 
 ## Примітки пакету
 
@@ -38,7 +41,11 @@ original: ["https://github.com/xMasterX/flipper_i2s", "https://github.com/xMaste
 
 ## Як отримати
 
-Попередньо встановлено у стандартній збірці Unleashed та збірці e. Для окремого встановлення завантажте пакет Base із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у **стандартній** збірці Unleashed та збірці <span class="ul-build-tag ul-build-e">e</span>. Для окремого встановлення завантажте пакет Base із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

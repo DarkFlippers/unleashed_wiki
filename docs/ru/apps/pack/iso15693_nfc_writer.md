@@ -17,6 +17,8 @@ original: ["https://github.com/ch4istO/unleashed-firmware/tree/dev/applications_
 
 Чтение и запись блоков данных на высокочастотные RFID/NFC-метки ISO 15693-3 (NFC-V).
 
+![Скриншот ISO 15693-3 NFC Writer на Flipper Zero](/pack/screens/iso15693_nfc_writer.png)
+
 | | |
 |---|---|
 | **Пак** | Extra-пак |
@@ -27,13 +29,19 @@ original: ["https://github.com/ch4istO/unleashed-firmware/tree/dev/applications_
 
 ## Как пользоваться
 
-- Откройте `Apps → NFC → ISO 15693-3 NFC Writer` и приложите метку ISO 15693-3 (NFC-V) к задней стороне Flipper.
-- Используйте `Read Single Block`, `Read Dump`, `Write Single Block`, `Write Dump` или `FF to All Block` (`.txt`-файлы в `/ext/apps_data/ISO15693-3_Writer`).
-- Настройте `AFI`/`DSFID` или заблокируйте блоки через `Lock Block`, `Lock All Blocks` и `Lock AFI` (блокировка необратима).
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/ch4istO/unleashed-firmware/tree/dev/applications_user/iso15693_nfc_writer" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
+- Откройте `Apps → NFC → ISO 15693-3 NFC Writer` и приложите метку ISO 15693-3 / NFC-V (например, `ICODE SLIX`) к задней стороне Flipper.
+- Задайте `Set Address` и `Set Data` (по умолчанию 4 байта) перед `Read/Write Single Block` или используйте `Read Dump`, `Write Dump` и `FF to All Block` (дампы `.txt` в `/ext/apps_data/ISO15693-3_Writer/`).
+- Задавайте hex-значения через `Set AFI` / `Set DSFID` для записи системных идентификаторов или используйте `Lock Block`, `Lock All Blocks`, `Lock AFI` и `Lock DSFID` (все операции блокировки необратимы).
 
 ## Как установить
 
-Предустановлено в сборке Unleashed e. Чтобы добавить в стандартную сборку или сборку c, скачайте Extra-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в сборке Unleashed <span class="ul-build-tag ul-build-e">e</span>. Чтобы добавить в **стандартную** сборку или сборку <span class="ul-build-tag ul-build-c">c</span>, скачайте Extra-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

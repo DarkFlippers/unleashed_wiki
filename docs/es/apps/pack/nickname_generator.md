@@ -17,6 +17,8 @@ original: ["https://github.com/disaxq/Nickname-Generator", "https://github.com/x
 
 Genera apodos y nombres de usuario aleatorios directamente en Flipper Zero.
 
+![Captura de pantalla de NickName Generator en Flipper Zero](/pack/screens/nickname_generator.png)
+
 | | |
 |---|---|
 | **Paquete** | Paquete Extra |
@@ -27,12 +29,19 @@ Genera apodos y nombres de usuario aleatorios directamente en Flipper Zero.
 
 ## Cómo usarla
 
-- Abre `Apps → Tools → NickName Generator` para generar apodos y nombres de usuario aleatorios directamente en el dispositivo.
-- Genera nuevas sugerencias según necesites y pulsa `Back` al terminar.
+<p class="ul-pack-manual-src">Instrucciones resumidas de la <a href="https://github.com/disaxq/Nickname-Generator" target="_blank" rel="noopener">documentación original</a>.</p>
+
+- Abre `Apps → Tools → NickName Generator` para generar apodos aleatorios en el propio dispositivo.
+- Pulsa `Left` o `Right` para cambiar el tema/categoría y pulsa `OK` para generar un nuevo apodo.
+- Mantén pulsado para salir cuando termines.
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación e de Unleashed. Para añadirla a una compilación estándar o c, descarga el paquete Extra desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación <span class="ul-build-tag ul-build-e">e</span> de Unleashed. Para añadirla a una compilación **estándar** o <span class="ul-build-tag ul-build-c">c</span>, descarga el paquete Extra desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

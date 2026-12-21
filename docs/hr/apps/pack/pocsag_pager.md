@@ -30,9 +30,12 @@ Primanje i slanje POCSAG 512/1200/2400 poruka na frekvencijama koje podržava CC
 
 ## Kako koristiti
 
-- Otvorite `Apps → Sub-GHz → POCSAG Pager` za prijem POCSAG prometa (zadano `439.9875 MHz`) ili podesite `Frequency` i `Hopping`.
-- Za odašiljanje postavite `Freq (OK:edit)`, `RIC`, `Speed (baud)` (`512`/`1200`/`2400`), `Type`, `Polarity` i `Text`, zatim odaberite `>> Send Message <<`.
-- Spremite ili učitajte `.txt` predloške u `/ext/apps_data/pocsag_pager/presets` putem `Presets (SD)` i `[+] Save Current` (ugrađeni ili vanjski CC1101).
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/xMasterX/flipper-pager" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Otvorite `Apps → Sub-GHz → POCSAG Pager` za dekodiranje POCSAG signala od `512`/`1200`/`2400` bauda (2FSK, devijacija 9.5 kHz; zadano DAPNET `439.9875 MHz`) ili prilagodite `Frequency` i `Hopping` (unutarnji ili vanjski CC1101).
+- Za odašiljanje postavite `Freq (OK:edit)`, `RIC`, `Speed (baud)`, `Type`, `Polarity` i `Text`, zatim odaberite `>> Send Message <<`.
+- Spremite ili učitajte `.txt` predloške u `/ext/apps_data/pocsag_pager/presets` putem `Presets (SD)` i `[+] Save Current`.
+- Dodajte prilagođene RX frekvencije stvaranjem datoteke `/ext/pocsag/settings.txt` s odkomentiranim 9-znamenkastim retcima poput `Frequency: 433000000` (dodaju se na kraj birača frekvencija).
 
 ## Napomene paketa
 
@@ -40,7 +43,11 @@ Poboljšani dekoder autora htotoo.
 
 ## Kako preuzeti
 
-Predinstalirano u zadanoj Unleashed inačici i e inačici. Za zasebnu instalaciju preuzmite paket Base iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u **zadanoj** Unleashed inačici i <span class="ul-build-tag ul-build-e">e</span> inačici. Za zasebnu instalaciju preuzmite paket Base iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

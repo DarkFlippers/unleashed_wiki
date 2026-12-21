@@ -17,6 +17,8 @@ original: ["https://github.com/xMasterX/all-the-plugins/tree/dev/base_pack/spi_m
 
 Застосунок для читання та запису мікросхем SPI-пам’яті 25-ї серії.
 
+![Скриншот SPI Mem Manager на Flipper Zero](/pack/screens/spi_mem_manager.png)
+
 | | |
 |---|---|
 | **Пакет** | Base Pack |
@@ -34,7 +36,11 @@ original: ["https://github.com/xMasterX/all-the-plugins/tree/dev/base_pack/spi_m
 
 ## Як отримати
 
-Попередньо встановлено у стандартній збірці Unleashed та збірці e. Для окремого встановлення завантажте пакет Base із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у **стандартній** збірці Unleashed та збірці <span class="ul-build-tag ul-build-e">e</span>. Для окремого встановлення завантажте пакет Base із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

@@ -17,6 +17,8 @@ original: ["https://github.com/flipperdevices/flipperzero-good-faps/pull/141/fil
 
 Igra Arkanoid koja podržava senzor pokreta modula Video Game Module.
 
+![Snimka zaslona aplikacije Air Arkanoid na Flipper Zero](/pack/screens/air_arkanoid.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Base |
@@ -37,7 +39,11 @@ autor DrZlo13.
 
 ## Kako preuzeti
 
-Predinstalirano u zadanoj Unleashed inačici i e inačici. Za zasebnu instalaciju preuzmite paket Base iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u **zadanoj** Unleashed inačici i <span class="ul-build-tag ul-build-e">e</span> inačici. Za zasebnu instalaciju preuzmite paket Base iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

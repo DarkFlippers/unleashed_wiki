@@ -29,9 +29,12 @@ Alat za čitanje, pisanje, kloniranje i obradu UHF RFID oznaka.
 
 ## Kako koristiti
 
-- Spojite UHF RFID modul YRM100X na Flipper UART (`TX` 13 / `RX` 14) i 5V (pin 1).
-- Otvorite `Apps → GPIO → UHF → YRM100X_PRO`, podesite `Configure`, zatim pokrenite `Read (Single)`, `Read (Multi)`, `Read Full` ili `Read Forever`.
-- Koristite `Get Info Bank on Tag`, `Check TAG Rewritable` i `Saved Dumps` za pisanje, kloniranje, zaključavanje ili uništavanje oznaka; podaci se spremaju u `/ext/apps_data/yrm100x_pro/`.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/AlexeySmirnov74/YRM100X_PRO" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Spojite YRM100/YRM100X UHF modul putem 5-žilnog USART-a (ukriženi `TX`/`RX` na `pin 13`/`14`, `VCC` na `pin 1` `5V`).
+- Otvorite `Apps → GPIO → UHF → YRM100X_PRO`, podesite opcije čitača u `Configure` i pokrenite `Read (Single)`, `Read (Multi)`, `Read Full` ili `Read Forever`.
+- Koristite `Get Info Bank on Tag`, `Check TAG Rewritable` i `Saved Dumps` (`/ext/apps_data/yrm100x_pro/`) za pregled, uređivanje, zaključavanje, uništavanje ili selektivno kloniranje EPC, TID, User i Reserved banaka.
+- Pokrenite `Test UMI Auto` za učenje reverzibilnih oznaka `PC3000`/`PC3400` za podržane TID modele; Clone provjerava veličine ciljnih banaka, potvrđuje zapise i vraća stanje u slučaju greške.
 
 ## Napomene paketa
 
@@ -39,7 +42,11 @@ Alat za čitanje, pisanje, kloniranje, zaključavanje i trajno onemogućavanje (
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

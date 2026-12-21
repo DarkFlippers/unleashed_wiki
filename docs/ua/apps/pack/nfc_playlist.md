@@ -17,6 +17,8 @@ original: ["https://github.com/acegoal07/FlipperZero_NFC_Playlist/tree/main", "h
 
 Інструмент для послідовної емуляції списку NFC-карток.
 
+![Скриншот NFC Playlist на Flipper Zero](/pack/screens/nfc_playlist.png)
+
 | | |
 |---|---|
 | **Пакет** | Extra Pack |
@@ -28,13 +30,20 @@ original: ["https://github.com/acegoal07/FlipperZero_NFC_Playlist/tree/main", "h
 
 ## Як користуватися
 
-- Відкрийте `Apps → NFC → NFC Playlist`, виберіть `Create Playlist` або `Edit playlist` і додайте `.nfc`-дампи з `/ext/nfc/` до `.txt`-списку.
-- Використовуйте `Move Item` і `Remove Line` для редагування списку, а потім виберіть `Select playlist`, щоб автоматично перебирати кожну карту.
-- Налаштуйте `Emulate time`, `Delay time` і `LED Indicator` у `Settings`; плейлисти зберігаються у `/ext/apps_data/nfc_playlist/playlists`.
+<p class="ul-pack-manual-src">Коротку інструкцію складено за <a href="https://github.com/acegoal07/FlipperZero_NFC_Playlist/tree/main" target="_blank" rel="noopener">оригінальною документацією</a>.</p>
+
+- Відкрийте `Apps → NFC → NFC Playlist` і використовуйте `Create Playlist`, `Edit playlist`, `Rename` або `Delete` (`Add`/`Remove`/`Move` елементів) для керування списками.
+- Файли плейлистів `.txt` містять по одному шляху `.nfc` на рядок (наприклад, `/ext/nfc/link.nfc`) у `/ext/apps_data/nfc_playlist/playlists` (або іншій папці на SD-карті).
+- Виберіть `Select playlist`, щоб автоматично перебирати й емулювати кожну карту `.nfc`.
+- Налаштуйте `Emulate time`, `Delay time`, `LED indicator`, `Skip errors`, `Loop`, `Time controls` і `User controls` (ручний пропуск/перемотування) у `Settings`, а потім виконайте `Save settings`.
 
 ## Як отримати
 
-Попередньо встановлено у збірці Unleashed e. Щоб додати до стандартної збірки або збірки c, завантажте пакет Extra із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у збірці Unleashed <span class="ul-build-tag ul-build-e">e</span>. Щоб додати до **стандартної** збірки або збірки <span class="ul-build-tag ul-build-c">c</span>, завантажте пакет Extra із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

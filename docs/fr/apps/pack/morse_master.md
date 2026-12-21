@@ -17,6 +17,8 @@ original: ["https://github.com/w84death/morse-master", "https://github.com/xMast
 
 Apprenez le code Morse avec cette boîte à outils.
 
+![Capture d'écran de Morse Master sur Flipper Zero](/pack/screens/morse_master.png)
+
 | | |
 |---|---|
 | **Pack** | Pack Extra |
@@ -28,13 +30,20 @@ Apprenez le code Morse avec cette boîte à outils.
 
 ## Utilisation
 
-- Ouvrez `Apps → Media → Morse Master` pour lancer la boîte à outils d'apprentissage du code Morse.
-- Utilisez le D-pad et `OK` pour choisir des modes et vous entraîner aux séquences Morse.
-- Appuyez sur `Back` pour revenir au menu ou quitter.
+<p class="ul-pack-manual-src">Instructions résumées depuis la <a href="https://github.com/w84death/morse-master" target="_blank" rel="noopener">documentation officielle du dépôt</a>.</p>
+
+- Ouvrez `Apps → Media → Morse Master` et choisissez `Learning Mode` ou `Practice Mode` (`Up`/`Down` parcourent les menus, `OK` sélectionne, `Back` revient).
+- Dans `Learning Mode`, appuyez sur `Left` pour les lettres (`A-Z`), `Right` pour les chiffres (`0-9`), `Up`/`Down` pour parcourir les caractères et `OK` pour écouter le son Morse.
+- Dans `Practice Mode`, appuyez brièvement sur `OK` pour un point (LED rouge) et longuement sur `OK` pour un trait (LED bleue) afin de décoder le Morse en direct.
+- Dans `Practice Mode`, appuyez sur `Left` pour insérer un espace, `Right` pour effacer la saisie et `Up`/`Down` pour régler le volume.
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed e. Pour l'ajouter à un build par défaut ou c, téléchargez le pack Extra depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed <span class="ul-build-tag ul-build-e">e</span>. Pour l'ajouter à un build **par défaut** ou <span class="ul-build-tag ul-build-c">c</span>, téléchargez le pack Extra depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

@@ -17,6 +17,8 @@ original: ["https://github.com/jamisonderek/flipper-zero-tutorials/tree/main/sub
 
 Rolling code receiver (version 1.5), used to learn about rolling code flaws..
 
+![Subghz Rolling Flaws screenshot on Flipper Zero](/pack/screens/rolling_flaws.png)
+
 | | |
 |---|---|
 | **Pack** | Base Pack |
@@ -27,13 +29,19 @@ Rolling code receiver (version 1.5), used to learn about rolling code flaws..
 
 ## How to use
 
-- Open `Apps → Sub-GHz → Subghz Rolling Flaws` and use `Config` to set `Frequency`, `Protocol`, `Replay attack`, and `Window [next]`/`Window [future]`.
-- Select `Sync Remote` to pair a test remote, then open `Receive Signals` to observe how the simulated receiver handles each attack.
+<p class="ul-pack-manual-src">Usage notes distilled from the <a href="https://github.com/jamisonderek/flipper-zero-tutorials/tree/main/subghz/apps/rolling-flaws" target="_blank" rel="noopener">upstream documentation</a>.</p>
+
+- Open `Apps → Sub-GHz → Subghz Rolling Flaws` (educational rolling-code simulator) and open `Config` to set `Frequency`, `Protocol`, `Replay attack`, `Window [next]`, and `Window [future]`.
+- Select `Sync Remote` to pair a test remote, then use `Receive Signals` to test Replay, Cloning, Window-Next, Future (2 adjacent codes), Rollback, KGB, and ENC00 KeeLoq flaws.
 - Use `Transmit Signal` or `Reset count to 0` between learning scenarios.
 
 ## How to get it
 
-Preinstalled in the default Unleashed build and the e build. To install separately, download the Base pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the **default** Unleashed build and the <span class="ul-build-tag ul-build-e">e</span> build. To install separately, download the Base pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

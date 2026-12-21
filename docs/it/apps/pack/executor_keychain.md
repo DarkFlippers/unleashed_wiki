@@ -17,6 +17,8 @@ original: ["https://github.com/EstebanFuentealba/Flipper-Keyller.git", "https://
 
 Echo Keyller / Executor Keychain.
 
+![Screenshot di Flipper Keyller su Flipper Zero](/pack/screens/executor_keychain.png)
+
 | | |
 |---|---|
 | **Pacchetto** | Pacchetto Extra |
@@ -28,12 +30,18 @@ Echo Keyller / Executor Keychain.
 
 ## Come usarla
 
-- Apri `Apps → Media → Flipper Keyller` per avviare l'app Echo Keyller / Executor Keychain.
-- Usa il D-pad e `OK` per attivare le interazioni sullo schermo e premi `Back` per uscire.
+<p class="ul-pack-manual-src">Note d'uso riassunte dalla <a href="https://github.com/EstebanFuentealba/Flipper-Keyller.git" target="_blank" rel="noopener">documentazione originale</a>.</p>
+
+- Apri `Apps → Media → Flipper Keyller` per riprodurre gli 8 effetti sonori laser rétro anni '80 di Echo Keyller / Executor Keychain.
+- Controlli: premi `Left`/`Right`/`Up`/`Down` per cambiare tra gli 8 suoni, tieni premuto `OK` per riprodurlo e premi `Back` per uscire.
 
 ## Come ottenerla
 
-Preinstallata nella build e di Unleashed. Per aggiungerla a una build predefinita o c, scarica il pacchetto Extra dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build <span class="ul-build-tag ul-build-e">e</span> di Unleashed. Per aggiungerla a una build **predefinita** o <span class="ul-build-tag ul-build-c">c</span>, scarica il pacchetto Extra dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

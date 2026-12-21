@@ -17,6 +17,8 @@ original: ["https://github.com/gbhobbytech/flipper-pot-tester", "https://github.
 
 Тестування пасивних потенціометрів та аналіз їхньої електричної характеристики.
 
+![Скриншот Pot Tester на Flipper Zero](/pack/screens/gbhobbytech_pot_tester.png)
+
 | | |
 |---|---|
 | **Пакет** | Extra Pack |
@@ -28,9 +30,12 @@ original: ["https://github.com/gbhobbytech/flipper-pot-tester", "https://github.
 
 ## Як користуватися
 
-- Підключіть пасивний потенціометр до пінів Flipper `B2` (пін 6, підтяжка), `C3` (пін 7, АЦП) і GND.
-- Відкрийте `Apps → GPIO → Testers → Pot Tester`, щоб бачити шкалу положення наживо, виконати 3-прохідний аналіз і визначити опір та характеристику.
-- Відкалібруйте за еталонним резистором; дані калібрування зберігаються в `/ext/apps_data/gbhobbytech_pot_tester/calibration.bin`.
+<p class="ul-pack-manual-src">Коротку інструкцію складено за <a href="https://github.com/gbhobbytech/flipper-pot-tester" target="_blank" rel="noopener">оригінальною документацією</a>.</p>
+
+- Підключіть ізольований знеструмлений потенціометр до піна `6` (`PB2`, крайній/VCC), піна `7` (`PC3`, повзунок) і піна `8` (`GND`, крайній/GND) — ніколи не подавайте зовнішню напругу та не підключайте заживлені чи цифрові модулі.
+- Відкрийте `Apps → GPIO → Testers → Pot Tester` і двічі натисніть `OK` у головному меню для схеми підключення (`Left`/`Right` перегортає довідку).
+- Виберіть `Live Test` (фіксація крайніх положень, поточна позиція/АЦП; утримання `OK` перекалібровує), `Sweep Analysis` (3 рівномірні проходи по 3–5 с для пошуку проблемних зон) або `Identify Pot` (крайні точки + середина для опору й характеристики).
+- Для `Calibration` від'єднайте потенціометр, підключіть резистор `4.7`, `10`, `22` або `47 kΩ` між пінами `6`+`7` (з'єднаними) та піном `8` і зафіксуйте значення; зберігається у `/ext/apps_data/gbhobbytech_pot_tester/calibration.bin`.
 
 ## Примітки пакету
 
@@ -38,7 +43,11 @@ original: ["https://github.com/gbhobbytech/flipper-pot-tester", "https://github.
 
 ## Як отримати
 
-Попередньо встановлено у збірці Unleashed e. Щоб додати до стандартної збірки або збірки c, завантажте пакет Extra із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у збірці Unleashed <span class="ul-build-tag ul-build-e">e</span>. Щоб додати до **стандартної** збірки або збірки <span class="ul-build-tag ul-build-c">c</span>, завантажте пакет Extra із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

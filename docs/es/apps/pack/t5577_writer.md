@@ -17,6 +17,8 @@ original: ["https://github.com/zinongli/T5577_Raw_Writer", "https://github.com/x
 
 Escribe bloques de configuración y datos en bruto directamente en etiquetas RFID T5577 de 125 kHz.
 
+![Captura de pantalla de T5577 Raw Writer en Flipper Zero](/pack/screens/t5577_writer.png)
+
 | | |
 |---|---|
 | **Paquete** | Paquete Extra |
@@ -28,12 +30,19 @@ Escribe bloques de configuración y datos en bruto directamente en etiquetas RFI
 
 ## Cómo usarla
 
-- Abre `Apps → RFID → T5577 Raw Writer` y elige `Config` para fijar bloques de configuración y datos en crudo de T5577, o `Load` para cargar un preajuste guardado.
-- Acerca una etiqueta T5577 de 125 kHz a la parte trasera del Flipper Zero y selecciona `Write`, o elige `Save` para conservar la disposición de bloques.
+<p class="ul-pack-manual-src">Instrucciones resumidas de la <a href="https://github.com/zinongli/T5577_Raw_Writer" target="_blank" rel="noopener">documentación original</a>.</p>
+
+- Abre `Apps → RFID → T5577 Raw Writer` y elige `Config` para fijar modulación, reloj RF, número de bloques y datos, o `Load` para cargar un archivo `.t5577`.
+- Apoya una etiqueta T5577 de 125 kHz contra la parte trasera del Flipper y selecciona `Write`, o elige `Save` para guardar la configuración.
+- Nota: la configuración `.t5577` se lee únicamente de los datos del Bloque 0; editar etiquetas de texto (`Modulation`, `RF Clock`, `Number of User Blocks`) en el archivo no tiene efecto.
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación e de Unleashed. Para añadirla a una compilación estándar o c, descarga el paquete Extra desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación <span class="ul-build-tag ul-build-e">e</span> de Unleashed. Para añadirla a una compilación **estándar** o <span class="ul-build-tag ul-build-c">c</span>, descarga el paquete Extra desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

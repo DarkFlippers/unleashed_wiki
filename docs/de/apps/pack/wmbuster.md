@@ -17,6 +17,8 @@ original: ["https://github.com/i12bp8/wmbuster", "https://github.com/xMasterX/al
 
 EU-wM-Bus-Empfänger: T1/C1/T+C/S1, AES-128 Modus 5, OMS DIF/VIF, Herstellertreiber. Nur Empfang (RX-only).
 
+![wM-Buster-Screenshot auf dem Flipper Zero](/pack/screens/wmbuster.png)
+
 | | |
 |---|---|
 | **Pack** | Extra-Pack |
@@ -29,13 +31,21 @@ EU-wM-Bus-Empfänger: T1/C1/T+C/S1, AES-128 Modus 5, OMS DIF/VIF, Herstellertrei
 
 ## Verwendung
 
-- Öffne `Apps → Sub-GHz → Sensors → wM-Buster`, stelle `Mode` (T1/C1/T+C/S1), `Filter`, `Sort by` und `Module` unter `Settings` ein und starte `Scan` (nur Empfang).
-- Füge AES-128-Mode-5-Schlüssel unter `Keys` hinzu und aktiviere `Log to SD`, um Mitschnitte unter `/ext/apps_data/wmbuster` zu speichern.
-- Optional kannst du ein externes Funkmodul über `SPI (A7 MOSI / A6 MISO / B3 SCK / A4 CS)` mit `5V GPIO (pin 1)` anschließen.
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/i12bp8/wmbuster" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Öffne `Apps → Sub-GHz → Sensors → wM-Buster`, um passiv auf 868-MHz-EU-Wireless-M-Bus-Verbrauchszähler zu lauschen (rein RX; nur für eigene Zähler verwenden).
+- Konfiguriere `Mode` (Standard `T+C` dekodiert T1 und C1, oder `T1`/`C1`/`S1`), `Filter`, `Sort by` und `Module` unter `Settings` und starte dann `Scan`.
+- Wähle einen beliebigen Zähler in der RSSI-/Paketliste, um geparste EN-13757-3-Werte, Roh-Hex und Frame-Statistiken anzuzeigen.
+- Füge AES-128-Mode-5-Schlüssel unter `Keys` hinzu (oder lege `keys.csv` auf der SD-Karte ab) und aktiviere `Log to SD`, um Telegramme unter `/ext/apps_data/wmbuster/` für `wmbusmeters`/`rtl_433` zu sichern.
+- Ein optionaler externer CC1101 wird über `SPI` (`A7` MOSI, `A6` MISO, `B3` SCK, `A4` CS) und `5V` (`pin 1`) angeschlossen.
 
 ## Bezug & Installation
 
-Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder <span class="ul-build-tag ul-build-c">c</span>-Build hinzuzufügen, das Extra-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

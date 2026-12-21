@@ -17,6 +17,8 @@ original: ["https://github.com/kamylwnb/24cxxprog", "https://github.com/xMasterX
 
 Programador de EEPROM 24Cxx por I2C con opciones de lectura, escritura, borrado y volcado/restauración.
 
+![Captura de pantalla de 24Cxx Programmer en Flipper Zero](/pack/screens/24cxxprog.png)
+
 | | |
 |---|---|
 | **Paquete** | Paquete Extra |
@@ -29,12 +31,20 @@ Programador de EEPROM 24Cxx por I2C con opciones de lectura, escritura, borrado 
 
 ## Cómo usarla
 
-- Conecta un chip EEPROM I2C 24Cxx a `C0` (`SCL`), `C1` (`SDA`), `3.3V` y `GND` del Flipper.
-- Abre `Apps → GPIO → Programmers → 24Cxx Programmer` para leer, escribir, borrar, volcar o restaurar archivos `.bin` y `.rom` en `/ext/24cxxprog`.
+<p class="ul-pack-manual-src">Instrucciones resumidas de la <a href="https://github.com/kamylwnb/24cxxprog" target="_blank" rel="noopener">documentación original</a>.</p>
+
+- Conecta un chip EEPROM I2C 24Cxx al Flipper en `C0` (`SCL`), `C1` (`SDA`), `3.3V` y `GND`.
+- Abre `Apps → GPIO → Programmers → 24Cxx Programmer` para leer (visor hexadecimal desplazable), escribir en direcciones específicas o borrar por byte, página o chip completo.
+- Vuelca o restaura copias de seguridad `.bin` y `.rom` en `/ext/24cxxprog` con indicador de progreso en vivo.
+- Configura la dirección I2C (`0x50`–`0x57`), tamaño de memoria automático/manual (`1KB`–`64KB`+) y tamaño de página (`8`–`256` bytes); los ajustes se conservan entre sesiones.
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación e de Unleashed. Para añadirla a una compilación estándar o c, descarga el paquete Extra desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación <span class="ul-build-tag ul-build-e">e</span> de Unleashed. Para añadirla a una compilación **estándar** o <span class="ul-build-tag ul-build-c">c</span>, descarga el paquete Extra desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

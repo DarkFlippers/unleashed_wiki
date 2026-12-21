@@ -17,6 +17,8 @@ original: ["https://github.com/armixz/Flipper-Zero-The-C-Programming-Language", 
 
 Knjiga The C Programming Language, izdanje za Flipper Zero (Brian W. Kernighan, Dennis M. Ritchie).
 
+![Snimka zaslona aplikacije The C Prog. Language na Flipper Zero](/pack/screens/c_book.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Extra |
@@ -33,7 +35,11 @@ Knjiga The C Programming Language, izdanje za Flipper Zero (Brian W. Kernighan, 
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

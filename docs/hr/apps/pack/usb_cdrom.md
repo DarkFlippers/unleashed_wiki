@@ -28,12 +28,20 @@ Emulira USB CD/DVD-ROM pogon iz .iso slika na SD kartici.
 
 ## Kako koristiti
 
-- Spremite `.iso` slike diskova na SD karticu, spojite Flipper Zero putem USB-a i otvorite `Apps → USB → USB CD-ROM`.
-- Prema potrebi odaberite `Disc type` i izaberite `Insert disc` za montiranje `.iso` slike kao USB CD/DVD-ROM pogona.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/piersroberts/flippercd" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Postavite obične `.iso` slike s veličinom sektora 2048 bajtova manje od 4 GB na SD karticu (`.bin`/`.cue`, `.nrg`, `.mdf` i audio CD-ovi nisu podržani).
+- Otvorite `Apps → USB → USB CD-ROM`, po želji promijenite `Disc type` (slike >912 MB zadano koriste DVD-ROM), odaberite `Insert disc` i spojite putem USB-a.
+- Pritisnite `OK` za izbacivanje (ili držite `OK` za prisilno izbacivanje kada je `Locked` od BIOS-a/DOS-a), ponovno pritisnite `OK` za zamjenu `.iso` datoteka u hodu i pritisnite `Back` za odspajanje.
+- Za pokretanje računala najprije odaberite `.iso`, spojite izravno na stražnji USB priključak (bez čvorišta) i u izborniku pokretanja izaberite `USB CDROM` ili `USB CD/DVD`.
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

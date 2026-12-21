@@ -17,6 +17,8 @@ original: ["https://github.com/nmatt0/telecrane-contol", "https://github.com/xMa
 
 Šalje krivotvorene okvire daljinskim upravljačima dizalica tipa Telecrane (2FSK, 848,93 / 850,92 MHz).
 
+![Snimka zaslona aplikacije Telecrane Control na Flipper Zero](/pack/screens/crane_remote.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Extra |
@@ -27,12 +29,20 @@ original: ["https://github.com/nmatt0/telecrane-contol", "https://github.com/xMa
 
 ## Kako koristiti
 
-- Otvorite `Apps → Sub-GHz → Telecrane Control` i odaberite `Sniff RC` za snimanje daljinskog upravljača ili `New RC from Serial` za ručnu izradu.
-- Odaberite spremljeni profil pod `My RCs` za slanje 2FSK okvira (848.93/850.92 MHz); profili se spremaju u `/ext/apps_data/crane_remote` (`5V GPIO (pin 1)` podržan).
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/nmatt0/telecrane-contol" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Otvorite `Apps → Sub-GHz → Telecrane Control` i odaberite `Sniff RC` (pretražuje kanale za hvatanje serijskog broja aktivnog daljinskog upravljača), `New RC from Serial` ili `My RCs`.
+- Format serijskog broja je `C` + heksadecimalna znamenka kanala (`C0`–`CF`) + 6 decimalnih znamenki za 3 ID bajta (npr. `C8123456` = ch8); `ch8` (`848.934 MHz`) i `ch9` (`850.918 MHz`) provjereni su u eteru (koraci od `1.9843 MHz`).
+- U `My RCs` držite `OK` na naredbi (`start`, `stop`, `up`, `down`, `north`, `south`, `east`, `west`, `aux 1-4`) za 2FSK odašiljanje dok držite tipku; otpuštanje šalje kratki završni signal mirovanja (osim za `STOP`).
+- Spremljeni daljinski upravljači čuvaju se u `/ext/apps_data/crane_remote` uz zapise `debug.log` po sesiji; podržan je `5V GPIO` (pin 1) za vanjske RF module.
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

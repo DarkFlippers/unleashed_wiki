@@ -28,9 +28,12 @@ Liest RFID-/NFC-Tags aus und tippt deren UIDs per USB oder Bluetooth als HID-Tas
 
 ## Verwendung
 
-- Öffne `Apps → Tools → Flipper Wedge`, wechsle zu `Settings` und wähle `Output:` (USB oder Bluetooth über `Pair Bluetooth...`) sowie `KB Layout:`.
-- Wähle einen der 5 Scan-Modi (`Start Mode:`) und halte einen NFC- oder RFID-Tag an den Flipper, um dessen UID oder NDEF-Text als HID-Tastatureingabe einzutippen.
-- Passe `Byte Delimiter:`, `Append Enter:`, `NDEF Max Len:` und `Log to SD:` an (Logs liegen in `/ext/apps_data/flipper_wedge/scan_log.txt`, Layouts in `layouts/`).
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/DangerousThings/flipper-wedge" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Öffne `Apps → Tools → Flipper Wedge`, gehe in `Settings` und wähle `Output:` (USB-HID, Bluetooth via `Pair Bluetooth...` oder gleichzeitige Dual-Ausgabe) sowie das internationale `KB Layout:` (aus `layouts/`).
+- Wähle eine der 5 `Start Mode:`-Optionen (`NFC Only`, `RFID Only`, `NDEF Mode`, `NFC + RFID` oder `RFID + NFC`) und halte einen Tag an, um dessen UID oder NDEF-Textdatensatz einzutippen.
+- Unterstützt `125 kHz` RFID (EM4100, HID Prox, Indala) und `13.56 MHz` NFC (ISO14443A/B, MIFARE Classic/Ultralight, NTAG, NDEF Typ 2/4/5).
+- Konfiguriere `Byte Delimiter:` (Leerzeichen, Doppelpunkt, Bindestrich, keiner), `Append Enter:`, `NDEF Max Len:` (`250`/`500`/`1000`), Vibrationsstärke und `Log to SD:` (`/ext/apps_data/flipper_wedge/scan_log.txt`).
 
 ## Pack-Hinweise
 
@@ -38,7 +41,11 @@ NFC-/RFID-Tags lesen und UIDs als HID-Tastatur über USB oder BT eingeben.
 
 ## Bezug & Installation
 
-Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder <span class="ul-build-tag ul-build-c">c</span>-Build hinzuzufügen, das Extra-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

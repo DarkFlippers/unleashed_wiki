@@ -17,6 +17,8 @@ original: ["https://github.com/Next-Flip/Momentum-Apps/tree/dev/ble_spam", "http
 
 Inonda di pacchetti advertisement BLE per generare popup e notifiche indesiderate.
 
+![Screenshot di BLE Spam su Flipper Zero](/pack/screens/ble_spam.png)
+
 | | |
 |---|---|
 | **Pacchetto** | Pacchetto Base |
@@ -34,7 +36,11 @@ Inonda di pacchetti advertisement BLE per generare popup e notifiche indesiderat
 
 ## Come ottenerla
 
-Preinstallata nella build predefinita di Unleashed e nella build e. Per installarla separatamente, scarica il pacchetto Base dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build **predefinita** di Unleashed e nella build <span class="ul-build-tag ul-build-e">e</span>. Per installarla separatamente, scarica il pacchetto Base dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

@@ -17,6 +17,8 @@ original: ["https://github.com/jean-edouard/drifter", "https://github.com/xMaste
 
 Steuere ein Boot durch einen kurvigen Flusslauf und weiche in diesem Arcade-Spiel Hindernissen aus.
 
+![Drifter-Screenshot auf dem Flipper Zero](/pack/screens/drifter.png)
+
 | | |
 |---|---|
 | **Pack** | Extra-Pack |
@@ -29,13 +31,19 @@ Steuere ein Boot durch einen kurvigen Flusslauf und weiche in diesem Arcade-Spie
 
 ## Verwendung
 
-- Öffne `Apps → Games → Arcade → Drifter`.
-- Steuere dein Boot mit dem Steuerkreuz den kurvigen Fluss hinab und weiche Hindernissen aus; drücke `Back` zum Beenden.
-- Highscores werden in `/ext/apps_data/drifter/highscore` gespeichert.
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/jean-edouard/drifter" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Öffne `Apps → Games → Arcade → Drifter`, um dein Boot den kurvigen Fluss hinunterzusteuern.
+- Steuerung: Halte `Left`/`Right` zum Driften (längeres Halten bewirkt stärkeren Drift), drücke `OK` nach einem Crash für ein neues Spiel und `Back` zum Beenden.
+- Dein Punktemultiplikator steigt kontinuierlich, solange keine Taste gedrückt ist; Highscores werden in `/ext/apps_data/drifter/highscore` gespeichert.
 
 ## Bezug & Installation
 
-Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder <span class="ul-build-tag ul-build-c">c</span>-Build hinzuzufügen, das Extra-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

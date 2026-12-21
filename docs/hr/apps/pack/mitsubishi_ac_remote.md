@@ -17,6 +17,8 @@ original: ["https://github.com/achistyakov/flipperzero-mitsubishi-ac-remote", "h
 
 Infracrveni daljinski upravljač za klima-uređaje s Mitsubishi (Full) protokolom.
 
+![Snimka zaslona aplikacije Mitsubishi (Full) na Flipper Zero](/pack/screens/mitsubishi_ac_remote.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Extra |
@@ -35,7 +37,11 @@ Infracrveni daljinski upravljač za klima-uređaje s Mitsubishi (Full) protokolo
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

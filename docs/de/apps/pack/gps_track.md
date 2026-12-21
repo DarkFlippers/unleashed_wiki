@@ -17,6 +17,8 @@ original: ["https://github.com/xumbax/GPS-Track", "https://github.com/xMasterX/a
 
 GPS-NMEA-Tracker mit Breadcrumb-Navigation.
 
+![GPS Track-Screenshot auf dem Flipper Zero](/pack/screens/gps_track.png)
+
 | | |
 |---|---|
 | **Pack** | Extra-Pack |
@@ -29,12 +31,20 @@ GPS-NMEA-Tracker mit Breadcrumb-Navigation.
 
 ## Verwendung
 
-- Verbinde einen externen NMEA-GPS-Empfänger mit Flipper-UART (`TX` 13 / `RX` 14) und 5V (Pin 1).
-- Öffne `Apps → GPIO → GPS → GPS Track`, um Live-GPS-Positionen anzuzeigen und der Brotkrumen-Navigation zu folgen; Daten werden unter `/ext/apps_data` gespeichert.
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/xumbax/GPS-Track" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Verbinde ein NMEA-0183-GPS-Modul mit Flipper-GPIO: `VCC` → Pin `9` (`3.3V`), `GND` → Pin `11`, GPS `TX` → Pin `14` (`RX`) und optional GPS `RX` → Pin `13` (`TX`).
+- Öffne `Apps → GPIO → GPS → GPS Track` für Koordinaten, Geschwindigkeit, Kurs, Höhe, Satelliten und Ortszeit; die LED blinkt rot (kein Signal), blau (Signal, kein Fix) oder grün (Fix).
+- Nutze `Breadcrumbs (CRUMBS)` für automatisches Logging (1 Min. nach Fix, dann alle 10 Min. / ≥50 m) und Rückführung per Pfeil + LED (grün <15°, gelb/cyan 15–45°, magenta/blau 45–90°, rot >90°).
+- Unterstützt Flächenmessung (bis zu 30 adaptive Eckpunkte in v2.0) oder NMEA-Dump-Diagnose (v1.0); Daten werden unter `/ext/apps_data` gespeichert.
 
 ## Bezug & Installation
 
-Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder <span class="ul-build-tag ul-build-c">c</span>-Build hinzuzufügen, das Extra-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

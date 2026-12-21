@@ -17,6 +17,8 @@ original: ["https://github.com/kbembedded/Flipper-Zero-Game-Boy-Pokemon-Trading"
 
 Scambio Pokémon da Flipper Zero a Game Boy; supporta i giochi non giapponesi di Generazione I e II.
 
+![Screenshot di Pokemon Trade Tool su Flipper Zero](/pack/screens/pokemon.png)
+
 | | |
 |---|---|
 | **Pacchetto** | Pacchetto Extra |
@@ -28,9 +30,12 @@ Scambio Pokémon da Flipper Zero a Game Boy; supporta i giochi non giapponesi di
 
 ## Come usarla
 
-- Collega un cavo link Game Boy ai pin GPIO configurabili di Flipper e assegna `SI`/`SO` in `Select EXT Pinout`.
-- Apri `Apps → GPIO → Pokemon Trade Tool`, scegli `Gen I (R/B/Y non-JPN)` o `Gen II (G/S/C non-JPN)` e imposta `Select Types`, `Select Moves` e genere.
-- Scegli `Trade PKMN` per effettuare lo scambio con il Game Boy, oppure `Reset Connection` se il collegamento va riavviato.
+<p class="ul-pack-manual-src">Note d'uso riassunte dalla <a href="https://github.com/kbembedded/Flipper-Zero-Game-Boy-Pokemon-Trading" target="_blank" rel="noopener">documentazione originale</a>.</p>
+
+- Collega un cavo link Game Boy Color (o un modulo GB Link) ai GPIO di Flipper e assegna `SI`/`SO` in `Select EXT Pinout`.
+- Apri `Apps → GPIO → Pokemon Trade Tool` e seleziona `Gen I (R/B/Y non-JPN)` o `Gen II (G/S/C non-JPN)`: NON scambiare con cartucce giapponesi, perché rischia di corrompere o cancellare i salvataggi.
+- Personalizza Pokémon, soprannome, livello, mosse, EV/IV, nome/ID allenatore, tipi Gen I oppure strumento tenuto, cromatico, genere, Pokérus e forma Unown di Gen II.
+- Avvia `Trade PKMN` (i Pokémon scambiati restano nella memoria di Flipper così puoi uscire, modificarli e riscambiarli) oppure usa `Reset Connection` per riavviare il collegamento.
 
 ## Note del pacchetto
 
@@ -38,7 +43,11 @@ Aggiornamenti di R4g3D.
 
 ## Come ottenerla
 
-Preinstallata nella build e di Unleashed. Per aggiungerla a una build predefinita o c, scarica il pacchetto Extra dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build <span class="ul-build-tag ul-build-e">e</span> di Unleashed. Per aggiungerla a una build **predefinita** o <span class="ul-build-tag ul-build-c">c</span>, scarica il pacchetto Extra dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

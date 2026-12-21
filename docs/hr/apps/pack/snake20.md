@@ -31,13 +31,20 @@ Napredna igra Zmija (prerada izvorne igre Snake).
 
 ## Kako koristiti
 
-- Otvorite `Apps → Games → Arcade → Snake 2.0` i vodite zmiju pomoću D-pada prema jabukama.
-- Držite strelicu smjera za ubrzanje, po potrebi pauzirajte usred igre i pratite traku dovršenosti.
-- Podaci spremanja čuvaju se u `/ext/apps_data/snake20/snake2.save`.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/Willzvul/Snake_2.0" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Otvorite `Apps → Games → Arcade → Snake 2.0` i upravljajte zmijom pomoću D-pada skupljajući jabuke uz praćenje vremena i trake napretka `%`.
+- Držite smjer kretanja za ubrzanje, držite suprotnu strelicu za kočenje ili pauzirajte usred igre.
+- Uključite način Endless za nastavak igranja čak i nakon sudara s repom ili rubom.
+- Napredak se automatski sprema pri izlazu i nastavlja pri pokretanju putem `/ext/apps_data/snake20/snake2.save`.
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

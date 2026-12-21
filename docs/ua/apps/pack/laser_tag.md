@@ -17,6 +17,8 @@ original: ["https://github.com/RocketGod-Git/Flipper-Zero-Laser-Tag", "https://g
 
 Гра в лазертаг для Flipper Zero.
 
+![Скриншот Laser Tag на Flipper Zero](/pack/screens/laser_tag.png)
+
 | | |
 |---|---|
 | **Пакет** | Extra Pack |
@@ -29,8 +31,12 @@ original: ["https://github.com/RocketGod-Git/Flipper-Zero-Laser-Tag", "https://g
 
 ## Як користуватися
 
-- Відкрийте `Apps → Games → Arcade → Laser Tag` на всіх Flipper Zero учасників (використовує ІЧ; підтримує зовнішнє GPIO-обладнання на 5V пін 1 / `A7` пін 2).
-- Наведіть ІЧ-трансивер на суперників і натисніть `OK` для пострілу; натисніть `Back` для виходу.
+<p class="ul-pack-manual-src">Коротку інструкцію складено за <a href="https://github.com/RocketGod-Git/Flipper-Zero-Laser-Tag" target="_blank" rel="noopener">оригінальною документацією</a>.</p>
+
+- Відкрийте `Apps → Games → Arcade → Laser Tag` на Flipper учасників і натискайте `Left`/`Right`, щоб вибрати червону або синю команду.
+- Спрямуйте ІЧ-трансивер на суперників і натискайте `OK` для пострілу, `Down` для перезаряджання, коли закінчаться набої, та `Back` для виходу.
+- Підключайте на гарячу зовнішній ІЧ-бластер GPIO (наприклад, Rabbit Labs Masta-Blasta на `5V` пін 1 / `A7` пін 2) у будь-який момент гри, щоб змінити зброю.
+- Скануйте RFID-бонуси боєприпасів `T5577`/`EM4100`: `13 37 00 FD 0A` (універсальний), `13 37 A1 FD 0A` (Червоні) або `13 37 B2 FD 0A` (Сині) — змініть останній байт, щоб задати кількість поповнення.
 
 ## Примітки пакету
 
@@ -38,7 +44,11 @@ original: ["https://github.com/RocketGod-Git/Flipper-Zero-Laser-Tag", "https://g
 
 ## Як отримати
 
-Попередньо встановлено у збірці Unleashed e. Щоб додати до стандартної збірки або збірки c, завантажте пакет Extra із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у збірці Unleashed <span class="ul-build-tag ul-build-e">e</span>. Щоб додати до **стандартної** збірки або збірки <span class="ul-build-tag ul-build-c">c</span>, завантажте пакет Extra із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

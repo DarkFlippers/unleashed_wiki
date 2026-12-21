@@ -17,6 +17,8 @@ original: ["https://github.com/apfxtech/FlipperATM", "https://github.com/xMaster
 
 ATM music player from Arduventure.
 
+![ATM player screenshot on Flipper Zero](/pack/screens/atm.png)
+
 | | |
 |---|---|
 | **Pack** | Extra Pack |
@@ -29,12 +31,20 @@ ATM music player from Arduventure.
 
 ## How to use
 
-- Open `Apps → Media → Players → ATM player` to play the Arduventure ATM chiptune music.
+<p class="ul-pack-manual-src">Usage notes distilled from the <a href="https://github.com/apfxtech/FlipperATM" target="_blank" rel="noopener">upstream documentation</a>.</p>
+
+- Open `Apps → Media → Players → ATM player` to play 4-channel ATMsynth chiptune tracks.
+- Place `.atm` text DSL track files in `/ext/apps_assets/ATM/`; the player compiles them into ATM bytecode on load.
+- Track syntax uses `ATM1`, optional `NAME`, `ENTRY a b c d`, `TRACK ... ENDTRACK`, and `END` (with `#` comments, `NOTE 0..63`, `DELAY`, loops, tempo/volume/vibrato, and `DB` raw bytes).
 - Use the D-pad and `OK` to control playback and press `Back` to exit.
 
 ## How to get it
 
-Preinstalled in the Unleashed e build. To add it to a default or c build, download the Extra pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the Unleashed <span class="ul-build-tag ul-build-e">e</span> build. To add it to a **default** or <span class="ul-build-tag ul-build-c">c</span> build, download the Extra pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

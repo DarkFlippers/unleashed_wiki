@@ -17,6 +17,8 @@ original: ["https://github.com/mtoolstec/fz-uhf-expansion", "https://github.com/
 
 Зчитувач інвентаризації UHF RFID через GPIO UART.
 
+![Скриншот UHF Expansion на Flipper Zero](/pack/screens/uhf_expansion.png)
+
 | | |
 |---|---|
 | **Пакет** | Extra Pack |
@@ -29,9 +31,12 @@ original: ["https://github.com/mtoolstec/fz-uhf-expansion", "https://github.com/
 
 ## Як користуватися
 
-- Підключіть плату розширення MTools UHF до UART Flipper (`TX` 13 / `RX` 14) та пінів керування `A7` (пін 2) і `C0` (пін 16).
-- Відкрийте `Apps → GPIO → UHF → UHF Expansion`, щоб виконувати сканування інвентарю, фільтрувати EPC, читати/записувати пам'ять міток і задавати регіональні пресети (FCC, ETSI, CHN, власні).
-- Збережені бібліотеки міток зберігаються у `/ext/apps_data/uhf_expansion/`.
+<p class="ul-pack-manual-src">Коротку інструкцію складено за <a href="https://github.com/mtoolstec/fz-uhf-expansion" target="_blank" rel="noopener">оригінальною документацією</a>.</p>
+
+- Підключіть UHF-модуль MTools через USART (115200 бод): `pin 13` (`TX`)→`RX`, `pin 14` (`RX`)→`TX`, `pin 16` (`C0`)→активний низький `RST`, `3.3V`→`VCC`, `pin 18` (`GND`)→`GND`.
+- Відкрийте `Apps → GPIO → UHF → UHF Expansion` для `Inventory Scan` (включно з мітками без EPC через TID), `TID Decoder`, `EPC Fuzzing` і `EPC ASCII` (12-символьний редактор 96-бітного EPC).
+- Використовуйте `EPC Filter`, щоб подавати сигнал і показувати регістронезалежні збіги ASCII (`Back` редагує фільтр, `Right` перемикає режим лише списку) та вибірково читати/записувати банки EPC, TID або User.
+- Налаштуйте регіональні пресети (`FCC`, `ETSI`, `CHN`, власний) і RF-потужність `0`–`20 dBm`; збережені бібліотеки міток містяться в `/ext/apps_data/uhf_expansion/`.
 
 ## Примітки пакету
 
@@ -39,7 +44,11 @@ original: ["https://github.com/mtoolstec/fz-uhf-expansion", "https://github.com/
 
 ## Як отримати
 
-Попередньо встановлено у збірці Unleashed e. Щоб додати до стандартної збірки або збірки c, завантажте пакет Extra із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у збірці Unleashed <span class="ul-build-tag ul-build-e">e</span>. Щоб додати до **стандартної** збірки або збірки <span class="ul-build-tag ul-build-c">c</span>, завантажте пакет Extra із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

@@ -17,6 +17,8 @@ original: ["https://github.com/wh00hw/Coffee-EEPROM-FAP", "https://github.com/xM
 
 Legge e modifica i chip di memoria EEPROM di macchine da caffè ed espresso compatibili via GPIO.
 
+![Screenshot di Coffee EEPROM su Flipper Zero](/pack/screens/coffee_eeprom.png)
+
 | | |
 |---|---|
 | **Pacchetto** | Pacchetto Extra |
@@ -28,13 +30,20 @@ Legge e modifica i chip di memoria EEPROM di macchine da caffè ed espresso comp
 
 ## Come usarla
 
-- Collega il chip EEPROM della macchina da caffè target ai pin I2C di Flipper (`C0` SCL / `C1` SDA).
-- Apri `Apps → GPIO → Programmers → Coffee EEPROM` per leggere, modificare e scrivere il contenuto del chip.
-- I dump `.bin` dell'EEPROM vengono salvati in `/ext/apps_data/coffee_eeprom/Dump`.
+<p class="ul-pack-manual-src">Note d'uso riassunte dalla <a href="https://github.com/wh00hw/Coffee-EEPROM-FAP" target="_blank" rel="noopener">documentazione originale</a>.</p>
+
+- Collega l'EEPROM della macchina del caffè ai GPIO di Flipper: `SDA` → pin 15 (`C1`), `SCL` → pin 16 (`C0`), `VCC` (`3.3V`) → pin 9, `GND` → pin 18, con due resistenze di pull-up da `4.7kΩ` (`SDA`→`VCC` e `SCL`→`VCC`).
+- Apri `Apps → GPIO → Programmers → Coffee EEPROM` per leggere il saldo crediti corrente all'avvio.
+- Controlli: premi `Left` per caricare un dump `.bin` dallo storage, `Right` per salvare il dump `.bin` dell'EEPROM in `/ext/apps_data/coffee_eeprom/Dump` e tieni premuto `OK` per entrare nell'editor del credito.
+- Nell'editor del credito usa `Left`/`Right` per spostare il cursore delle cifre e `Up`/`Down` per impostare il valore (da `0.01` a `655.35`).
 
 ## Come ottenerla
 
-Preinstallata nella build e di Unleashed. Per aggiungerla a una build predefinita o c, scarica il pacchetto Extra dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build <span class="ul-build-tag ul-build-e">e</span> di Unleashed. Per aggiungerla a una build **predefinita** o <span class="ul-build-tag ul-build-c">c</span>, scarica il pacchetto Extra dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

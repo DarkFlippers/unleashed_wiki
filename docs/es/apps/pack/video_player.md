@@ -17,6 +17,8 @@ original: ["https://github.com/LTVA1/flipper_video_player", "https://github.com/
 
 Aplicación que reproduce vídeo con sonido en Flipper Zero.
 
+![Captura de pantalla de Video Player en Flipper Zero](/pack/screens/video_player.png)
+
 | | |
 |---|---|
 | **Paquete** | Paquete Extra |
@@ -38,7 +40,11 @@ Aplicación que reproduce vídeo con sonido en Flipper Zero.
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación e de Unleashed. Para añadirla a una compilación estándar o c, descarga el paquete Extra desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación <span class="ul-build-tag ul-build-e">e</span> de Unleashed. Para añadirla a una compilación **estándar** o <span class="ul-build-tag ul-build-c">c</span>, descarga el paquete Extra desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

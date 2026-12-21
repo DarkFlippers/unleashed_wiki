@@ -17,6 +17,8 @@ original: ["https://github.com/Play2BReal/NFC-Login", "https://github.com/xMaste
 
 Вхід у систему на ПК за NFC-міткою через USB HID або BLE HID.
 
+![Скриншот NFC Login на Flipper Zero](/pack/screens/nfc_login.png)
+
 | | |
 |---|---|
 | **Пакет** | Extra Pack |
@@ -28,13 +30,20 @@ original: ["https://github.com/Play2BReal/NFC-Login", "https://github.com/xMaste
 
 ## Як користуватися
 
-- Підключіть Flipper Zero до комп'ютера через USB HID або BLE HID, а потім відкрийте `Apps → NFC → NFC Login`.
-- Використовуйте `Add NFC Card` для реєстрації мітки, переглядайте записи в `List Cards` і виберіть `Start Scan` для автентифікації після прикладання зареєстрованої мітки.
-- Налаштуйте поведінку в `Settings`; `.kl`-розкладки клавіатури завантажуються з `/ext/badusb/assets/layouts`, а дані застосунку зберігаються в `/ext/apps_data/nfc_login`.
+<p class="ul-pack-manual-src">Коротку інструкцію складено за <a href="https://github.com/Play2BReal/NFC-Login" target="_blank" rel="noopener">оригінальною документацією</a>.</p>
+
+- Підключіть Flipper до комп'ютера через USB HID або BLE HID і відкрийте `Apps → NFC → NFC Login` (перший запуск пропонує опціональний пароль AES-256-CBC, прив'язаний до захищеного анклава Flipper).
+- Виберіть `Add NFC Card` (або імпортуйте з `.nfc`), назвіть запис, прикладіть мітку та задайте пароль; керуйте збереженими записами в `List Cards` (зберігаються у `/ext/apps_data/nfc_login`).
+- Виберіть `Start Scan` і прикладайте зареєстровану мітку для автовведення пароля; натисніть `Back`, щоб зупинити сканування.
+- У `Settings` перемикайте режим USB/BLE, налаштовуйте затримки, натискання Enter, розкладки `.kl` (`/ext/badusb/assets/layouts`) або `Active Scan` (`ON` тримає поле постійно активним; `OFF` вимагає натискання `OK` для кожного сканування).
 
 ## Як отримати
 
-Попередньо встановлено у збірці Unleashed e. Щоб додати до стандартної збірки або збірки c, завантажте пакет Extra із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у збірці Unleashed <span class="ul-build-tag ul-build-e">e</span>. Щоб додати до **стандартної** збірки або збірки <span class="ul-build-tag ul-build-c">c</span>, завантажте пакет Extra із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

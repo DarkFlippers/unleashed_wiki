@@ -31,13 +31,19 @@ A zen-puzzle game for FlipperZero, puzzle made on GlobalGameJam23 (theme: Roots)
 
 ## How to use
 
-- Open `Apps → Games → Simulation → Roots of Life` to begin the zen root-growing puzzle.
-- Use the D-pad and `OK` to interact with tiles and solve each stage at your own pace.
-- Press `Back` to exit.
+<p class="ul-pack-manual-src">Usage notes distilled from the <a href="https://github.com/Xorboo/root-of-life" target="_blank" rel="noopener">upstream documentation</a>.</p>
+
+- Open `Apps → Games → Simulation → Roots of Life` and press `OK` to start the root-growing zen puzzle.
+- Move 3×3 root pieces with the D-pad (`✔️` or `❌` at top-right shows valid connection) and collect spinning water dots for bonus points.
+- Press `OK` to place a valid piece or reroll an unplaceable piece (rerolls are limited and running out ends the game); press `Back` to quit.
 
 ## How to get it
 
-Preinstalled in the Unleashed e build. To add it to a default or c build, download the Extra pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the Unleashed <span class="ul-build-tag ul-build-e">e</span> build. To add it to a **default** or <span class="ul-build-tag ul-build-c">c</span> build, download the Extra pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

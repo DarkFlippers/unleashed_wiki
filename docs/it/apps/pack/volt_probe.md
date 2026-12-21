@@ -17,6 +17,8 @@ original: ["https://github.com/Leeak82/Volt-Probe", "https://github.com/xMasterX
 
 Voltmetro, tester fusibili e sonda di alimentazione per i GPIO di Flipper Zero. ADC 0–2,048 V diretto, x6/x11 con partitore esterno. Il test fusibili rileva solo la presenza di tensione, non gli ohm. Testato su hardware reale.
 
+![Screenshot di Volt Probe su Flipper Zero](/pack/screens/volt_probe.png)
+
 | | |
 |---|---|
 | **Pacchetto** | Pacchetto Extra |
@@ -29,8 +31,13 @@ Voltmetro, tester fusibili e sonda di alimentazione per i GPIO di Flipper Zero. 
 
 ## Come usarla
 
-- Apri `Apps → GPIO → Testers → Volt Probe` e leggi prima `Wiring & Safety` (l'ADC supporta 0–2.048V diretti, oppure x6/x11 tramite partitore esterno).
-- Seleziona `Voltmeter` per misurare tensioni, `Fuse Tester` per verificare la presenza di tensione (non ohm) o `Power Probe` per uscite 5V/3.3V/PB2.
+<p class="ul-pack-manual-src">Note d'uso riassunte dalla <a href="https://github.com/Leeak82/Volt-Probe" target="_blank" rel="noopener">documentazione originale</a>.</p>
+
+- Apri `Apps → GPIO → Testers → Volt Probe` e leggi prima `Wiring & Safety`; verifica su una sorgente nota (es. pila AA da 1.5 V su `x1` `PA7`) prima dell'uso su veicoli.
+- In `Voltmeter` usa `Up`/`Down` per scegliere il pin di misura (`PA7`/`2`, `PA6`/`3`, `PA4`/`4`, `PC3`/`7`, `PC1`/`15`, `PC0`/`16`), `Left`/`Right` per la portata e `OK` per bloccare la lettura.
+- Portate: `x1` diretta (`0`–`2.048 V`, non superare mai `3.3 V` su un pin), `x6` (partitore `10k`+`2k`, ~`12.29 V`), `x11` (`10k`+`1k`, ~`22.53 V`).
+- Per `Fuse Tester` (alimentazione SPENTA, fusibile isolato), collega `3V3` (`pin 9`) → `1k` → fusibile → `PA7` (`pin 2`) con pulldown `10k` verso `GND` (controllo tensione, non ohm).
+- Usa `Power Probe` solo per uscite a bassa corrente `5V`/`3.3V`/`PB2` (i pin 3.3V reggono max 20 mA; non pilotano motori o lampade).
 
 ## Note del pacchetto
 
@@ -38,7 +45,11 @@ Voltmetro GPIO (0–2,048 V diretto, partitore x6/x11), tester fusibili e sonda 
 
 ## Come ottenerla
 
-Preinstallata nella build e di Unleashed. Per aggiungerla a una build predefinita o c, scarica il pacchetto Extra dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build <span class="ul-build-tag ul-build-e">e</span> di Unleashed. Per aggiungerla a una build **predefinita** o <span class="ul-build-tag ul-build-c">c</span>, scarica il pacchetto Extra dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

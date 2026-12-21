@@ -17,6 +17,8 @@ original: ["https://github.com/arha/flipper-dcf77", "https://github.com/xMasterX
 
 Laboratorio emulatore di orologi radiocontrollati con DCF77, MSF, WWVB, JJY e altri, più numerose funzioni di debug.
 
+![Screenshot di DCF77 Transmitter su Flipper Zero](/pack/screens/dcf77.png)
+
 | | |
 |---|---|
 | **Pacchetto** | Pacchetto Extra |
@@ -29,13 +31,20 @@ Laboratorio emulatore di orologi radiocontrollati con DCF77, MSF, WWVB, JJY e al
 
 ## Come usarla
 
-- Apri `Apps → Tools → Clocks → DCF77 Transmitter`, scegli un segnale orario (`DCF77`, `WWVB`, `MSF`, `JJY`, `BPC`, `BSF` o `HBG`) in `Signal & LF` e premi `Start`.
-- Usa `Advanced` per configurare `Time warp` (pausa, inversione o velocità del tempo), `Tx Ratio` o una frequenza LF personalizzata (`20–200 kHz`).
-- Attiva le uscite `SubGHz` o `Debug` (GPIO banda base/RF configurabile, LED, buzzer); le impostazioni si salvano in `/ext/apps_data/dcf77`.
+<p class="ul-pack-manual-src">Note d'uso riassunte dalla <a href="https://github.com/arha/flipper-dcf77" target="_blank" rel="noopener">documentazione originale</a>.</p>
+
+- Apri `Apps → Tools → Clocks → DCF77 Transmitter`, scegli un protocollo (`DCF77`, `WWVB`, `MSF`, `JJY`, `BPC`, `BSF` o `HBG`) in `Signal & LF` e seleziona `Start`.
+- Usa `Advanced` per `Time warp` (pausa, inversione o scala minuti per secondo reale), `Tx Ratio` (frame `x/y` per simulare scarsa ricezione) o frequenza LF personalizzata (`20–200 kHz`).
+- La portata LF interna a `77.5 kHz` è molto bassa: prova `125 kHz` (frequenza di risonanza di Flipper) vicino all'orologio, oppure collega una barra di ferrite sintonizzata o un driver a transistor all'uscita RF GPIO.
+- Attiva `SubGHz` (udibile su una radio portatile) o le uscite `Debug` (baseband/RF GPIO configurabili, LED, buzzer); le impostazioni vengono salvate in `/ext/apps_data/dcf77`.
 
 ## Come ottenerla
 
-Preinstallata nella build e di Unleashed. Per aggiungerla a una build predefinita o c, scarica il pacchetto Extra dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build <span class="ul-build-tag ul-build-e">e</span> di Unleashed. Per aggiungerla a una build **predefinita** o <span class="ul-build-tag ul-build-c">c</span>, scarica il pacchetto Extra dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

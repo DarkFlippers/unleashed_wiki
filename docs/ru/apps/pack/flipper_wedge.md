@@ -28,9 +28,12 @@ original: ["https://github.com/DangerousThings/flipper-wedge", "https://github.c
 
 ## Как пользоваться
 
-- Откройте `Apps → Tools → Flipper Wedge`, зайдите в `Settings` и выберите `Output:` (USB или Bluetooth через `Pair Bluetooth...`), а также `KB Layout:`.
-- Выберите один из 5 режимов сканирования (`Start Mode:`) и приложите метку NFC или RFID, чтобы ввести её UID или NDEF-текст как с HID-клавиатуры.
-- Настройте `Byte Delimiter:`, `Append Enter:`, `NDEF Max Len:` и `Log to SD:` (логи сохраняются в `/ext/apps_data/flipper_wedge/scan_log.txt`; раскладки — в `layouts/`).
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/DangerousThings/flipper-wedge" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
+- Откройте `Apps → Tools → Flipper Wedge`, зайдите в `Settings` и выберите `Output:` (USB HID, Bluetooth через `Pair Bluetooth...` или одновременный двойной вывод), а также раскладку `KB Layout:` (из `layouts/`).
+- Выберите один из 5 режимов `Start Mode:` (`NFC Only`, `RFID Only`, `NDEF Mode`, `NFC + RFID` или `RFID + NFC`) и поднесите метку для ввода её UID или текста NDEF.
+- Поддерживает RFID `125 kHz` (EM4100, HID Prox, Indala) и NFC `13.56 MHz` (ISO14443A/B, MIFARE Classic/Ultralight, NTAG, NDEF Type 2/4/5).
+- Настройте `Byte Delimiter:` (пробел, двоеточие, дефис, нет), `Append Enter:`, `NDEF Max Len:` (`250`/`500`/`1000`), уровень вибрации и `Log to SD:` (`/ext/apps_data/flipper_wedge/scan_log.txt`).
 
 ## Заметки пака
 
@@ -38,7 +41,11 @@ original: ["https://github.com/DangerousThings/flipper-wedge", "https://github.c
 
 ## Как установить
 
-Предустановлено в сборке Unleashed e. Чтобы добавить в стандартную сборку или сборку c, скачайте Extra-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в сборке Unleashed <span class="ul-build-tag ul-build-e">e</span>. Чтобы добавить в **стандартную** сборку или сборку <span class="ul-build-tag ul-build-c">c</span>, скачайте Extra-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

@@ -17,6 +17,8 @@ original: ["https://github.com/VishovVladimir/flipper-zero-tpms", "https://githu
 
 Legge i sensori di pressione pneumatici auto (TPMS): 39 protocolli, pressione, temperatura e segnale.
 
+![Screenshot di TPMS Bridge su Flipper Zero](/pack/screens/tpms_bridge.png)
+
 | | |
 |---|---|
 | **Pacchetto** | Pacchetto Extra |
@@ -29,8 +31,12 @@ Legge i sensori di pressione pneumatici auto (TPMS): 39 protocolli, pressione, t
 
 ## Come usarla
 
-- Apri `Apps → Sub-GHz → Sensors → TPMS Bridge` per ascoltare le trasmissioni di pressione pneumatici su 39 protocolli supportati.
-- Osserva le letture ricevute dai sensori per pressione degli pneumatici, temperatura e intensità del segnale.
+<p class="ul-pack-manual-src">Note d'uso riassunte dalla <a href="https://github.com/VishovVladimir/flipper-zero-tpms" target="_blank" rel="noopener">documentazione originale</a>.</p>
+
+- Apri `Apps → Sub-GHz → Sensors → TPMS Bridge` per scansionare simultaneamente 39 protocolli TPMS automobilistici tramite il CC1101.
+- Visualizza i sensori rilevati con il livello di segnale sullo schermo e apri una voce per leggere pressione, temperatura e dettagli.
+- I frame decodificati vengono anche inviati come JSON delimitati da riga sulla CLI USB per grafici desktop ed esportazione CSV opzionali.
+- Nota: Jeep/Citroen e Schrader 3039/Subaru SMD3MA4 condividono formati di frame sovrapposti che possono alterare la scala della pressione riportata.
 
 ## Note del pacchetto
 
@@ -38,7 +44,11 @@ Legge i sensori di pressione pneumatici TPMS.
 
 ## Come ottenerla
 
-Preinstallata nella build e di Unleashed. Per aggiungerla a una build predefinita o c, scarica il pacchetto Extra dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build <span class="ul-build-tag ul-build-e">e</span> di Unleashed. Per aggiungerla a una build **predefinita** o <span class="ul-build-tag ul-build-c">c</span>, scarica il pacchetto Extra dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

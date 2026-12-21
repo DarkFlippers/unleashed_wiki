@@ -17,6 +17,8 @@ original: ["https://github.com/apfxtech/Flipcraft.git", "https://github.com/xMas
 
 Mini-jeu de survie et de fabrication inspiré des voxels pour Flipper Zero.
 
+![Capture d'écran de Flipcraft sur Flipper Zero](/pack/screens/flipcraft.png)
+
 | | |
 |---|---|
 | **Pack** | Pack Extra |
@@ -29,12 +31,20 @@ Mini-jeu de survie et de fabrication inspiré des voxels pour Flipper Zero.
 
 ## Utilisation
 
-- Ouvrez `Apps → Games → Simulation → Flipcraft` et entrez dans `Worlds` pour `Create` un monde (définissez `Name`, `Seed`, `Gamemode` ou `Templates`) ou en charger un existant.
-- Sélectionnez `Play` pour explorer et fabriquer avec le D-pad et `OK`, ou gérez vos mondes avec `Info`, `Settings`, `Rename` et `Delete`.
+<p class="ul-pack-manual-src">Instructions résumées depuis la <a href="https://github.com/apfxtech/Flipcraft.git" target="_blank" rel="noopener">documentation officielle du dépôt</a>.</p>
+
+- Ouvrez `Apps → Games → Simulation → Flipcraft` et entrez dans `Worlds` pour `Create` un monde (`Name`, `Seed`, `Gamemode`, `Terrain`, `Templates`), `Play` ou gérer vos mondes (`Info`, `Settings`, `Rename`, `Delete`).
+- Les mondes se chargent en continu depuis un fichier SD `.fcw` unique en 4 tailles (`128x128` à `1024x1024` blocs), générés de manière déterministe depuis des graines textuelles.
+- Choisissez `Gamemode` (`Survival` réapparition après mort, `Hardmode` supprime le monde à la mort, `Creative` blocs infinis/sans dégâts) et `Terrain` (`Normal`, `Flat` avec arbres/maison ou `Superflat` nu).
+- Explorez, minez 17 types de blocs, fabriquez sur établis, fondez dans des fours, stockez dans des coffres, apprivoisez des loups et survivez aux creepers et à la dynamite avec le D-pad et `OK`.
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed e. Pour l'ajouter à un build par défaut ou c, téléchargez le pack Extra depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed <span class="ul-build-tag ul-build-e">e</span>. Pour l'ajouter à un build **par défaut** ou <span class="ul-build-tag ul-build-c">c</span>, téléchargez le pack Extra depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

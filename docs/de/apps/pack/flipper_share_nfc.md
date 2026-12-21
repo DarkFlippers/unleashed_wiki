@@ -30,13 +30,19 @@ Direkte Dateiübertragung zwischen Flippern über NFC.
 
 ## Verwendung
 
-- Öffne auf dem empfangenden Flipper `Apps → NFC → Flipper Share NFC` und wähle `Receive via NFC`.
-- Wähle auf dem sendenden Flipper `Send via NFC`, suche eine Datei aus und drücke `OK`.
-- Halte die NFC-Antennen beider Flipper (Ober-/Rückseite) aneinander, bis die MD5-Prüfung abgeschlossen ist; Dateien werden in `/ext/inbox/` gespeichert.
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/lomalkin/flipper-zero-apps/blob/-/flipper_share_nfc" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Öffne auf dem empfangenden Flipper `Apps → NFC → Flipper Share NFC` und wähle `Receive via NFC`; wähle auf dem Sender `Send via NFC`, suche eine Datei aus und drücke `OK`.
+- Halte die NFC-Antennen (Ober-/Rückseite) beider Flipper aneinander; überträgt mit ca. 7 KB/s über ISO14443-3A (der schnellste Flipper-Share-Transport).
+- Unterbrochene Übertragungen werden automatisch fortgesetzt, sobald sich die Antennen wieder berühren; MD5-geprüfte Dateien landen in `/ext/inbox/`.
 
 ## Bezug & Installation
 
-Im Standard-Build und im e-Build von Unleashed vorinstalliert. Zur separaten Installation das Base-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im **Standard**-Build und im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Zur separaten Installation das Base-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

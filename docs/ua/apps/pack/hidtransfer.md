@@ -27,12 +27,20 @@ original: ["https://github.com/Kavakuo/HID-File-Transfer", "https://github.com/x
 
 ## Як користуватися
 
-- Підключіться через USB, завантажте клієнт-компаньйон з оригінального репозиторію (або скористайтеся `Send Client`) і відкрийте `Apps → USB → HID File Transfer`.
-- Виберіть `Send File` або `Receive File` для передачі файлів через USB HID, або `Debug Send` / `Debug Receive` для тестування.
+<p class="ul-pack-manual-src">Коротку інструкцію складено за <a href="https://github.com/Kavakuo/HID-File-Transfer" target="_blank" rel="noopener">оригінальною документацією</a>.</p>
+
+- Передає файли через USB HID (~260 КБ/с через 6 кінцевих точок) без доступу до USB Mass Storage; потрібен Windows (PowerShell, достатньо звичайних прав) або Linux (потрібен root).
+- Етап 1: відкрийте текстовий редактор на хості, запустіть BadUSB-скрипт `HIDMinimalClient` (~3 хв), збережіть і виконайте отриманий скрипт PowerShell/Bash, а потім розпакуйте й запустіть створений `.zip`.
+- Етап 2: відкрийте `Apps → USB → HID File Transfer`, виберіть `Send Client` для передачі `HIDFullClient.zip`/`HIDFullClient.exe.zip` (~60 КБ/с), а потім запустіть `HIDFullClient` на ПК.
+- Використовуйте `Send File` або `Receive File` (чи `Debug Send`/`Debug Receive`) для обміну файлами з хостом.
 
 ## Як отримати
 
-Попередньо встановлено у збірці Unleashed e. Щоб додати до стандартної збірки або збірки c, завантажте пакет Extra із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у збірці Unleashed <span class="ul-build-tag ul-build-e">e</span>. Щоб додати до **стандартної** збірки або збірки <span class="ul-build-tag ul-build-c">c</span>, завантажте пакет Extra із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

@@ -17,6 +17,8 @@ original: ["https://github.com/apfxtech/Flipcraft.git", "https://github.com/xMas
 
 Von Voxeln inspiriertes Überlebens- und Crafting-Minispiel für den Flipper Zero.
 
+![Flipcraft-Screenshot auf dem Flipper Zero](/pack/screens/flipcraft.png)
+
 | | |
 |---|---|
 | **Pack** | Extra-Pack |
@@ -29,12 +31,20 @@ Von Voxeln inspiriertes Überlebens- und Crafting-Minispiel für den Flipper Zer
 
 ## Verwendung
 
-- Öffne `Apps → Games → Simulation → Flipcraft` und gehe zu `Worlds`, um mit `Create` eine Welt anzulegen (`Name`, `Seed`, `Gamemode` oder `Templates`) oder eine vorhandene zu wählen.
-- Wähle `Play`, um mit Steuerkreuz und `OK` zu erkunden und zu bauen, oder verwalte Welten über `Info`, `Settings`, `Rename` und `Delete`.
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/apfxtech/Flipcraft.git" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Öffne `Apps → Games → Simulation → Flipcraft` und gehe in `Worlds`, um eine Welt mit `Create` anzulegen (`Name`, `Seed`, `Gamemode`, `Terrain`, `Templates`), mit `Play` zu starten oder Welten zu verwalten (`Info`, `Settings`, `Rename`, `Delete`).
+- Welten werden aus einzelnen `.fcw`-Dateien von der SD-Karte in 4 Größen (`128x128` bis `1024x1024` Blöcke) gestreamt und deterministisch aus Text-Seeds erzeugt.
+- Wähle `Gamemode` (`Survival` respawnt beim Tod, `Hardmode` löscht die Welt beim Tod, `Creative` bietet unendliche Blöcke/keinen Schaden) und `Terrain` (`Normal`, `Flat` mit Bäumen/Haus oder leeres `Superflat`).
+- Erkunde, baue 17 Blocktypen ab, crafte an Werkbänken, schmelze in Öfen, lagere Items in Truhen, zähme Wölfe und überlebe Creeper und Dynamit mit Steuerkreuz und `OK`.
 
 ## Bezug & Installation
 
-Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder <span class="ul-build-tag ul-build-c">c</span>-Build hinzuzufügen, das Extra-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

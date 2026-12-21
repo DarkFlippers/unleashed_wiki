@@ -17,6 +17,8 @@ original: ["https://github.com/flipper_longwave_clock", "https://github.com/xMas
 
 Декодирование и демонстрация длинноволновых сигналов точного времени.
 
+![Скриншот Longwave Clock на Flipper Zero](/pack/screens/longwave_clock.png)
+
 | | |
 |---|---|
 | **Пак** | Extra-пак |
@@ -34,7 +36,11 @@ original: ["https://github.com/flipper_longwave_clock", "https://github.com/xMas
 
 ## Как установить
 
-Предустановлено в сборке Unleashed e. Чтобы добавить в стандартную сборку или сборку c, скачайте Extra-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в сборке Unleashed <span class="ul-build-tag ul-build-e">e</span>. Чтобы добавить в **стандартную** сборку или сборку <span class="ul-build-tag ul-build-c">c</span>, скачайте Extra-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

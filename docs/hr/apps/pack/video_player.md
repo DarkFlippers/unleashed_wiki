@@ -17,6 +17,8 @@ original: ["https://github.com/LTVA1/flipper_video_player", "https://github.com/
 
 Aplikacija za reprodukciju videa sa zvukom na uređaju Flipper Zero.
 
+![Snimka zaslona aplikacije Video Player na Flipper Zero](/pack/screens/video_player.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Extra |
@@ -38,7 +40,11 @@ Aplikacija za reprodukciju videa sa zvukom na uređaju Flipper Zero.
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

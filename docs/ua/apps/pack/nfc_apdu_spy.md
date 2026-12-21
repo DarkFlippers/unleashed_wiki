@@ -17,6 +17,8 @@ original: ["https://github.com/Menrix/NFC_Apdu_Spy", "https://github.com/xMaster
 
 Емулює мітку ISO14443-4A та логує всі APDU-команди від телефона.
 
+![Скриншот NFC Apdu Spy на Flipper Zero](/pack/screens/nfc_apdu_spy.png)
+
 | | |
 |---|---|
 | **Пакет** | Extra Pack |
@@ -28,9 +30,12 @@ original: ["https://github.com/Menrix/NFC_Apdu_Spy", "https://github.com/xMaster
 
 ## Як користуватися
 
-- Відкрийте `Apps → NFC → NFC Apdu Spy`, щоб емулювати бейдж ISO14443-4A / ISO-DEP.
-- Виберіть або відредагуйте `.txt`-профіль у `/ext/apps_data/nfc_apdu_spy/profiles`, а потім піднесіть Flipper до телефона чи зчитувача.
-- Спостерігайте за APDU-запитами й відповідями наживо на екрані та переглядайте збережені `.txt`-логи в `/ext/apps_data/nfc_apdu_spy`.
+<p class="ul-pack-manual-src">Коротку інструкцію складено за <a href="https://github.com/Menrix/NFC_Apdu_Spy" target="_blank" rel="noopener">оригінальною документацією</a>.</p>
+
+- Відкрийте `Apps → NFC → NFC Apdu Spy`, виберіть профіль `.txt` у `/ext/apps_data/nfc_apdu_spy/profiles` (або скористайтеся `Scan` на реальній мітці, щоб створити новий) і запустіть перехоплення.
+- Прикладіть телефон або зчитувач до Flipper для емуляції мітки ISO14443-4A / ISO-DEP і перегляду двосторонніх APDU та відповідей наживо; збережіть логи `.txt` із часовими мітками у `/ext/apps_data/nfc_apdu_spy` при виході.
+- Керування: `Left`/`Right` або довге `OK` перемикає 1-бітний/сірий вигляд, `Back` зупиняє перехоплення (із запитом збереження), а довге `OK` у списку міток перейменовує або видаляє профіль.
+- Редагуйте `.txt`-файли профілів із полями `# Name`, `UID`, `ATQA`, `SAK`, `ATS` та правилами `<APDU> <reply>` (використовуйте `*` як універсальну типову відповідь).
 
 ## Примітки пакету
 
@@ -38,7 +43,11 @@ original: ["https://github.com/Menrix/NFC_Apdu_Spy", "https://github.com/xMaster
 
 ## Як отримати
 
-Попередньо встановлено у збірці Unleashed e. Щоб додати до стандартної збірки або збірки c, завантажте пакет Extra із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у збірці Unleashed <span class="ul-build-tag ul-build-e">e</span>. Щоб додати до **стандартної** збірки або збірки <span class="ul-build-tag ul-build-c">c</span>, завантажте пакет Extra із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

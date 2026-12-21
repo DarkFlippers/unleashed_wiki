@@ -17,6 +17,8 @@ original: ["https://github.com/jamisonderek/flipper-zero-tutorials/tree/main/sub
 
 Convierte archivos musicales de Flipper (.FMF y .TXT) en archivos Sub-GHz (.SUB).
 
+![Captura de pantalla de Music to Sub-GHz Radio en Flipper Zero](/pack/screens/fmf_to_sub.png)
+
 | | |
 |---|---|
 | **Paquete** | Paquete Extra |
@@ -28,12 +30,19 @@ Convierte archivos musicales de Flipper (.FMF y .TXT) en archivos Sub-GHz (.SUB)
 
 ## Cómo usarla
 
-- Abre `Apps → Sub-GHz → Music to Sub-GHz Radio` y selecciona `Configure` para elegir tu música fuente `.fmf` (o `.txt`) y los ajustes de conversión.
-- Ejecuta `Convert` para exportar un archivo de radio `.sub` reproducible en `/ext/subghz/`.
+<p class="ul-pack-manual-src">Instrucciones resumidas de la <a href="https://github.com/jamisonderek/flipper-zero-tutorials/tree/main/subghz/fmf_to_sub" target="_blank" rel="noopener">documentación original</a>.</p>
+
+- Abre `Apps → Sub-GHz → Music to Sub-GHz Radio`, elige `Configure`, ajusta `Frequency` y `Modulation` (`AM650` es un buen valor inicial) y pulsa `Back`.
+- Selecciona `Convert`, usa `Left`/`Right` para elegir el número del archivo `.sub` de salida, pulsa `OK` y escoge una canción `.fmf` o `.txt` para exportar `Flip<N>.sub` en `/ext/subghz/`.
+- Para escuchar en otro Flipper, abre `Sub-GHz → Read RAW → Configure`, iguala `Frequency` y `Modulation`, pon `Sound` en `On`, pulsa `Back` y pulsa `OK` (`Rec`).
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación e de Unleashed. Para añadirla a una compilación estándar o c, descarga el paquete Extra desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación <span class="ul-build-tag ul-build-e">e</span> de Unleashed. Para añadirla a una compilación **estándar** o <span class="ul-build-tag ul-build-c">c</span>, descarga el paquete Extra desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

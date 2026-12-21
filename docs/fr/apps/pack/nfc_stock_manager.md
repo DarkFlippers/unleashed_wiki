@@ -17,6 +17,8 @@ original: ["https://github.com/Endika/flipper-nfc-stock", "https://github.com/xM
 
 Gérez un inventaire d'articles à l'aide de tags NFC.
 
+![Capture d'écran de NFC Stock Manager sur Flipper Zero](/pack/screens/nfc_stock_manager.png)
+
 | | |
 |---|---|
 | **Pack** | Pack Extra |
@@ -28,13 +30,20 @@ Gérez un inventaire d'articles à l'aide de tags NFC.
 
 ## Utilisation
 
-- Ouvrez `Apps → NFC → NFC Stock Manager` et sélectionnez `Scan tag` pour ajouter ou mettre à jour des articles en passant leurs tags NFC.
-- Parcourez `Inventory` pour `Edit` ou `Delete` des fiches, ou gérez des bases `.bin` dans `/ext/apps_data/nfc_stock_manager` via `New database` et `Switch existing`.
-- Utilisez `Select warehouse` pour organiser le stock, `Export CSV` pour enregistrer des rapports, ou `Reset stock to 0` / `Clear all inventory` pour repartir de zéro.
+<p class="ul-pack-manual-src">Instructions résumées depuis la <a href="https://github.com/Endika/flipper-nfc-stock" target="_blank" rel="noopener">documentation officielle du dépôt</a>.</p>
+
+- Ouvrez `Apps → NFC → NFC Stock Manager` et sélectionnez `Scan tag` pour ouvrir un article existant par UID (modification du stock, stock minimum et emplacement) ou créer un nouvel article.
+- Parcourez `Inventory` pour lister, `Edit` ou `Delete` des articles, ou utilisez `Reset stock to 0` / `Clear all inventory` pour repartir à zéro.
+- Dans `Settings → Select warehouse`, lancez `New database`, `Switch existing` ou `Rename current` pour les fichiers `.bin` dans `/ext/apps_data/nfc_stock_manager` (`default.bin`, `active_db.txt`).
+- Lancez `Settings → Export CSV` pour exporter la base de l'entrepôt actif en `.csv`.
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed e. Pour l'ajouter à un build par défaut ou c, téléchargez le pack Extra depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed <span class="ul-build-tag ul-build-e">e</span>. Pour l'ajouter à un build **par défaut** ou <span class="ul-build-tag ul-build-c">c</span>, téléchargez le pack Extra depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

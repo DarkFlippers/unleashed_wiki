@@ -17,6 +17,8 @@ original: ["https://github.com/mentoster/Flipper-hero", "https://github.com/xMas
 
 Juego arcade de ritmo y reflejos: pulsa las flechas direccionales al compás según desfilan por la pantalla.
 
+![Captura de pantalla de Flipper Hero en Flipper Zero](/pack/screens/flipper_hero.png)
+
 | | |
 |---|---|
 | **Paquete** | Paquete Extra |
@@ -29,13 +31,19 @@ Juego arcade de ritmo y reflejos: pulsa las flechas direccionales al compás seg
 
 ## Cómo usarla
 
-- Abre `Apps → Games → Arcade → Flipper Hero` (puedes colocar pistas `.fmf` personalizadas en `/ext/apps_data/flipper_hero`).
-- Pulsa las flechas correspondientes de la cruceta al ritmo mientras pasan por pantalla; pulsa `Back` para salir.
-- Las puntuaciones y la configuración se guardan en `/ext/apps/Games/game_flipper_hero.save` y `game_flipper_hero_config.save`.
+<p class="ul-pack-manual-src">Instrucciones resumidas de la <a href="https://github.com/mentoster/Flipper-hero" target="_blank" rel="noopener">documentación original</a>.</p>
+
+- Abre `Apps → Games → Arcade → Flipper Hero` para jugar a un juego de tecleo de códigos de flechas estilo Stratagem Hero (las pistas `.fmf` personalizadas se cargan desde `/ext/apps_data/flipper_hero`).
+- Introduce rápidamente las secuencias de flechas de la cruceta mostradas para acumular puntos; pulsa `Back` para abrir pausa y ajustes.
+- Activa `New Strgms:` en ajustes para incluir estratagemas de bonos de guerra y misiones específicas y pulsa `OK` para guardar; los datos se almacenan en `/ext/apps/Games/game_flipper_hero.save` y `game_flipper_hero_config.save`.
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación e de Unleashed. Para añadirla a una compilación estándar o c, descarga el paquete Extra desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación <span class="ul-build-tag ul-build-e">e</span> de Unleashed. Para añadirla a una compilación **estándar** o <span class="ul-build-tag ul-build-c">c</span>, descarga el paquete Extra desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

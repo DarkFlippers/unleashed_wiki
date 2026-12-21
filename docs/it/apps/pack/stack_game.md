@@ -17,6 +17,8 @@ original: ["https://github.com/bergr22/Stack", "https://github.com/xMasterX/all-
 
 Gioco di impilamento torri basato su riflessi e ritmo.
 
+![Screenshot di Stack su Flipper Zero](/pack/screens/stack_game.png)
+
 | | |
 |---|---|
 | **Pacchetto** | Pacchetto Extra |
@@ -39,7 +41,11 @@ impila i blocchi cadenti per costruire la torre più alta, con effetti di vibraz
 
 ## Come ottenerla
 
-Preinstallata nella build e di Unleashed. Per aggiungerla a una build predefinita o c, scarica il pacchetto Extra dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build <span class="ul-build-tag ul-build-e">e</span> di Unleashed. Per aggiungerla a una build **predefinita** o <span class="ul-build-tag ul-build-c">c</span>, scarica il pacchetto Extra dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

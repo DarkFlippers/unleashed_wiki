@@ -17,6 +17,8 @@ original: ["https://github.com/Hoasker/flipper-theme-manager", "https://github.c
 
 Керування темами анімацій дельфіна із SD-карти.
 
+![Скриншот Theme Manager на Flipper Zero](/pack/screens/theme_manager.png)
+
 | | |
 |---|---|
 | **Пакет** | Extra Pack |
@@ -27,12 +29,20 @@ original: ["https://github.com/Hoasker/flipper-theme-manager", "https://github.c
 
 ## Як користуватися
 
-- Розмістіть пакети анімацій дельфіна у `/ext/animation_packs` або `/ext/my_anims`, а потім відкрийте `Apps → Tools → Theme Manager`.
-- Виберіть тему для встановлення в `/ext/dolphin` або натисніть `>> Restore Previous <<` для відновлення з `/ext/dolphin_backup`.
+<p class="ul-pack-manual-src">Коротку інструкцію складено за <a href="https://github.com/Hoasker/flipper-theme-manager" target="_blank" rel="noopener">оригінальною документацією</a>.</p>
+
+- Розмістіть папки тем у `/ext/animation_packs/` (Pack `[P]` із `manifest.txt`, Anim Pack `[A]` із `Anims/` або Single `[S]` із `meta.txt` + `frame_*.bm`).
+- Відкрийте `Apps → Tools → Theme Manager`, щоб переглядати анімовані прев'ю, розмір і перевірку коректності (невалідні пакети позначаються `[!P]` і не застосовуються).
+- Натисніть `Up` на екрані Info теми, щоб додати/прибрати з обраного (`*`), видалити непотрібні пакети або застосувати тему в `/ext/dolphin/`.
+- Застосування автоматично створює резервну копію `/ext/dolphin/` і запускає 5-секундний відлік до перезавантаження (виберіть `Later` для скасування); для відкату скористайтеся `Restore Previous`.
 
 ## Як отримати
 
-Попередньо встановлено у збірці Unleashed e. Щоб додати до стандартної збірки або збірки c, завантажте пакет Extra із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у збірці Unleashed <span class="ul-build-tag ul-build-e">e</span>. Щоб додати до **стандартної** збірки або збірки <span class="ul-build-tag ul-build-c">c</span>, завантажте пакет Extra із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

@@ -17,6 +17,8 @@ original: ["https://github.com/Tobirg/z5flip", "https://github.com/xMasterX/all-
 
 Z5Flip: editor de bases de llaves IronLogic Z-5R.
 
+![Captura de pantalla de Z5Flip en Flipper Zero](/pack/screens/z5flip.png)
+
 | | |
 |---|---|
 | **Paquete** | Paquete Extra |
@@ -29,9 +31,12 @@ Z5Flip: editor de bases de llaves IronLogic Z-5R.
 
 ## Cómo usarla
 
-- Conecta una EEPROM I2C IronLogic Z-5R (24C64/24C32) a `C0` (pin 16, SCL) y `C1` (pin 15, SDA) del Flipper.
-- Abre `Apps → GPIO → Programmers → Z5Flip` para leer, editar, marcar, borrar y escribir entradas de la base de llaves.
-- Importa o exporta archivos `.bin` BaseZ5R en `/ext/apps_data/z5flip`, o exporta llaves como `.ibtn` (`/ext/ibutton`) y `.rfid` (`/ext/lfrfid`).
+<p class="ul-pack-manual-src">Instrucciones resumidas de la <a href="https://github.com/Tobirg/z5flip" target="_blank" rel="noopener">documentación original</a>.</p>
+
+- Desconecta la alimentación de 12V del Z-5R y cablea su cabezal de puentes 2x4: `2` (`SDA`)→`C1` (`pin 15`), `6` (`SCL`)→`C0` (`pin 16`), `5` (alimentación EEPROM)→`5V` (`pin 1`), `7`/`8`→`GND` (`pin 18`); deja el pin `1` sin conectar.
+- Abre `Apps → GPIO → Programmers → Z5Flip` (`Info / connection` muestra el cableado) y ejecuta `Read: controller / file` (autoguarda `controller_last.bin` o carga `.bin` de 4/8 KB desde `/ext/apps_data/z5flip/`).
+- En `Base`, usa `Add key` (Normal/Master/Blocking/Inactive vía iButton DS1990, RFID EM4100/H10301, `.ibtn`/`.rfid` o 12 dígitos hex) y `Set open time`.
+- Usa `Edit keys list` para filtrar, cambiar tipos, borrar o exportar a `/ext/ibutton/` y `/ext/lfrfid/`, luego `Save to: controller / file / both` (verificado con aviso de respaldo) o `Erase controller`.
 
 ## Notas del paquete
 
@@ -39,7 +44,11 @@ Lee, edita y escribe bases de llaves de controladores de acceso IronLogic Z-5R d
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación e de Unleashed. Para añadirla a una compilación estándar o c, descarga el paquete Extra desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación <span class="ul-build-tag ul-build-e">e</span> de Unleashed. Para añadirla a una compilación **estándar** o <span class="ul-build-tag ul-build-c">c</span>, descarga el paquete Extra desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

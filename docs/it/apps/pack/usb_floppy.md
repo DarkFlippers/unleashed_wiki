@@ -28,12 +28,19 @@ Emula un'unità floppy USB (UFI) da un'immagine disco da 720K o 1.44M.
 
 ## Come usarla
 
-- Posiziona immagini disco `.img` da 720K o 1.44M sulla scheda SD, collega via USB e apri `Apps → USB → USB Floppy`.
-- Imposta `Transport` e `Write protect`, poi scegli `Select disk image` per montare il file `.img` come unità floppy USB UFI.
+<p class="ul-pack-manual-src">Note d'uso riassunte dalla <a href="https://github.com/piersroberts/flipperfloppy" target="_blank" rel="noopener">documentazione originale</a>.</p>
+
+- Copia sulla scheda SD immagini floppy `.img` di dimensione esatta (`1,474,560` byte per 1.44M o `737,280` byte per 720K).
+- Apri `Apps → USB → USB Floppy`, imposta `Transport` (prima `CBI`, oppure `Bulk-Only` se il BIOS non lo vede) e `Write protect` (sola lettura), poi scegli `Select disk image`.
+- Per avviare un PC datato, carica prima l'immagine, collega direttamente a una porta USB posteriore (senza hub), attiva il supporto USB legacy e avvia `USB-FDD` o `USB Floppy`.
 
 ## Come ottenerla
 
-Preinstallata nella build e di Unleashed. Per aggiungerla a una build predefinita o c, scarica il pacchetto Extra dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build <span class="ul-build-tag ul-build-e">e</span> di Unleashed. Per aggiungerla a una build **predefinita** o <span class="ul-build-tag ul-build-c">c</span>, scarica il pacchetto Extra dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

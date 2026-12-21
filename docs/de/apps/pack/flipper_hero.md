@@ -17,6 +17,8 @@ original: ["https://github.com/mentoster/Flipper-hero", "https://github.com/xMas
 
 Rhythmus- und Reaktions-Arcade-Spiel: drücke die passenden Richtungspfeile im Takt, sobald sie vorbeilaufen.
 
+![Flipper Hero-Screenshot auf dem Flipper Zero](/pack/screens/flipper_hero.png)
+
 | | |
 |---|---|
 | **Pack** | Extra-Pack |
@@ -29,13 +31,19 @@ Rhythmus- und Reaktions-Arcade-Spiel: drücke die passenden Richtungspfeile im T
 
 ## Verwendung
 
-- Öffne `Apps → Games → Arcade → Flipper Hero` (eigene `.fmf`-Tracks können in `/ext/apps_data/flipper_hero` abgelegt werden).
-- Drücke die passenden Pfeile auf dem Steuerkreuz im Takt, sobald sie vorbeiscrollen; drücke `Back` zum Beenden.
-- Punktestände und Konfiguration werden in `/ext/apps/Games/game_flipper_hero.save` und `game_flipper_hero_config.save` gespeichert.
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/mentoster/Flipper-hero" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Öffne `Apps → Games → Arcade → Flipper Hero` für ein Pfeilcode-Tippspiel im Stratagem-Hero-Stil (eigene `.fmf`-Tracks werden aus `/ext/apps_data/flipper_hero` geladen).
+- Gib die angezeigten Steuerkreuz-Pfeilfolgen schnell ein, um Punkte zu sammeln; drücke `Back` für das Pausen- und Einstellungsmenü.
+- Schalte in den Einstellungen `New Strgms:` um, um Warbond- und missionsspezifische Stratagems einzubeziehen, und drücke `OK` zum Speichern; Daten liegen in `/ext/apps/Games/game_flipper_hero.save` und `game_flipper_hero_config.save`.
 
 ## Bezug & Installation
 
-Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder <span class="ul-build-tag ul-build-c">c</span>-Build hinzuzufügen, das Extra-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

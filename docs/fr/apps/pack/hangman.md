@@ -17,6 +17,8 @@ original: ["https://github.com/bolknote/Flipper-Zero-Hangman-Game", "https://git
 
 Jeu classique du Pendu (listes de mots russes et anglaises prises en charge) sur Flipper Zero.
 
+![Capture d'écran de Hangman sur Flipper Zero](/pack/screens/hangman.png)
+
 | | |
 |---|---|
 | **Pack** | Pack Extra |
@@ -28,12 +30,18 @@ Jeu classique du Pendu (listes de mots russes et anglaises prises en charge) sur
 
 ## Utilisation
 
-- Ouvrez `Apps → Games → Puzzle → Hangman` et sélectionnez la liste de mots anglaise ou russe.
-- Utilisez le D-pad et `OK` pour deviner les lettres avant d'épuiser vos essais ; appuyez sur `Back` pour quitter.
+<p class="ul-pack-manual-src">Instructions résumées depuis la <a href="https://github.com/bolknote/Flipper-Zero-Hangman-Game" target="_blank" rel="noopener">documentation officielle du dépôt</a>.</p>
+
+- Ouvrez `Apps → Games → Puzzle → Hangman` et choisissez l'une des 4 listes de mots intégrées : anglais, espagnol, russe ou tatar.
+- Utilisez le D-pad et `OK` pour deviner les lettres avant que la potence ne soit complète ; appuyez sur `Back` pour quitter.
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed e. Pour l'ajouter à un build par défaut ou c, téléchargez le pack Extra depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed <span class="ul-build-tag ul-build-e">e</span>. Pour l'ajouter à un build **par défaut** ou <span class="ul-build-tag ul-build-c">c</span>, téléchargez le pack Extra depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

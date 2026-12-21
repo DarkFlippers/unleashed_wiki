@@ -31,12 +31,19 @@ Plugin simple pour Flipper Zero offrant un compteur que vous pouvez incrémenter
 
 ## Utilisation
 
+<p class="ul-pack-manual-src">Instructions résumées depuis la <a href="https://github.com/Krulknul/dolphin-counter" target="_blank" rel="noopener">documentation officielle du dépôt</a>.</p>
+
 - Ouvrez `Apps → Tools → Timers → Counter` pour commencer à compter à l'écran.
-- Appuyez sur `Up` pour incrémenter le compteur et sur `Down` pour le décrémenter.
+- Appuyez sur `Up` pour incrémenter et sur `Down` pour décrémenter le compteur.
+- Maintenez `OK` pour activer/désactiver la vibration lors de l'ajout, et maintenez `Back` pour remettre le compteur à zéro.
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed e. Pour l'ajouter à un build par défaut ou c, téléchargez le pack Extra depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed <span class="ul-build-tag ul-build-e">e</span>. Pour l'ajouter à un build **par défaut** ou <span class="ul-build-tag ul-build-c">c</span>, téléchargez le pack Extra depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

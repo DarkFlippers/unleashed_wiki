@@ -17,6 +17,8 @@ original: ["https://github.com/SequoiaSan/FlipperZero-WiFi-Scanner_Module", "htt
 
 Interface de module scanner Wi-Fi, basée sur ESP8266.
 
+![Capture d'écran de [WiFi] Scanner sur Flipper Zero](/pack/screens/wifi_scanner.png)
+
 | | |
 |---|---|
 | **Pack** | Pack Base |
@@ -29,8 +31,12 @@ Interface de module scanner Wi-Fi, basée sur ESP8266.
 
 ## Utilisation
 
-- Connectez un module scanner Wi-Fi ESP8266 compatible via UART (`TX 13` / `RX 14`) et GPIO `5V` (broche 1).
-- Ouvrez `Apps → GPIO → ESP32 → [WiFi] Scanner` pour scanner et afficher les réseaux sans fil à proximité.
+<p class="ul-pack-manual-src">Instructions résumées depuis la <a href="https://github.com/SequoiaSan/FlipperZero-WiFi-Scanner_Module" target="_blank" rel="noopener">documentation officielle du dépôt</a>.</p>
+
+- Connectez un ESP8266 (ex. Wemos D1 Mini, recommandé) ou un ESP32 flashé avec le firmware WiFi Scanner via UART (`TX` broche 13 / `RX` broche 14) et `5V` (`pin 1`).
+- Ouvrez `Apps → GPIO → ESP32 → [WiFi] Scanner` et utilisez `Up`/`Down` dans la liste de scan pour parcourir les points d'accès voisins.
+- Appuyez brièvement sur `OK` pour entrer en mode moniteur afin de localiser un AP précis, maintenez `OK` pour rescanner ou appuyez sur `Back` pour quitter.
+- En mode moniteur, maintenez `OK` pour rescanner, appuyez brièvement sur `Back` pour revenir à la liste ou maintenez `Back` pour quitter.
 
 ## Guide détaillé
 
@@ -38,7 +44,11 @@ Interface de module scanner Wi-Fi, basée sur ESP8266.
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed par défaut et le build e. Pour l'installer séparément, téléchargez le pack Base depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed **par défaut** et le build <span class="ul-build-tag ul-build-e">e</span>. Pour l'installer séparément, téléchargez le pack Base depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

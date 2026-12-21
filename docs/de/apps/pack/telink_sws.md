@@ -17,6 +17,8 @@ original: ["https://github.com/ngxson/flipper-telink", "https://github.com/xMast
 
 Telink-SWire-(SWS)-Master: erkennen, RAM/Register auslesen, SPI-Flash dumpen.
 
+![Telink SWS-Screenshot auf dem Flipper Zero](/pack/screens/telink_sws.png)
+
 | | |
 |---|---|
 | **Pack** | Extra-Pack |
@@ -29,8 +31,12 @@ Telink-SWire-(SWS)-Master: erkennen, RAM/Register auslesen, SPI-Flash dumpen.
 
 ## Verwendung
 
-- Verbinde die Telink-TLSR-SWS-Leitungen mit Flipper-GPIO `C0` (Pin 16), `C1` (Pin 15) und `C3` (Pin 7) sowie GND.
-- Öffne `Apps → GPIO → Programmers → Telink SWS` und nutze den CLI-Befehl `sws`, um Chips zu prüfen, RAM/Register auszulesen und SPI-Flash zu dumpen.
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/ngxson/flipper-telink" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Verbinde Ziel-`SWS` mit Flipper `C0` (`pin 16`), `C1` (`pin 15`) oder `C3` (`pin 7`), Ziel-`VCC` mit `3V3` (`pin 9`) und `GND` mit `GND`.
+- Öffne `Apps → GPIO → Programmers → Telink SWS` und führe `sws help` über das Flipper-CLI aus, um Befehle sowie Pin-/Timing-Status anzuzeigen.
+- Initialisiere einen TLSR-Chip mit `sws power on`, `sws pin c0` und `sws act` und identifiziere ihn anschließend mit `sws id` und `sws jedec`.
+- Sichere verifizierten SPI-Flash auf die SD-Karte mit Befehlen wie `sws dump 0 0x80000 /ext/fw.bin`.
 
 ## Pack-Hinweise
 
@@ -38,7 +44,11 @@ SWire-(SWS)-Master für Telink-TLSR-Chips – erkennen, RAM/Register lesen und S
 
 ## Bezug & Installation
 
-Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder <span class="ul-build-tag ul-build-c">c</span>-Build hinzuzufügen, das Extra-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

@@ -17,6 +17,8 @@ original: ["https://github.com/squee72564/F0_Minesweeper_Fap", "https://github.c
 
 Реализация игры «Сапёр» для Flipper Zero.
 
+![Скриншот Mine Sweeper на Flipper Zero](/pack/screens/minesweeper_redux.png)
+
 | | |
 |---|---|
 | **Пак** | Base-пак |
@@ -29,9 +31,12 @@ original: ["https://github.com/squee72564/F0_Minesweeper_Fap", "https://github.c
 
 ## Как пользоваться
 
-- Откройте `Apps → Games → Puzzle → Mine Sweeper`, чтобы начать партию или перейти к настройкам игры.
-- Настройте `Difficulty`, `Board Width`, `Board Height`, `Ensure Solvable`, `Wrap`, `Feedback` и `Right For Info`.
-- Перемещайтесь по клеткам крестовиной, используйте `OK` для открытия или установки флажков и `Back` для меню или выхода.
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/squee72564/F0_Minesweeper_Fap" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
+- Откройте `Apps → Games → Puzzle → Mine Sweeper` для игры; углы безопасны на старте, а при включённой опции `Ensure Solvable` клетка `(0,0)` гарантированно решается без угадывания.
+- Перемещайтесь крестовиной (удерживайте для быстрого движения), нажимайте `OK` для открытия клетки и удерживайте `OK` на открытой цифре с расставленными флажками, чтобы открыть соседние клетки.
+- Удерживайте `Back` на закрытой клетке для установки/снятия флажка или удерживайте `Back` на открытой клетке для перехода к ближайшим закрытым клеткам.
+- Нажмите `Back` для открытия настроек и выберите `Difficulty`, `Board Width`, `Board Height`, `Ensure Solvable`, `Wrap`, `Feedback` и `Right For Info`.
 
 ## Заметки пака
 
@@ -39,7 +44,11 @@ original: ["https://github.com/squee72564/F0_Minesweeper_Fap", "https://github.c
 
 ## Как установить
 
-Предустановлено в стандартной сборке Unleashed и сборке e. Для отдельной установки скачайте Base-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в **стандартной** сборке Unleashed и сборке <span class="ul-build-tag ul-build-e">e</span>. Для отдельной установки скачайте Base-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

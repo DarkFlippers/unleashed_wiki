@@ -17,6 +17,8 @@ original: ["https://github.com/RocketGod-Git/Flipper-Zero-Laser-Tag", "https://g
 
 Jeu de Laser Tag pour Flipper Zero.
 
+![Capture d'écran de Laser Tag sur Flipper Zero](/pack/screens/laser_tag.png)
+
 | | |
 |---|---|
 | **Pack** | Pack Extra |
@@ -29,8 +31,12 @@ Jeu de Laser Tag pour Flipper Zero.
 
 ## Utilisation
 
-- Ouvrez `Apps → Games → Arcade → Laser Tag` sur les Flipper Zero participants (utilise l'IR ; prend en charge du matériel GPIO externe en option sur 5V broche 1 / `A7` broche 2).
-- Pointez l'émetteur-récepteur IR vers vos adversaires et appuyez sur `OK` pour tirer ; appuyez sur `Back` pour quitter.
+<p class="ul-pack-manual-src">Instructions résumées depuis la <a href="https://github.com/RocketGod-Git/Flipper-Zero-Laser-Tag" target="_blank" rel="noopener">documentation officielle du dépôt</a>.</p>
+
+- Ouvrez `Apps → Games → Arcade → Laser Tag` sur les Flipper participants et appuyez sur `Left`/`Right` pour choisir l'équipe Rouge ou Bleue.
+- Visez les adversaires avec l'émetteur-récepteur IR et appuyez sur `OK` pour tirer, `Down` pour recharger à court de munitions et `Back` pour quitter.
+- Branchez ou débranchez à chaud un émetteur IR GPIO externe (ex. Rabbit Labs Masta-Blasta sur `5V` broche 1 / `A7` broche 2) en pleine partie pour changer d'arme.
+- Scannez des bonus de munitions RFID `T5577`/`EM4100` : `13 37 00 FD 0A` (universel), `13 37 A1 FD 0A` (Rouge) ou `13 37 B2 FD 0A` (Bleu) — modifiez le dernier octet pour ajuster la quantité rechargée.
 
 ## Notes du pack
 
@@ -38,7 +44,11 @@ Fonctionne par infrarouge.
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed e. Pour l'ajouter à un build par défaut ou c, téléchargez le pack Extra depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed <span class="ul-build-tag ul-build-e">e</span>. Pour l'ajouter à un build **par défaut** ou <span class="ul-build-tag ul-build-c">c</span>, téléchargez le pack Extra depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

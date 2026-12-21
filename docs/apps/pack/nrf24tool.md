@@ -17,6 +17,8 @@ original: ["https://github.com/OuinOuin74/nrf24tool", "https://github.com/xMaste
 
 Utility app for NRF24L01.
 
+![NRF24 Tool screenshot on Flipper Zero](/pack/screens/nrf24tool.png)
+
 | | |
 |---|---|
 | **Pack** | Extra Pack |
@@ -29,13 +31,20 @@ Utility app for NRF24L01.
 
 ## How to use
 
-- Connect an nRF24L01+ module to Flipper SPI (`A7` MOSI, `A6` MISO, `B3` SCK, `A4` CS) and `B2` (pin 6).
-- Open `Apps → GPIO → NRF24 → NRF24 Tool` and choose `Reception`, `Emission`, `Sniffer`, or `Bad Mouse`.
-- Address lists, settings, and RX/TX logs live in `/ext/apps_data/nrf24tool/`; `Bad Mouse` uses `.txt` scripts and `.kl` layouts from `/ext/badusb`.
+<p class="ul-pack-manual-src">Usage notes distilled from the <a href="https://github.com/OuinOuin74/nrf24tool" target="_blank" rel="noopener">upstream documentation</a>.</p>
+
+- Connect an nRF24L01+ module to Flipper SPI (`A7` MOSI, `A6` MISO, `B3` SCK, `A4` CS) and `B2` (pin 6), then open `Apps → GPIO → NRF24 → NRF24 Tool`.
+- Use `Emission` (TX) to send custom packets in hex, ASCII, or batch from a text file with logging, and `Reception` (RX) to capture packets (`OK` toggles hex/ASCII display).
+- Use `Sniffer` to passively detect and save Unifying receiver addresses, then run `Bad Mouse` to inject keyboard scripts.
+- Address lists, settings, and RX/TX logs save in `/ext/apps_data/nrf24tool/`; `Bad Mouse` uses `.txt` scripts and `.kl` layouts from `/ext/badusb`.
 
 ## How to get it
 
-Preinstalled in the Unleashed e build. To add it to a default or c build, download the Extra pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the Unleashed <span class="ul-build-tag ul-build-e">e</span> build. To add it to a **default** or <span class="ul-build-tag ul-build-c">c</span> build, download the Extra pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

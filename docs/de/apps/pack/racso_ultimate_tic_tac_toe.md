@@ -17,6 +17,8 @@ original: ["https://games.by.rac.so/flipper-zero", "https://github.com/xMasterX/
 
 Ultimate Tic-Tac-Toe: spiele auf einem großen Spielfeld, bei dem jedes Feld selbst ein Tic-Tac-Toe-Brett ist!
 
+![Ultimate Tic-Tac-Toe-Screenshot auf dem Flipper Zero](/pack/screens/racso_ultimate_tic_tac_toe.png)
+
 | | |
 |---|---|
 | **Pack** | Extra-Pack |
@@ -35,7 +37,11 @@ Ultimate Tic-Tac-Toe: spiele auf einem großen Spielfeld, bei dem jedes Feld sel
 
 ## Bezug & Installation
 
-Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder <span class="ul-build-tag ul-build-c">c</span>-Build hinzuzufügen, das Extra-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

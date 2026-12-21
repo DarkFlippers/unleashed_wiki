@@ -31,12 +31,19 @@ original: ["https://github.com/Krulknul/dolphin-counter", "https://github.com/xM
 
 ## Як користуватися
 
+<p class="ul-pack-manual-src">Коротку інструкцію складено за <a href="https://github.com/Krulknul/dolphin-counter" target="_blank" rel="noopener">оригінальною документацією</a>.</p>
+
 - Відкрийте `Apps → Tools → Timers → Counter`, щоб почати підрахунок на екрані.
-- Натискайте `Up`, щоб збільшити значення, і `Down`, щоб зменшити його.
+- Натискайте `Up` для збільшення та `Down` для зменшення лічильника.
+- Утримуйте `OK`, щоб увімкнути або вимкнути вібровідгук під час додавання, та утримуйте `Back`, щоб обнулити лічильник.
 
 ## Як отримати
 
-Попередньо встановлено у збірці Unleashed e. Щоб додати до стандартної збірки або збірки c, завантажте пакет Extra із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у збірці Unleashed <span class="ul-build-tag ul-build-e">e</span>. Щоб додати до **стандартної** збірки або збірки <span class="ul-build-tag ul-build-c">c</span>, завантажте пакет Extra із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

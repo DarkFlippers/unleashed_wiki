@@ -17,6 +17,8 @@ original: ["https://github.com/Erbonator3000/flipper-fighter-jet", "https://gith
 
 Sparatutto arcade in cui piloti un caccia, schivi il fuoco nemico e abbatti gli avversari.
 
+![Screenshot di Fighter Jet su Flipper Zero](/pack/screens/fighterjet.png)
+
 | | |
 |---|---|
 | **Pacchetto** | Pacchetto Extra |
@@ -28,12 +30,18 @@ Sparatutto arcade in cui piloti un caccia, schivi il fuoco nemico e abbatti gli 
 
 ## Come usarla
 
-- Apri `Apps → Games → Arcade → Fighter Jet`.
-- Usa il D-pad per pilotare il caccia ed evitare il fuoco nemico, `OK` per sparare e `Back` per uscire.
+<p class="ul-pack-manual-src">Note d'uso riassunte dalla <a href="https://github.com/Erbonator3000/flipper-fighter-jet" target="_blank" rel="noopener">documentazione originale</a>.</p>
+
+- Apri `Apps → Games → Arcade → Fighter Jet` per volare e abbattere i nemici proteggendo la tua energia.
+- Controlli: `Left`/`Right` virano, `Down` frena/rallenta, `OK` spara e tieni premuto `Back` per uscire.
 
 ## Come ottenerla
 
-Preinstallata nella build e di Unleashed. Per aggiungerla a una build predefinita o c, scarica il pacchetto Extra dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build <span class="ul-build-tag ul-build-e">e</span> di Unleashed. Per aggiungerla a una build **predefinita** o <span class="ul-build-tag ul-build-c">c</span>, scarica il pacchetto Extra dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

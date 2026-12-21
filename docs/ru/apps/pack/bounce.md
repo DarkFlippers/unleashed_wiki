@@ -17,6 +17,8 @@ original: ["https://github.com/tomxposed/flipper-bounce", "https://github.com/xM
 
 Bounce в стиле Nokia: катитесь, прыгайте, соберите все кольца и доберитесь до выхода.
 
+![Скриншот Bounce на Flipper Zero](/pack/screens/bounce.png)
+
 | | |
 |---|---|
 | **Пак** | Extra-пак |
@@ -29,9 +31,12 @@ Bounce в стиле Nokia: катитесь, прыгайте, соберите
 
 ## Как пользоваться
 
-- Откройте `Apps → Games → Arcade → Bounce`.
-- Используйте крестовину и `OK`, чтобы катиться и прыгать по уровням, собирая все кольца на пути к выходу; нажмите `Back` для выхода.
-- Прогресс сохраняется в `/ext/apps_data/bounce/bounce.save`.
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/tomxposed/flipper-bounce" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
+- Откройте `Apps → Games → Arcade → Bounce`; на титульном экране используйте `Left`/`Right` для выбора открытого уровня, `Up`/`Down` для переключения между уровнем и звуком и `Back` для выхода.
+- Управление в игре: `Left`/`Right` — катиться, `Up` или `OK` — прыжок (удерживайте для постоянных прыжков), `Down` — нырять в воде, `Back` — пауза (`Resume`, `Restart level`, `Title screen`).
+- Пройдите через все кольца, чтобы открыть выход, избегая шипов; касайтесь флажков-чекпоинтов для точки возрождения, используйте пружины для прыжков на 5 клеток и собирайте сердца для доп. жизней (в начале их 3).
+- Открытые уровни, лучший счёт и настройка звука сохраняются в `/ext/apps_data/bounce/bounce.save`.
 
 ## Заметки пака
 
@@ -39,7 +44,11 @@ Bounce в стиле Nokia — катитесь, прыгайте, собира�
 
 ## Как установить
 
-Предустановлено в сборке Unleashed e. Чтобы добавить в стандартную сборку или сборку c, скачайте Extra-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в сборке Unleashed <span class="ul-build-tag ul-build-e">e</span>. Чтобы добавить в **стандартную** сборку или сборку <span class="ul-build-tag ul-build-c">c</span>, скачайте Extra-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

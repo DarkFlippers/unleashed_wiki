@@ -17,6 +17,8 @@ original: ["https://github.com/Str4ch/flipperzero-mitsubishi-ac-remote-new-proto
 
 Fernbedienung für Mitsubishi-Klimaanlagen (neues Protokoll).
 
+![Mitsubishi (New)-Screenshot auf dem Flipper Zero](/pack/screens/mitsubishi_ac_remote_new_protocol.png)
+
 | | |
 |---|---|
 | **Pack** | Extra-Pack |
@@ -29,13 +31,19 @@ Fernbedienung für Mitsubishi-Klimaanlagen (neues Protokoll).
 
 ## Verwendung
 
-- Öffne `Apps → Infrared → ACs → Mitsubishi (New)` und richte die IR-LED des Flippers auf eine kompatible Mitsubishi-Klimaanlage.
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/Str4ch/flipperzero-mitsubishi-ac-remote-new-protocol" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Öffne `Apps → Infrared → ACs → Mitsubishi (New)` und richte die Flipper-IR-LED auf eine neuere Mitsubishi-Klimaanlage (getestet mit `SRK20ZSP-S`, `SRK25ZSP-S`, `SRK35ZSP-S`, `SRK45ZSP-S`).
 - Passe Einstellungen mit Steuerkreuz und `OK` an und sende IR-Befehle.
-- Einstellungen werden in `/ext/apps_data/mitsubishi_ac_remote_new_protocol/settings.txt` gespeichert.
+- Einstellungen werden automatisch in `/ext/apps_data/mitsubishi_ac_remote_new_protocol/settings.txt` gespeichert.
 
 ## Bezug & Installation
 
-Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder <span class="ul-build-tag ul-build-c">c</span>-Build hinzuzufügen, das Extra-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

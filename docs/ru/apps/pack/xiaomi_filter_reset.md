@@ -17,6 +17,8 @@ original: ["https://github.com/khmm12/flipper-xiaomi-filter-reset", "https://git
 
 Сброс и проверка счётчика ресурса NFC-фильтров очистителей воздуха Xiaomi.
 
+![Скриншот Xiaomi Filter Reset на Flipper Zero](/pack/screens/xiaomi_filter_reset.png)
+
 | | |
 |---|---|
 | **Пак** | Extra-пак |
@@ -28,12 +30,19 @@ original: ["https://github.com/khmm12/flipper-xiaomi-filter-reset", "https://git
 
 ## Как пользоваться
 
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/khmm12/flipper-xiaomi-filter-reset" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
 - Откройте `Apps → NFC → Xiaomi Filter Reset` и выберите `Check filter life` или `Reset filter life`.
-- Приложите заднюю сторону Flipper Zero к NFC-метке на фильтре очистителя воздуха Xiaomi до завершения операции.
+- Приложите наклейку/диск NTAG213 фильтра (обычно на картонном ободке) плашмя к задней стороне Flipper до появления `Done! Filter life restored to 100%`.
+- Приложение автоматически вычисляет пароль по UID метки и сбрасывает только счётчик ресурса — очищайте или меняйте сам фильтрующий элемент по мере необходимости.
 
 ## Как установить
 
-Предустановлено в сборке Unleashed e. Чтобы добавить в стандартную сборку или сборку c, скачайте Extra-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в сборке Unleashed <span class="ul-build-tag ul-build-e">e</span>. Чтобы добавить в **стандартную** сборку или сборку <span class="ul-build-tag ul-build-c">c</span>, скачайте Extra-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

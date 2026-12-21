@@ -30,9 +30,12 @@ Send a single or repeated Sub-GHz signal at a given interval.
 
 ## How to use
 
-- Open `Apps → Sub-GHz → Sub-GHz Scheduler` and pick `New Schedule` (or `Load Schedule` for `.sch` files in `/ext/subghz_scheduler`).
-- Select a `.sub` file or `.txt` playlist and set the `H:M:S` interval (`Left`/`Right` field, `Up`/`Down` value, `OK` save).
-- Configure timing (`Relative`/`Precise`), mode (`Normal`/`Immediate`/`One-Shot`), TX count (`x1`–`x6`), and delay before starting.
+<p class="ul-pack-manual-src">Usage notes distilled from the <a href="https://github.com/shalebridge/flipper-subghz-scheduler" target="_blank" rel="noopener">upstream documentation</a>.</p>
+
+- Open `Apps → Sub-GHz → Sub-GHz Scheduler` and pick `New Schedule` or `Load Schedule` (`.sch` files in `/ext/subghz_scheduler`).
+- Choose a `.sub` file or `.txt` playlist and set `H:M:S` (`00:00:01`–`99:59:59`): `Left`/`Right` pick field, `Up`/`Down` change value, `OK` saves, `Back` cancels.
+- Set timing (`Relative` end-to-start or `Precise` start-to-start), mode (`Normal`/`Immediate`/`One-Shot`), TX count (`x1`–`x6`), delay (`0–1000 ms`, `50 ms` steps), and radio.
+- For `.txt` playlists, set `Step` to `All` or `One` with `Uniform`, `Per Line` (`00:00:00` groups lines), or daily `Time` (`HH:MM:SS`) schedules.
 
 ## Pack notes
 
@@ -40,7 +43,11 @@ Remake to work with all types of keys by @xMasterX.
 
 ## How to get it
 
-Preinstalled in the default Unleashed build and the e build. To install separately, download the Base pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the **default** Unleashed build and the <span class="ul-build-tag ul-build-e">e</span> build. To install separately, download the Base pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

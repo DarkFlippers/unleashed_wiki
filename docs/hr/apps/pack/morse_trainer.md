@@ -17,6 +17,8 @@ original: ["https://github.com/barismert98/flipper-morse-trainer", "https://gith
 
 Naučite Morseovu abecedu od nule kroz postupne razine.
 
+![Snimka zaslona aplikacije Morse Trainer na Flipper Zero](/pack/screens/morse_trainer.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Extra |
@@ -29,12 +31,20 @@ Naučite Morseovu abecedu od nule kroz postupne razine.
 
 ## Kako koristiti
 
-- Otvorite `Apps → Games → Puzzle → Morse Trainer` i odaberite `Encoding`, `Decoding`, `Mixed` ili `Practice` za vježbanje kroz progresivne razine.
-- Pregledajte `Progress` ili otvorite `Settings` za uključivanje opcija `Sound`, `Vibration`, `Letter gaps`, `Visuals` i `LED`; podaci se spremaju u `/ext/apps_data/morse_trainer`.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/barismert98/flipper-morse-trainer" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Otvorite `Apps → Games → Puzzle → Morse Trainer` i odaberite `Encoding`, `Decoding`, `Mixed` ili `Practice` (svaki način prati vlastiti napredak po razinama).
+- U `Encoding` kratko pritisnite `OK` za točku i držite `OK` za crticu (pratite traku punjenja), zastanite za potvrdu, pritisnite `Left` za brisanje ili `Up` za savjet na razini.
+- U `Decoding` birajte tipkama `Left`/`Right`, potvrdite s `OK`, ponovite s `Up` ili pritisnite `Down` za uklanjanje dva pogrešna odgovora (2 savjeta po razini); dvaput pritisnite `Back` za izlaz iz razine.
+- Promašena slova pojavljuju se češće; otvorite `Progress` za zvjezdice/nizove ili `Settings` za opcije `Sound`, `Vibration`, `Letter gaps` (Farnsworth), `Visuals` i `LED` (sprema se u `/ext/apps_data/morse_trainer`).
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

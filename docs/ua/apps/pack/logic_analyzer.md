@@ -31,9 +31,11 @@ original: ["https://github.com/g3gg0/flipper-logic_analyzer", "https://github.co
 
 ## Як користуватися
 
-- Підключіть до 8 цифрових каналів (`C0` — канал 0, `C1` — канал 1 і далі до `A7` — канал 7) та під'єднайте Flipper до комп'ютера через USB.
-- Відкрийте `Apps → GPIO → Testers → Logic Analyzer`, а потім додайте пристрій `Openbench Logic Sniffer (ols)` у PulseView на другому послідовному порту Flipper.
-- Запустіть одноразове захоплення (до 16 384 вибірок) у PulseView; за потреби повторно відкривайте вікно захоплення між запусками.
+<p class="ul-pack-manual-src">Коротку інструкцію складено за <a href="https://github.com/g3gg0/flipper-logic_analyzer" target="_blank" rel="noopener">оригінальною документацією</a>.</p>
+
+- Підключіть до 8 цифрових каналів (`C0` ch0, `C1` ch1, `C3` ch2, `B2` ch3, `B3` ch4, `A4` ch5, `A6` ch6, `A7` ch7) і з'єднайте Flipper із ПК через USB.
+- Відкрийте `Apps → GPIO → Testers → Logic Analyzer`, потім додайте пристрій `Openbench Logic Sniffer (ols)` у PulseView на другому послідовному порту Flipper (або запустіть `pulseview -d ols:conn=/dev/ttyACM1`).
+- Запустіть одноразове захоплення (до `16,384` вибірок, діапазон ~100 кГц; будь-який заданий тригер спрацьовує на зміну сигналу) та закривайте/перевідкривайте вікно захоплення PulseView між запусками.
 
 ## Примітки пакету
 
@@ -41,7 +43,11 @@ original: ["https://github.com/g3gg0/flipper-logic_analyzer", "https://github.co
 
 ## Як отримати
 
-Попередньо встановлено у збірці Unleashed e. Щоб додати до стандартної збірки або збірки c, завантажте пакет Extra із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у збірці Unleashed <span class="ul-build-tag ul-build-e">e</span>. Щоб додати до **стандартної** збірки або збірки <span class="ul-build-tag ul-build-c">c</span>, завантажте пакет Extra із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

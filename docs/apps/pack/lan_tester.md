@@ -17,6 +17,8 @@ original: ["https://github.com/dok2d/fz-W5500-lan-analyse", "https://github.com/
 
 Portable LAN tester & security analyzer: ARP, ping, TCP ping, DHCP, LLDP/CDP, port scan, SNMP, NTP sync, IPMI, TFTP, PXE boot/download, 802.1X, VLAN, rogue DHCP/RA detection via W5500.
 
+![[W5500] LAN Tester screenshot on Flipper Zero](/pack/screens/lan_tester.png)
+
 | | |
 |---|---|
 | **Pack** | Extra Pack |
@@ -29,13 +31,20 @@ Portable LAN tester & security analyzer: ARP, ping, TCP ping, DHCP, LLDP/CDP, po
 
 ## How to use
 
-- Connect a W5500 Ethernet module over SPI (`A7` MOSI, `A6` MISO, `B3` SCK, `A4` CS) and attach an RJ45 network cable.
-- Open `Apps → GPIO → Testers → [W5500] LAN Tester` to run `Host Info`, `Ping`, `Traceroute`, `Port Scan`, `SNMP GET`, `IPMI Query`, or `Wake-on-LAN`.
-- Scan logs (`.txt`), captures (`/ext/apps_data/lan_tester/pcap`), and settings are saved under `/ext/apps_data/lan_tester/`.
+<p class="ul-pack-manual-src">Usage notes distilled from the <a href="https://github.com/dok2d/fz-W5500-lan-analyse" target="_blank" rel="noopener">upstream documentation</a>.</p>
+
+- Connect a W5500 Lite Ethernet module over SPI (`A7` MOSI, `A6` MISO, `B3` SCK, `A4` CS) and plug in an RJ45 cable.
+- Open `Apps → GPIO → Testers → [W5500] LAN Tester`; header shows link `UP`/`DOWN`, speed, and duplex, while `Auto Test` runs Link → DHCP → GW Ping → DNS → Internet → LLDP/CDP → ARP (auto-cycles on replug).
+- Tools: `Link Info`, `DHCP Analyzer`, `ARP Scanner`, `Ping`/`Continuous Ping` (RTT graph), `Ping Sweep`, `DNS`, `Traceroute`, `Port Scan` (Top-20/100/custom), `LLDP/CDP`, `mDNS/SSDP`, `SNMP`, `IPMI`, `WOL`.
+- Scan logs (`.txt`), captures (`/ext/apps_data/lan_tester/pcap`), and settings save under `/ext/apps_data/lan_tester/`.
 
 ## How to get it
 
-Preinstalled in the Unleashed e build. To add it to a default or c build, download the Extra pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the Unleashed <span class="ul-build-tag ul-build-e">e</span> build. To add it to a **default** or <span class="ul-build-tag ul-build-c">c</span> build, download the Extra pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

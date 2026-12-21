@@ -17,6 +17,8 @@ original: ["https://github.com/SequoiaSan/FlipperZero-Wifi-ESP8266-Deauther-Modu
 
 Oberfläche für das DSTIKE-Deauther-Modul auf ESP8266-Basis.
 
+![[ESP8266] Deauther-Screenshot auf dem Flipper Zero](/pack/screens/esp8266_deauther.png)
+
 | | |
 |---|---|
 | **Pack** | Base-Pack |
@@ -29,8 +31,11 @@ Oberfläche für das DSTIKE-Deauther-Modul auf ESP8266-Basis.
 
 ## Verwendung
 
-- Verbinde ein DSTIKE-ESP8266-Deauther-Board mit Flipper-UART (`TX 13` / `RX 14`) und `5V` GPIO (Pin 1).
-- Öffne `Apps → GPIO → ESP8266 → [ESP8266] Deauther`, um das angeschlossene Modul zu steuern und Netzwerk-Scans oder Deauth-Befehle auszuführen.
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/SequoiaSan/FlipperZero-Wifi-ESP8266-Deauther-Module" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Verbinde ein DSTIKE-Deauther-Board oder einen Wemos D1 Mini (mit der zugehörigen ESP8266-`.bin` geflasht) mit Flipper-UART (`TX` 13 / `RX` 14) und `5V` (Pin 1).
+- Öffne `Apps → GPIO → ESP8266 → [ESP8266] Deauther`, um WLANs zu scannen und Deauth-Aktionen auszuführen.
+- Steuerung: `Up`/`Down` navigieren in Listen (halten für kontinuierliches Scrollen), `OK` wählt aus, `Back` geht eine Menüebene hoch und langes `Back` beendet die App.
 
 ## Ausführliche Anleitung
 
@@ -38,7 +43,11 @@ Oberfläche für das DSTIKE-Deauther-Modul auf ESP8266-Basis.
 
 ## Bezug & Installation
 
-Im Standard-Build und im e-Build von Unleashed vorinstalliert. Zur separaten Installation das Base-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im **Standard**-Build und im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Zur separaten Installation das Base-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

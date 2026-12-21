@@ -30,9 +30,12 @@ Testeur en lecture seule pour clés et vierges Dallas iButton : mesure le temps 
 
 ## Utilisation
 
-- Ouvrez `Apps → iButton → Dallas Tester` et choisissez `Test` (appareil de mesure en lecture seule ; n'écrit jamais sur les clés).
-- Appliquez une clé ou un badge vierge Dallas iButton (DS1990A, RW1990, TM1990) sur les contacts iButton du Flipper.
-- Vérifiez `FAM` (`01` pour DS1990), `CRC ok` et le `tPDL` médian (~100–160 µs indique un badge vierge fiable pour les interphones exigeants).
+<p class="ul-pack-manual-src">Instructions résumées depuis la <a href="https://github.com/DarkFlippers/flipper-dallas-tester" target="_blank" rel="noopener">documentation officielle du dépôt</a>.</p>
+
+- Ouvrez `Apps → iButton → Dallas Tester`, sélectionnez `Test` (appareil de mesure en lecture seule ; n'écrit jamais) et plaquez une clé ou un vierge DS1990A/RW1990/TM1990 sur les contacts iButton du Flipper.
+- Vérifiez `FAM` (`01` pour DS1990), `CRC ok`, la médiane `tPDL` (`~100–160 µs` est sain ; les clones autour de `80–90 µs` échouent sur les interphones stricts comme Vizit), la plage `lo`-`hi` et la gigue `sdN` (`sd0`–`sd2` indique une grande stabilité).
+- Indique également le délai médian `tPDH` et `n=N` impulsions valides sur 24 réinitialisations par lot.
+- Un clignotement LED vert unique confirme la détection d'une clé ; `Bus low / Check contacts` signale un bus 1-Wire en court-circuit ou bloqué.
 
 ## Notes du pack
 
@@ -40,7 +43,11 @@ Banc de mesure en lecture seule tPDL et code famille pour clés et vierges iButt
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed par défaut et le build e. Pour l'installer séparément, téléchargez le pack Base depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed **par défaut** et le build <span class="ul-build-tag ul-build-e">e</span>. Pour l'installer séparément, téléchargez le pack Base depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

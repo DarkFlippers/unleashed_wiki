@@ -17,6 +17,8 @@ original: ["https://github.com/bettse/weebo", "https://github.com/xMasterX/all-t
 
 Parser, pisač, emulator, remikser i umnoživač NTAG215 oznaka.
 
+![Snimka zaslona aplikacije Weebo na Flipper Zero](/pack/screens/weebo.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Extra |
@@ -29,12 +31,19 @@ Parser, pisač, emulator, remikser i umnoživač NTAG215 oznaka.
 
 ## Kako koristiti
 
-- Spremite NTAG215 `.bin` ili `.nfc` datoteke u `/ext/nfc` (ili `/ext/nfc/amiibo`), zatim otvorite `Apps → NFC → Gaming → Weebo`.
-- Odaberite `Saved` za izbor dumpa, zatim koristite `Emulate`, `Write`, `Duplicate` ili `Info` za pregled, izmjenu ili kloniranje oznake.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/bettse/weebo" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Kopirajte svoju datoteku `key_retail.bin` u `/ext/apps_data/weebo/` na SD kartici kako biste omogućili pune NTAG215 značajke.
+- Postavite NTAG215 `.bin` ili `.nfc` kopije u `/ext/nfc` (ili `/ext/nfc/amiibo`) i otvorite `Apps → NFC → Gaming → Weebo`.
+- Odaberite `Saved` za učitavanje kopije, zatim koristite `Emulate`, `Write`, `Duplicate` ili `Info` za pregled, izmjenu ili kloniranje oznaka.
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

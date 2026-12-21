@@ -17,6 +17,8 @@ original: ["https://github.com/nmatt0/telecrane-contol", "https://github.com/xMa
 
 Sendet gefälschte Frames an 2FSK-Kranfernsteuerungen im Telecrane-Stil (848,93 / 850,92 MHz).
 
+![Telecrane Control-Screenshot auf dem Flipper Zero](/pack/screens/crane_remote.png)
+
 | | |
 |---|---|
 | **Pack** | Extra-Pack |
@@ -27,12 +29,20 @@ Sendet gefälschte Frames an 2FSK-Kranfernsteuerungen im Telecrane-Stil (848,93 
 
 ## Verwendung
 
-- Öffne `Apps → Sub-GHz → Telecrane Control` und wähle `Sniff RC` zum Mitschneiden einer Fernbedienung oder `New RC from Serial` zum manuellen Anlegen.
-- Wähle ein gespeichertes Profil unter `My RCs`, um 2FSK-Frames (848,93/850,92 MHz) zu senden; Profile liegen in `/ext/apps_data/crane_remote` (`5V GPIO (pin 1)` unterstützt).
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/nmatt0/telecrane-contol" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Öffne `Apps → Sub-GHz → Telecrane Control` und wähle `Sniff RC` (wechselt Kanäle zum Erfassen der Seriennummer einer Live-Fernbedienung), `New RC from Serial` oder `My RCs`.
+- Das Seriennummernformat ist `C` + Kanal-Hex-Nibble (`C0`–`CF`) + 6 Dezimalziffern für 3 ID-Bytes (z. B. `C8123456` = ch8); `ch8` (`848.934 MHz`) und `ch9` (`850.918 MHz`) sind per Funk verifiziert (`1.9843 MHz`-Schritte).
+- Halte unter `My RCs` `OK` auf einem Befehl (`start`, `stop`, `up`, `down`, `north`, `south`, `east`, `west`, `aux 1-4`) für Hold-to-Talk-2FSK-Sendung gedrückt; beim Loslassen folgt ein kurzer Leerlauf-Nachlauf (außer bei `STOP`).
+- Gespeicherte Fernbedienungen liegen in `/ext/apps_data/crane_remote` samt sitzungsbezogenen `debug.log`-Traces; `5V GPIO` (Pin 1) wird für externe RF-Module unterstützt.
 
 ## Bezug & Installation
 
-Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder <span class="ul-build-tag ul-build-c">c</span>-Build hinzuzufügen, das Extra-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

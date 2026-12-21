@@ -17,6 +17,8 @@ original: ["https://github.com/hnsvrdmn/flipper-rfid-metal-detector", "https://g
 
 Koristi 125 kHz RFID antensku zavojnicu Flipper Zero kao kratkodometni detektor metala.
 
+![Snimka zaslona aplikacije RFID Metal Detector na Flipper Zero](/pack/screens/rfid_metal_detector.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Extra |
@@ -27,12 +29,19 @@ Koristi 125 kHz RFID antensku zavojnicu Flipper Zero kao kratkodometni detektor 
 
 ## Kako koristiti
 
-- Otvorite `Apps → RFID → RFID Metal Detector` za pokretanje detekcije metala kratkog dometa pomoću ugrađene 125 kHz RFID zavojnice.
-- Polako pomičite stražnju stranu Flippera Zero blizu površina i pratite reakciju na zaslonu kada metal uđe u polje zavojnice.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/hnsvrdmn/flipper-rfid-metal-detector" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Otvorite `Apps → RFID → RFID Metal Detector` za korištenje ugrađene 125 kHz RFID zavojnice kao indukcijskog detektora metala kratkog dometa.
+- Polako pomičite stražnju stranu Flippera unutar nekoliko centimetara od površina i pratite odziv stupčastog grafa, tona, vibracije i LED-a (eksperimentalni domet je tek nekoliko cm).
+- Pritisnite `Left`/`Right` za smanjenje/povećanje osjetljivosti, `OK` za promjenu načina upozorenja (`Sound+Vibro`, `Sound only`, `Vibro only`, `None`), `Up`/`Down` za pomoć i `Back` za izlaz.
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

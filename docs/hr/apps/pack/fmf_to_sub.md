@@ -17,6 +17,8 @@ original: ["https://github.com/jamisonderek/flipper-zero-tutorials/tree/main/sub
 
 Pretvara Flipper glazbene datoteke (.FMF i .TXT) u Sub-GHz datoteke (.SUB).
 
+![Snimka zaslona aplikacije Music to Sub-GHz Radio na Flipper Zero](/pack/screens/fmf_to_sub.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Extra |
@@ -28,12 +30,19 @@ Pretvara Flipper glazbene datoteke (.FMF i .TXT) u Sub-GHz datoteke (.SUB).
 
 ## Kako koristiti
 
-- Otvorite `Apps → Sub-GHz → Music to Sub-GHz Radio` i odaberite `Configure` za izbor `.fmf` (ili `.txt`) glazbenog izvora i postavki pretvorbe.
-- Pokrenite `Convert` za izvoz `.sub` radijske datoteke spremne za reprodukciju u `/ext/subghz/`.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/jamisonderek/flipper-zero-tutorials/tree/main/subghz/fmf_to_sub" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Otvorite `Apps → Sub-GHz → Music to Sub-GHz Radio`, odaberite `Configure`, postavite `Frequency` i `Modulation` (`AM650` je dobra zadana vrijednost), zatim pritisnite `Back`.
+- Odaberite `Convert`, tipkama `Left`/`Right` izaberite broj izlazne `.sub` datoteke, pritisnite `OK` i odaberite `.fmf` ili `.txt` melodiju za izvoz `Flip<N>.sub` u `/ext/subghz/`.
+- Za slušanje na drugom Flipperu otvorite `Sub-GHz → Read RAW → Configure`, uskladite `Frequency` i `Modulation`, postavite `Sound` na `On`, pritisnite `Back` i pritisnite `OK` (`Rec`).
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

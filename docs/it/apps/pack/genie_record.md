@@ -17,6 +17,8 @@ original: ["https://github.com/jamisonderek/flipper-zero-tutorials", "https://gi
 
 Estrae i codici da un telecomando per garage Genie in un file .GNE e riproduce file .GNE verso un apriporta Genie.
 
+![Screenshot di Genie Door Recorder su Flipper Zero](/pack/screens/genie_record.png)
+
 | | |
 |---|---|
 | **Pacchetto** | Pacchetto Extra |
@@ -33,7 +35,11 @@ Estrae i codici da un telecomando per garage Genie in un file .GNE e riproduce f
 
 ## Come ottenerla
 
-Preinstallata nella build e di Unleashed. Per aggiungerla a una build predefinita o c, scarica il pacchetto Extra dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build <span class="ul-build-tag ul-build-e">e</span> di Unleashed. Per aggiungerla a una build **predefinita** o <span class="ul-build-tag ul-build-c">c</span>, scarica il pacchetto Extra dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

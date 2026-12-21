@@ -17,6 +17,8 @@ original: ["https://github.com/dlvoy/flipper-zero-vexed", "https://github.com/xM
 
 Vexed – klassisches Palm-OS-Puzzlespiel.
 
+![Vexed-Screenshot auf dem Flipper Zero](/pack/screens/game_vexed.png)
+
 | | |
 |---|---|
 | **Pack** | Extra-Pack |
@@ -29,13 +31,20 @@ Vexed – klassisches Palm-OS-Puzzlespiel.
 
 ## Verwendung
 
-- Öffne `Apps → Games → Puzzle → Vexed` für den klassischen Palm-OS-Block-Matching-Puzzler.
-- Schiebe passende Blöcke mit Steuerkreuz und `OK` zusammen, bis das Spielfeld leer ist.
-- Füge eigene Level in `/ext/apps_data/game_vexed/extra_levels` hinzu; Punktestände werden in `/ext/apps_data/game_vexed/scores` gespeichert.
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/dlvoy/flipper-zero-vexed" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Öffne `Apps → Games → Puzzle → Vexed`, um alle Blöcke in möglichst wenigen Zügen abzuräumen (eigene Level gehören in `/ext/apps_data/game_vexed/extra_levels`; Punktestände liegen in `/ext/apps_data/game_vexed/scores`).
+- Wähle Blöcke mit `Left`/`Right` (seitwärts wechseln) und `Up`/`Down` (nächster Block darüber/darunter).
+- Kann sich ein Block nur in eine Richtung bewegen (pulsierender Rahmen + Pfeil), verschiebt `OK` ihn sofort; sind beide Richtungen möglich, drücke zuerst `OK` und dann `Left`/`Right`.
+- Nicht gestützte Blöcke fallen durch Schwerkraft herab und sich berührende gleiche Blöcke explodieren; bleibt ein einzelner oder blockierter Block übrig, ist das Level verloren.
 
 ## Bezug & Installation
 
-Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder <span class="ul-build-tag ul-build-c">c</span>-Build hinzuzufügen, das Extra-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

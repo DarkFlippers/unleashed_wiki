@@ -17,6 +17,8 @@ original: ["https://github.com/zinongli/KeyCopier", "https://github.com/xMasterX
 
 Misura, registra e visualizza le profondità di cifratura delle chiavi fisiche a perni per i profili di serrature più comuni.
 
+![Screenshot di Key Copier su Flipper Zero](/pack/screens/key_copier.png)
+
 | | |
 |---|---|
 | **Pacchetto** | Pacchetto Extra |
@@ -28,12 +30,19 @@ Misura, registra e visualizza le profondità di cifratura delle chiavi fisiche a
 
 ## Come usarla
 
-- Apri `Apps → Tools → Key Copier`, consulta `Help` o `Video Instruction` se necessario e scegli il profilo della serratura tramite `Select Key Format`.
-- Seleziona `Measure` per registrare e visualizzare le profondità dei tagli della chiave a perni, poi usa `Save` o `Load` per salvare e riaprire i profili.
+<p class="ul-pack-manual-src">Note d'uso riassunte dalla <a href="https://github.com/zinongli/KeyCopier" target="_blank" rel="noopener">documentazione originale</a>.</p>
+
+- Apri `Apps → Tools → Key Copier`, consulta `Help` o `Video Instruction` se necessario e scegli un profilo chiave a lato singolo o doppio (anche automotive) in `Select Key Format`.
+- Seleziona `Measure`, appoggia la chiave fisica direttamente sullo schermo di Flipper allineandola al profilo (chiudi un occhio per ridurre la parallasse) e regola la profondità di ciascun intaglio.
+- Usa `Save` e `Load` per salvare e riaprire i profili di cifratura misurati.
 
 ## Come ottenerla
 
-Preinstallata nella build e di Unleashed. Per aggiungerla a una build predefinita o c, scarica il pacchetto Extra dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build <span class="ul-build-tag ul-build-e">e</span> di Unleashed. Per aggiungerla a una build **predefinita** o <span class="ul-build-tag ul-build-c">c</span>, scarica il pacchetto Extra dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

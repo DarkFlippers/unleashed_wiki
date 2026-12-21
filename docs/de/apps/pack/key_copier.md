@@ -17,6 +17,8 @@ original: ["https://github.com/zinongli/KeyCopier", "https://github.com/xMasterX
 
 Misst, erfasst und visualisiert Schließungstiefen physischer Stiftzylinder-Schlüssel für gängige Schlüsselprofile.
 
+![Key Copier-Screenshot auf dem Flipper Zero](/pack/screens/key_copier.png)
+
 | | |
 |---|---|
 | **Pack** | Extra-Pack |
@@ -28,12 +30,19 @@ Misst, erfasst und visualisiert Schließungstiefen physischer Stiftzylinder-Schl
 
 ## Verwendung
 
-- Öffne `Apps → Tools → Key Copier`, schau bei Bedarf in `Help` oder `Video Instruction` und wähle dein Schlossprofil über `Select Key Format`.
-- Wähle `Measure`, um Stiftzylinder-Einschnitttiefen zu erfassen und darzustellen, und nutze `Save` oder `Load` für Schlüsselprofile.
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/zinongli/KeyCopier" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Öffne `Apps → Tools → Key Copier`, schau bei Bedarf in `Help` oder `Video Instruction` und wähle unter `Select Key Format` ein ein- oder zweiseitiges Schlüsselprofil (inkl. Kfz-Schlüssel).
+- Wähle `Measure`, lege deinen physischen Schlüssel direkt auf das Flipper-Display entlang der Kontur (ein Auge schließen verringert Parallaxe) und passe die Einschnitttiefe jedes Stifts an.
+- Nutze `Save` und `Load`, um gemessene Schließungsprofile zu speichern und wieder zu öffnen.
 
 ## Bezug & Installation
 
-Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder <span class="ul-build-tag ul-build-c">c</span>-Build hinzuzufügen, das Extra-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

@@ -17,6 +17,8 @@ original: ["https://github.com/molodos/dcf77-clock-spoof", "https://github.com/x
 
 Suplanta una señal horaria DCF77 con una hora seleccionable mediante la antena RFID y el pin GPIO A4.
 
+![Captura de pantalla de DCF77 Clock Spoof en Flipper Zero](/pack/screens/dcf77_clock_spoof.png)
+
 | | |
 |---|---|
 | **Paquete** | Paquete Extra |
@@ -29,8 +31,12 @@ Suplanta una señal horaria DCF77 con una hora seleccionable mediante la antena 
 
 ## Cómo usarla
 
-- Abre `Apps → Tools → Clocks → DCF77 Clock Spoof` y ajusta la hora que deseas transmitir.
-- Coloca un reloj radiocontrolado DCF77 cerca de la antena RFID del Flipper Zero, o toma la salida simulada en GPIO `A4 (pin 4)`.
+<p class="ul-pack-manual-src">Instrucciones resumidas de la <a href="https://github.com/molodos/dcf77-clock-spoof" target="_blank" rel="noopener">documentación original</a>.</p>
+
+- Abre `Apps → Tools → Clocks → DCF77 Clock Spoof`; coloca un reloj DCF77 a menos de `50 cm` de la antena RFID (sincroniza en 2–5 min) o usa PWM de `77.5 kHz` en GPIO `A4` (pin 4).
+- Controles por defecto: `OK` alterna el parpadeo LED, `Up`/`Down` cambia entre `CEST` (horario de verano) y `CET`, y `Left`/`Right` entra en modo edición.
+- Controles de edición: `Left`/`Right` elige horas/minutos/segundos, `Up`/`Down` ajusta el valor (avanza la fecha al desbordar), `OK` guarda y `Back` descarta.
+- Para la salida en GPIO `A4`, conecta una antena de ferrita con una resistencia de `330 Ω` y un condensador a `GND` (o un pequeño zumbador/auricular); mantén corto alcance para pruebas locales.
 
 ## Notas del paquete
 
@@ -38,7 +44,11 @@ fork de dcf77-clock-sync.
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación e de Unleashed. Para añadirla a una compilación estándar o c, descarga el paquete Extra desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación <span class="ul-build-tag ul-build-e">e</span> de Unleashed. Para añadirla a una compilación **estándar** o <span class="ul-build-tag ul-build-c">c</span>, descarga el paquete Extra desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

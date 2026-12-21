@@ -17,6 +17,8 @@ original: ["https://github.com/xtruan/FlipBIP", "https://github.com/xMasterX/all
 
 Portefeuille de cryptomonnaies pour Flipper.
 
+![Capture d'écran de FlipBIP Crypto Wallet sur Flipper Zero](/pack/screens/flipbip.png)
+
 | | |
 |---|---|
 | **Pack** | Pack Extra |
@@ -28,12 +30,21 @@ Portefeuille de cryptomonnaies pour Flipper.
 
 ## Utilisation
 
-- Ouvrez `Apps → Tools → Crypto → FlipBIP Crypto Wallet` pour créer ou importer un portefeuille crypto BIP directement sur l'appareil.
-- Gérez les entrées du portefeuille depuis le menu ; les fichiers du portefeuille sont stockés dans `/ext/apps_data/flipbip`.
+<p class="ul-pack-manual-src">Instructions résumées depuis la <a href="https://github.com/xtruan/FlipBIP" target="_blank" rel="noopener">documentation officielle du dépôt</a>.</p>
+
+- Ouvrez `Apps → Tools → Crypto → FlipBIP Crypto Wallet` pour générer des mnémoniques BIP39 de `12`, `18` ou `24` mots (configurés dans les paramètres) via le RNG matériel du Flipper.
+- Dérive hors ligne des portefeuilles HD pour BTC (`m/44'/0'/0'/0` et SegWit BIP84 `m/84'/0'/0'/0` `bc1q...`), ETH (`m/44'/60'/0'/0`), DOGE (`m/44'/3'/0'/0`) et ZEC transparent (`m/44'/133'/0'/0`).
+- Dérive aussi XMR compatible Ledger (`m/44'/128'/0'/0`), affichant la graine de 25 mots, l'adresse principale, les sous-adresses 1–5 et les clés privées de dépense/consultation.
+- Gérez les portefeuilles enregistrés dans `/ext/apps_data/flipbip`.
+- Fonctionne près de la limite RAM du Flipper : si le lancement échoue avec `furi_check failed`, relancez simplement l'application.
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed e. Pour l'ajouter à un build par défaut ou c, téléchargez le pack Extra depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed <span class="ul-build-tag ul-build-e">e</span>. Pour l'ajouter à un build **par défaut** ou <span class="ul-build-tag ul-build-c">c</span>, téléchargez le pack Extra depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

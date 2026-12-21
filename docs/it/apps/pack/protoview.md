@@ -31,13 +31,20 @@ Strumento di rilevamento, visualizzazione, modifica e ritrasmissione di segnali 
 
 ## Come usarla
 
-- Apri `Apps → Sub-GHz → Analyzers → ProtoView` per catturare e visualizzare treni di impulsi Sub-GHz in ingresso.
-- Premi `Left` e `Right` per passare tra viste delle forme d'onda, impostazioni di modulazione/frequenza e schermate di modifica o replay.
-- Premi `Back` per tornare alla vista principale che mostra il segnale coerente più lungo rilevato.
+<p class="ul-pack-manual-src">Note d'uso riassunte dalla <a href="https://github.com/antirez/protoview" target="_blank" rel="noopener">documentazione originale</a>.</p>
+
+- Apri `Apps → Sub-GHz → Analyzers → ProtoView` per catturare e visualizzare treni di impulsi Sub-GHz grezzi.
+- Premi `Left` e `Right` per passare tra vista forma d'onda, impostazioni frequenza/modulazione, decoder di protocollo e schermate di modifica/replay; premi `Back` per tornare al segnale coerente più lungo.
+- I decoder integrati riconoscono sensori TPMS (Renault, Toyota, Schrader, Citroen, Ford), Microchip HCS200/300/301 KeeLoq, termometri Oregon v2 e telecomandi PT2262/SC5262.
+- I segnali decodificati possono essere ricampionati con durate d'impulso teoriche pulite e ritrasmessi.
 
 ## Come ottenerla
 
-Preinstallata nella build predefinita di Unleashed e nella build e. Per installarla separatamente, scarica il pacchetto Base dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build **predefinita** di Unleashed e nella build <span class="ul-build-tag ul-build-e">e</span>. Per installarla separatamente, scarica il pacchetto Base dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

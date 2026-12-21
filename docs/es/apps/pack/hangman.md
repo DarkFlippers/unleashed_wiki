@@ -17,6 +17,8 @@ original: ["https://github.com/bolknote/Flipper-Zero-Hangman-Game", "https://git
 
 Clásico juego del Ahorcado para adivinar palabras (con listas de palabras en ruso e inglés) en Flipper Zero.
 
+![Captura de pantalla de Hangman en Flipper Zero](/pack/screens/hangman.png)
+
 | | |
 |---|---|
 | **Paquete** | Paquete Extra |
@@ -28,12 +30,18 @@ Clásico juego del Ahorcado para adivinar palabras (con listas de palabras en ru
 
 ## Cómo usarla
 
-- Abre `Apps → Games → Puzzle → Hangman` y selecciona la lista de palabras en inglés o en ruso.
-- Usa la cruceta y `OK` para adivinar letras antes de agotar los intentos; pulsa `Back` para salir.
+<p class="ul-pack-manual-src">Instrucciones resumidas de la <a href="https://github.com/bolknote/Flipper-Zero-Hangman-Game" target="_blank" rel="noopener">documentación original</a>.</p>
+
+- Abre `Apps → Games → Puzzle → Hangman` y selecciona una de las 4 listas de palabras integradas: inglés, español, ruso o tártaro.
+- Usa la cruceta y `OK` para adivinar letras antes de que se complete el dibujo de la horca; pulsa `Back` para salir.
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación e de Unleashed. Para añadirla a una compilación estándar o c, descarga el paquete Extra desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación <span class="ul-build-tag ul-build-e">e</span> de Unleashed. Para añadirla a una compilación **estándar** o <span class="ul-build-tag ul-build-c">c</span>, descarga el paquete Extra desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

@@ -17,6 +17,8 @@ original: ["https://github.com/jasniec/flipper-scorched-tanks-game", "https://gi
 
 Jeu de bataille de chars en solo ou à deux sur Flipper Zero, avec multijoueur en Sub-GHz.
 
+![Capture d'écran de Tanks sur Flipper Zero](/pack/screens/tanks.png)
+
 | | |
 |---|---|
 | **Pack** | Pack Extra |
@@ -34,7 +36,11 @@ Jeu de bataille de chars en solo ou à deux sur Flipper Zero, avec multijoueur e
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed e. Pour l'ajouter à un build par défaut ou c, téléchargez le pack Extra depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed <span class="ul-build-tag ul-build-e">e</span>. Pour l'ajouter à un build **par défaut** ou <span class="ul-build-tag ul-build-c">c</span>, téléchargez le pack Extra depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

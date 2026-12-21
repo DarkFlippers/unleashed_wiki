@@ -17,6 +17,8 @@ original: ["https://github.com/koloideal/FlipJump", "https://github.com/xMasterX
 
 Adattamento di Doodle Jump per Flipper Zero.
 
+![Screenshot di FlipJump su Flipper Zero](/pack/screens/flipjump.png)
+
 | | |
 |---|---|
 | **Pacchetto** | Pacchetto Extra |
@@ -29,9 +31,11 @@ Adattamento di Doodle Jump per Flipper Zero.
 
 ## Come usarla
 
-- Apri `Apps → Games → Arcade → FlipJump`.
-- Usa `Left`/`Right` per saltare tra le piattaforme, schivare nemici e sbloccare fino a 10 skin; premi `Back` per uscire.
-- I progressi e le skin sbloccate vengono salvati in `/ext/apps_data/flipjump/save.txt`.
+<p class="ul-pack-manual-src">Note d'uso riassunte dalla <a href="https://github.com/koloideal/FlipJump" target="_blank" rel="noopener">documentazione originale</a>.</p>
+
+- Apri `Apps → Games → Arcade → FlipJump` e tieni Flipper in verticale (ruotato in senso orario).
+- Usa `Left`/`Right` per saltare su piattaforme fisse, mobili e fragili, colpire molle, schivare o sparare ai nemici in volo (quelli corazzati richiedono due colpi a punteggi alti) e premi `Back` per uscire.
+- Raccogli monete per acquistare fino a 10 skin nel negozio; record, monete, skin e impostazioni audio/vibrazione si salvano in `/ext/apps_data/flipjump/save.txt`.
 
 ## Note del pacchetto
 
@@ -39,7 +43,11 @@ Adattamento verticale di Doodle Jump con difficoltà crescente, nemici, 10 skin 
 
 ## Come ottenerla
 
-Preinstallata nella build e di Unleashed. Per aggiungerla a una build predefinita o c, scarica il pacchetto Extra dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build <span class="ul-build-tag ul-build-e">e</span> di Unleashed. Per aggiungerla a una build **predefinita** o <span class="ul-build-tag ul-build-c">c</span>, scarica il pacchetto Extra dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

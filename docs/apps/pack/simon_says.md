@@ -17,6 +17,8 @@ original: ["https://github.com/SimplyMinimal/FlipperZero-SimonSays", "https://gi
 
 Memory sequence game: watch the pattern of directions and repeat increasingly longer sequences.
 
+![Simon Says screenshot on Flipper Zero](/pack/screens/simon_says.png)
+
 | | |
 |---|---|
 | **Pack** | Extra Pack |
@@ -28,13 +30,19 @@ Memory sequence game: watch the pattern of directions and repeat increasingly lo
 
 ## How to use
 
-- Open `Apps → Games → Puzzle → Simon Says` and watch each directional pattern.
-- Repeat the sequence using the D-pad as it grows longer every round.
-- Press `Back` to quit.
+<p class="ul-pack-manual-src">Usage notes distilled from the <a href="https://github.com/SimplyMinimal/FlipperZero-SimonSays" target="_blank" rel="noopener">upstream documentation</a>.</p>
+
+- Open `Apps → Games → Puzzle → Simon Says` and watch each directional sequence (the LED turns red while Simon plays).
+- Repeat the pattern with the D-pad as the sequence grows longer each round.
+- Press `Back` to exit.
 
 ## How to get it
 
-Preinstalled in the Unleashed e build. To add it to a default or c build, download the Extra pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the Unleashed <span class="ul-build-tag ul-build-e">e</span> build. To add it to a **default** or <span class="ul-build-tag ul-build-c">c</span> build, download the Extra pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

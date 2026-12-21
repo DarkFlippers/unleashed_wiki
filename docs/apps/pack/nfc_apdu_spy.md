@@ -17,6 +17,8 @@ original: ["https://github.com/Menrix/NFC_Apdu_Spy", "https://github.com/xMaster
 
 Emulates an ISO14443-4A badge and logs all APDUs from a phone.
 
+![NFC Apdu Spy screenshot on Flipper Zero](/pack/screens/nfc_apdu_spy.png)
+
 | | |
 |---|---|
 | **Pack** | Extra Pack |
@@ -28,9 +30,12 @@ Emulates an ISO14443-4A badge and logs all APDUs from a phone.
 
 ## How to use
 
-- Open `Apps → NFC → NFC Apdu Spy` to emulate an ISO14443-4A / ISO-DEP badge.
-- Choose or edit a `.txt` profile in `/ext/apps_data/nfc_apdu_spy/profiles`, then present the Flipper to a phone or reader.
-- Watch APDUs and replies live on screen and inspect saved `.txt` logs in `/ext/apps_data/nfc_apdu_spy`.
+<p class="ul-pack-manual-src">Usage notes distilled from the <a href="https://github.com/Menrix/NFC_Apdu_Spy" target="_blank" rel="noopener">upstream documentation</a>.</p>
+
+- Open `Apps → NFC → NFC Apdu Spy`, choose a `.txt` profile in `/ext/apps_data/nfc_apdu_spy/profiles` (or `Scan` a real tag to create one), and start spying.
+- Hold a phone or reader to the Flipper to emulate the ISO14443-4A / ISO-DEP tag and view live bidirectional APDUs and replies; save timestamped `.txt` logs to `/ext/apps_data/nfc_apdu_spy` on exit.
+- Controls: `Left`/`Right` or long `OK` toggle 1-bit/Gray view, `Back` stops spying (prompts to save), and long `OK` in the tag list renames or deletes a profile.
+- Edit profile `.txt` files with `# Name`, `UID`, `ATQA`, `SAK`, `ATS`, and `<APDU> <reply>` rules (use `*` as the wildcard default reply).
 
 ## Pack notes
 
@@ -38,7 +43,11 @@ Emulates an ISO14443-4A / ISO-DEP tag with editable profiles and logs all APDUs 
 
 ## How to get it
 
-Preinstalled in the Unleashed e build. To add it to a default or c build, download the Extra pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the Unleashed <span class="ul-build-tag ul-build-e">e</span> build. To add it to a **default** or <span class="ul-build-tag ul-build-c">c</span> build, download the Extra pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

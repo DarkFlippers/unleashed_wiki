@@ -17,6 +17,8 @@ original: ["https://github.com/hypery11/flipper-tesla-fsd", "https://github.com/
 
 Tesla CAN bus toolkit — FSD region-gate bypass, nag killer, BMS dashboard, and more. Requires CAN Add-On.
 
+![Tesla Mod screenshot on Flipper Zero](/pack/screens/tesla_mod.png)
+
 | | |
 |---|---|
 | **Pack** | Extra Pack |
@@ -28,13 +30,20 @@ Tesla CAN bus toolkit — FSD region-gate bypass, nag killer, BMS dashboard, and
 
 ## How to use
 
-- Attach a CAN Add-On board to Flipper GPIO (`A4`, `A6`, `A7`, `B3`) and connect to the vehicle CAN bus.
-- Open `Apps → GPIO → Tesla Mod`, choose `HW3` or `HW4 (FSD V14)`, and use the BMS dashboard or vehicle toggles (`Hazard Lights`, `Auto Wipers Off`, etc.).
-- Captures (`.bin`, `.json`) are stored in `/ext/apps_data/tesla_mod/captures`.
+<p class="ul-pack-manual-src">Usage notes distilled from the <a href="https://github.com/hypery11/flipper-tesla-fsd" target="_blank" rel="noopener">upstream documentation</a>.</p>
+
+- Attach a CAN Add-On board to Flipper GPIO (`A4`, `A6`, `A7`, `B3`) and connect to the Tesla vehicle CAN bus (Model 3/Y/S/X).
+- Open `Apps → GPIO → Tesla Mod` and select `HW3`, `HW4 (FSD V14)`, or Legacy (`HW1`/`HW2`), or let `0x398` auto-detect hardware.
+- Use the live BMS dashboard, diagnostics, nag killer, vehicle toggles (`Hazard Lights`, `Auto Wipers Off`), or `TLSSC Restore` (`0x331`).
+- Note: FSD features require an active Tesla FSD entitlement (non-FSD tools do not), and CAN mods carry VIN-level ban risks; captures save to `/ext/apps_data/tesla_mod/captures`.
 
 ## How to get it
 
-Preinstalled in the Unleashed e build. To add it to a default or c build, download the Extra pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the Unleashed <span class="ul-build-tag ul-build-e">e</span> build. To add it to a **default** or <span class="ul-build-tag ul-build-c">c</span> build, download the Extra pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

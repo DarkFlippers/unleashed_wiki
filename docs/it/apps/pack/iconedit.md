@@ -17,6 +17,8 @@ original: ["https://github.com/rdefeo/iconedit", "https://github.com/xMasterX/al
 
 Disegna e modifica icone pixel art a 1 bit direttamente su Flipper Zero e le salva sulla scheda SD.
 
+![Screenshot di IconEdit su Flipper Zero](/pack/screens/iconedit.png)
+
 | | |
 |---|---|
 | **Pacchetto** | Pacchetto Extra |
@@ -29,12 +31,20 @@ Disegna e modifica icone pixel art a 1 bit direttamente su Flipper Zero e le sal
 
 ## Come usarla
 
-- Apri `Apps → Tools → Editors → IconEdit` per creare una nuova icona pixel art a 1 bit o modificarne una esistente.
-- Disegna i pixel con i tasti di Flipper e salva l'icona completata direttamente sulla scheda SD.
+<p class="ul-pack-manual-src">Note d'uso riassunte dalla <a href="https://github.com/rdefeo/iconedit" target="_blank" rel="noopener">documentazione originale</a>.</p>
+
+- Apri `Apps → Tools → Editors → IconEdit` per creare o modificare icone 1-bit statiche e animate fino a `128×64` (tela scorrevole oltre 32 px) con pixel, linee, cerchi e rettangoli.
+- Gestisci i fotogrammi dell'animazione (inserisci, duplica, elimina, frame rate) e controlla l'anteprima con play/pausa, zoom e avanzamento fotogramma per fotogramma.
+- Apri file `.png` o `.bmx` e salva come `.png`, `.c` multi-frame, `.bmx` o `.xbm` in `/ext/apps_data/iconedit/` (le animazioni esportano file `.png`/`.xbm` numerati in una sottocartella).
+- Invia l'output `.c` dell'icona direttamente al PC via USB (oppure ricevi file binari `.png`/`.bmx` con lo script Python del repo) senza rimuovere la scheda SD.
 
 ## Come ottenerla
 
-Preinstallata nella build e di Unleashed. Per aggiungerla a una build predefinita o c, scarica il pacchetto Extra dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build <span class="ul-build-tag ul-build-e">e</span> di Unleashed. Per aggiungerla a una build **predefinita** o <span class="ul-build-tag ul-build-c">c</span>, scarica il pacchetto Extra dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

@@ -30,9 +30,12 @@ Lee las trazas de autenticación MIFARE Classic capturadas de un lector por una 
 
 ## Cómo usarla
 
-- Abre `Apps → NFC → Sniffer Card`, elige `Set Sniffer UID` y copia un UID objetivo de 4 o 7 bytes (desde etiqueta, volcado `.nfc` o entrada manual) a una tarjeta Super Sniffer compatible.
-- Acerca la tarjeta sniffer al lector objetivo al menos dos veces por sector para capturar trazas de autenticación MIFARE Classic.
-- Selecciona `Read Sniffer Card` para guardar los nonces en `/ext/nfc/.mfkey32.log` y recuperar claves con la aplicación MFKey.
+<p class="ul-pack-manual-src">Instrucciones resumidas de la <a href="https://github.com/DarkFlippers/super-sniffer-card" target="_blank" rel="noopener">documentación original</a>.</p>
+
+- Abre `Apps → NFC → Sniffer Card` y elige `Set Sniffer UID` para cargar un UID objetivo desde una etiqueta, un volcado `.nfc` guardado o entrada manual.
+- Apoya una tarjeta Super Sniffer de 4 o 7 bytes acorde contra el Flipper para escribir y verificar el UID (cada tarjeta solo acepta su longitud física de UID).
+- Acerca la tarjeta sniffer al lector MIFARE Classic objetivo al menos dos veces por sector para capturar nonces de autenticación.
+- Ejecuta `Read Sniffer Card` para inspeccionar sectores capturados, tipos de clave y nonces, y guárdalos en `/ext/nfc/.mfkey32.log` para MFKey.
 
 ## Notas del paquete
 
@@ -40,7 +43,11 @@ Lee las autenticaciones MIFARE Classic capturadas de un lector por una tarjeta S
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación estándar de Unleashed y en la compilación e. Para instalarla por separado, descarga el paquete Base desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación **estándar** de Unleashed y en la compilación <span class="ul-build-tag ul-build-e">e</span>. Para instalarla por separado, descarga el paquete Base desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

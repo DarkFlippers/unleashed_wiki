@@ -17,6 +17,8 @@ original: ["https://github.com/vazgen3201/flipper-subghz-editor", "https://githu
 
 Sub-GHz Editor: modifica preset di frequenza, frequenze personalizzate e codici chiave nei file Sub-GHz salvati.
 
+![Screenshot di Sub-GHz Editor su Flipper Zero](/pack/screens/subghz_editor.png)
+
 | | |
 |---|---|
 | **Pacchetto** | Pacchetto Extra |
@@ -29,9 +31,12 @@ Sub-GHz Editor: modifica preset di frequenza, frequenze personalizzate e codici 
 
 ## Come usarla
 
-- Apri `Apps → Sub-GHz → Files → Sub-GHz Editor` e scegli `Open .sub File` per caricare una cattura salvata da `/ext/subghz`.
-- Controlla `Proto:` e modifica `Freq:` (preset o frequenza personalizzata) o il codice esadecimale `Key:`.
-- Scegli `Save (Overwrite)` per modificare il file `.sub` originale oppure `Save As Copy` per conservarlo intatto.
+<p class="ul-pack-manual-src">Note d'uso riassunte dalla <a href="https://github.com/vazgen3201/flipper-subghz-editor" target="_blank" rel="noopener">documentazione originale</a>.</p>
+
+- Apri `Apps → Sub-GHz → Files → Sub-GHz Editor` e seleziona `Open .sub File` da `/ext/subghz` (oppure apri un `.sub` direttamente dal File Manager).
+- Ispeziona `Proto:`, scorri i preset di frequenza standard (`315`–`915 MHz`) o inserisci un valore personalizzato in Hz/MHz validato per le bande CC1101 (`300–348`, `387–464`, `779–928 MHz`).
+- Modifica sul dispositivo il payload esadecimale `Key:` con validazione esadecimale in tempo reale.
+- Seleziona `Save (Overwrite)` per aggiornare il file sul posto o `Save As Copy` per scrivere una copia separata `_edit.sub`.
 
 ## Note del pacchetto
 
@@ -39,7 +44,11 @@ Modifica preset di frequenza, frequenza personalizzata e codice esadecimale dei 
 
 ## Come ottenerla
 
-Preinstallata nella build e di Unleashed. Per aggiungerla a una build predefinita o c, scarica il pacchetto Extra dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build <span class="ul-build-tag ul-build-e">e</span> di Unleashed. Per aggiungerla a una build **predefinita** o <span class="ul-build-tag ul-build-c">c</span>, scarica il pacchetto Extra dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

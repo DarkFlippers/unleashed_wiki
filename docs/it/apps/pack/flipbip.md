@@ -17,6 +17,8 @@ original: ["https://github.com/xtruan/FlipBIP", "https://github.com/xMasterX/all
 
 Portafoglio hardware crypto per Flipper Zero.
 
+![Screenshot di FlipBIP Crypto Wallet su Flipper Zero](/pack/screens/flipbip.png)
+
 | | |
 |---|---|
 | **Pacchetto** | Pacchetto Extra |
@@ -28,12 +30,21 @@ Portafoglio hardware crypto per Flipper Zero.
 
 ## Come usarla
 
-- Apri `Apps → Tools → Crypto → FlipBIP Crypto Wallet` per creare o importare un portafoglio crypto BIP sul dispositivo.
-- Gestisci le voci del portafoglio dal menu; i file del wallet sono memorizzati in `/ext/apps_data/flipbip`.
+<p class="ul-pack-manual-src">Note d'uso riassunte dalla <a href="https://github.com/xtruan/FlipBIP" target="_blank" rel="noopener">documentazione originale</a>.</p>
+
+- Apri `Apps → Tools → Crypto → FlipBIP Crypto Wallet` per generare mnemonici BIP39 da `12`, `18` o `24` parole (configurabili nelle impostazioni) usando l'RNG hardware di Flipper.
+- Deriva wallet HD offline per BTC (`m/44'/0'/0'/0` e SegWit BIP84 `m/84'/0'/0'/0` `bc1q...`), ETH (`m/44'/60'/0'/0`), DOGE (`m/44'/3'/0'/0`) e ZEC trasparente (`m/44'/133'/0'/0`).
+- Deriva anche XMR compatibile Ledger (`m/44'/128'/0'/0`), mostrando seed da 25 parole, indirizzo primario, sub-indirizzi 1–5 e chiavi private spend/view.
+- Gestisci i wallet salvati in `/ext/apps_data/flipbip`.
+- Funziona al limite della RAM di Flipper: se l'avvio fallisce con `furi_check failed`, riprova semplicemente ad avviare l'app.
 
 ## Come ottenerla
 
-Preinstallata nella build e di Unleashed. Per aggiungerla a una build predefinita o c, scarica il pacchetto Extra dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build <span class="ul-build-tag ul-build-e">e</span> di Unleashed. Per aggiungerla a una build **predefinita** o <span class="ul-build-tag ul-build-c">c</span>, scarica il pacchetto Extra dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

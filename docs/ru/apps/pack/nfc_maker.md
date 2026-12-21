@@ -17,6 +17,8 @@ original: ["https://github.com/Next-Flip/Momentum-Apps/tree/dev/nfc_maker", "htt
 
 Создание NFC-файлов для Bluetooth MAC-адресов, контактов, ссылок, email, телефонов, текста и Wi-Fi.
 
+![Скриншот NFC Maker на Flipper Zero](/pack/screens/nfc_maker.png)
+
 | | |
 |---|---|
 | **Пак** | Base-пак |
@@ -28,9 +30,12 @@ original: ["https://github.com/Next-Flip/Momentum-Apps/tree/dev/nfc_maker", "htt
 
 ## Как пользоваться
 
-- Откройте `Apps → NFC → NFC Maker` и выберите шаблон (`HTTPS Link`, `Plain URL`, `WiFi Login`, `Contact Vcard`, `Bluetooth MAC`, `Text Note` и др.).
-- Заполните поля (выбрав `Open`, `WPA 2 Personal` или `WPA 2 Enterprise` для Wi-Fi) и сохраните `.nfc`-файл в `/ext/nfc`.
-- Эмулируйте или запишите созданный `.nfc`-файл с помощью штатного приложения NFC на Flipper.
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/Next-Flip/Momentum-Apps/tree/dev/nfc_maker" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
+- Откройте `Apps → NFC → NFC Maker` и выберите шаблон NDEF (`HTTPS Link`, `Plain URL`, `WiFi Login`, `Contact Vcard`, `Bluetooth MAC`, `Mail Address`, `Text Note` или `Empty`).
+- Выберите тип целевой метки: `NTAG 203/213/215/216`, `NTAG I2C 1K/2K`, `MIFARE Classic 0.3K/1K/4K` или `SLIX`/`SLIX-S`/`SLIX-L`/`SLIX2`.
+- Заполните поля (`Open`, `WPA 2 Personal` или `WPA 2 Enterprise` для Wi-Fi) и сохраните созданный файл `.nfc` в `/ext/nfc`.
+- Эмулируйте или записывайте файл через `NFC → Saved`; учтите, что iOS/iPhone не поддерживают некоторые типы NDEF, например `Contact Vcard` и `WiFi Login`.
 
 ## Заметки пака
 
@@ -38,7 +43,11 @@ original: ["https://github.com/Next-Flip/Momentum-Apps/tree/dev/nfc_maker", "htt
 
 ## Как установить
 
-Предустановлено в стандартной сборке Unleashed и сборке e. Для отдельной установки скачайте Base-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в **стандартной** сборке Unleashed и сборке <span class="ul-build-tag ul-build-e">e</span>. Для отдельной установки скачайте Base-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

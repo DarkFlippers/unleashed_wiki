@@ -17,6 +17,8 @@ original: ["https://github.com/liamhays/ublox", "https://github.com/xMasterX/all
 
 Отображение и журналирование данных с GPS-модулей u-blox через I2C.
 
+![Скриншот u-blox GPS на Flipper Zero](/pack/screens/ublox.png)
+
 | | |
 |---|---|
 | **Пак** | Extra-пак |
@@ -28,13 +30,20 @@ original: ["https://github.com/liamhays/ublox", "https://github.com/xMasterX/all
 
 ## Как пользоваться
 
-- Откройте `Apps → GPIO → GPS → u-blox GPS` и проверьте `Wiring` для подключения GPS-модуля u-blox по I2C (`C0` SCL / `C1` SDA).
-- Выберите `Data Display` для живой телеметрии, `Sync Time to GPS` для синхронизации часов Flipper или настройте `Refresh Rate`, `Display Mode`, `Platform Model` и `Odo Mode`.
-- Записанные GPS-треки сохраняются в формате `.kml`.
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/liamhays/ublox" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
+- Подключите GPS-модуль u-blox UBX v15+ (например, SAM-M8Q, NEO-M9N, MAX-M10S) по I2C: `3V3` (красный), `GND` (чёрный), `C1` `SDA` (синий) и `C0` `SCL` (жёлтый).
+- Откройте `Apps → GPIO → GPS → u-blox GPS` и выберите `Data Display` для телеметрии в реальном времени (подробный вид `Handheld` или крупный шрифт `Car` в системных единицах Flipper).
+- Нажмите `Right` на экране данных для переключения записи трека `.kml` или выберите `Sync Time to GPS` в меню для синхронизации часов Flipper.
+- Настраивайте `Refresh Rate`, `Display Mode`, `Platform Model` и `Odo Mode` в приложении (распиновка всегда доступна в `Wiring`).
 
 ## Как установить
 
-Предустановлено в сборке Unleashed e. Чтобы добавить в стандартную сборку или сборку c, скачайте Extra-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в сборке Unleashed <span class="ul-build-tag ul-build-e">e</span>. Чтобы добавить в **стандартную** сборку или сборку <span class="ul-build-tag ul-build-c">c</span>, скачайте Extra-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

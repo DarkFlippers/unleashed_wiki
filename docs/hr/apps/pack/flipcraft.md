@@ -17,6 +17,8 @@ original: ["https://github.com/apfxtech/Flipcraft.git", "https://github.com/xMas
 
 Mini-igra preživljavanja i izrade nadahnuta vokselskim igrama za Flipper Zero.
 
+![Snimka zaslona aplikacije Flipcraft na Flipper Zero](/pack/screens/flipcraft.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Extra |
@@ -29,12 +31,20 @@ Mini-igra preživljavanja i izrade nadahnuta vokselskim igrama za Flipper Zero.
 
 ## Kako koristiti
 
-- Otvorite `Apps → Games → Simulation → Flipcraft` i uđite u `Worlds` za `Create` novog svijeta (postavite `Name`, `Seed`, `Gamemode` ili `Templates`) ili odaberite postojeći.
-- Odaberite `Play` za istraživanje i gradnju pomoću D-pada i `OK`, ili upravljajte svjetovima putem `Info`, `Settings`, `Rename` i `Delete`.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/apfxtech/Flipcraft.git" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Otvorite `Apps → Games → Simulation → Flipcraft` i uđite u `Worlds` za `Create` novog svijeta (`Name`, `Seed`, `Gamemode`, `Terrain`, `Templates`), `Play` ili upravljanje svjetovima (`Info`, `Settings`, `Rename`, `Delete`).
+- Svjetovi se učitavaju iz pojedinačnih `.fcw` datoteka sa SD kartice u 4 veličine (`128x128` do `1024x1024` blokova), deterministički generiranih iz tekstualnih seedova.
+- Odaberite `Gamemode` (`Survival` vraća u igru nakon smrti, `Hardmode` briše svijet pri smrti, `Creative` daje beskonačne blokove bez štete) i `Terrain` (`Normal`, `Flat` sa stablima/kućom ili prazni `Superflat`).
+- Istražujte, rudarite 17 vrsta blokova, izrađujte na radnom stolu, talite u pećima, pohranjujte predmete u škrinjama, pripitomite vukove i preživite creepere i dinamit pomoću D-pada i `OK`.
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

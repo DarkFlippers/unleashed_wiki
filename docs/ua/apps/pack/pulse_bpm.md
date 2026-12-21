@@ -17,6 +17,8 @@ original: ["https://github.com/alaviation/flipper-pulse", "https://github.com/xM
 
 Натискайте в ритм пульсу для вимірювання серцебиття; показ BPM у реальному часі, фіксація через 20 секунд.
 
+![Скриншот Pulse BPM на Flipper Zero](/pack/screens/pulse_bpm.png)
+
 | | |
 |---|---|
 | **Пакет** | Extra Pack |
@@ -29,12 +31,19 @@ original: ["https://github.com/alaviation/flipper-pulse", "https://github.com/xM
 
 ## Як користуватися
 
-- Відкрийте `Apps → Tools → Timers → Pulse BPM` під час вимірювання пульсу.
-- Натискайте в такт кожному удару серця, щоб бачити поточний BPM; показник автоматично фіксується через 20 секунд.
+<p class="ul-pack-manual-src">Коротку інструкцію складено за <a href="https://github.com/alaviation/flipper-pulse" target="_blank" rel="noopener">оригінальною документацією</a>.</p>
+
+- Відкрийте `Apps → Tools → Timers → Pulse BPM`, намацайте пульс на зап'ястку або шиї та натисніть `OK` на першому ударі, щоб запустити 20-секундний таймер.
+- Натискайте `OK` на кожному ударі для оновлення поточного BPM (натискання частіше ніж раз на 250 мс ігноруються для захисту від брязкоту); показник автоматично фіксується на 20-й секунді.
+- Після фіксації натисніть `OK`, щоб почати заново, або `Back`/`Left` для виходу (лише таймер-помічник, не медичний прилад).
 
 ## Як отримати
 
-Попередньо встановлено у збірці Unleashed e. Щоб додати до стандартної збірки або збірки c, завантажте пакет Extra із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у збірці Unleashed <span class="ul-build-tag ul-build-e">e</span>. Щоб додати до **стандартної** збірки або збірки <span class="ul-build-tag ul-build-c">c</span>, завантажте пакет Extra із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

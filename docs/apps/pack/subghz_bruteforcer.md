@@ -30,9 +30,12 @@ SubGhz BruteForcer from Unleashed Firmware.
 
 ## How to use
 
-- Open `Apps → Sub-GHz → Sub-GHz Bruteforcer`, select a protocol with `Up`/`Down`, and adjust repeats with `Left`/`Right`.
-- Press `OK` to run the selected protocol sweep, or tune `TimeDelay`, `Repeats`, `Te`, `PT2262Code`, and `Show Extra`.
-- Save matched codes as `.sub` files in `/ext/subghz`; press `Back` to close the app.
+<p class="ul-pack-manual-src">Usage notes distilled from the <a href="https://github.com/derskythe/flipperzero-subbrute" target="_blank" rel="noopener">upstream documentation</a>.</p>
+
+- Open `Apps → Sub-GHz → Sub-GHz Bruteforcer`, pick a protocol/frequency with `Up`/`Down` (defaults to CAME 12-bit 433 MHz), and press `OK` to start.
+- Adjust probe repetitions with `Left`/`Right` (default 3 per code; higher counts help stubborn receivers but slow the sweep).
+- Supports CAME, NICE, Ansonic, Holtek HT12X, Chamberlain, Linear, and UNILARM (DIP combinations), plus `TimeDelay`, `Repeats`, `Te`, `PT2262Code`, and `Show Extra`.
+- Save matched codes as `.sub` files in `/ext/subghz`; press `Back` to exit.
 
 ## Pack notes
 
@@ -44,7 +47,11 @@ original by Ganapati & xMasterX.
 
 ## How to get it
 
-Preinstalled in the default Unleashed build and the e build. To install separately, download the Base pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the **default** Unleashed build and the <span class="ul-build-tag ul-build-e">e</span> build. To install separately, download the Base pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

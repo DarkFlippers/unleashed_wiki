@@ -31,13 +31,20 @@ Outil de détection, visualisation, édition et rejeu de signaux numériques.
 
 ## Utilisation
 
-- Ouvrez `Apps → Sub-GHz → Analyzers → ProtoView` pour capturer et visualiser les trains d'impulsions Sub-GHz entrants.
-- Appuyez sur `Left` et `Right` pour naviguer entre les vues de forme d'onde, les réglages de modulation/fréquence et les écrans d'édition ou de rejeu.
-- Appuyez sur `Back` pour revenir à la vue principale affichant le plus long signal cohérent détecté.
+<p class="ul-pack-manual-src">Instructions résumées depuis la <a href="https://github.com/antirez/protoview" target="_blank" rel="noopener">documentation officielle du dépôt</a>.</p>
+
+- Ouvrez `Apps → Sub-GHz → Analyzers → ProtoView` pour capturer et visualiser des trains d'impulsions Sub-GHz bruts.
+- Appuyez sur `Left` et `Right` pour alterner entre les vues de forme d'onde, les réglages fréquence/modulation, les décodeurs de protocoles et les écrans d'édition/relecture ; appuyez sur `Back` pour revenir au plus long signal cohérent.
+- Les décodeurs intégrés identifient les capteurs TPMS (Renault, Toyota, Schrader, Citroën, Ford), Microchip HCS200/300/301 KeeLoq, thermomètres Oregon v2 et télécommandes PT2262/SC5262.
+- Les signaux décodés peuvent être rééchantillonnés en largeurs d'impulsions théoriques propres puis retransmis.
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed par défaut et le build e. Pour l'installer séparément, téléchargez le pack Base depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed **par défaut** et le build <span class="ul-build-tag ul-build-e">e</span>. Pour l'installer séparément, téléchargez le pack Base depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

@@ -17,6 +17,8 @@ original: ["https://github.com/Leeak82/Volt-Probe", "https://github.com/xMasterX
 
 Voltímetro, comprobador de fusibles y sonda de alimentación para el GPIO de Flipper Zero. ADC de 0-2.048 V directo, x6/x11 con divisor externo. La prueba de fusibles mide solo presencia de tensión, no ohmios. Probado en hardware real.
 
+![Captura de pantalla de Volt Probe en Flipper Zero](/pack/screens/volt_probe.png)
+
 | | |
 |---|---|
 | **Paquete** | Paquete Extra |
@@ -29,8 +31,13 @@ Voltímetro, comprobador de fusibles y sonda de alimentación para el GPIO de Fl
 
 ## Cómo usarla
 
-- Abre `Apps → GPIO → Testers → Volt Probe` y lee primero `Wiring & Safety` (el ADC admite 0–2.048V directo, o x6/x11 con divisor externo).
-- Selecciona `Voltmeter` para medir voltaje, `Fuse Tester` para comprobar presencia de tensión (no ohmios) o `Power Probe` para salida de 5V/3.3V/PB2.
+<p class="ul-pack-manual-src">Instrucciones resumidas de la <a href="https://github.com/Leeak82/Volt-Probe" target="_blank" rel="noopener">documentación original</a>.</p>
+
+- Abre `Apps → GPIO → Testers → Volt Probe` y lee primero `Wiring & Safety`; prueba en una fuente conocida (p. ej., pila AA de 1.5 V en `x1` `PA7`) antes de usar en vehículos.
+- En `Voltmeter`, usa `Up`/`Down` para elegir pin sensor (`PA7`/`2`, `PA6`/`3`, `PA4`/`4`, `PC3`/`7`, `PC1`/`15`, `PC0`/`16`), `Left`/`Right` para rango y `OK` para retener.
+- Rangos: `x1` directo (`0`–`2.048 V`, nunca superes `3.3 V` en un pin), `x6` (divisor `10k`+`2k`, ~`12.29 V`), `x11` (`10k`+`1k`, ~`22.53 V`).
+- Para `Fuse Tester` (sin alimentación, fusible aislado), conecta `3V3` (`pin 9`) → `1k` → fusible → `PA7` (`pin 2`) con pulldown de `10k` a `GND` (comprobación de voltaje, no ohmios).
+- Usa `Power Probe` solo para salidas de baja corriente `5V`/`3.3V`/`PB2` (pines 3.3V máx. 20 mA; no puede alimentar motores ni lámparas).
 
 ## Notas del paquete
 
@@ -38,7 +45,11 @@ Voltímetro GPIO (0-2.048 V directo, divisor x6/x11), comprobador de fusibles y 
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación e de Unleashed. Para añadirla a una compilación estándar o c, descarga el paquete Extra desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación <span class="ul-build-tag ul-build-e">e</span> de Unleashed. Para añadirla a una compilación **estándar** o <span class="ul-build-tag ul-build-c">c</span>, descarga el paquete Extra desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

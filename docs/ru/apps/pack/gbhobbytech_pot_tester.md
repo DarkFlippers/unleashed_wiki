@@ -17,6 +17,8 @@ original: ["https://github.com/gbhobbytech/flipper-pot-tester", "https://github.
 
 Тестирование пассивных потенциометров и анализ их электрических характеристик.
 
+![Скриншот Pot Tester на Flipper Zero](/pack/screens/gbhobbytech_pot_tester.png)
+
 | | |
 |---|---|
 | **Пак** | Extra-пак |
@@ -28,9 +30,12 @@ original: ["https://github.com/gbhobbytech/flipper-pot-tester", "https://github.
 
 ## Как пользоваться
 
-- Подключите пассивный потенциометр к Flipper: `B2` (контакт 6, подтяжка), `C3` (контакт 7, АЦП) и GND.
-- Откройте `Apps → GPIO → Testers → Pot Tester` для отображения шкалы положения, запуска 3-проходного анализа и определения сопротивления и характеристики (taper).
-- Выполните калибровку по эталонному резистору; данные калибровки сохраняются в `/ext/apps_data/gbhobbytech_pot_tester/calibration.bin`.
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/gbhobbytech/flipper-pot-tester" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
+- Подключите изолированный обесточенный потенциометр к контакту `6` (`PB2`, крайний/VCC), контакту `7` (`PC3`, бегунок) и контакту `8` (`GND`, крайний/GND) — никогда не подавайте внешнее напряжение и не подключайте запитанные или цифровые модули.
+- Откройте `Apps → GPIO → Testers → Pot Tester` и дважды нажмите `OK` в главном меню для схемы подключения (`Left`/`Right` листает справку).
+- Выберите `Live Test` (фиксация крайних положений, позиция/АЦП в реальном времени; удержание `OK` для перекалибровки), `Sweep Analysis` (3 плавных прохода по 3–5 с для поиска дефектных зон) или `Identify Pot` (крайние точки + середина для оценки сопротивления и характеристики).
+- Для `Calibration` отключите потенциометр, подключите резистор `4.7`, `10`, `22` или `47 kΩ` между объединёнными контактами `6`+`7` и контактом `8` и выполните замер; калибровка сохраняется в `/ext/apps_data/gbhobbytech_pot_tester/calibration.bin`.
 
 ## Заметки пака
 
@@ -38,7 +43,11 @@ original: ["https://github.com/gbhobbytech/flipper-pot-tester", "https://github.
 
 ## Как установить
 
-Предустановлено в сборке Unleashed e. Чтобы добавить в стандартную сборку или сборку c, скачайте Extra-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в сборке Unleashed <span class="ul-build-tag ul-build-e">e</span>. Чтобы добавить в **стандартную** сборку или сборку <span class="ul-build-tag ul-build-c">c</span>, скачайте Extra-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

@@ -17,6 +17,8 @@ original: ["https://github.com/zinongli/T5577_Raw_Writer", "https://github.com/x
 
 Izravno pisanje sirovih konfiguracijskih i podatkovnih blokova na 125 kHz RFID oznake T5577.
 
+![Snimka zaslona aplikacije T5577 Raw Writer na Flipper Zero](/pack/screens/t5577_writer.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Extra |
@@ -28,12 +30,19 @@ Izravno pisanje sirovih konfiguracijskih i podatkovnih blokova na 125 kHz RFID o
 
 ## Kako koristiti
 
-- Otvorite `Apps → RFID → T5577 Raw Writer` i odaberite `Config` za postavljanje sirovih konfiguracijskih i podatkovnih blokova T5577 ili `Load` za spremljeni predložak.
-- Prislonite T5577 125 kHz oznaku na stražnju stranu Flippera Zero i odaberite `Write`, ili `Save` za spremanje rasporeda blokova.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/zinongli/T5577_Raw_Writer" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Otvorite `Apps → RFID → T5577 Raw Writer` i odaberite `Config` za podešavanje modulacije, RF takta, broja blokova i podataka blokova, ili `Load` za učitavanje `.t5577` datoteke.
+- Prislonite T5577 125 kHz oznaku na stražnju stranu Flippera i odaberite `Write`, ili izaberite `Save` za spremanje rasporeda.
+- Napomena: konfiguracija `.t5577` čita se isključivo iz podataka bloka 0 — uređivanje tekstualnih oznaka (`Modulation`, `RF Clock`, `Number of User Blocks`) u datoteci nema nikakav učinak.
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

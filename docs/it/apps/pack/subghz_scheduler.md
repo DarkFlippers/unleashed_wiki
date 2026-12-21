@@ -30,9 +30,12 @@ Invia un segnale Sub-GHz singolo o ripetuto a un intervallo prestabilito.
 
 ## Come usarla
 
-- Apri `Apps → Sub-GHz → Sub-GHz Scheduler` e scegli `New Schedule` (o `Load Schedule` per i file `.sch` in `/ext/subghz_scheduler`).
-- Seleziona un file `.sub` o una playlist `.txt` e imposta l'intervallo `H:M:S` (`Left`/`Right` per il campo, `Up`/`Down` per il valore, `OK` per salvare).
-- Configura temporizzazione (`Relative`/`Precise`), modalità (`Normal`/`Immediate`/`One-Shot`), numero di TX (`x1`–`x6`) e ritardo prima di avviare.
+<p class="ul-pack-manual-src">Note d'uso riassunte dalla <a href="https://github.com/shalebridge/flipper-subghz-scheduler" target="_blank" rel="noopener">documentazione originale</a>.</p>
+
+- Apri `Apps → Sub-GHz → Sub-GHz Scheduler` e scegli `New Schedule` o `Load Schedule` (file `.sch` in `/ext/subghz_scheduler`).
+- Scegli un file `.sub` o una playlist `.txt` e imposta `H:M:S` (`00:00:01`–`99:59:59`): `Left`/`Right` seleziona il campo, `Up`/`Down` cambia il valore, `OK` salva, `Back` annulla.
+- Imposta temporizzazione (`Relative` da fine a inizio o `Precise` da inizio a inizio), modalità (`Normal`/`Immediate`/`One-Shot`), conteggio TX (`x1`–`x6`), ritardo (`0–1000 ms`, passi `50 ms`) e radio.
+- Per playlist `.txt`, imposta `Step` su `All` o `One` con pianificazione `Uniform`, `Per Line` (`00:00:00` raggruppa le righe) o giornaliera `Time` (`HH:MM:SS`).
 
 ## Note del pacchetto
 
@@ -40,7 +43,11 @@ Riscritta da @xMasterX per funzionare con tutti i tipi di chiavi.
 
 ## Come ottenerla
 
-Preinstallata nella build predefinita di Unleashed e nella build e. Per installarla separatamente, scarica il pacchetto Base dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build **predefinita** di Unleashed e nella build <span class="ul-build-tag ul-build-e">e</span>. Per installarla separatamente, scarica il pacchetto Base dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

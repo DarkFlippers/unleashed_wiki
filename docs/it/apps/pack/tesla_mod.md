@@ -17,6 +17,8 @@ original: ["https://github.com/hypery11/flipper-tesla-fsd", "https://github.com/
 
 Toolkit bus CAN per Tesla: bypass del blocco regionale FSD, rimozione avvisi (nag killer), dashboard BMS e altro. Richiede modulo CAN Add-On.
 
+![Screenshot di Tesla Mod su Flipper Zero](/pack/screens/tesla_mod.png)
+
 | | |
 |---|---|
 | **Pacchetto** | Pacchetto Extra |
@@ -28,13 +30,20 @@ Toolkit bus CAN per Tesla: bypass del blocco regionale FSD, rimozione avvisi (na
 
 ## Come usarla
 
-- Collega una scheda CAN Add-On ai GPIO di Flipper (`A4`, `A6`, `A7`, `B3`) e connettiti al bus CAN del veicolo.
-- Apri `Apps → GPIO → Tesla Mod`, scegli `HW3` o `HW4 (FSD V14)` e usa la dashboard BMS o i comandi del veicolo (`Hazard Lights`, `Auto Wipers Off`, ecc.).
-- Le catture (`.bin`, `.json`) vengono salvate in `/ext/apps_data/tesla_mod/captures`.
+<p class="ul-pack-manual-src">Note d'uso riassunte dalla <a href="https://github.com/hypery11/flipper-tesla-fsd" target="_blank" rel="noopener">documentazione originale</a>.</p>
+
+- Collega una scheda CAN Add-On ai GPIO di Flipper (`A4`, `A6`, `A7`, `B3`) e connettila al bus CAN del veicolo Tesla (Model 3/Y/S/X).
+- Apri `Apps → GPIO → Tesla Mod` e seleziona `HW3`, `HW4 (FSD V14)` o Legacy (`HW1`/`HW2`), oppure lascia che `0x398` rilevi automaticamente l'hardware.
+- Usa la dashboard BMS live, la diagnostica, il nag killer, i comandi veicolo (`Hazard Lights`, `Auto Wipers Off`) o `TLSSC Restore` (`0x331`).
+- Nota: le funzioni FSD richiedono una licenza Tesla FSD attiva (gli strumenti non-FSD no) e le modifiche CAN comportano rischi di ban sul VIN; le catture vengono salvate in `/ext/apps_data/tesla_mod/captures`.
 
 ## Come ottenerla
 
-Preinstallata nella build e di Unleashed. Per aggiungerla a una build predefinita o c, scarica il pacchetto Extra dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build <span class="ul-build-tag ul-build-e">e</span> di Unleashed. Per aggiungerla a una build **predefinita** o <span class="ul-build-tag ul-build-c">c</span>, scarica il pacchetto Extra dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

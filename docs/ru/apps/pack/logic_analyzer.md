@@ -31,9 +31,11 @@ original: ["https://github.com/g3gg0/flipper-logic_analyzer", "https://github.co
 
 ## Как пользоваться
 
-- Подключите до 8 цифровых каналов (`C0` — канал 0, `C1` — канал 1, вплоть до `A7` — канал 7) и подсоедините Flipper к компьютеру по USB.
-- Откройте `Apps → GPIO → Testers → Logic Analyzer`, затем добавьте устройство `Openbench Logic Sniffer (ols)` в PulseView на втором последовательном порту Flipper.
-- Запустите однократный захват (до 16 384 отсчётов) в PulseView; при необходимости переоткрывайте окно захвата между запусками.
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/g3gg0/flipper-logic_analyzer" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
+- Подключите до 8 цифровых каналов (`C0` ch0, `C1` ch1, `C3` ch2, `B2` ch3, `B3` ch4, `A4` ch5, `A6` ch6, `A7` ch7) и соедините Flipper с ПК по USB.
+- Откройте `Apps → GPIO → Testers → Logic Analyzer`, затем добавьте устройство `Openbench Logic Sniffer (ols)` в PulseView на втором последовательном порте Flipper (или запустите `pulseview -d ols:conn=/dev/ttyACM1`).
+- Запустите однократный захват (до `16,384` отсчётов, диапазон ~100 кГц; любой настроенный триггер срабатывает по изменению сигнала) и закрывайте/открывайте окно захвата PulseView между запусками.
 
 ## Заметки пака
 
@@ -41,7 +43,11 @@ original: ["https://github.com/g3gg0/flipper-logic_analyzer", "https://github.co
 
 ## Как установить
 
-Предустановлено в сборке Unleashed e. Чтобы добавить в стандартную сборку или сборку c, скачайте Extra-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в сборке Unleashed <span class="ul-build-tag ul-build-e">e</span>. Чтобы добавить в **стандартную** сборку или сборку <span class="ul-build-tag ul-build-c">c</span>, скачайте Extra-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

@@ -28,13 +28,21 @@ Učite, vježbajte, šaljite i eksperimentirajte s Morseovom abecedom na Flipper
 
 ## Kako koristiti
 
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/yo3gnd/morse-flipper" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
 - Otvorite `Apps → Tools → Morse Flipper` i odaberite `Training` (`Listening`, `Straight key trainer`, `ICR`, `RX Callsigns`), `Free Practice`, `Flipper Radio` ili `Ham Keyer`.
-- Pratite učenje u `Progress`, provjerite `Help` ili dodajte prilagođene skupove u `/ext/apps_data/morse_flipper/flipper-cw-custom-characters.txt`.
-- Odaberite podesivi GPIO pin u `Settings` pri spajanju vanjskog hardvera za telegrafski ključ.
+- Vježbajte uz LCWO/Koch lekcije, prilagodljivi ICR, pozivne znakove 20 entiteta ili pasivno slušanje (CW + NATO fonetika putem zvučnika, `P2/A7` ili FM TX).
+- Dodajte prilagođene skupove za vježbu u `/ext/apps_data/morse_flipper/flipper-cw-custom-characters.txt` i pregledajte rezultate i nizove u `Progress`.
+- Koristite `Flipper Radio` za Sub-GHz Morse komunikaciju između Flippera ili 700 Hz CWFM odašiljanja čujna na standardnim ručnim FM radijima.
+- Konfigurirajte GPIO pinove u `Settings` za spajanje vanjskih tastera, ručica, keying sučelja stanice ili PTT hardvera te provjerite `Help` na uređaju za sheme ožičenja i upute za učenje.
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

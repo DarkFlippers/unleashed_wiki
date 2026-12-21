@@ -17,6 +17,8 @@ original: ["https://github.com/hypery11/flipper-tesla-fsd", "https://github.com/
 
 Kit de herramientas CAN bus para Tesla: omisión de restricción regional FSD, eliminación de avisos de volante, panel BMS y más. Requiere módulo CAN.
 
+![Captura de pantalla de Tesla Mod en Flipper Zero](/pack/screens/tesla_mod.png)
+
 | | |
 |---|---|
 | **Paquete** | Paquete Extra |
@@ -28,13 +30,20 @@ Kit de herramientas CAN bus para Tesla: omisión de restricción regional FSD, e
 
 ## Cómo usarla
 
-- Conecta una placa adicional CAN al GPIO del Flipper (`A4`, `A6`, `A7`, `B3`) y conéctala al bus CAN del vehículo.
-- Abre `Apps → GPIO → Tesla Mod`, elige `HW3` o `HW4 (FSD V14)` y usa el panel BMS o los controles del vehículo (`Hazard Lights`, `Auto Wipers Off`, etc.).
-- Las capturas (`.bin`, `.json`) se guardan en `/ext/apps_data/tesla_mod/captures`.
+<p class="ul-pack-manual-src">Instrucciones resumidas de la <a href="https://github.com/hypery11/flipper-tesla-fsd" target="_blank" rel="noopener">documentación original</a>.</p>
+
+- Conecta una placa CAN Add-On al GPIO del Flipper (`A4`, `A6`, `A7`, `B3`) y enlázala al bus CAN del vehículo Tesla (Model 3/Y/S/X).
+- Abre `Apps → GPIO → Tesla Mod` y elige `HW3`, `HW4 (FSD V14)` o Legacy (`HW1`/`HW2`), o deja que `0x398` detecte el hardware automáticamente.
+- Usa el panel BMS en vivo, diagnósticos, eliminador de avisos, conmutadores del vehículo (`Hazard Lights`, `Auto Wipers Off`) o `TLSSC Restore` (`0x331`).
+- Nota: las funciones FSD requieren licencia FSD activa de Tesla (las herramientas no FSD no la necesitan) y las modificaciones CAN conllevan riesgo de bloqueo por VIN; las capturas se guardan en `/ext/apps_data/tesla_mod/captures`.
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación e de Unleashed. Para añadirla a una compilación estándar o c, descarga el paquete Extra desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación <span class="ul-build-tag ul-build-e">e</span> de Unleashed. Para añadirla a una compilación **estándar** o <span class="ul-build-tag ul-build-c">c</span>, descarga el paquete Extra desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

@@ -28,12 +28,19 @@ original: ["https://github.com/SegerEnd/Flipper-Zero-LD-Toypad-Emulator", "https
 
 ## Utilisation
 
-- Connectez le Flipper Zero en USB à votre console ou hôte LEGO Dimensions, puis ouvrez `Apps → USB → LEGO Dimensions Toy Pad`.
-- Configurez `Skip vehicle selection / Minifig only mode` ou `Quick minifig switching` dans `Config`, puis choisissez `Emulate`.
+<p class="ul-pack-manual-src">Instructions résumées depuis la <a href="https://github.com/SegerEnd/Flipper-Zero-LD-Toypad-Emulator" target="_blank" rel="noopener">documentation officielle du dépôt</a>.</p>
+
+- Connectez le Flipper Zero en USB à une console LEGO Dimensions prise en charge (`PS5`, `PS4`, `PS3` ou `Wii U` uniquement) et ouvrez `Apps → USB → LEGO Dimensions Toy Pad`.
+- Configurez `Skip vehicle selection / Minifig only mode` ou `Quick minifig switching` dans `Config`, puis choisissez `Emulate` pour une émulation ToyPad plug-and-play.
+- Placez personnages et véhicules sur n'importe quel emplacement du ToyPad, marquez vos favoris dans `Favorites` et sauvegardez/rechargez les véhicules améliorés via `saved vehicles`.
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed e. Pour l'ajouter à un build par défaut ou c, téléchargez le pack Extra depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed <span class="ul-build-tag ul-build-e">e</span>. Pour l'ajouter à un build **par défaut** ou <span class="ul-build-tag ul-build-c">c</span>, téléchargez le pack Extra depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

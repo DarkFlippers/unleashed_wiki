@@ -17,6 +17,8 @@ original: ["https://github.com/quen0n/unitemp-flipperzero", "https://github.com/
 
 Універсальний зчитувач датчиків температури.
 
+![Скриншот Temp sensors reader на Flipper Zero](/pack/screens/unitemp.png)
+
 | | |
 |---|---|
 | **Пакет** | Base Pack |
@@ -29,9 +31,12 @@ original: ["https://github.com/quen0n/unitemp-flipperzero", "https://github.com/
 
 ## Як користуватися
 
-- Підключіть підтримуваний цифровий датчик (DHT11/22, DS18B20, BMP280, HTU21x тощо) через I2C, SPI, 1-Wire або налаштовуваний пін GPIO.
-- Відкрийте `Apps → GPIO → Sensors → Temp sensors reader`, виберіть `Add a new sensor`, задайте `Model`, `Name` і пін або `I2C address`, а потім натисніть `Save`.
-- Змінюйте одиниці температури й тиску в `Settings`; конфігурація датчиків зберігається у `/ext/unitemp/sensors.cfg`.
+<p class="ul-pack-manual-src">Коротку інструкцію складено за <a href="https://github.com/quen0n/unitemp-flipperzero" target="_blank" rel="noopener">оригінальною документацією</a>.</p>
+
+- Підключіть датчики до `3V3` (`pin 9`) і `GND` (`8`/`11`/`18`): Single/1-Wire `Data` до GPIO (бажано `pin 17` `1W`); SPI `MOSI` `A7`/`2`, `MISO` `A6`/`3`, `SCK` `B3`/`5`, `CS` на GPIO; або I2C.
+- Відкрийте `Apps → GPIO → Sensors → Temp sensors reader`, виберіть `Add a new sensor`, задайте `Model`, `Name` і пін або `I2C address`, а потім `Save`.
+- Переглядайте наживо температуру, вологість, тиск, CO2, індекс спеки, точку роси та індикатори якості середовища.
+- Перемикайте одиниці вимірювання (`°C`/`°F`, `mmHg`/`inHg`/`kPa`/`hPa`) у `Settings`; збережені датчики містяться в `/ext/unitemp/sensors.cfg`.
 
 ## Примітки пакету
 
@@ -39,7 +44,11 @@ DHT11/22, DS18B20, BMP280, HTU21x та інші.
 
 ## Як отримати
 
-Попередньо встановлено у стандартній збірці Unleashed та збірці e. Для окремого встановлення завантажте пакет Base із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у **стандартній** збірці Unleashed та збірці <span class="ul-build-tag ul-build-e">e</span>. Для окремого встановлення завантажте пакет Base із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

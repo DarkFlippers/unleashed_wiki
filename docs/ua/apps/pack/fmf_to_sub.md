@@ -17,6 +17,8 @@ original: ["https://github.com/jamisonderek/flipper-zero-tutorials/tree/main/sub
 
 Конвертує музичні файли Flipper (.FMF та .TXT) у Sub-GHz файли (.SUB).
 
+![Скриншот Music to Sub-GHz Radio на Flipper Zero](/pack/screens/fmf_to_sub.png)
+
 | | |
 |---|---|
 | **Пакет** | Extra Pack |
@@ -28,12 +30,19 @@ original: ["https://github.com/jamisonderek/flipper-zero-tutorials/tree/main/sub
 
 ## Як користуватися
 
-- Відкрийте `Apps → Sub-GHz → Music to Sub-GHz Radio` і виберіть `Configure`, щоб обрати музичний файл `.fmf` (або `.txt`) і параметри конвертації.
-- Запустіть `Convert`, щоб експортувати готовий до передачі радіофайл `.sub` у `/ext/subghz/`.
+<p class="ul-pack-manual-src">Коротку інструкцію складено за <a href="https://github.com/jamisonderek/flipper-zero-tutorials/tree/main/subghz/fmf_to_sub" target="_blank" rel="noopener">оригінальною документацією</a>.</p>
+
+- Відкрийте `Apps → Sub-GHz → Music to Sub-GHz Radio`, виберіть `Configure`, задайте `Frequency` і `Modulation` (`AM650` — вдалий типовий варіант), а потім натисніть `Back`.
+- Виберіть `Convert`, кнопками `Left`/`Right` задайте номер вихідного `.sub`-файлу, натисніть `OK` і виберіть мелодію `.fmf` або `.txt` для експорту `Flip<N>.sub` у `/ext/subghz/`.
+- Щоб прослухати на іншому Flipper, відкрийте `Sub-GHz → Read RAW → Configure`, виставте ті самі `Frequency` і `Modulation`, переведіть `Sound` у `On`, натисніть `Back`, а потім `OK` (`Rec`).
 
 ## Як отримати
 
-Попередньо встановлено у збірці Unleashed e. Щоб додати до стандартної збірки або збірки c, завантажте пакет Extra із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у збірці Unleashed <span class="ul-build-tag ul-build-e">e</span>. Щоб додати до **стандартної** збірки або збірки <span class="ul-build-tag ul-build-c">c</span>, завантажте пакет Extra із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

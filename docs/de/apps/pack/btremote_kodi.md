@@ -17,6 +17,8 @@ original: ["https://github.com/coded-with-claws/flipperzero-tools/tree/main/appl
 
 Bluetooth-Fernbedienung (Keynote) f체r Kodi (Original-App + Funktion: langes Dr체cken auf OK wechselt zwischen Leertaste und Eingabetaste, praktisch f체r die Men체navigation in Kodi).
 
+![BT Remote for Kodi-Screenshot auf dem Flipper Zero](/pack/screens/btremote_kodi.png)
+
 | | |
 |---|---|
 | **Pack** | Extra-Pack |
@@ -32,7 +34,11 @@ Bluetooth-Fernbedienung (Keynote) f체r Kodi (Original-App + Funktion: langes Dr�
 
 ## Bezug & Installation
 
-Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzuf체gen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder <span class="ul-build-tag ul-build-c">c</span>-Build hinzuzuf체gen, das Extra-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

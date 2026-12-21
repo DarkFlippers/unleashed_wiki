@@ -17,6 +17,8 @@ original: ["https://github.com/MrModd/Matagotchi", "https://github.com/xMasterX/
 
 Гра у стилі тамагочі.
 
+![Скриншот Matagotchi на Flipper Zero](/pack/screens/matagotchi.png)
+
 | | |
 |---|---|
 | **Пакет** | Extra Pack |
@@ -29,12 +31,19 @@ original: ["https://github.com/MrModd/Matagotchi", "https://github.com/xMasterX/
 
 ## Як користуватися
 
-- Відкрийте `Apps → Games → Simulation → Matagotchi` та доглядайте за віртуальним улюбленцем за допомогою хрестовини й `OK`.
-- Перемикайте `Sound` і `Vibration` у меню або виберіть `Reset game`, щоб почати спочатку.
+<p class="ul-pack-manual-src">Коротку інструкцію складено за <a href="https://github.com/MrModd/Matagotchi" target="_blank" rel="noopener">оригінальною документацією</a>.</p>
+
+- Відкрийте `Apps → Games → Simulation → Matagotchi` і використовуйте хрестовину та `OK`, щоб виростити віртуального кота з яйця до дорослого через періодичне отримання досвіду.
+- Час продовжує спливати навіть коли застосунок закритий (стан автозберігається при виході); годуйте цукерками, щоб уникнути голоду й втрати здоров'я, та лікуйте хвороби пігулками.
+- Перемикайте `Sound` і `Vibration` у меню або виберіть `Reset game`, щоб почати заново.
 
 ## Як отримати
 
-Попередньо встановлено у збірці Unleashed e. Щоб додати до стандартної збірки або збірки c, завантажте пакет Extra із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у збірці Unleashed <span class="ul-build-tag ul-build-e">e</span>. Щоб додати до **стандартної** збірки або збірки <span class="ul-build-tag ul-build-c">c</span>, завантажте пакет Extra із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

@@ -17,6 +17,8 @@ original: ["https://github.com/profelis/fz-sudoku", "https://github.com/xMasterX
 
 Igrajte klasične 9x9 Sudoku slagalice s više razina težine i spremanjem napretka.
 
+![Snimka zaslona aplikacije Sudoku na Flipper Zero](/pack/screens/sudoku.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Extra |
@@ -35,7 +37,11 @@ Igrajte klasične 9x9 Sudoku slagalice s više razina težine i spremanjem napre
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

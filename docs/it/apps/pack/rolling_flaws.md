@@ -17,6 +17,8 @@ original: ["https://github.com/jamisonderek/flipper-zero-tutorials/tree/main/sub
 
 Ricevitore rolling code (versione 1.5), pensato per studiare le vulnerabilità dei sistemi rolling code.
 
+![Screenshot di Subghz Rolling Flaws su Flipper Zero](/pack/screens/rolling_flaws.png)
+
 | | |
 |---|---|
 | **Pacchetto** | Pacchetto Base |
@@ -27,13 +29,19 @@ Ricevitore rolling code (versione 1.5), pensato per studiare le vulnerabilità d
 
 ## Come usarla
 
-- Apri `Apps → Sub-GHz → Subghz Rolling Flaws` e usa `Config` per impostare `Frequency`, `Protocol`, `Replay attack` e `Window [next]`/`Window [future]`.
-- Seleziona `Sync Remote` per associare un telecomando di test, poi apri `Receive Signals` per osservare come il ricevitore simulato gestisce ogni attacco.
-- Usa `Transmit Signal` o `Reset count to 0` tra uno scenario di apprendimento e l'altro.
+<p class="ul-pack-manual-src">Note d'uso riassunte dalla <a href="https://github.com/jamisonderek/flipper-zero-tutorials/tree/main/subghz/apps/rolling-flaws" target="_blank" rel="noopener">documentazione originale</a>.</p>
+
+- Apri `Apps → Sub-GHz → Subghz Rolling Flaws` (simulatore didattico di rolling-code) e apri `Config` per impostare `Frequency`, `Protocol`, `Replay attack`, `Window [next]` e `Window [future]`.
+- Seleziona `Sync Remote` per associare un telecomando di test, poi usa `Receive Signals` per provare vulnerabilità Replay, Cloning, Window-Next, Future (2 codici adiacenti), Rollback, KGB ed ENC00 KeeLoq.
+- Usa `Transmit Signal` o `Reset count to 0` tra uno scenario di studio e l'altro.
 
 ## Come ottenerla
 
-Preinstallata nella build predefinita di Unleashed e nella build e. Per installarla separatamente, scarica il pacchetto Base dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build **predefinita** di Unleashed e nella build <span class="ul-build-tag ul-build-e">e</span>. Per installarla separatamente, scarica il pacchetto Base dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

@@ -30,9 +30,12 @@ Legge le tracce di autenticazione MIFARE Classic raccolte da una scheda Super Sn
 
 ## Come usarla
 
-- Apri `Apps → NFC → Sniffer Card`, scegli `Set Sniffer UID` e copia un UID target da 4 o 7 byte (da tag, dump `.nfc` o inserimento manuale) su una scheda Super Sniffer compatibile.
-- Avvicina la sniffer card al lettore target almeno due volte per settore per catturare le tracce di autenticazione MIFARE Classic.
-- Seleziona `Read Sniffer Card` per scrivere i nonce in `/ext/nfc/.mfkey32.log` e recuperare le chiavi con l'app MFKey.
+<p class="ul-pack-manual-src">Note d'uso riassunte dalla <a href="https://github.com/DarkFlippers/super-sniffer-card" target="_blank" rel="noopener">documentazione originale</a>.</p>
+
+- Apri `Apps → NFC → Sniffer Card` e scegli `Set Sniffer UID` per caricare l'UID target da un tag, da un dump `.nfc` salvato o con inserimento manuale.
+- Appoggia una carta Super Sniffer da 4 o 7 byte corrispondente a Flipper per scrivere e verificare l'UID (ogni carta accetta solo la propria lunghezza UID fisica).
+- Avvicina la sniffer card al lettore MIFARE Classic target almeno due volte per settore per catturare i nonce di autenticazione.
+- Esegui `Read Sniffer Card` per ispezionare settori catturati, tipi di chiave e nonce, e salvali in `/ext/nfc/.mfkey32.log` per MFKey.
 
 ## Note del pacchetto
 
@@ -40,7 +43,11 @@ Legge le autenticazioni MIFARE Classic catturate da una scheda Super Sniffer su 
 
 ## Come ottenerla
 
-Preinstallata nella build predefinita di Unleashed e nella build e. Per installarla separatamente, scarica il pacchetto Base dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build **predefinita** di Unleashed e nella build <span class="ul-build-tag ul-build-e">e</span>. Per installarla separatamente, scarica il pacchetto Base dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

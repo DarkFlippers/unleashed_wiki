@@ -31,9 +31,12 @@ Generira precizne referentne tonove na zvučniku Flipper Zero za ugađanje glazb
 
 ## Kako koristiti
 
-- Otvorite `Apps → Media → Instruments → Tuning Fork` za reprodukciju referentnih tonova ugađanja na zvučniku.
-- Odaberite frekvencije glazbene vilice (`440Hz`, `432Hz`), znanstvene tonove (`256Hz`/`512Hz`/`1024Hz`) ili predloške za gitaru i bas.
-- Koristite `OK` za pokretanje ili zaustavljanje tona i `Back` za povratak.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/besya/flipperzero-tuning-fork" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Otvorite `Apps → Media → Instruments → Tuning Fork` za generiranje referentnih tonova putem zvučnika Flippera.
+- Odaberite predloške za 6/7-žičanu gitaru (Standard, Drop D/C/A, DADGAD), 4/5-žičani bas, ukulele, bendžo ili 3/4-žičanu Cigar Box gitaru.
+- Uključuje i glazbene viljuške (`440Hz`, `436Hz`, `435Hz`, `423.5Hz`, `256Hz`) te znanstvenu ljestvicu (`C0` 16Hz do `C11` 32768Hz).
+- Pritisnite `OK` za pokretanje ili zaustavljanje tona i `Back` za povratak.
 
 ## Napomene paketa
 
@@ -41,7 +44,11 @@ Ispravci autora WillyJL.
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

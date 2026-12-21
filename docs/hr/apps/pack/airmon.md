@@ -31,12 +31,19 @@ original: ["https://github.com/3cky/flipperzero-airmon", "https://github.com/xMa
 
 ## Kako koristiti
 
-- Spojite senzor Plantower PMS5003/PMS7003/PMS9003: Flipper pin 1 (5V) → 5V, pin 11 → GND, pin 13 (TX) → senzor RX, pin 14 (RX) → senzor TX.
-- Otvorite `Apps → GPIO → Sensors → [PMSx003] Airmon` za uključivanje 5V GPIO napajanja i praćenje očitanja kvalitete zraka uživo putem UART-a.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/3cky/flipperzero-airmon" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Spojite Plantower senzor `PMS5003`/`PMS7003`/`PMS9003`: Flipper pin 1 (`5V`) → senzor pin 1 (`5V`), pin 11 (`GND`) → pin 2 (`GND`), pin 13 (`TX`) → pin 4 (`RX`), pin 14 (`RX`) → pin 5 (`TX`).
+- Otvorite `Apps → GPIO → Sensors → [PMSx003] Airmon` za uključenje 5V GPIO napajanja i praćenje koncentracija PM1.0/PM2.5/PM10 te izračunatog AQI-ja uživo.
+- Pritisnite `Left`/`Right` za prebacivanje između prikaza PM i AQI; LED Flippera treperi pri svakom očitanju u boji koja odgovara trenutačnom AQI-ju.
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

@@ -17,6 +17,8 @@ original: ["https://github.com/apfxtech/FlipperTowerDefense.git", "https://githu
 
 Igra obrane tornjeva (tower defense) prenesena s Arduboya.
 
+![Snimka zaslona aplikacije Tower Defense na Flipper Zero](/pack/screens/microtd.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Extra |
@@ -29,13 +31,20 @@ Igra obrane tornjeva (tower defense) prenesena s Arduboya.
 
 ## Kako koristiti
 
-- Otvorite `Apps → Games → Arcade → Tower Defense` za pokretanje obrambene igre prenesene s Arduboya.
-- Koristite D-pad i `OK` za postavljanje i upravljanje tornjevima protiv nadolazećih valova.
-- Spremljene igre pohranjuju se u `/ext/apps_data/microtd` na SD kartici.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/apfxtech/FlipperTowerDefense.git" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Otvorite `Apps → Games → Arcade → Tower Defense` i odaberite jednu od 5 beskonačnih karata (jednostruke, dvostruke ili razgranate staze; 10–30 života; početni novac $8–$22).
+- Između valova koristite D-pad i `OK` za postavljanje i nadogradnju tornjeva: `Guard`, `Cannon` (područni pogodak, ne gađa šišmiše), `Ice` (zamrzava), `Electro` (šteta/šok) i `Sniper`.
+- Preživite sve teže valove (do 50 neprijatelja uz vođe valova koji se vraćaju) dok ne ostanete bez života; najviša dosegnuta runda vaš je rezultat.
+- Rekordi i spremljene igre pohranjuju se u `/ext/apps_data/microtd`.
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

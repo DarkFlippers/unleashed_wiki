@@ -31,12 +31,19 @@ Boostez votre productivité avec le minuteur Pomodoro.
 
 ## Utilisation
 
-- Ouvrez `Apps → Tools → Timers → Flipp Pomodoro` pour enchaîner des sessions minutées de concentration et de pause.
-- Utilisez les commandes à l'écran pour démarrer ou passer à l'étape suivante ; les réglages sont conservés dans `/ext/apps_data/flipp_pomodoro/flipp_pomodoro.conf`.
+<p class="ul-pack-manual-src">Instructions résumées depuis la <a href="https://github.com/Th3Un1q3/flipp_pomodoro" target="_blank" rel="noopener">documentation officielle du dépôt</a>.</p>
+
+- Ouvrez `Apps → Tools → Timers → Flipp Pomodoro` pour lancer des intervalles chronométrés `Focus` et `Rest` (pauses courtes et longues) depuis les commandes à l'écran.
+- Configurez la durée de concentration, la pause courte, la pause longue et le mode de notification (`Buzz Mode`) dans le menu réglages ; ouvrir les réglages met en pause tout minuteur actif.
+- Les réglages sont enregistrés automatiquement dans `/ext/apps_data/flipp_pomodoro/flipp_pomodoro.conf` et rechargés au redémarrage, ou quittez sans enregistrer pour annuler.
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed e. Pour l'ajouter à un build par défaut ou c, téléchargez le pack Extra depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed <span class="ul-build-tag ul-build-e">e</span>. Pour l'ajouter à un build **par défaut** ou <span class="ul-build-tag ul-build-c">c</span>, téléchargez le pack Extra depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

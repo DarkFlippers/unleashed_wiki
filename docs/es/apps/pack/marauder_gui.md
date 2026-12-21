@@ -17,6 +17,8 @@ original: ["https://github.com/mel4mi/Marauder-GUI-Flipper", "https://github.com
 
 Aplicación complementaria para ESP32 Marauder: ataques WiFi/BT, detectores y herramientas de red por UART.
 
+![Captura de pantalla de Marauder GUI en Flipper Zero](/pack/screens/marauder_gui.png)
+
 | | |
 |---|---|
 | **Paquete** | Paquete Extra |
@@ -29,9 +31,12 @@ Aplicación complementaria para ESP32 Marauder: ataques WiFi/BT, detectores y he
 
 ## Cómo usarla
 
-- Conecta una placa ESP32 flasheada con firmware Marauder por UART (`TX` 13 / `RX` 14) y 5V (pin 1).
-- Abre `Apps → GPIO → ESP32 → Marauder GUI` para acceder a ataques Wi-Fi/BT, detectores, PMKID, Recon, GPS y menús de herramientas.
-- Guarda capturas `.pcap` en la tarjeta SD e inspecciónalas en el visor `.pcap` integrado; los datos de la app están en `/ext/apps_data/marauder_gui`.
+<p class="ul-pack-manual-src">Instrucciones resumidas de la <a href="https://github.com/mel4mi/Marauder-GUI-Flipper" target="_blank" rel="noopener">documentación original</a>.</p>
+
+- Conecta una placa ESP32 Marauder al UART del Flipper (`TX` pin 13 → `RX` de Marauder, `RX` pin 14 → `TX` de Marauder, `GND` común; lógica `3.3V` a `115200` baudios, sin conversor de nivel; `5V` pin 1 si alimentas la placa).
+- Abre `Apps → GPIO → ESP32 → Marauder GUI` para controlar la CLI serie de Marauder mediante menús del Flipper sin escribir comandos.
+- Ejecuta escaneos de AP con `Select APs` multiobjetivo, ataques Wi-Fi (Deauth, Probe Flood, AP Clone, SAE Flood, CSA, Assoc Sleep), Wi-Fi Spam, Evil Portal/Karma serie, 7 modos de spam BLE y buscador/suplantador de AirTag.
+- Usa 10 detectores en vivo (Pineapple, Deauth, MAC Monitor, Flipper, Pwnagotchi, gafas Meta, skimmer BLE, cámara Flock) y el visor `.pcap` integrado; los datos se guardan en `/ext/apps_data/marauder_gui`.
 
 ## Notas del paquete
 
@@ -39,7 +44,11 @@ Aplicación por menús para ESP32 Marauder: captura PCAP en tarjeta SD con visor
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación e de Unleashed. Para añadirla a una compilación estándar o c, descarga el paquete Extra desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación <span class="ul-build-tag ul-build-e">e</span> de Unleashed. Para añadirla a una compilación **estándar** o <span class="ul-build-tag ul-build-c">c</span>, descarga el paquete Extra desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

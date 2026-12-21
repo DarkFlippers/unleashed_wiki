@@ -17,6 +17,8 @@ original: ["https://github.com/Z4urce/flipper-camera", "https://github.com/xMast
 
 Vista en directo y captura de fotos con ESP32-CAM.
 
+![Captura de pantalla de Camera en Flipper Zero](/pack/screens/camera.png)
+
 | | |
 |---|---|
 | **Paquete** | Paquete Extra |
@@ -28,13 +30,19 @@ Vista en directo y captura de fotos con ESP32-CAM.
 
 ## Cómo usarla
 
-- Conecta un módulo ESP32-CAM al UART del Flipper (`TX` 13 / `RX` 14).
-- Abre `Apps → GPIO → ESP32 → Camera` para ver la imagen en directo y tomar fotos.
-- Las imágenes `.bmp` capturadas se guardan en `/ext/DCIM`.
+<p class="ul-pack-manual-src">Instrucciones resumidas de la <a href="https://github.com/Z4urce/flipper-camera" target="_blank" rel="noopener">documentación original</a>.</p>
+
+- Conecta un módulo `ESP32-CAM` al UART del Flipper (`TX` 13 / `RX` 14) y abre `Apps → GPIO → ESP32 → Camera` para ver la vista previa en directo.
+- Controles: `Up`/`Down` ajustan el contraste, `Left` invierte colores, `Right` alterna el tramado, `OK` captura una foto y `Back` cierra la app.
+- Las fotos `.bmp` capturadas se guardan en `/ext/DCIM`.
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación e de Unleashed. Para añadirla a una compilación estándar o c, descarga el paquete Extra desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación <span class="ul-build-tag ul-build-e">e</span> de Unleashed. Para añadirla a una compilación **estándar** o <span class="ul-build-tag ul-build-c">c</span>, descarga el paquete Extra desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

@@ -17,6 +17,8 @@ original: ["https://github.com/apfxtech/FlipperTowerDefense.git", "https://githu
 
 Juego de defensa de torres portado desde Arduboy.
 
+![Captura de pantalla de Tower Defense en Flipper Zero](/pack/screens/microtd.png)
+
 | | |
 |---|---|
 | **Paquete** | Paquete Extra |
@@ -29,13 +31,20 @@ Juego de defensa de torres portado desde Arduboy.
 
 ## Cómo usarla
 
-- Abre `Apps → Games → Arcade → Tower Defense` para iniciar el juego de defensa adaptado de Arduboy.
-- Usa la cruceta y `OK` para colocar y gestionar torres contra las oleadas enemigas.
-- Las partidas guardadas se almacenan en `/ext/apps_data/microtd` en la tarjeta SD.
+<p class="ul-pack-manual-src">Instrucciones resumidas de la <a href="https://github.com/apfxtech/FlipperTowerDefense.git" target="_blank" rel="noopener">documentación original</a>.</p>
+
+- Abre `Apps → Games → Arcade → Tower Defense` y elige uno de los 5 mapas infinitos (caminos simples, dobles o bifurcados; 10–30 vidas; $8–$22 iniciales).
+- Usa la cruceta y `OK` entre oleadas para colocar y mejorar torres: `Guard`, `Cannon` (daño en área, no alcanza murciélagos), `Ice` (congela), `Electro` (daño/descarga) y `Sniper`.
+- Sobrevive a oleadas crecientes (hasta 50 enemigos con líderes que reaparecen) hasta quedarte sin vidas; tu ronda más alta es tu puntuación.
+- Los récords y partidas guardadas se almacenan en `/ext/apps_data/microtd`.
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación e de Unleashed. Para añadirla a una compilación estándar o c, descarga el paquete Extra desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación <span class="ul-build-tag ul-build-e">e</span> de Unleashed. Para añadirla a una compilación **estándar** o <span class="ul-build-tag ul-build-c">c</span>, descarga el paquete Extra desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

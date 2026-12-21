@@ -17,6 +17,8 @@ original: ["https://github.com/Leeak82/Volt-Probe", "https://github.com/xMasterX
 
 Voltmètre, testeur de fusibles et sonde d'alimentation pour le GPIO du Flipper Zero. ADC 0–2,048 V en direct, x6/x11 avec diviseur externe. Le test de fusible détecte uniquement la présence de tension, pas la résistance en ohms. Testé sur matériel réel.
 
+![Capture d'écran de Volt Probe sur Flipper Zero](/pack/screens/volt_probe.png)
+
 | | |
 |---|---|
 | **Pack** | Pack Extra |
@@ -29,8 +31,13 @@ Voltmètre, testeur de fusibles et sonde d'alimentation pour le GPIO du Flipper 
 
 ## Utilisation
 
-- Ouvrez `Apps → GPIO → Testers → Volt Probe` et lisez d'abord `Wiring & Safety` (l'ADC supporte 0–2,048 V en direct, ou x6/x11 avec un diviseur externe).
-- Sélectionnez `Voltmeter` pour mesurer une tension, `Fuse Tester` pour vérifier la présence de tension (et non la résistance) ou `Power Probe` pour sortir du 5V/3,3V/PB2.
+<p class="ul-pack-manual-src">Instructions résumées depuis la <a href="https://github.com/Leeak82/Volt-Probe" target="_blank" rel="noopener">documentation officielle du dépôt</a>.</p>
+
+- Ouvrez `Apps → GPIO → Testers → Volt Probe` et lisez d'abord `Wiring & Safety` ; testez sur une source connue (ex. pile AA 1,5 V sur `x1` `PA7`) avant tout usage automobile.
+- Dans `Voltmeter`, utilisez `Up`/`Down` pour choisir la broche de mesure (`PA7`/`2`, `PA6`/`3`, `PA4`/`4`, `PC3`/`7`, `PC1`/`15`, `PC0`/`16`), `Left`/`Right` pour la gamme et `OK` pour figer.
+- Gammes : `x1` direct (`0`–`2.048 V`, ne jamais dépasser `3.3 V` sur une broche), `x6` (diviseur `10k`+`2k`, ~`12.29 V`), `x11` (`10k`+`1k`, ~`22.53 V`).
+- Pour `Fuse Tester` (alimentation COUPÉE, fusible isolé), câblez `3V3` (`pin 9`) → `1k` → fusible → `PA7` (`pin 2`) avec résistance de rappel `10k` vers `GND` (contrôle de tension, pas d'ohms).
+- Utilisez `Power Probe` uniquement pour des sorties faible courant `5V`/`3.3V`/`PB2` (broches 3,3 V limitées à 20 mA ; impossible d'alimenter moteurs ou lampes).
 
 ## Notes du pack
 
@@ -38,7 +45,11 @@ Voltmètre GPIO (0–2,048 V direct, diviseur x6/x11), testeur de fusibles et so
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed e. Pour l'ajouter à un build par défaut ou c, téléchargez le pack Extra depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed <span class="ul-build-tag ul-build-e">e</span>. Pour l'ajouter à un build **par défaut** ou <span class="ul-build-tag ul-build-c">c</span>, téléchargez le pack Extra depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

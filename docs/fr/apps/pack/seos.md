@@ -17,6 +17,8 @@ original: ["https://github.com/bettse/seos_compatible", "https://github.com/xMas
 
 Lecteur/émulateur compatible Seos.
 
+![Capture d'écran de Seos Compatible sur Flipper Zero](/pack/screens/seos.png)
+
 | | |
 |---|---|
 | **Pack** | Pack Extra |
@@ -29,13 +31,21 @@ Lecteur/émulateur compatible Seos.
 
 ## Utilisation
 
+<p class="ul-pack-manual-src">Instructions résumées depuis la <a href="https://github.com/bettse/seos_compatible" target="_blank" rel="noopener">documentation officielle du dépôt</a>.</p>
+
 - Ouvrez `Apps → NFC → Access → Seos Compatible` et choisissez `Read NFC`, `Start BLE Reader`, `Saved` ou `Saved (Seader)`.
-- Exécutez `NFC Emulate`, `BLE Emulate Central`, `BLE Emulate Peripheral`, `Write` ou `Inspect` sur un identifiant chargé.
-- Pour du matériel externe, câblez `UART (TX 13 / RX 14)` ou `LPUART (C0 / C1)` avec `5V GPIO (pin 1)` ; les fichiers `.txt` Seader se chargent depuis `/ext/apps_data/seader`.
+- Lancez `NFC Emulate`, `BLE Emulate Central`, `BLE Emulate Peripheral`, `Write` ou `Inspect` sur un justificatif chargé.
+- Utilise par défaut des clés nulles (`00`) et l'OID ADF `030107090000000000` ; placez `keys.txt` dans `/ext/apps_data/seos/` pour charger automatiquement vos clés personnalisées.
+- Ajoutez d'autres jeux `*_keys.txt` dans `/ext/apps_data/seos/` et sélectionnez-les via Key Switcher ; les fichiers `.txt` Seader se chargent depuis `/ext/apps_data/seader`.
+- Pour du matériel externe, câblez `UART` (`TX` broche 13 / `RX` broche 14) ou `LPUART` (`C0` / `C1`) avec GPIO `5V` (`pin 1`).
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed e. Pour l'ajouter à un build par défaut ou c, téléchargez le pack Extra depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed <span class="ul-build-tag ul-build-e">e</span>. Pour l'ajouter à un build **par défaut** ou <span class="ul-build-tag ul-build-c">c</span>, téléchargez le pack Extra depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

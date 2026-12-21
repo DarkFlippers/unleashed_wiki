@@ -17,6 +17,8 @@ original: ["https://github.com/mrq1911/pwnpal", "https://github.com/xMasterX/all
 
 Un Pwnagotchi completo su Flipper Zero + ESP32: stringe amicizia con altri Pwnagotchi su pwngrid, cattura handshake WPA/WPA2 e PMKID, rivela SSID nascosti, fa wardriving GPS e sviluppa una personalità. Solo per uso autorizzato; cattura e deauth sono disattivati di default dietro conferma.
 
+![Screenshot di Pwnpal su Flipper Zero](/pack/screens/pwnpal.png)
+
 | | |
 |---|---|
 | **Pacchetto** | Pacchetto Extra |
@@ -29,9 +31,12 @@ Un Pwnagotchi completo su Flipper Zero + ESP32: stringe amicizia con altri Pwnag
 
 ## Come usarla
 
-- Collega una scheda ESP32 compatibile via UART (`TX` 13 / `RX` 14) e 5V (pin 1).
-- Apri `Apps → GPIO → ESP32 → Pwnpal` per scansionare gli AP, interagire con i peer pwngrid e registrare sessioni di wardriving GPS.
-- Cattura handshake/PMKID e deauth restano disabilitati dietro una conferma esplicita (solo uso autorizzato); i log `.pcap` e CSV si salvano in `/ext/apps_data/pwnpal/`.
+<p class="ul-pack-manual-src">Note d'uso riassunte dalla <a href="https://github.com/mrq1911/pwnpal" target="_blank" rel="noopener">documentazione originale</a>.</p>
+
+- Collega una scheda Wi-Fi ESP32 con il fork Marauder pwnpal (es. Feberis Pro o ESP32/S2/S3 compatibile) via UART (`TX` 13 / `RX` 14) e `5V` (pin 1).
+- Apri `Apps → GPIO → ESP32 → Pwnpal` per trasmettere/rilevare peer pwngrid, sfogliare AP con barre segnale e QR mappa e scegliere le modalità `Wardrive` (solo PMKID), `Roam`, `Siege` o `Auto`.
+- Associazione opt-in (PMKID), deauth mirato (handshake) e rivelazione ESSID nascosti restano dietro conferma esplicita (solo uso autorizzato); attiva il duty cycling di risparmio energetico se necessario.
+- Le catture vengono salvate in `/ext/apps_data/pwnpal/` come file `.pcap` per BSSID (pronti per hashcat `-m 22000`) e log GPS `wardrive.csv` compatibili WiGLE.
 
 ## Note del pacchetto
 
@@ -39,7 +44,11 @@ Un Pwnagotchi completo su Flipper + ESP32: stringe amicizia con altri Pwnagotchi
 
 ## Come ottenerla
 
-Preinstallata nella build e di Unleashed. Per aggiungerla a una build predefinita o c, scarica il pacchetto Extra dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build <span class="ul-build-tag ul-build-e">e</span> di Unleashed. Per aggiungerla a una build **predefinita** o <span class="ul-build-tag ul-build-c">c</span>, scarica il pacchetto Extra dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

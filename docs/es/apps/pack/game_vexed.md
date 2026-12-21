@@ -17,6 +17,8 @@ original: ["https://github.com/dlvoy/flipper-zero-vexed", "https://github.com/xM
 
 Vexed, el clásico juego de rompecabezas de Palm OS.
 
+![Captura de pantalla de Vexed en Flipper Zero](/pack/screens/game_vexed.png)
+
 | | |
 |---|---|
 | **Paquete** | Paquete Extra |
@@ -29,13 +31,20 @@ Vexed, el clásico juego de rompecabezas de Palm OS.
 
 ## Cómo usarla
 
-- Abre `Apps → Games → Puzzle → Vexed` para jugar al clásico puzle de emparejar bloques de Palm OS.
-- Usa la cruceta y `OK` para deslizar y juntar bloques iguales hasta despejar el tablero.
-- Añade niveles personalizados en `/ext/apps_data/game_vexed/extra_levels`; las puntuaciones se guardan en `/ext/apps_data/game_vexed/scores`.
+<p class="ul-pack-manual-src">Instrucciones resumidas de la <a href="https://github.com/dlvoy/flipper-zero-vexed" target="_blank" rel="noopener">documentación original</a>.</p>
+
+- Abre `Apps → Games → Puzzle → Vexed` para eliminar todos los bloques en el menor número de movimientos (añade niveles extra en `/ext/apps_data/game_vexed/extra_levels`; puntuaciones en `/ext/apps_data/game_vexed/scores`).
+- Selecciona bloques con `Left`/`Right` (recorre en horizontal) y `Up`/`Down` (bloque más cercano arriba/abajo).
+- Si un bloque solo puede moverse hacia un lado (marco pulsante + flecha), pulsa `OK` para deslizarlo de inmediato; si puede moverse hacia ambos, pulsa `OK` primero y luego `Left`/`Right`.
+- Los bloques sin apoyo caen por gravedad y los bloques iguales que se tocan explotan; dejar cualquier bloque aislado o bloqueado hace perder el nivel.
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación e de Unleashed. Para añadirla a una compilación estándar o c, descarga el paquete Extra desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación <span class="ul-build-tag ul-build-e">e</span> de Unleashed. Para añadirla a una compilación **estándar** o <span class="ul-build-tag ul-build-c">c</span>, descarga el paquete Extra desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

@@ -17,6 +17,8 @@ original: ["https://github.com/apfxtech/FlipperMysticBalloon.git", "https://gith
 
 Mystic Balloon game ported from Arduboy.
 
+![Mystic Balloon screenshot on Flipper Zero](/pack/screens/myblab.png)
+
 | | |
 |---|---|
 | **Pack** | Extra Pack |
@@ -28,13 +30,20 @@ Mystic Balloon game ported from Arduboy.
 
 ## How to use
 
-- Open `Apps → Games → Mystic Balloon`.
-- Use the D-pad and `OK` to play through the Arduboy platformer levels; press `Back` to exit.
-- Progress saves to `/ext/apps_data/myblab/eeprom.bin`.
+<p class="ul-pack-manual-src">Usage notes distilled from the <a href="https://github.com/apfxtech/FlipperMysticBalloon.git" target="_blank" rel="noopener">upstream documentation</a>.</p>
+
+- Open `Apps → Games → Mystic Balloon` to play through 39 platformer levels, starting each with 3 balloons while collecting all coins and riding fan updrafts.
+- In game: `Left`/`Right` walk or steer in air, `Up` looks up or enters doors, `Down` looks down, and `OK` jumps or holds to hover on a balloon.
+- Hold `Back` to suck in nearby coins and enemies, press `Back` + `Down` to pause, and press `Back` on the main menu to exit.
+- Unlocked levels and scores save to `/ext/apps_data/myblab/eeprom.bin`.
 
 ## How to get it
 
-Preinstalled in the Unleashed e build. To add it to a default or c build, download the Extra pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the Unleashed <span class="ul-build-tag ul-build-e">e</span> build. To add it to a **default** or <span class="ul-build-tag ul-build-c">c</span> build, download the Extra pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

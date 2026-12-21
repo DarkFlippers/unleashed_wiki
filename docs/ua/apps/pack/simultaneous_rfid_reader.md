@@ -17,6 +17,8 @@ original: ["https://github.com/haffnerriley/Simultaneous-UHF-RFID-FlipperZero", 
 
 Багатоканальний UHF RFID-зчитувач із підтримкою модулів M6E Nano, M7E Hecto та серії YRM1000. Читання до 150 UHF-міток за секунду (зі зчитувачами ThingMagic).
 
+![Скриншот Simultaneous UHF RFID Reader на Flipper Zero](/pack/screens/simultaneous_rfid_reader.png)
+
 | | |
 |---|---|
 | **Пакет** | Extra Pack |
@@ -29,13 +31,20 @@ original: ["https://github.com/haffnerriley/Simultaneous-UHF-RFID-FlipperZero", 
 
 ## Як користуватися
 
-- Підключіть UHF-зчитувач ThingMagic M6E Nano, M7E Hecto або YRM1000 до UART Flipper (`TX` 13 / `RX` 14) і 5V (пін 1).
-- Відкрийте `Apps → GPIO → UHF → Simultaneous UHF RFID Reader`, змініть параметри в `Configure` і виберіть `Read` для інвентаризації міток.
-- Використовуйте `Saved`, щоб переглядати `Tag Data`, виконувати `Write`, `Lock`, `Kill`, `Rename` або `Delete`; збережені EPC лежать у `/ext/apps_data/simultaneous_rfid_reader/`.
+<p class="ul-pack-manual-src">Коротку інструкцію складено за <a href="https://github.com/haffnerriley/Simultaneous-UHF-RFID-FlipperZero" target="_blank" rel="noopener">оригінальною документацією</a>.</p>
+
+- Підключіть UHF-зчитувач M6E Nano, M7E Hecto або YRM1000 до UART Flipper (`TX` пін 13 / `RX` пін 14) і `5V` (`pin 1`).
+- Відкрийте `Apps → GPIO → UHF → Simultaneous UHF RFID Reader`, налаштуйте `Configure` і запустіть `Read` (M6E/M7E зчитують до 150 міток/с і перебирають кілька міток одночасно).
+- Переглядайте прокручувані банки пам'яті EPC, TID, User і Reserved або керуйте мітками в `Saved` (`Tag Data`, `Write`, `Lock`, `Kill`, `Rename`, `Delete`).
+- Збережені мітки зберігаються у `/ext/apps_data/simultaneous_rfid_reader/`; запис у TID не вдається на заблокованих мітках, а lock/kill обмежені на M6E/M7E.
 
 ## Як отримати
 
-Попередньо встановлено у збірці Unleashed e. Щоб додати до стандартної збірки або збірки c, завантажте пакет Extra із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у збірці Unleashed <span class="ul-build-tag ul-build-e">e</span>. Щоб додати до **стандартної** збірки або збірки <span class="ul-build-tag ul-build-c">c</span>, завантажте пакет Extra із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

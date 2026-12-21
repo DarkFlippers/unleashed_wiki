@@ -30,9 +30,12 @@ original: ["https://github.com/shalebridge/flipper-subghz-scheduler", "https://g
 
 ## Як користуватися
 
-- Відкрийте `Apps → Sub-GHz → Sub-GHz Scheduler` і виберіть `New Schedule` (або `Load Schedule` для `.sch`-файлів у `/ext/subghz_scheduler`).
-- Виберіть `.sub`-файл або `.txt`-плейлист і задайте інтервал `H:M:S` (`Left`/`Right` — поле, `Up`/`Down` — значення, `OK` — зберегти).
-- Налаштуйте відлік (`Relative`/`Precise`), режим (`Normal`/`Immediate`/`One-Shot`), кількість передач (`x1`–`x6`) і затримку перед запуском.
+<p class="ul-pack-manual-src">Коротку інструкцію складено за <a href="https://github.com/shalebridge/flipper-subghz-scheduler" target="_blank" rel="noopener">оригінальною документацією</a>.</p>
+
+- Відкрийте `Apps → Sub-GHz → Sub-GHz Scheduler` і виберіть `New Schedule` або `Load Schedule` (файли `.sch` у `/ext/subghz_scheduler`).
+- Виберіть файл `.sub` або плейлист `.txt` і задайте `H:M:S` (`00:00:01`–`99:59:59`): `Left`/`Right` вибирає поле, `Up`/`Down` змінює значення, `OK` зберігає, `Back` скасовує.
+- Налаштуйте відлік (`Relative` від кінця до початку або `Precise` від початку до початку), режим (`Normal`/`Immediate`/`One-Shot`), кількість передач (`x1`–`x6`), затримку (`0–1000 ms`, крок `50 ms`) і радіомодуль.
+- Для плейлистів `.txt` задайте `Step` як `All` або `One` із розкладами `Uniform`, `Per Line` (`00:00:00` групує рядки) або щоденним `Time` (`HH:MM:SS`).
 
 ## Примітки пакету
 
@@ -40,7 +43,11 @@ original: ["https://github.com/shalebridge/flipper-subghz-scheduler", "https://g
 
 ## Як отримати
 
-Попередньо встановлено у стандартній збірці Unleashed та збірці e. Для окремого встановлення завантажте пакет Base із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у **стандартній** збірці Unleashed та збірці <span class="ul-build-tag ul-build-e">e</span>. Для окремого встановлення завантажте пакет Base із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

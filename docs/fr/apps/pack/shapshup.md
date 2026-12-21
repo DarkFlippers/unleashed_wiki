@@ -17,6 +17,8 @@ original: ["https://github.com/derskythe/flipperzero-shapshup", "https://github.
 
 Aperçu de fichiers RAW (+ correction de la sortie de l'application).
 
+![Capture d'écran de ShapShup sur Flipper Zero](/pack/screens/shapshup.png)
+
 | | |
 |---|---|
 | **Pack** | Pack Extra |
@@ -28,12 +30,19 @@ Aperçu de fichiers RAW (+ correction de la sortie de l'application).
 
 ## Utilisation
 
-- Ouvrez `Apps → Sub-GHz → Files → ShapShup` et choisissez une capture RAW `.sub` dans `/ext/subghz`.
-- Prévisualisez la forme d'onde du signal capturé à l'écran pour inspecter les impulsions avant transmission ou édition.
+<p class="ul-pack-manual-src">Instructions résumées depuis la <a href="https://github.com/derskythe/flipperzero-shapshup" target="_blank" rel="noopener">documentation officielle du dépôt</a>.</p>
+
+- Ouvrez `Apps → Sub-GHz → Files → ShapShup` et sélectionnez un fichier RAW `.sub` depuis `/ext/subghz` pour visualiser les niveaux de son signal.
+- Utilisez `Left`/`Right` pour parcourir la forme d'onde capturée en arrière et en avant.
+- Appuyez sur `Down` pour zoomer, `Up` pour dézoomer, `OK` pour choisir un autre fichier et maintenez `Back` pour quitter.
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed e. Pour l'ajouter à un build par défaut ou c, téléchargez le pack Extra depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed <span class="ul-build-tag ul-build-e">e</span>. Pour l'ajouter à un build **par défaut** ou <span class="ul-build-tag ul-build-c">c</span>, téléchargez le pack Extra depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

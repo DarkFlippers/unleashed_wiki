@@ -17,6 +17,8 @@ original: ["https://github.com/Sanqui/flipperzero-firmware/tree/hc_sr04", "https
 
 Lettore per sensore di distanza HC-SR(04).
 
+![Screenshot di [HC-SR] Dist. Sensor su Flipper Zero](/pack/screens/hc_sr04.png)
+
 | | |
 |---|---|
 | **Pacchetto** | Pacchetto Base |
@@ -38,7 +40,11 @@ Lettore per sensore di distanza HC-SR(04).
 
 ## Come ottenerla
 
-Preinstallata nella build predefinita di Unleashed e nella build e. Per installarla separatamente, scarica il pacchetto Base dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build **predefinita** di Unleashed e nella build <span class="ul-build-tag ul-build-e">e</span>. Per installarla separatamente, scarica il pacchetto Base dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

@@ -30,13 +30,19 @@ Izravan prijenos datoteka između Flipper uređaja putem infracrvene veze.
 
 ## Kako koristiti
 
-- Na Flipperu koji prima otvorite `Apps → Infrared → Flipper Share IR` i odaberite `Receive via IR`.
-- Na Flipperu koji šalje odaberite `Send via IR`, izaberite datoteku i pritisnite `OK`.
-- Držite oba gornja IR prozora usmjerena jedan prema drugome dok ne završi MD5 provjera; primljene datoteke spremaju se u `/ext/inbox/`.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/lomalkin/flipper-zero-apps/blob/-/flipper_share_ir" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Na Flipperu koji prima otvorite `Apps → Infrared → Flipper Share IR` i odaberite `Receive via IR`; na pošiljatelju odaberite `Send via IR`, izaberite datoteku i pritisnite `OK`.
+- Držite oba gornja IR prozorčića usmjerena jedan prema drugome; prijenos radi poludupleksno brzinom ~130 B/s do ~30 m uz optičku vidljivost bez ometajućeg okolnog IR svjetla.
+- Koristi protokol s mogućnošću nastavka i vremenskim razmacima koji ne aktiviraju TV ni klima-uređaje; MD5-provjerene datoteke spremaju se u `/ext/inbox/`.
 
 ## Kako preuzeti
 
-Predinstalirano u zadanoj Unleashed inačici i e inačici. Za zasebnu instalaciju preuzmite paket Base iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u **zadanoj** Unleashed inačici i <span class="ul-build-tag ul-build-e">e</span> inačici. Za zasebnu instalaciju preuzmite paket Base iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

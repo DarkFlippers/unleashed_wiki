@@ -17,6 +17,8 @@ original: ["https://github.com/ch4istO/unleashed-firmware/tree/dev/applications_
 
 Legge e scrive blocchi di dati su tag RFID/NFC ad alta frequenza ISO 15693-3 (NFC-V).
 
+![Screenshot di ISO 15693-3 NFC Writer su Flipper Zero](/pack/screens/iso15693_nfc_writer.png)
+
 | | |
 |---|---|
 | **Pacchetto** | Pacchetto Extra |
@@ -27,13 +29,19 @@ Legge e scrive blocchi di dati su tag RFID/NFC ad alta frequenza ISO 15693-3 (NF
 
 ## Come usarla
 
-- Apri `Apps → NFC → ISO 15693-3 NFC Writer` e avvicina un tag ISO 15693-3 (NFC-V) al retro di Flipper.
-- Usa `Read Single Block`, `Read Dump`, `Write Single Block`, `Write Dump` o `FF to All Block` (file `.txt` in `/ext/apps_data/ISO15693-3_Writer`).
-- Configura `AFI`/`DSFID` o blocca i blocchi tramite `Lock Block`, `Lock All Blocks` e `Lock AFI` (il blocco è irreversibile).
+<p class="ul-pack-manual-src">Note d'uso riassunte dalla <a href="https://github.com/ch4istO/unleashed-firmware/tree/dev/applications_user/iso15693_nfc_writer" target="_blank" rel="noopener">documentazione originale</a>.</p>
+
+- Apri `Apps → NFC → ISO 15693-3 NFC Writer` e appoggia un tag ISO 15693-3 / NFC-V (es. `ICODE SLIX`) sul retro di Flipper.
+- Imposta `Set Address` e `Set Data` (4 byte predefiniti) prima di `Read/Write Single Block`, oppure usa `Read Dump`, `Write Dump` e `FF to All Block` (dump `.txt` in `/ext/apps_data/ISO15693-3_Writer/`).
+- Configura i valori esadecimali con `Set AFI` / `Set DSFID` per scrivere gli identificativi di sistema, oppure usa `Lock Block`, `Lock All Blocks`, `Lock AFI` e `Lock DSFID` (tutti i blocchi sono permanenti e irreversibili).
 
 ## Come ottenerla
 
-Preinstallata nella build e di Unleashed. Per aggiungerla a una build predefinita o c, scarica il pacchetto Extra dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build <span class="ul-build-tag ul-build-e">e</span> di Unleashed. Per aggiungerla a una build **predefinita** o <span class="ul-build-tag ul-build-c">c</span>, scarica il pacchetto Extra dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

@@ -28,9 +28,12 @@ BadUSB scripts and isolated USB Mass Storage.
 
 ## How to use
 
-- Put Ducky `.txt` scripts in `/ext/badusb` and open `Apps → USB → BadUSB MSC` to run BadUSB alongside an isolated FAT16 USB Mass Storage drive.
-- Set `Connection`, `Keyboard Layout (global)` (`.kl`), `Storage Name`, USB descriptors (`Set Manufacturer/Product Name`), or BLE options in settings.
-- Manage files on the isolated FAT16 drive using the on-device file manager; app data lives in `/ext/apps_data/badusb_msc`.
+<p class="ul-pack-manual-src">Usage notes distilled from the <a href="https://github.com/ZombieDolphin/BadUSB_MSC" target="_blank" rel="noopener">upstream documentation</a>.</p>
+
+- Place DuckyScript `.txt` payloads in `/ext/badusb` and open `Apps → USB → BadUSB MSC` to run a HID keyboard alongside a persistent 8 MiB FAT16 virtual disk (`drive.img`, labeled `BADUSBMSC` on Windows).
+- Use `BadUSB` to pick a script and configure keyboard layout (55 `.kl` layouts auto-install without overwriting custom ones), USB identity, or USB/BLE HID transport (MSC drive is USB-only).
+- Use `Files` to browse and manage local files on the isolated FAT16 volume; app data lives in `/ext/apps_data/badusb_msc`.
+- Safely eject `BADUSBMSC` on the host before closing the app or unplugging USB to prevent virtual disk corruption.
 
 ## Pack notes
 
@@ -38,7 +41,11 @@ Composite USB HID BadUSB + isolated FAT16 USB Mass Storage drive with on-device 
 
 ## How to get it
 
-Preinstalled in the Unleashed e build. To add it to a default or c build, download the Extra pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the Unleashed <span class="ul-build-tag ul-build-e">e</span> build. To add it to a **default** or <span class="ul-build-tag ul-build-c">c</span> build, download the Extra pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

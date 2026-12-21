@@ -31,12 +31,19 @@ Povećajte produktivnost pomoću Pomodoro mjerača vremena.
 
 ## Kako koristiti
 
-- Otvorite `Apps → Tools → Timers → Flipp Pomodoro` za pokretanje vremenski ograničenih intervala rada i odmora.
-- Slijedite kontrole na zaslonu za pokretanje ili prijelaz na sljedeću fazu; postavke se spremaju u `/ext/apps_data/flipp_pomodoro/flipp_pomodoro.conf`.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/Th3Un1q3/flipp_pomodoro" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Otvorite `Apps → Tools → Timers → Flipp Pomodoro` za pokretanje vremenskih intervala `Focus` i `Rest` (kratke i duge pauze) putem kontrola na zaslonu.
+- Konfigurirajte vrijeme fokusa, kratku pauzu, dugu pauzu i način obavijesti (`Buzz Mode`) u izborniku postavki; ulazak u postavke pauzira aktivan mjerač vremena.
+- Postavke se automatski spremaju u `/ext/apps_data/flipp_pomodoro/flipp_pomodoro.conf` i učitavaju pri ponovnom pokretanju, ili izađite iz postavki bez spremanja za odbacivanje promjena.
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

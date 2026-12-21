@@ -17,6 +17,8 @@ original: ["https://github.com/wh00hw/Coffee-EEPROM-FAP", "https://github.com/xM
 
 Čitanje i uređivanje EEPROM memorijskih čipova iz kompatibilnih aparata za espresso i kavu putem GPIO-a.
 
+![Snimka zaslona aplikacije Coffee EEPROM na Flipper Zero](/pack/screens/coffee_eeprom.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Extra |
@@ -28,13 +30,20 @@ original: ["https://github.com/wh00hw/Coffee-EEPROM-FAP", "https://github.com/xM
 
 ## Kako koristiti
 
-- Spojite ciljni EEPROM čip aparata za kavu na Flipper I2C pinove (`C0` SCL / `C1` SDA).
-- Otvorite `Apps → GPIO → Programmers → Coffee EEPROM` za čitanje, izmjenu i zapisivanje sadržaja čipa.
-- EEPROM `.bin` kopije spremaju se u `/ext/apps_data/coffee_eeprom/Dump`.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/wh00hw/Coffee-EEPROM-FAP" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Spojite EEPROM aparata za kavu na Flipper GPIO: `SDA` → pin 15 (`C1`), `SCL` → pin 16 (`C0`), `VCC` (`3.3V`) → pin 9, `GND` → pin 18, s dva pull-up otpornika od `4.7kΩ` (`SDA`→`VCC` i `SCL`→`VCC`).
+- Otvorite `Apps → GPIO → Programmers → Coffee EEPROM` za očitanje trenutačnog stanja kredita pri pokretanju.
+- Kontrole: pritisnite `Left` za učitavanje `.bin` dumpa iz pohrane, `Right` za spremanje EEPROM `.bin` kopije u `/ext/apps_data/coffee_eeprom/Dump`, a držite `OK` za ulaz u uređivač kredita.
+- U uređivaču kredita tipkama `Left`/`Right` pomičite kursor znamenke, a tipkama `Up`/`Down` postavite vrijednost (`0.01` do `655.35`).
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

@@ -17,6 +17,8 @@ original: ["https://github.com/xMasterX/all-the-plugins/tree/dev/base_pack/spi_m
 
 Application pour lire et écrire les puces mémoire SPI de la série 25.
 
+![Capture d'écran de SPI Mem Manager sur Flipper Zero](/pack/screens/spi_mem_manager.png)
+
 | | |
 |---|---|
 | **Pack** | Pack Base |
@@ -34,7 +36,11 @@ Application pour lire et écrire les puces mémoire SPI de la série 25.
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed par défaut et le build e. Pour l'installer séparément, téléchargez le pack Base depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed **par défaut** et le build <span class="ul-build-tag ul-build-e">e</span>. Pour l'installer séparément, téléchargez le pack Base depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

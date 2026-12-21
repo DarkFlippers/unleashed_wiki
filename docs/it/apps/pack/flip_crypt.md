@@ -17,6 +17,8 @@ original: ["https://github.com/Tyl3rA/FlipCrypt", "https://github.com/xMasterX/a
 
 Cifra, decifra e calcola hash di testi con un'ampia raccolta di strumenti crittografici classici e moderni.
 
+![Screenshot di FlipCrypt su Flipper Zero](/pack/screens/flip_crypt.png)
+
 | | |
 |---|---|
 | **Pacchetto** | Pacchetto Extra |
@@ -29,12 +31,20 @@ Cifra, decifra e calcola hash di testi con un'ampia raccolta di strumenti critto
 
 ## Come usarla
 
-- Apri `Apps → Tools → Crypto → FlipCrypt` e scegli `Ciphers`, `Hashes`, `Other` o `Decode Text`.
-- Inserisci il testo da elaborare, consulta `Learn` per le spiegazioni sugli algoritmi e accedi agli elementi salvati in `/ext/apps_data/flip_crypt/saved`.
+<p class="ul-pack-manual-src">Note d'uso riassunte dalla <a href="https://github.com/Tyl3rA/FlipCrypt" target="_blank" rel="noopener">documentazione originale</a>.</p>
+
+- Apri `Apps → Tools → Crypto → FlipCrypt` e scegli `Ciphers`, `Hashes`, `Other`, `Decode Text` o `Learn`.
+- Include 20 cifrari (AES-128, 3DES, Blowfish, Vigenère, Cesare, ROT-13, ecc.), 10 hash (SHA-1/224/256/384/512, BLAKE-2s, MurmurHash3) e codifiche Base16/32/58/64.
+- Nella schermata di output salva i risultati `.txt` in `/ext/apps_data/flip_crypt/saved/`, emula via NFC (`NTAG215`) o mostra un codice QR (opzioni in base alla lunghezza dell'output e alla RAM libera).
+- Scollega `qFlipper` prima di generare codici QR per evitare crash per esaurimento RAM e non affidarti agli output per cifratura critica per la sicurezza.
 
 ## Come ottenerla
 
-Preinstallata nella build e di Unleashed. Per aggiungerla a una build predefinita o c, scarica il pacchetto Extra dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build <span class="ul-build-tag ul-build-e">e</span> di Unleashed. Per aggiungerla a una build **predefinita** o <span class="ul-build-tag ul-build-c">c</span>, scarica il pacchetto Extra dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

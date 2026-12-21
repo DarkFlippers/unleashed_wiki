@@ -17,6 +17,8 @@ original: ["https://github.com/at0m-b0mb/Specter-FlipperZero", "https://github.c
 
 Засіб контрспостереження: пасивно виявляє активні поля NFC-зчитувачів/скімерів 13,56 МГц поблизу (приховані POS-скімери, несанкціоновані дверні зчитувачі) за допомогою вбудованого NFC-чипа.
 
+![Скриншот Specter на Flipper Zero](/pack/screens/specter.png)
+
 | | |
 |---|---|
 | **Пакет** | Extra Pack |
@@ -28,13 +30,20 @@ original: ["https://github.com/at0m-b0mb/Specter-FlipperZero", "https://github.c
 
 ## Як користуватися
 
-- Відкрийте `Apps → NFC → Specter` і запустіть `Sweep - find it` для пасивного виявлення активних полів 13.56 MHz або `Fingerprint - type` для визначення типу зчитувача.
-- Налаштуйте `Sensitivity`, `Survey time`, `Meter scale` і режими сповіщень (`Sound`, `Vibrate`, `LED`, `Stealth`) для сканування.
-- Увімкніть `Save findings`, щоб записувати виявлення в `/ext/apps_data/specter/logbook.csv` і `logbook.txt`, або очистіть історію через `Clear logbook...`.
+<p class="ul-pack-manual-src">Коротку інструкцію складено за <a href="https://github.com/at0m-b0mb/Specter-FlipperZero" target="_blank" rel="noopener">оригінальною документацією</a>.</p>
+
+- Відкрийте `Apps → NFC → Specter`, щоб пасивно виявляти активні NFC-поля 13.56 МГц без передачі.
+- Виберіть `Sweep` для точного пошуку зчитувача, `Fingerprint` для класифікації його поведінки, `Site Survey` для перевірки приміщення або `Watch Mode` для автономного моніторингу.
+- Налаштуйте `Sensitivity`, `Survey time`, `Meter scale` і сповіщення (`Sound`, `Vibrate`, `LED`, `Stealth`) під своє середовище.
+- Увімкніть `Save findings` для запису виявлень у `/ext/apps_data/specter/logbook.csv` і `logbook.txt` або очистіть їх через `Clear logbook...`.
 
 ## Як отримати
 
-Попередньо встановлено у збірці Unleashed e. Щоб додати до стандартної збірки або збірки c, завантажте пакет Extra із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у збірці Unleashed <span class="ul-build-tag ul-build-e">e</span>. Щоб додати до **стандартної** збірки або збірки <span class="ul-build-tag ul-build-c">c</span>, завантажте пакет Extra із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

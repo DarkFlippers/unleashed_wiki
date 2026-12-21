@@ -17,6 +17,8 @@ original: ["https://github.com/0xchocolate/flipperzero-esp-flasher", "https://gi
 
 Прошивальщик плат ESP с режимом QuickFlash и другими доработками от @WillyJL, поддержкой исходников Marauder и BlackMagic.
 
+![Скриншот ESP Flasher на Flipper Zero](/pack/screens/esp_flasher.png)
+
 | | |
 |---|---|
 | **Пак** | Extra-пак |
@@ -28,12 +30,20 @@ original: ["https://github.com/0xchocolate/flipperzero-esp-flasher", "https://gi
 
 ## Как пользоваться
 
-- Подключите плату ESP к UART Flipper (`TX` 13 / `RX` 14), 5V (контакт 1) и при необходимости контактам GPIO boot/reset.
-- Откройте `Apps → GPIO → ESP32 → ESP Flasher`, чтобы прошить ПО (например, Marauder или BlackMagic) в стандартном режиме или QuickFlash.
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/0xchocolate/flipperzero-esp-flasher" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
+- Подключите целевую плату ESP (`ESP32`, `ESP8266`, `ESP32-S2`/`S3`, `ESP32-C2`/`C3`, `ESP32-H2` или Wi-Fi Devboard) к UART Flipper (`TX` 13 / `RX` 14), `5V` (контакт 1) и при необходимости контактам boot/reset.
+- Откройте `Apps → GPIO → ESP32 → ESP Flasher`, чтобы прошивать ESP напрямую с SD-карты без ПК в обычном режиме или `QuickFlash`.
+- Для Marauder на Wi-Fi Devboard скопируйте 3 файла (`0x1000` bootloader, `0x8000` partitions, `0x10000` firmware; `Boot App` не нужен, тогда как другие платы ESP обычно требуют все 4 файла).
+- Используйте осторожно: смещения флеш-памяти жёстко заданы для каждого семейства чипов ESP.
 
 ## Как установить
 
-Предустановлено в сборке Unleashed e. Чтобы добавить в стандартную сборку или сборку c, скачайте Extra-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в сборке Unleashed <span class="ul-build-tag ul-build-e">e</span>. Чтобы добавить в **стандартную** сборку или сборку <span class="ul-build-tag ul-build-c">c</span>, скачайте Extra-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

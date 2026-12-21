@@ -17,6 +17,8 @@ original: ["https://github.com/RogueMaster/GTA_VI_Companion", "https://github.co
 
 Guías, secretos, vehículos y listas de coleccionables de GTA VI.
 
+![Captura de pantalla de GTA VI Companion en Flipper Zero](/pack/screens/gta_vi_companion.png)
+
 | | |
 |---|---|
 | **Paquete** | Paquete Extra |
@@ -28,8 +30,11 @@ Guías, secretos, vehículos y listas de coleccionables de GTA VI.
 
 ## Cómo usarla
 
-- Abre `Apps → Games → GTA VI Companion` para explorar guías, trucos de PS5/Xbox, códigos de cajas fuertes/puertas, misiones secretas y pantallas de bienvenida.
-- Marca vehículos y coleccionables (guardados en `/ext/apps_data/gta_vi_cheats`) o comparte entradas mediante etiquetas NFC URL.
+<p class="ul-pack-manual-src">Instrucciones resumidas de la <a href="https://github.com/RogueMaster/GTA_VI_Companion" target="_blank" rel="noopener">documentación original</a>.</p>
+
+- Abre `Apps → Games → GTA VI Companion` para una guía de referencia y seguimiento de progreso sin conexión del modo historia (no se conecta al juego ni modifica partidas).
+- Explora 16 menús con iconos en 2 páginas: fallos, trucos PS5/Xbox, colecciones, 74 códigos de cajas/puertas, 38 misiones secretas, lista de deseos, entregas, vehículos, garajes, casas/refugios, avisos, cargadores de prueba y guía rápida.
+- Marca coleccionables y vehículos completados (se guarda en `/ext/apps_data/gta_vi_cheats`) o comparte entradas mediante etiquetas URL NFC.
 
 ## Notas del paquete
 
@@ -37,7 +42,11 @@ Guías de GTA VI, trucos de PS5/Xbox, códigos de cajas fuertes/puertas, misione
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación e de Unleashed. Para añadirla a una compilación estándar o c, descarga el paquete Extra desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación <span class="ul-build-tag ul-build-e">e</span> de Unleashed. Para añadirla a una compilación **estándar** o <span class="ul-build-tag ul-build-c">c</span>, descarga el paquete Extra desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

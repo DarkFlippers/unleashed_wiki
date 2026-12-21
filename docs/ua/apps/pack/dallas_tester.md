@@ -30,9 +30,12 @@ original: ["https://github.com/DarkFlippers/flipper-dallas-tester", "https://git
 
 ## Як користуватися
 
-- Відкрийте `Apps → iButton → Dallas Tester` і виберіть `Test` (прилад лише для читання; ніколи не записує на ключі).
-- Прикладіть ключ або заготовку Dallas iButton (DS1990A, RW1990, TM1990) до контактів iButton на Flipper.
-- Перевірте `FAM` (`01` для DS1990), `CRC ok` і медіанне значення `tPDL` (~100–160 мкс свідчить про надійну заготовку для вибагливих домофонів).
+<p class="ul-pack-manual-src">Коротку інструкцію складено за <a href="https://github.com/DarkFlippers/flipper-dallas-tester" target="_blank" rel="noopener">оригінальною документацією</a>.</p>
+
+- Відкрийте `Apps → iButton → Dallas Tester`, виберіть `Test` (стендовий вимірювач лише для читання; ніколи не записує) і прикладіть ключ або заготовку DS1990A/RW1990/TM1990 до контактів iButton Flipper.
+- Перевірте `FAM` (`01` для DS1990), `CRC ok`, медіанний `tPDL` (`~100–160 µs` — норма; клони з `80–90 µs` не проходять суворі домофони на кшталт Vizit), діапазон `lo`-`hi` та джитер `sdN` (`sd0`–`sd2` — стабільно).
+- Також показує медіанну затримку `tPDH` і кількість валідних імпульсів `n=N` із 24 скидань у серії.
+- Одне зелене миготіння світлодіода підтверджує виявлення ключа; `Bus low / Check contacts` свідчить про замикання або залипання шини 1-Wire.
 
 ## Примітки пакету
 
@@ -40,7 +43,11 @@ original: ["https://github.com/DarkFlippers/flipper-dallas-tester", "https://git
 
 ## Як отримати
 
-Попередньо встановлено у стандартній збірці Unleashed та збірці e. Для окремого встановлення завантажте пакет Base із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у **стандартній** збірці Unleashed та збірці <span class="ul-build-tag ul-build-e">e</span>. Для окремого встановлення завантажте пакет Base із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

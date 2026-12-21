@@ -17,6 +17,8 @@ original: ["https://github.com/OuinOuin74/nrf24tool", "https://github.com/xMaste
 
 App di utilità per nRF24L01.
 
+![Screenshot di NRF24 Tool su Flipper Zero](/pack/screens/nrf24tool.png)
+
 | | |
 |---|---|
 | **Pacchetto** | Pacchetto Extra |
@@ -29,13 +31,20 @@ App di utilità per nRF24L01.
 
 ## Come usarla
 
-- Collega un modulo nRF24L01+ alla SPI di Flipper (`A7` MOSI, `A6` MISO, `B3` SCK, `A4` CS) e a `B2` (pin 6).
-- Apri `Apps → GPIO → NRF24 → NRF24 Tool` e scegli `Reception`, `Emission`, `Sniffer` o `Bad Mouse`.
-- Liste indirizzi, impostazioni e log RX/TX si trovano in `/ext/apps_data/nrf24tool/`; `Bad Mouse` usa script `.txt` e layout `.kl` da `/ext/badusb`.
+<p class="ul-pack-manual-src">Note d'uso riassunte dalla <a href="https://github.com/OuinOuin74/nrf24tool" target="_blank" rel="noopener">documentazione originale</a>.</p>
+
+- Collega un modulo nRF24L01+ alla SPI di Flipper (`A7` MOSI, `A6` MISO, `B3` SCK, `A4` CS) e `B2` (pin 6), poi apri `Apps → GPIO → NRF24 → NRF24 Tool`.
+- Usa `Emission` (TX) per inviare pacchetti personalizzati in hex, ASCII o in batch da file di testo con logging, e `Reception` (RX) per catturare pacchetti (`OK` alterna vista hex/ASCII).
+- Usa `Sniffer` per rilevare e salvare passivamente indirizzi di ricevitori Unifying, poi esegui `Bad Mouse` per iniettare script tastiera.
+- Elenchi indirizzi, impostazioni e log RX/TX vengono salvati in `/ext/apps_data/nrf24tool/`; `Bad Mouse` usa script `.txt` e layout `.kl` da `/ext/badusb`.
 
 ## Come ottenerla
 
-Preinstallata nella build e di Unleashed. Per aggiungerla a una build predefinita o c, scarica il pacchetto Extra dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build <span class="ul-build-tag ul-build-e">e</span> di Unleashed. Per aggiungerla a una build **predefinita** o <span class="ul-build-tag ul-build-c">c</span>, scarica il pacchetto Extra dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

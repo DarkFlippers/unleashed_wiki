@@ -17,6 +17,8 @@ original: ["https://github.com/bettse/passy", "https://github.com/xMasterX/all-t
 
 Чтение электронных паспортов и проездных документов eMRTD по NFC с использованием BAC-аутентификации.
 
+![Скриншот Passport Reader на Flipper Zero](/pack/screens/passy.png)
+
 | | |
 |---|---|
 | **Пак** | Extra-пак |
@@ -28,12 +30,19 @@ original: ["https://github.com/bettse/passy", "https://github.com/xMasterX/all-t
 
 ## Как пользоваться
 
-- Откройте `Apps → NFC → Passport Reader` и введите требуемые данные BAC-аутентификации вашего загранпаспорта.
-- Плотно приложите заднюю сторону Flipper Zero к чипу биометрического паспорта или eMRTD для аутентификации и чтения по NFC.
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/bettse/passy" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
+- Откройте `Apps → NFC → Passport Reader` и введите данные MRZ BAC паспорта: номер паспорта, дату рождения и дату окончания действия.
+- Приложите заднюю сторону Flipper Zero плашмя к NFC-чипу биометрического паспорта (ePassport / eMRTD) для аутентификации и чтения данных.
+- Включите режим `Debug` на Flipper, чтобы открыть скрытое меню `Advanced` для просмотра дополнительных групп данных (DG).
 
 ## Как установить
 
-Предустановлено в сборке Unleashed e. Чтобы добавить в стандартную сборку или сборку c, скачайте Extra-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в сборке Unleashed <span class="ul-build-tag ul-build-e">e</span>. Чтобы добавить в **стандартную** сборку или сборку <span class="ul-build-tag ul-build-c">c</span>, скачайте Extra-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

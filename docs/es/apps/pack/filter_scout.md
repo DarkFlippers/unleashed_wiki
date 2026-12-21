@@ -31,9 +31,12 @@ Emula una llave a partir de un volcado .nfc y muestra qué filtros anticlonado e
 
 ## Cómo usarla
 
-- Abre `Apps → NFC → Access → Filter Scout` y elige `Scan reader` (clave incluida) o `Advanced scan` (tu propio volcado `.nfc` desde `/ext/nfc`).
-- Acerca el Flipper a un lector Vizit (Ultralight EV1) o Iron Logic (MIFARE Classic) para ver qué filtros anticlonación aplica.
-- Pulsa `OK` para ver detalles de las comprobaciones o `Right` para ver etiquetas vírgenes compatibles; usa `Test tag` para probar los filtros de un lector en una etiqueta física.
+<p class="ul-pack-manual-src">Instrucciones resumidas de la <a href="https://github.com/DarkFlippers/filter-scout" target="_blank" rel="noopener">documentación original</a>.</p>
+
+- Abre `Apps → NFC → Access → Filter Scout` y elige `Scan reader` (llave incluida) o `Advanced scan` (tu propio volcado `.nfc` desde `/ext/nfc`; Ultralight selecciona Vizit automáticamente y MIFARE Classic selecciona Iron Logic).
+- Acerca el Flipper a un lector de portero Vizit (MIFARE Ultralight EV1) o Iron Logic (MIFARE Classic) para ver qué comprobaciones anticlonado ejecuta.
+- Detecta filtros como Vizit `Gen1 backdoor` (`40`), comprobaciones de byte de fabricante `GET_VERSION` (`60`) (`34` Mikron frente a `04` NXP) y `OTP write test` en la página 3; pulsa `OK` para detalles o `Right` para vírgenes compatibles.
+- Usa `Test tag` para elegir Vizit o Iron Logic y ejecutar los filtros de ese lector contra una etiqueta física apoyada en la parte trasera del Flipper.
 
 ## Notas del paquete
 
@@ -41,7 +44,11 @@ Emula una llave desde un volcado .nfc para ver qué filtros anticlonado aplica u
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación estándar de Unleashed y en la compilación e. Para instalarla por separado, descarga el paquete Base desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación **estándar** de Unleashed y en la compilación <span class="ul-build-tag ul-build-e">e</span>. Para instalarla por separado, descarga el paquete Base desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

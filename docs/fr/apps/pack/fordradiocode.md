@@ -17,6 +17,8 @@ original: ["https://github.com/DavidB445/fz_fordradiocodes", "https://github.com
 
 Générateur de codes de déverrouillage pour autoradios Ford séries « M » et « V » !
 
+![Capture d'écran de Ford Radio Codes sur Flipper Zero](/pack/screens/fordradiocode.png)
+
 | | |
 |---|---|
 | **Pack** | Pack Extra |
@@ -29,8 +31,11 @@ Générateur de codes de déverrouillage pour autoradios Ford séries « M » et
 
 ## Utilisation
 
-- Copiez `radiocodes.bin` depuis le dépôt d'origine vers `apps_data/fordradiocodes/radiocodes.bin` (ou `/ext/apps_data/fordradiocode` si nécessaire).
-- Ouvrez `Apps → Tools → Calculators → Ford Radio Codes` et saisissez le numéro de série `M` ou `V` de votre autoradio Ford pour générer son code de déverrouillage.
+<p class="ul-pack-manual-src">Instructions résumées depuis la <a href="https://github.com/DavidB445/fz_fordradiocodes" target="_blank" rel="noopener">documentation officielle du dépôt</a>.</p>
+
+- Lancez `Apps → Tools → Calculators → Ford Radio Codes` une première fois pour créer `/ext/apps_data/fordradiocode/`, puis copiez `radiocodes.bin` depuis le dépôt dans ce dossier.
+- Utilisez `Up` et `Down` pour saisir le numéro de série `M` ou `V` de votre autoradio Ford.
+- Lisez directement le code de déverrouillage à 4 chiffres généré à l'écran.
 
 ## Notes du pack
 
@@ -38,7 +43,11 @@ Nécessite apps_data/fordradiocodes/radiocodes.bin (disponible dans le dépôt d
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed e. Pour l'ajouter à un build par défaut ou c, téléchargez le pack Extra depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed <span class="ul-build-tag ul-build-e">e</span>. Pour l'ajouter à un build **par défaut** ou <span class="ul-build-tag ul-build-c">c</span>, téléchargez le pack Extra depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

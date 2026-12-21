@@ -17,6 +17,8 @@ original: ["https://github.com/Firefox2100/ami-tool", "https://github.com/xMaste
 
 An NTAG215 toolkit for Flipper Zero to work with tags used with gaming consoles.
 
+![AmiTool screenshot on Flipper Zero](/pack/screens/ami_tool.png)
+
 | | |
 |---|---|
 | **Pack** | Extra Pack |
@@ -29,13 +31,20 @@ An NTAG215 toolkit for Flipper Zero to work with tags used with gaming consoles.
 
 ## How to use
 
-- Open `Apps → NFC → Gaming → AmiTool` and pick `Read`, `Generate` (`Select by Name` or `Select by Games`), or `Blank Tag Emulation`.
-- From an entry, choose `Emulate`, `Write to Tag` (NTAG215), `Change UID`, `Usage Info`, or `Save to Storage` as `.nfc`.
-- Hold the Flipper back against the console reader or physical tag while emulating or writing.
+<p class="ul-pack-manual-src">Usage notes distilled from the <a href="https://github.com/Firefox2100/ami-tool" target="_blank" rel="noopener">upstream documentation</a>.</p>
+
+- Open `Apps → NFC → Gaming → AmiTool` and choose `Read`, `Generate` (`Select by Name` or `Select by Games`), or `Blank Tag Emulation`.
+- Place your own `key_retail.bin` in `/ext/apps_data/ami_tool` to enable character generation and `Change UID` randomization (not bundled).
+- From a loaded tag, choose `Emulate`, `Write to Tag` (blank `NTAG215`), `Change UID`, `Usage Info`, or `Save to Storage` as `.nfc`; generated tags start blank with no owner/game data.
+- Hold the Flipper back against the console reader or physical tag while emulating or writing, and back up important tags first.
 
 ## How to get it
 
-Preinstalled in the Unleashed e build. To add it to a default or c build, download the Extra pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the Unleashed <span class="ul-build-tag ul-build-e">e</span> build. To add it to a **default** or <span class="ul-build-tag ul-build-c">c</span> build, download the Extra pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

@@ -17,6 +17,8 @@ original: ["https://github.com/xumbax/flipper-vario", "https://github.com/xMaste
 
 Вариометр для парапланеризма и походов на базе датчика давления BME280.
 
+![Скриншот [BME280] Vario на Flipper Zero](/pack/screens/vario.png)
+
 | | |
 |---|---|
 | **Пак** | Extra-пак |
@@ -28,12 +30,20 @@ original: ["https://github.com/xumbax/flipper-vario", "https://github.com/xMaste
 
 ## Как пользоваться
 
-- Подключите датчик давления BME280 по I2C (`C0` SCL, `C1` SDA, `3.3V`, `GND`).
-- Откройте `Apps → GPIO → Sensors → [BME280] Vario` для отслеживания скорости подъёма/снижения и высоты; логи сеансов сохраняются в `/ext/VarioLog.csv`.
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/xumbax/flipper-vario" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
+- Подключите BME280 или BMP280 по I2C (автоопределение `0x76`/`0x77`): `pin 9` (`3.3V`)→`VCC`, `pin 11`→`GND`, `pin 16` (`C0`)→`SCL`, `pin 15` (`C1`)→`SDA`.
+- Откройте `Apps → GPIO → Sensors → [BME280] Vario`, чтобы видеть высоту, вертикальную скорость с фильтром Калмана (шкала `±5 m/s` и график ~228 с), температуру и давление.
+- На главном экране нажмите `Up` для отключения звука (`M` = без звука), `Down` для постоянной подсветки, `OK` для меню и `Back` для выхода.
+- Корректируйте высоту через `Correct Alt.` в меню (`Up`/`Down` ±10 м, `OK` применить); `/ext/VarioLog.csv` записывается каждые 30 с и очищается при каждом запуске.
 
 ## Как установить
 
-Предустановлено в сборке Unleashed e. Чтобы добавить в стандартную сборку или сборку c, скачайте Extra-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в сборке Unleashed <span class="ul-build-tag ul-build-e">e</span>. Чтобы добавить в **стандартную** сборку или сборку <span class="ul-build-tag ul-build-c">c</span>, скачайте Extra-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

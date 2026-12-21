@@ -17,6 +17,8 @@ original: ["https://github.com/VivoKey/vkthermo-flipper", "https://github.com/xM
 
 Legge la temperatura dagli impianti VivoKey Thermo o Temptress via NFC. Supporta sensori TMP112/117/119, monitoraggio multi-dispositivo, cronologia e grafici.
 
+![Screenshot di VK Thermo su Flipper Zero](/pack/screens/vk_thermo.png)
+
 | | |
 |---|---|
 | **Pacchetto** | Pacchetto Extra |
@@ -28,9 +30,12 @@ Legge la temperatura dagli impianti VivoKey Thermo o Temptress via NFC. Supporta
 
 ## Come usarla
 
-- Apri `Apps → NFC → VK Thermo` e posiziona l'antenna NFC sopra il tuo impianto ISO15693 VivoKey Thermo o Temptress (TMP112/117/119) per leggere la temperatura.
-- Alterna tra tracciamento multi-dispositivo, cronologia e vista grafico; i log `.csv` vengono salvati in `/ext/apps_data/vk_thermo`.
-- Personalizza `Temp Unit:`, `EH Timeout:`, `Vibro/Haptic:`, `Sound:` e `LED FX:` nel menu impostazioni.
+<p class="ul-pack-manual-src">Note d'uso riassunte dalla <a href="https://github.com/VivoKey/vkthermo-flipper" target="_blank" rel="noopener">documentazione originale</a>.</p>
+
+- Apri `Apps → NFC → VK Thermo` (la scansione continua parte subito) e tieni l'antenna NFC sopra un impianto ISO15693 VivoKey Thermo o Temptress.
+- In scansione: `Left` apre il grafico, `OK` apre il log, `Right` apre le impostazioni (`Temp Unit:`, `EH Timeout:`, `Vibro/Haptic:`, `Sound:`, `LED FX:`), `Back` esce.
+- In Log/Graph: `Left`/`Right` scorre gli UID tracciati; tieni `OK` in Log per cancellare la cronologia o premi `OK` in Graph per attivare/disattivare la modalità confronto.
+- Le letture vengono esportate automaticamente per UID in `/ext/apps_data/vk_thermo/<UID>.csv` (`timestamp,device_type,celsius,fahrenheit,celsius2,fahrenheit2`).
 
 ## Note del pacchetto
 
@@ -38,7 +43,11 @@ Legge la temperatura dagli impianti VivoKey Thermo via NFC ISO15693.
 
 ## Come ottenerla
 
-Preinstallata nella build e di Unleashed. Per aggiungerla a una build predefinita o c, scarica il pacchetto Extra dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build <span class="ul-build-tag ul-build-e">e</span> di Unleashed. Per aggiungerla a una build **predefinita** o <span class="ul-build-tag ul-build-c">c</span>, scarica il pacchetto Extra dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

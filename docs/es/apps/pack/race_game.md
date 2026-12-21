@@ -17,6 +17,8 @@ original: ["https://github.com/mrc19056/flipper-race-game", "https://github.com/
 
 Juego de carreras de 3 carriles con potenciadores, combos y modo nocturno.
 
+![Captura de pantalla de Race Game en Flipper Zero](/pack/screens/race_game.png)
+
 | | |
 |---|---|
 | **Paquete** | Paquete Extra |
@@ -28,13 +30,20 @@ Juego de carreras de 3 carriles con potenciadores, combos y modo nocturno.
 
 ## Cómo usarla
 
-- Abre `Apps → Games → Arcade → Race Game` para empezar una carrera de 3 carriles.
-- Usa la cruceta y `OK` para cambiar de carril, recoger potenciadores, encadenar combos y afrontar el modo nocturno.
-- Las puntuaciones máximas se guardan automáticamente en `/ext/apps_data/race_game/highscore.dat`.
+<p class="ul-pack-manual-src">Instrucciones resumidas de la <a href="https://github.com/mrc19056/flipper-race-game" target="_blank" rel="noopener">documentación original</a>.</p>
+
+- Abre `Apps → Games → Arcade → Race Game` y usa `Up`/`Down` y `OK` en el menú para alternar `SOUND`, `NIGHT` (colores invertidos) y `EASY`/`NORMAL`/`HARD`, luego elige `START`.
+- Pulsa `Left`/`Right` para cambiar entre 3 carriles esquivando motos, coches y camiones jefe de 2 carriles con 3 vidas (`Back` pausa jugando o sale desde el menú).
+- Recoge monedas para multiplicadores de combo y potenciadores de escudo (invencibilidad), imán (recoge monedas) y combustible (+1 vida).
+- Los récords se guardan automáticamente en `/ext/apps_data/race_game/highscore.dat`.
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación e de Unleashed. Para añadirla a una compilación estándar o c, descarga el paquete Extra desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación <span class="ul-build-tag ul-build-e">e</span> de Unleashed. Para añadirla a una compilación **estándar** o <span class="ul-build-tag ul-build-c">c</span>, descarga el paquete Extra desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

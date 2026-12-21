@@ -17,6 +17,8 @@ original: ["https://github.com/OuinOuin74/nrf24tool", "https://github.com/xMaste
 
 Утилита для работы с модулем nRF24L01.
 
+![Скриншот NRF24 Tool на Flipper Zero](/pack/screens/nrf24tool.png)
+
 | | |
 |---|---|
 | **Пак** | Extra-пак |
@@ -29,13 +31,20 @@ original: ["https://github.com/OuinOuin74/nrf24tool", "https://github.com/xMaste
 
 ## Как пользоваться
 
-- Подключите модуль nRF24L01+ к SPI Flipper (`A7` MOSI, `A6` MISO, `B3` SCK, `A4` CS) и `B2` (контакт 6).
-- Откройте `Apps → GPIO → NRF24 → NRF24 Tool` и выберите `Reception`, `Emission`, `Sniffer` или `Bad Mouse`.
-- Списки адресов, настройки и логи RX/TX хранятся в `/ext/apps_data/nrf24tool/`; `Bad Mouse` использует `.txt`-скрипты и раскладки `.kl` из `/ext/badusb`.
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/OuinOuin74/nrf24tool" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
+- Подключите модуль nRF24L01+ к SPI Flipper (`A7` MOSI, `A6` MISO, `B3` SCK, `A4` CS) и `B2` (контакт 6), затем откройте `Apps → GPIO → NRF24 → NRF24 Tool`.
+- Используйте `Emission` (TX) для отправки пакетов в hex, ASCII или пачкой из текстового файла с логированием, и `Reception` (RX) для приёма пакетов (`OK` переключает hex/ASCII).
+- Используйте `Sniffer` для пассивного поиска и сохранения адресов приёмников Unifying, затем запускайте `Bad Mouse` для инъекции клавиатурных скриптов.
+- Списки адресов, настройки и логи RX/TX сохраняются в `/ext/apps_data/nrf24tool/`; `Bad Mouse` использует скрипты `.txt` и раскладки `.kl` из `/ext/badusb`.
 
 ## Как установить
 
-Предустановлено в сборке Unleashed e. Чтобы добавить в стандартную сборку или сборку c, скачайте Extra-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в сборке Unleashed <span class="ul-build-tag ul-build-e">e</span>. Чтобы добавить в **стандартную** сборку или сборку <span class="ul-build-tag ul-build-c">c</span>, скачайте Extra-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

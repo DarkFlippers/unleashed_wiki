@@ -17,6 +17,8 @@ original: ["https://github.com/VivoKey/vkthermo-flipper", "https://github.com/xM
 
 Чтение температуры с импланта VivoKey Thermo или Temptress по NFC. Поддержка датчиков TMP112/117/119, отслеживание нескольких устройств, история и графики.
 
+![Скриншот VK Thermo на Flipper Zero](/pack/screens/vk_thermo.png)
+
 | | |
 |---|---|
 | **Пак** | Extra-пак |
@@ -28,9 +30,12 @@ original: ["https://github.com/VivoKey/vkthermo-flipper", "https://github.com/xM
 
 ## Как пользоваться
 
-- Откройте `Apps → NFC → VK Thermo` и поднесите NFC-антенну к импланту ISO15693 VivoKey Thermo или Temptress (TMP112/117/119) для измерения температуры.
-- Переключайтесь между отслеживанием нескольких устройств, историей и графиком; логи `.csv` сохраняются в `/ext/apps_data/vk_thermo`.
-- Настройте `Temp Unit:`, `EH Timeout:`, `Vibro/Haptic:`, `Sound:` и `LED FX:` в меню параметров.
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/VivoKey/vkthermo-flipper" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
+- Откройте `Apps → NFC → VK Thermo` (непрерывное сканирование запускается сразу) и держите NFC-антенну над имплантом VivoKey Thermo или Temptress ISO15693.
+- На экране сканирования: `Left` открывает график, `OK` — журнал, `Right` — настройки (`Temp Unit:`, `EH Timeout:`, `Vibro/Haptic:`, `Sound:`, `LED FX:`), `Back` — выход.
+- В журнале и графике: `Left`/`Right` переключает отслеживаемые UID; удерживайте `OK` в журнале для очистки истории или нажмите `OK` на графике для режима сравнения.
+- Показания автоматически экспортируются по каждому UID в `/ext/apps_data/vk_thermo/<UID>.csv` (`timestamp,device_type,celsius,fahrenheit,celsius2,fahrenheit2`).
 
 ## Заметки пака
 
@@ -38,7 +43,11 @@ original: ["https://github.com/VivoKey/vkthermo-flipper", "https://github.com/xM
 
 ## Как установить
 
-Предустановлено в сборке Unleashed e. Чтобы добавить в стандартную сборку или сборку c, скачайте Extra-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в сборке Unleashed <span class="ul-build-tag ul-build-e">e</span>. Чтобы добавить в **стандартную** сборку или сборку <span class="ul-build-tag ul-build-c">c</span>, скачайте Extra-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

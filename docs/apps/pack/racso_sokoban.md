@@ -17,6 +17,8 @@ original: ["https://games.by.rac.so/flipper-zero", "https://github.com/xMasterX/
 
 Sokoban on Flipper Zero. Solve your path to victory!
 
+![Sokoban screenshot on Flipper Zero](/pack/screens/racso_sokoban.png)
+
 | | |
 |---|---|
 | **Pack** | Extra Pack |
@@ -35,7 +37,11 @@ Sokoban on Flipper Zero. Solve your path to victory!
 
 ## How to get it
 
-Preinstalled in the Unleashed e build. To add it to a default or c build, download the Extra pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the Unleashed <span class="ul-build-tag ul-build-e">e</span> build. To add it to a **default** or <span class="ul-build-tag ul-build-c">c</span> build, download the Extra pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

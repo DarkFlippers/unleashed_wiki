@@ -17,6 +17,8 @@ original: ["https://github.com/aafksab/LORA-Term", "https://github.com/xMasterX/
 
 Šaljite i primajte poruke putem vanjskog LoRa UART primopredajnika izravno s Flipper Zero.
 
+![Snimka zaslona aplikacije LoRA_Terminal na Flipper Zero](/pack/screens/lora_terminal.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Extra |
@@ -28,12 +30,19 @@ original: ["https://github.com/aafksab/LORA-Term", "https://github.com/xMasterX/
 
 ## Kako koristiti
 
-- Spojite vanjski LoRa UART primopredajnik na Flipper UART (`TX` 13 / `RX` 14).
-- Otvorite `Apps → GPIO → UART → LoRA_Terminal` za slanje i primanje LoRa tekstualnih poruka na zaslonu.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/aafksab/LORA-Term" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Spojite LoRa UART modul na Flipper GPIO: `TX` (pin 13) → `RX` modula, `RX` (pin 14) → `TX` modula i `GND` (pin 8 ili 18); izbjegavajte napajanje modula s `3.3V` (pin 9) jer ne podržava spajanje pod naponom.
+- Otvorite `Apps → GPIO → UART → LoRA_Terminal` za postavljanje brzine prijenosa, čitanje UART zapisa/izlaza naredbi te slanje tekstualnih ili brzih naredbi.
+- Koristite prilagođenu konzolnu tipkovnicu za unos naredbi; držite tipke za pristup dodatnim simbolima.
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

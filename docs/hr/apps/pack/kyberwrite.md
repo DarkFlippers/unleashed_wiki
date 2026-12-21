@@ -17,6 +17,8 @@ original: ["https://github.com/spandox2/KyberWrite", "https://github.com/xMaster
 
 Programiranje EM4x05 kapsula kao kyber kristala iz tematskog parka Disney Galaxy's Edge.
 
+![Snimka zaslona aplikacije KyberWrite na Flipper Zero](/pack/screens/kyberwrite.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Extra |
@@ -28,8 +30,11 @@ Programiranje EM4x05 kapsula kao kyber kristala iz tematskog parka Disney Galaxy
 
 ## Kako koristiti
 
-- Otvorite `Apps → RFID → KyberWrite` i prislonite EM4x05 kapsulu uz 125 kHz RFID antenu Flippera Zero.
-- Odaberite `Read Crystal` za pregled kristala, `Quick Change (color)` za promjenu koda boje ili `Full Init (new chip)` za inicijalizaciju novog čipa.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/spandox2/KyberWrite" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Otvorite `Apps → RFID → KyberWrite` za programiranje praznih `EM4x05` RFID cjevčica (uključujući `FDX-B` životinjske čipove) kao Disney Galaxy's Edge kyber kristala.
+- Držite cjevčicu ravno uz stražnju stranu Flippera centriranu iznad gornje `125 kHz` RFID zavojnice u obliku suze i držite je potpuno mirno tijekom pisanja kako ne bi došlo do grešaka pri upisu blokova.
+- Odaberite `Full Init (new chip)` za prazne čipove (upisuje svih 13 blokova), `Quick Change (color)` za već formatirane kristale (upisuje samo adresu 6) ili `Read Crystal` za pregled.
 
 ## Napomene paketa
 
@@ -37,7 +42,11 @@ Programiranje EM4x05 kapsula kao kyber kristala iz tematskog parka Disney Galaxy
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

@@ -17,6 +17,8 @@ original: ["https://github.com/flipperdevices/flipperzero-good-faps/pull/245/fil
 
 Приложение для эмуляции и записи NFC-меток с дисплеем E-Ink.
 
+![Скриншот NFC Eink Tags на Flipper Zero](/pack/screens/nfc_eink.png)
+
 | | |
 |---|---|
 | **Пак** | Base-пак |
@@ -37,7 +39,11 @@ original: ["https://github.com/flipperdevices/flipperzero-good-faps/pull/245/fil
 
 ## Как установить
 
-Предустановлено в стандартной сборке Unleashed и сборке e. Для отдельной установки скачайте Base-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в **стандартной** сборке Unleashed и сборке <span class="ul-build-tag ul-build-e">e</span>. Для отдельной установки скачайте Base-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

@@ -17,6 +17,8 @@ original: ["https://github.com/spandox2/KyberWrite", "https://github.com/xMaster
 
 Програмування капсул EM4x05 як кайбер-кристалів Disney Galaxy's Edge.
 
+![Скриншот KyberWrite на Flipper Zero](/pack/screens/kyberwrite.png)
+
 | | |
 |---|---|
 | **Пакет** | Extra Pack |
@@ -28,8 +30,11 @@ original: ["https://github.com/spandox2/KyberWrite", "https://github.com/xMaster
 
 ## Як користуватися
 
-- Відкрийте `Apps → RFID → KyberWrite` і прикладіть капсулу EM4x05 до 125 kHz RFID-антени Flipper Zero.
-- Виберіть `Read Crystal` для перевірки кристала, `Quick Change (color)` для зміни коду кольору або `Full Init (new chip)` для ініціалізації нового чипа.
+<p class="ul-pack-manual-src">Коротку інструкцію складено за <a href="https://github.com/spandox2/KyberWrite" target="_blank" rel="noopener">оригінальною документацією</a>.</p>
+
+- Відкрийте `Apps → RFID → KyberWrite`, щоб програмувати чисті RFID-капсули `EM4x05` (включно з ветеринарними чипами `FDX-B`) як кібер-кристали Disney Galaxy's Edge.
+- Прикладіть капсулу рівно до задньої панелі Flipper по центру верхньої краплеподібної RFID-котушки `125 kHz` і тримайте повністю нерухомо під час запису, щоб уникнути помилок запису блоків.
+- Виберіть `Full Init (new chip)` для чистих чипів (записує всі 13 блоків), `Quick Change (color)` для вже відформатованих кристалів (записує лише адресу 6) або `Read Crystal` для перегляду.
 
 ## Примітки пакету
 
@@ -37,7 +42,11 @@ original: ["https://github.com/spandox2/KyberWrite", "https://github.com/xMaster
 
 ## Як отримати
 
-Попередньо встановлено у збірці Unleashed e. Щоб додати до стандартної збірки або збірки c, завантажте пакет Extra із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у збірці Unleashed <span class="ul-build-tag ul-build-e">e</span>. Щоб додати до **стандартної** збірки або збірки <span class="ul-build-tag ul-build-c">c</span>, завантажте пакет Extra із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

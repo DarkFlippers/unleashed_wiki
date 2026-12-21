@@ -17,6 +17,8 @@ original: ["https://github.com/mrq1911/pwnpal", "https://github.com/xMasterX/all
 
 Un véritable Pwnagotchi sur Flipper + ESP32 : se lie d'amitié avec d'autres Pwnagotchi via pwngrid, capture des handshakes WPA/WPA2 et PMKID, dévoile les SSID cachés, effectue du wardriving GPS et développe une personnalité. Usage autorisé uniquement ; la capture et la désauthentification sont désactivées par défaut derrière un écran de consentement.
 
+![Capture d'écran de Pwnpal sur Flipper Zero](/pack/screens/pwnpal.png)
+
 | | |
 |---|---|
 | **Pack** | Pack Extra |
@@ -29,9 +31,12 @@ Un véritable Pwnagotchi sur Flipper + ESP32 : se lie d'amitié avec d'autres Pw
 
 ## Utilisation
 
-- Connectez une carte ESP32 compatible via UART (`TX` 13 / `RX` 14) et 5V (broche 1).
-- Ouvrez `Apps → GPIO → ESP32 → Pwnpal` pour scanner les points d'accès, interagir avec des pairs pwngrid et journaliser des sessions de wardriving GPS.
-- La capture de handshakes/PMKID et la désauthentification restent désactivées derrière une validation de consentement (usage autorisé uniquement) ; les fichiers `.pcap` et CSV sont enregistrés dans `/ext/apps_data/pwnpal/`.
+<p class="ul-pack-manual-src">Instructions résumées depuis la <a href="https://github.com/mrq1911/pwnpal" target="_blank" rel="noopener">documentation officielle du dépôt</a>.</p>
+
+- Connectez une carte Wi-Fi ESP32 flashée avec le fork Marauder pwnpal (ex. Feberis Pro ou ESP32/S2/S3 compatible) via UART (`TX` 13 / `RX` 14) et `5V` (broche 1).
+- Ouvrez `Apps → GPIO → ESP32 → Pwnpal` pour diffuser/écouter les pairs pwngrid, parcourir les points d'accès avec barres de signal et QR de carte, et choisir les modes `Wardrive` (PMKID seul), `Roam`, `Siege` ou `Auto`.
+- L'association optionnelle (PMKID), la désauthentification ciblée (handshakes) et la révélation d'ESSID cachés restent protégées par un écran de consentement (usage autorisé uniquement) ; activez le cycle d'économie d'énergie si nécessaire.
+- Les captures sont enregistrées dans `/ext/apps_data/pwnpal/` en fichiers `.pcap` par BSSID (prêts pour hashcat `-m 22000`) et journaux GPS `wardrive.csv` compatibles WiGLE.
 
 ## Notes du pack
 
@@ -39,7 +44,11 @@ Un véritable Pwnagotchi sur Flipper + ESP32 : se lie d'amitié avec d'autres Pw
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed e. Pour l'ajouter à un build par défaut ou c, téléchargez le pack Extra depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed <span class="ul-build-tag ul-build-e">e</span>. Pour l'ajouter à un build **par défaut** ou <span class="ul-build-tag ul-build-c">c</span>, téléchargez le pack Extra depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

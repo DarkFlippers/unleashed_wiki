@@ -17,6 +17,8 @@ original: ["https://github.com/leedave/flipper-zero-meal-pager", "https://github
 
 Déclenche des bipeurs de restaurant par force brute, utile pour vérifier s'ils fonctionnent toujours.
 
+![Capture d'écran de Restaurant Pager Trigger sur Flipper Zero](/pack/screens/meal_pager.png)
+
 | | |
 |---|---|
 | **Pack** | Pack Extra |
@@ -28,13 +30,19 @@ Déclenche des bipeurs de restaurant par force brute, utile pour vérifier s'ils
 
 ## Utilisation
 
-- Ouvrez `Apps → Sub-GHz → Restaurant Pager Trigger` et configurez `Pager Type:`, `Signal Repeat`, `Set First/Last Station` et `Set First/Last Pager` dans `Settings`.
-- Choisissez `Send Data` pour émettre des déclenchements de test sur la plage sélectionnée (`5V GPIO (pin 1)` est pris en charge pour les cartes RF externes).
-- Les données de l'application et fichiers `.sub` sont stockés dans `/ext/apps_data/meal_pager` et `/ext/subghz`.
+<p class="ul-pack-manual-src">Instructions résumées depuis la <a href="https://github.com/leedave/flipper-zero-meal-pager" target="_blank" rel="noopener">documentation officielle du dépôt</a>.</p>
+
+- Ouvrez `Apps → Sub-GHz → Restaurant Pager Trigger` ; dans `Settings`, choisissez un `Pager Type:`, `Signal Repeat` (`1`–`10` ; `0` n'envoie rien), `First/Last Station` (≤10 rec.) et `First/Last Pager` (`0`–`31` typiquement).
+- Choisissez `Send Data` pour transmettre sur la plage définie (`5V` GPIO broche 1 pris en charge pour cartes RF externes) ; LED jaune clignotante = génération des codes, LED violette clignotante = émission.
+- Gardez des plages station/bipeur réduites pour ne pas saturer la RAM avec les signaux générés ; les données et fichiers `.sub` sont stockés dans `/ext/apps_data/meal_pager` et `/ext/subghz`.
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed e. Pour l'ajouter à un build par défaut ou c, téléchargez le pack Extra depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed <span class="ul-build-tag ul-build-e">e</span>. Pour l'ajouter à un build **par défaut** ou <span class="ul-build-tag ul-build-c">c</span>, téléchargez le pack Extra depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

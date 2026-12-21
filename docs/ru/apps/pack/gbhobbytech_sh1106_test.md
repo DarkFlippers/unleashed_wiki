@@ -17,6 +17,8 @@ original: ["https://github.com/gbhobbytech/ssd1306_test", "https://github.com/xM
 
 Диагностический инструмент для I2C OLED-дисплеев SH1106 128×64.
 
+![Скриншот SH1106 Test на Flipper Zero](/pack/screens/gbhobbytech_sh1106_test.png)
+
 | | |
 |---|---|
 | **Пак** | Extra-пак |
@@ -29,9 +31,11 @@ original: ["https://github.com/gbhobbytech/ssd1306_test", "https://github.com/xM
 
 ## Как пользоваться
 
-- Подключите I2C OLED-дисплей SH1106 128x64 к контактам I2C Flipper (`C0` SCL / `C1` SDA).
-- Откройте `Apps → GPIO → Displays → SH1106 Test` для запуска сканера I2C, тестовых шаблонов, бенчмарка FPS, табло часов/статуса и прокрутки.
-- Сохранённое состояние хранится в `/ext/apps_data/gbhobbytech_sh1106_test`.
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/gbhobbytech/ssd1306_test" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
+- Подключите I2C OLED-дисплей SH1106 128×64 к `GND` (контакт 18), `3.3V` (контакт 9), `SCL` `C0` (контакт 16) и `SDA` `C1` (контакт 15); линии данных I2C должны работать на логике `3.3V` (избегайте `5V`, если это не требуется только для VCC).
+- Откройте `Apps → GPIO → Displays → SH1106 Test`, чтобы запустить I2C-сканер/автоопределение, тест FPS, экран часов и статуса (батарея/дата/имя устройства с учётом жёлтой полосы) и тесты битых пикселей/сетки/цветовых зон.
+- Настраивайте контраст (`0`–`255`), инверсию, отражение по H/V, принудительное включение всех пикселей, питание, монохромный/двухцветный режим или 8-скоростную аппаратную прокрутку; состояние сохраняется в `/ext/apps_data/gbhobbytech_sh1106_test`.
 
 ## Заметки пака
 
@@ -39,7 +43,11 @@ original: ["https://github.com/gbhobbytech/ssd1306_test", "https://github.com/xM
 
 ## Как установить
 
-Предустановлено в сборке Unleashed e. Чтобы добавить в стандартную сборку или сборку c, скачайте Extra-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в сборке Unleashed <span class="ul-build-tag ul-build-e">e</span>. Чтобы добавить в **стандартную** сборку или сборку <span class="ul-build-tag ul-build-c">c</span>, скачайте Extra-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

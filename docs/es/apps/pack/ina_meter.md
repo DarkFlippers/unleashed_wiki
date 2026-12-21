@@ -17,6 +17,8 @@ original: ["https://github.com/cepetr/flipper-tina", "https://github.com/xMaster
 
 Aplicación para leer sensores TI INAxxx.
 
+![Captura de pantalla de [INA2xx] INA Meter en Flipper Zero](/pack/screens/ina_meter.png)
+
 | | |
 |---|---|
 | **Paquete** | Paquete Extra |
@@ -29,13 +31,20 @@ Aplicación para leer sensores TI INAxxx.
 
 ## Cómo usarla
 
-- Abre `Apps → GPIO → Sensors → [INA2xx] INA Meter` y consulta `Wiring info` para conectar tu sensor TI INA2xx por I2C (`C0` SCL / `C1` SDA).
-- Configura `Sensor Type`, `I2C Address`, `Shunt Resistor`, `V Precision`, `I Precision` y `Averaging` (guardado en `/ext/apps_data/ina_meter/config.ini`).
-- Supervisa mediciones de voltaje, corriente y potencia en tiempo real en pantalla.
+<p class="ul-pack-manual-src">Instrucciones resumidas de la <a href="https://github.com/cepetr/flipper-tina" target="_blank" rel="noopener">documentación original</a>.</p>
+
+- Conecta un sensor I2C TI `INA219`, `INA226` o `INA228` a `C0` (`SCL`, pin 16) y `C1` (`SDA`, pin 15) (consulta `Wiring info` en la app).
+- Abre `Apps → GPIO → Sensors → [INA2xx] INA Meter`; pulsa `Left` para configurar (`Sensor Type`, `I2C Address`, `Shunt`, `V/I Precision`, `Averaging` en `/ext/apps_data/ina_meter/config.ini`) y `Back` para el medidor.
+- Mantén pulsado `Down` en la pantalla del medidor para alternar rápido entre dos valores de resistencia shunt sin volver a entrar en ajustes.
+- Elige preajustes de precisión `Low`/`Medium`/`High`/`Max` (`Averaging` `256`/`1024` en INA226/INA228) y graba registros CSV fechados en `/ext/apps_data/ina_meter/logs/`.
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación e de Unleashed. Para añadirla a una compilación estándar o c, descarga el paquete Extra desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación <span class="ul-build-tag ul-build-e">e</span> de Unleashed. Para añadirla a una compilación **estándar** o <span class="ul-build-tag ul-build-c">c</span>, descarga el paquete Extra desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

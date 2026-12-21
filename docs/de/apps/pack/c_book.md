@@ -17,6 +17,8 @@ original: ["https://github.com/armixz/Flipper-Zero-The-C-Programming-Language", 
 
 The C Programming Language, Flipper Zero Edition (von Brian W. Kernighan, Dennis M. Ritchie).
 
+![The C Prog. Language-Screenshot auf dem Flipper Zero](/pack/screens/c_book.png)
+
 | | |
 |---|---|
 | **Pack** | Extra-Pack |
@@ -33,7 +35,11 @@ The C Programming Language, Flipper Zero Edition (von Brian W. Kernighan, Dennis
 
 ## Bezug & Installation
 
-Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder <span class="ul-build-tag ul-build-c">c</span>-Build hinzuzufügen, das Extra-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

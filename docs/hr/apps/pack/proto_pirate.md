@@ -17,6 +17,8 @@ original: ["https://github.com/RocketGod-git/ProtoPirate", "https://github.com/x
 
 Dekodiranje Sub-GHz signala daljinskih ključeva automobila.
 
+![Snimka zaslona aplikacije ProtoPirate na Flipper Zero](/pack/screens/proto_pirate.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Base |
@@ -28,9 +30,11 @@ Dekodiranje Sub-GHz signala daljinskih ključeva automobila.
 
 ## Kako koristiti
 
-- Otvorite `Apps → Sub-GHz → ProtoPirate` i odaberite AM ili FM postavku prijemnika koja odgovara ciljnom daljinskom ključu automobila.
-- Pritisnite tipku ključa blizu Flippera (ugrađeni ili vanjski CC1101) za dekodiranje i dekriptiranje podataka ključa (samo analiza, bez emulacije).
-- Spremljene snimke nalaze se u `/ext/apps_data/proto_pirate/saved`.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/RocketGod-git/ProtoPirate" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Otvorite `Apps → Sub-GHz → ProtoPirate` i odaberite AM ili FM predložak prijamnika koji odgovara vašem automobilskom ključu (podržava Chrysler, Fiat, Ford, Honda, Kia, Mazda, PSA, Renault, Subaru, Suzuki, VW i druge).
+- Pritisnite tipku ključa blizu Flippera (unutarnji ili vanjski CC1101) za dekodiranje i analizu okvira s promjenjivim kodom na 315 / 433.92 / 434.25 MHz.
+- Odašiljanje signala zadano je onemogućeno kako ne biste slučajno desinkronizirali svoj ključ; spremljene snimke nalaze se u `/ext/apps_data/proto_pirate/saved`.
 
 ## Napomene paketa
 
@@ -38,7 +42,11 @@ Alat za analizu privjesaka koji može dekodirati i dekriptirati ključeve (bez e
 
 ## Kako preuzeti
 
-Predinstalirano u zadanoj Unleashed inačici i e inačici. Za zasebnu instalaciju preuzmite paket Base iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u **zadanoj** Unleashed inačici i <span class="ul-build-tag ul-build-e">e</span> inačici. Za zasebnu instalaciju preuzmite paket Base iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

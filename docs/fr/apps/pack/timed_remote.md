@@ -17,6 +17,8 @@ original: ["https://github.com/anders-dc/timed-remote", "https://github.com/xMas
 
 Envoie des commandes infrarouges après une durée programmée.
 
+![Capture d'écran de Timed Remote sur Flipper Zero](/pack/screens/timed_remote.png)
+
 | | |
 |---|---|
 | **Pack** | Pack Extra |
@@ -28,13 +30,19 @@ Envoie des commandes infrarouges après une durée programmée.
 
 ## Utilisation
 
-- Ouvrez `Apps → Infrared → Timed Remote` et choisissez un fichier `.ir` ainsi qu'une commande dans `/ext/infrared`.
-- Réglez `Mode`, la durée du minuteur et `Repeat`, puis sélectionnez `>> Start Timer <<`.
-- Maintenez le Flipper pointé vers l'appareil cible jusqu'à ce que le compte à rebours déclenche l'émission.
+<p class="ul-pack-manual-src">Instructions résumées depuis la <a href="https://github.com/anders-dc/timed-remote" target="_blank" rel="noopener">documentation officielle du dépôt</a>.</p>
+
+- Ouvrez `Apps → Infrared → Timed Remote` et choisissez un fichier `.ir` enregistré et un signal dans `/ext/infrared/`.
+- Choisissez `Countdown` (délai `HH:MM:SS`) ou `Scheduled` (heure précise de la journée), puis réglez `Repeat` (`Off`, `Unlimited` ou `1`–`99` en mode compte à rebours).
+- Sélectionnez `>> Start Timer <<` et gardez la LED IR pointée vers la cible ; appuyez sur `Back` à tout moment pour annuler.
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed e. Pour l'ajouter à un build par défaut ou c, téléchargez le pack Extra depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed <span class="ul-build-tag ul-build-e">e</span>. Pour l'ajouter à un build **par défaut** ou <span class="ul-build-tag ul-build-c">c</span>, téléchargez le pack Extra depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

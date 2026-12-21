@@ -17,6 +17,8 @@ original: ["https://github.com/Endika/flipper-sub-dup", "https://github.com/xMas
 
 Erkennt und bereinigt doppelte .sub-Dateien im Speicher.
 
+![Sub Duplicate Finder-Screenshot auf dem Flipper Zero](/pack/screens/sub_dup_finder.png)
+
 | | |
 |---|---|
 | **Pack** | Extra-Pack |
@@ -29,12 +31,19 @@ Erkennt und bereinigt doppelte .sub-Dateien im Speicher.
 
 ## Verwendung
 
-- Öffne `Apps → Sub-GHz → Files → Sub Duplicate Finder`, navigiere zu einem Ordner (Standard `/ext/subghz`) und wähle `[Use this folder]`.
-- Wähle `Find Duplicates`, um doppelte `.sub`-Dateien in diesem Verzeichnis zu finden und zu bereinigen.
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/Endika/flipper-sub-dup" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Öffne `Apps → Sub-GHz → Files → Sub Duplicate Finder`, wähle `Folder:` (`..` geht nach oben) und bestätige mit `[Use this folder]` (bleibt gespeichert, Standard `/ext/subghz`).
+- Starte `Find Duplicates`, um `*.sub`-Dateien eine Ebene tief im gewählten Ordner zu prüfen (Unterordner werden nicht durchsucht; max. 128 Dateien pro Scan).
+- Kandidaten werden per CRC32 und Dateigröße vorgefiltert und anschließend Byte für Byte verifiziert, bevor `Delete` die gewählte `.sub`-Datei von der SD-Karte entfernt.
 
 ## Bezug & Installation
 
-Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder <span class="ul-build-tag ul-build-c">c</span>-Build hinzuzufügen, das Extra-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

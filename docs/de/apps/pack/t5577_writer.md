@@ -17,6 +17,8 @@ original: ["https://github.com/zinongli/T5577_Raw_Writer", "https://github.com/x
 
 Schreibt rohe Konfigurations- und Datenblöcke direkt auf T5577-125-kHz-RFID-Tags.
 
+![T5577 Raw Writer-Screenshot auf dem Flipper Zero](/pack/screens/t5577_writer.png)
+
 | | |
 |---|---|
 | **Pack** | Extra-Pack |
@@ -28,12 +30,19 @@ Schreibt rohe Konfigurations- und Datenblöcke direkt auf T5577-125-kHz-RFID-Tag
 
 ## Verwendung
 
-- Öffne `Apps → RFID → T5577 Raw Writer` und wähle `Config`, um rohe T5577-Konfigurations- und Datenblöcke einzustellen, oder `Load` für ein gespeichertes Preset.
-- Halte einen 125-kHz-T5577-Tag an die Rückseite des Flipper Zero und wähle `Write` oder sichere das Blocklayout mit `Save`.
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/zinongli/T5577_Raw_Writer" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Öffne `Apps → RFID → T5577 Raw Writer` und wähle `Config`, um Modulation, RF-Takt, Blockanzahl und Blockdaten einzustellen, oder `Load` für eine `.t5577`-Datei.
+- Halte einen 125-kHz-T5577-Tag an die Rückseite des Flippers und wähle `Write` oder sichere das Layout mit `Save`.
+- Hinweis: Die `.t5577`-Konfiguration wird ausschließlich aus Block-0-Daten gelesen – das Bearbeiten der Textzeilen (`Modulation`, `RF Clock`, `Number of User Blocks`) in der Datei hat keine Wirkung.
 
 ## Bezug & Installation
 
-Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder <span class="ul-build-tag ul-build-c">c</span>-Build hinzuzufügen, das Extra-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

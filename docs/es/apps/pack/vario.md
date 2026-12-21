@@ -17,6 +17,8 @@ original: ["https://github.com/xumbax/flipper-vario", "https://github.com/xMaste
 
 Variómetro para parapente y senderismo con sensor de presión BME280.
 
+![Captura de pantalla de [BME280] Vario en Flipper Zero](/pack/screens/vario.png)
+
 | | |
 |---|---|
 | **Paquete** | Paquete Extra |
@@ -28,12 +30,20 @@ Variómetro para parapente y senderismo con sensor de presión BME280.
 
 ## Cómo usarla
 
-- Conecta un sensor de presión BME280 por I2C (`C0` SCL, `C1` SDA, `3.3V`, `GND`).
-- Abre `Apps → GPIO → Sensors → [BME280] Vario` para supervisar la tasa de ascenso/descenso y la altitud; los registros de sesión se guardan en `/ext/VarioLog.csv`.
+<p class="ul-pack-manual-src">Instrucciones resumidas de la <a href="https://github.com/xumbax/flipper-vario" target="_blank" rel="noopener">documentación original</a>.</p>
+
+- Conecta un BME280 o BMP280 por I2C (autodetecta `0x76`/`0x77`): `pin 9` (`3.3V`)→`VCC`, `pin 11`→`GND`, `pin 16` (`C0`)→`SCL`, `pin 15` (`C1`)→`SDA`.
+- Abre `Apps → GPIO → Sensors → [BME280] Vario` para ver altitud, velocidad vertical con filtro de Kalman (barra `±5 m/s` y gráfico ~228 s), temperatura y presión.
+- En la pantalla principal, pulsa `Up` para alternar el audio (`M` = silenciado), `Down` para retroiluminación constante, `OK` para el menú y `Back` para salir.
+- Usa `Correct Alt.` en el menú (`Up`/`Down` ±10 m, `OK` para aplicar); `/ext/VarioLog.csv` registra cada 30 s y se reinicia en cada apertura.
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación e de Unleashed. Para añadirla a una compilación estándar o c, descarga el paquete Extra desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación <span class="ul-build-tag ul-build-e">e</span> de Unleashed. Para añadirla a una compilación **estándar** o <span class="ul-build-tag ul-build-c">c</span>, descarga el paquete Extra desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

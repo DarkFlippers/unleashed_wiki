@@ -28,13 +28,21 @@ Lerne, übe, sende und experimentiere mit Morsecode auf dem Flipper Zero.
 
 ## Verwendung
 
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/yo3gnd/morse-flipper" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
 - Öffne `Apps → Tools → Morse Flipper` und wähle `Training` (`Listening`, `Straight key trainer`, `ICR`, `RX Callsigns`), `Free Practice`, `Flipper Radio` oder `Ham Keyer`.
-- Verfolge deinen Lernstand unter `Progress`, schau in `Help` oder ergänze eigene Zeichensätze in `/ext/apps_data/morse_flipper/flipper-cw-custom-characters.txt`.
-- Wähle unter `Settings` einen konfigurierbaren GPIO-Pin, wenn du externe Taste-Hardware anschließt.
+- Trainiere mit LCWO/Koch-Lektionen, adaptivem ICR, Rufzeichen aus 20 Entitäten oder passivem Zuhören (CW + NATO-Alphabet über Lautsprecher, `P2/A7` oder FM-TX).
+- Ergänze eigene Übungssätze in `/ext/apps_data/morse_flipper/flipper-cw-custom-characters.txt` und prüfe Punktestände und Serien unter `Progress`.
+- Nutze `Flipper Radio` für Flipper-zu-Flipper-Sub-GHz-Morse oder 700-Hz-CWFM-Übertragungen, hörbar auf normalen FM-Handfunkgeräten.
+- Konfiguriere GPIO-Pins unter `Settings` für externe Handtasten, Paddles, Transceiver-Tastung oder PTT-Hardware und schau in die geräteinterne `Help` für Verkabelung und Lerntipps.
 
 ## Bezug & Installation
 
-Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder <span class="ul-build-tag ul-build-c">c</span>-Build hinzuzufügen, das Extra-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

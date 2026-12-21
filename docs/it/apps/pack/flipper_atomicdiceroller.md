@@ -17,6 +17,8 @@ original: ["https://github.com/Ka3u6y6a/flipper-zero-dice", "https://github.com/
 
 Generatore hardware di lanci di dadi realmente casuali basato sugli impulsi di radiazione di un modulo esterno con tubo Geiger J305.
 
+![Screenshot di [J305] Atomic Dice Roller su Flipper Zero](/pack/screens/flipper_atomicdiceroller.png)
+
 | | |
 |---|---|
 | **Pacchetto** | Pacchetto Extra |
@@ -27,12 +29,19 @@ Generatore hardware di lanci di dadi realmente casuali basato sugli impulsi di r
 
 ## Come usarla
 
-- Collega un modulo tubo Geiger J305 esterno a `5V` (pin 1), `GND` e al pin di segnale `A7` (pin 2).
-- Apri `Apps → GPIO → [J305] Atomic Dice Roller` per lanciare dadi realmente casuali guidati dagli impulsi di radiazione ricevuti.
+<p class="ul-pack-manual-src">Note d'uso riassunte dalla <a href="https://github.com/Ka3u6y6a/flipper-zero-dice" target="_blank" rel="noopener">documentazione originale</a>.</p>
+
+- Collega un modulo esterno con tubo Geiger J305 a `5V` (pin 1), `GND` e al pin segnale `A7` (pin 2).
+- Apri `Apps → GPIO → [J305] Atomic Dice Roller` per lanciare dadi realmente casuali guidati dagli impulsi di radiazione in ingresso.
+- Supporta i tipi `Coin`, `d4`, `d6`, `d8`, `d10`, `d12`, `d20` e `d100`.
 
 ## Come ottenerla
 
-Preinstallata nella build e di Unleashed. Per aggiungerla a una build predefinita o c, scarica il pacchetto Extra dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build <span class="ul-build-tag ul-build-e">e</span> di Unleashed. Per aggiungerla a una build **predefinita** o <span class="ul-build-tag ul-build-c">c</span>, scarica il pacchetto Extra dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

@@ -17,6 +17,8 @@ original: ["https://github.com/jean-edouard/drifter", "https://github.com/xMaste
 
 Dirige una barca por un río sinuoso esquivando obstáculos en este juego arcade.
 
+![Captura de pantalla de Drifter en Flipper Zero](/pack/screens/drifter.png)
+
 | | |
 |---|---|
 | **Paquete** | Paquete Extra |
@@ -29,13 +31,19 @@ Dirige una barca por un río sinuoso esquivando obstáculos en este juego arcade
 
 ## Cómo usarla
 
-- Abre `Apps → Games → Arcade → Drifter`.
-- Usa la cruceta para guiar tu bote por el río sinuoso y esquivar obstáculos; pulsa `Back` para salir.
-- Las puntuaciones máximas se guardan en `/ext/apps_data/drifter/highscore`.
+<p class="ul-pack-manual-src">Instrucciones resumidas de la <a href="https://github.com/jean-edouard/drifter" target="_blank" rel="noopener">documentación original</a>.</p>
+
+- Abre `Apps → Games → Arcade → Drifter` para dirigir tu barco río abajo por el cauce sinuoso.
+- Controles: mantén `Left`/`Right` para derrapar (pulsaciones más largas aplican mayor derrape), pulsa `OK` tras chocar para empezar una nueva partida y `Back` para salir.
+- Tu multiplicador de puntuación sube continuamente mientras no pulses ninguna tecla; los récords se guardan en `/ext/apps_data/drifter/highscore`.
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación e de Unleashed. Para añadirla a una compilación estándar o c, descarga el paquete Extra desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación <span class="ul-build-tag ul-build-e">e</span> de Unleashed. Para añadirla a una compilación **estándar** o <span class="ul-build-tag ul-build-c">c</span>, descarga el paquete Extra desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

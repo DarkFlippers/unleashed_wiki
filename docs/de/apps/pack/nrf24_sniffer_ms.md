@@ -17,6 +17,8 @@ original: ["https://github.com/bolknote/Flipper-Zero-Hangman-Game", "https://git
 
 Schneidet Funkpakete kabelloser Tastaturen und Mäuse auf 2,4 GHz mit einem externen nRF24L01+-Funkmodul mit.
 
+![Sniffer MS-Screenshot auf dem Flipper Zero](/pack/screens/nrf24_sniffer_ms.png)
+
 | | |
 |---|---|
 | **Pack** | Extra-Pack |
@@ -33,7 +35,11 @@ Schneidet Funkpakete kabelloser Tastaturen und Mäuse auf 2,4 GHz mit einem exte
 
 ## Bezug & Installation
 
-Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder <span class="ul-build-tag ul-build-c">c</span>-Build hinzuzufügen, das Extra-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

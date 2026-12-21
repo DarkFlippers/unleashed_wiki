@@ -32,8 +32,8 @@
     "guideHeading": "Ausführliche Anleitung",
     "guideLinkText": "Vollständige Wiki-Anleitung für diese App lesen",
     "installHeading": "Bezug & Installation",
-    "installBase": "Im Standard-Build und im e-Build von Unleashed vorinstalliert. Zur separaten Installation das Base-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.",
-    "installExtra": "Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.",
+    "installBase": "Im **Standard**-Build und im {e}-Build von Unleashed vorinstalliert. Zur separaten Installation das Base-Pack aus den Releases von {releases} herunterladen und die App auf deine SD-Karte kopieren.",
+    "installExtra": "Im {e}-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder {c}-Build hinzuzufügen, das Extra-Pack aus den Releases von {releases} herunterladen und die App auf deine SD-Karte kopieren.",
     "linksHeading": "Links",
     "linkUpstream": "Upstream-Repository",
     "linkPackSource": "Pack-Quelle (all-the-plugins)",
@@ -52,7 +52,8 @@
       "Tools": "Werkzeuge",
       "Media": "Medien",
       "Games": "Spiele"
-    }
+    },
+    "manualSourceNote": "Bedienungshinweise zusammengefasst aus der [Originaldokumentation]({url})."
   },
   "apps": {
     "ble_spam": {

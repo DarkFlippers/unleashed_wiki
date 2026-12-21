@@ -17,6 +17,8 @@ original: ["https://github.com/Lechnio/IR-RAW-Edit", "https://github.com/xMaster
 
 Otvorite infracrveni .ir signal, pregledajte njegov valni oblik, strelicama odaberite početak i kraj te spremite izrezani dio kao RAW signal.
 
+![Snimka zaslona aplikacije IR RAW Edit na Flipper Zero](/pack/screens/ir_raw_edit.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Extra |
@@ -28,9 +30,12 @@ Otvorite infracrveni .ir signal, pregledajte njegov valni oblik, strelicama odab
 
 ## Kako koristiti
 
-- Otvorite `Apps → Infrared → IR RAW Edit` i odaberite `Select .ir file` iz `/ext/infrared` ili `Merge .ir signals`.
-- Pregledajte valni oblik, označite početnu i završnu točku tipkama sa strelicama za obrezivanje ili rezanje te dekodirajte ili spremite kao sirovu ili parsiranu `.ir` datoteku.
-- Prilagodite `Normalize jitter`, `Merge gap` i `Repeat` unutar `Config`.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/Lechnio/IR-RAW-Edit" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Otvorite `Apps → Infrared → IR RAW Edit` i odaberite `Select .ir file` iz `/ext/infrared` ili `Merge .ir signals` (samo analiza/uređivanje — nikada ne odašilje IR).
+- Automatski pronalazi najdulji čisti okvir s oznakama `A`/`B`, prebacujući iz prikaza ovojnice (gustoća bridova) u stvarni pravokutni valni oblik pri zumiranju ispod ~`40 ms`, uz gornju preglednu traku.
+- Držite `OK` za izbornik radnji: `Save` isječka A..B kao nove `.ir` datoteke, `Decode` okvira putem dekodera firmvera, izrezivanje srednjih segmenata ili poništavanje.
+- Konfigurirajte `Normalize jitter`, `Merge gap` i `Repeat` u `Config` ili spojite tipke iz više `.ir` datoteka u jedan reproduktivan RAW signal.
 
 ## Napomene paketa
 
@@ -38,7 +43,11 @@ Skraćujte, izrezujte, poništavajte izmjene i spajajte spremljene .ir signale, 
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

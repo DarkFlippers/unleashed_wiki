@@ -17,6 +17,8 @@ original: ["https://github.com/hnsvrdmn/flipper-rfid-metal-detector", "https://g
 
 Використання антени RFID 125 кГц Flipper Zero як металошукача ближньої дії.
 
+![Скриншот RFID Metal Detector на Flipper Zero](/pack/screens/rfid_metal_detector.png)
+
 | | |
 |---|---|
 | **Пакет** | Extra Pack |
@@ -27,12 +29,19 @@ original: ["https://github.com/hnsvrdmn/flipper-rfid-metal-detector", "https://g
 
 ## Як користуватися
 
-- Відкрийте `Apps → RFID → RFID Metal Detector`, щоб увімкнути виявлення металу на малій відстані за допомогою вбудованої котушки 125 kHz RFID.
-- Повільно проводьте задньою частиною Flipper Zero поблизу поверхонь і стежте за реакцією на екрані, коли метал потрапляє в поле котушки.
+<p class="ul-pack-manual-src">Коротку інструкцію складено за <a href="https://github.com/hnsvrdmn/flipper-rfid-metal-detector" target="_blank" rel="noopener">оригінальною документацією</a>.</p>
+
+- Відкрийте `Apps → RFID → RFID Metal Detector`, щоб використовувати вбудовану RFID-котушку 125 кГц як індукційний металошукач ближньої дії.
+- Повільно проводьте задньою панеллю Flipper за кілька сантиметрів від поверхні й стежте за шкалою, висотою тону, вібрацією та світлодіодом (експериментальна дальність — лише кілька сантиметрів).
+- Натискайте `Left`/`Right` для зменшення/збільшення чутливості, `OK` для перемикання режимів сповіщення (`Sound+Vibro`, `Sound only`, `Vibro only`, `None`), `Up`/`Down` для довідки та `Back` для виходу.
 
 ## Як отримати
 
-Попередньо встановлено у збірці Unleashed e. Щоб додати до стандартної збірки або збірки c, завантажте пакет Extra із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у збірці Unleashed <span class="ul-build-tag ul-build-e">e</span>. Щоб додати до **стандартної** збірки або збірки <span class="ul-build-tag ul-build-c">c</span>, завантажте пакет Extra із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

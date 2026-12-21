@@ -17,6 +17,8 @@ original: ["https://github.com/xumbax/GPS-Track", "https://github.com/xMasterX/a
 
 Rastreador GPS NMEA con navegación por rastro de puntos.
 
+![Captura de pantalla de GPS Track en Flipper Zero](/pack/screens/gps_track.png)
+
 | | |
 |---|---|
 | **Paquete** | Paquete Extra |
@@ -29,12 +31,20 @@ Rastreador GPS NMEA con navegación por rastro de puntos.
 
 ## Cómo usarla
 
-- Conecta un receptor GPS NMEA externo al UART del Flipper (`TX` 13 / `RX` 14) y 5V (pin 1).
-- Abre `Apps → GPIO → GPS → GPS Track` para ver posiciones GPS en directo y seguir navegación por rastro; los datos se guardan en `/ext/apps_data`.
+<p class="ul-pack-manual-src">Instrucciones resumidas de la <a href="https://github.com/xumbax/GPS-Track" target="_blank" rel="noopener">documentación original</a>.</p>
+
+- Conecta un módulo GPS NMEA 0183 al GPIO del Flipper: `VCC` → pin `9` (`3.3V`), `GND` → pin `11`, `TX` del GPS → pin `14` (`RX`) y `RX` del GPS opcional → pin `13` (`TX`).
+- Abre `Apps → GPIO → GPS → GPS Track` para ver coordenadas, velocidad, rumbo, altitud, satélites y hora local; el LED parpadea en rojo (sin señal), azul (señal sin fijación) o verde (fijación).
+- Usa `Breadcrumbs (CRUMBS)` para registrar puntos automáticamente (1 min tras fijar, luego cada 10 min / ≥50 m) y volver sobre tus pasos con flecha + LED (verde <15°, amarillo/cian 15–45°, magenta/azul 45–90°, rojo >90°).
+- Admite medición de área (hasta 30 vértices adaptativos en v2.0) o diagnósticos de volcado NMEA (v1.0); los datos se guardan en `/ext/apps_data`.
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación e de Unleashed. Para añadirla a una compilación estándar o c, descarga el paquete Extra desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación <span class="ul-build-tag ul-build-e">e</span> de Unleashed. Para añadirla a una compilación **estándar** o <span class="ul-build-tag ul-build-c">c</span>, descarga el paquete Extra desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

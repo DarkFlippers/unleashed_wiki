@@ -17,6 +17,8 @@ original: ["https://github.com/xMasterX/all-the-plugins/tree/dev/base_pack/signa
 
 Controlla i pin GPIO per generare segnali digitali.
 
+![Screenshot di Signal Generator su Flipper Zero](/pack/screens/signal_generator.png)
+
 | | |
 |---|---|
 | **Pacchetto** | Pacchetto Base |
@@ -32,7 +34,11 @@ Controlla i pin GPIO per generare segnali digitali.
 
 ## Come ottenerla
 
-Preinstallata nella build predefinita di Unleashed e nella build e. Per installarla separatamente, scarica il pacchetto Base dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build **predefinita** di Unleashed e nella build <span class="ul-build-tag ul-build-e">e</span>. Per installarla separatamente, scarica il pacchetto Base dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

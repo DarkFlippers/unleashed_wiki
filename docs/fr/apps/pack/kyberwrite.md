@@ -17,6 +17,8 @@ original: ["https://github.com/spandox2/KyberWrite", "https://github.com/xMaster
 
 Programme des tubes EM4x05 en cristaux kyber Disney Galaxy's Edge.
 
+![Capture d'écran de KyberWrite sur Flipper Zero](/pack/screens/kyberwrite.png)
+
 | | |
 |---|---|
 | **Pack** | Pack Extra |
@@ -28,8 +30,11 @@ Programme des tubes EM4x05 en cristaux kyber Disney Galaxy's Edge.
 
 ## Utilisation
 
-- Ouvrez `Apps → RFID → KyberWrite` et maintenez un tube EM4x05 contre l'antenne RFID 125 kHz du Flipper Zero.
-- Choisissez `Read Crystal` pour inspecter un cristal, `Quick Change (color)` pour changer son code couleur ou `Full Init (new chip)` pour initialiser une puce neuve.
+<p class="ul-pack-manual-src">Instructions résumées depuis la <a href="https://github.com/spandox2/KyberWrite" target="_blank" rel="noopener">documentation officielle du dépôt</a>.</p>
+
+- Ouvrez `Apps → RFID → KyberWrite` pour programmer des tubes RFID `EM4x05` vierges (dont les puces animales `FDX-B`) en cristaux kyber Disney Galaxy's Edge.
+- Maintenez le tube à plat contre le dos du Flipper, centré sur la bobine RFID `125 kHz` supérieure en forme de goutte, et gardez-le parfaitement immobile pendant l'écriture pour éviter les erreurs de bloc.
+- Choisissez `Full Init (new chip)` sur puces vierges (écrit les 13 blocs), `Quick Change (color)` sur cristaux formatés (écrit l'adresse 6 uniquement) ou `Read Crystal` pour inspecter.
 
 ## Notes du pack
 
@@ -37,7 +42,11 @@ Lit/écrit les cristaux kyber de sabres laser Disney Galaxy's Edge (EM4x05).
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed e. Pour l'ajouter à un build par défaut ou c, téléchargez le pack Extra depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed <span class="ul-build-tag ul-build-e">e</span>. Pour l'ajouter à un build **par défaut** ou <span class="ul-build-tag ul-build-c">c</span>, téléchargez le pack Extra depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

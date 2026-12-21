@@ -17,6 +17,8 @@ original: ["https://github.com/SequoiaSan/FlipperZero-WiFi-Scanner_Module", "htt
 
 Interfaz para el módulo escáner WiFi basado en ESP8266.
 
+![Captura de pantalla de [WiFi] Scanner en Flipper Zero](/pack/screens/wifi_scanner.png)
+
 | | |
 |---|---|
 | **Paquete** | Paquete Base |
@@ -29,8 +31,12 @@ Interfaz para el módulo escáner WiFi basado en ESP8266.
 
 ## Cómo usarla
 
-- Conecta un módulo escáner WiFi ESP8266 compatible por UART (`TX 13` / `RX 14`) y GPIO `5V` (pin 1).
-- Abre `Apps → GPIO → ESP32 → [WiFi] Scanner` para escanear y mostrar las redes inalámbricas cercanas.
+<p class="ul-pack-manual-src">Instrucciones resumidas de la <a href="https://github.com/SequoiaSan/FlipperZero-WiFi-Scanner_Module" target="_blank" rel="noopener">documentación original</a>.</p>
+
+- Conecta un ESP8266 (p. ej., Wemos D1 Mini, recomendado) o ESP32 flasheado con firmware WiFi Scanner por UART (`TX` pin 13 / `RX` pin 14) y `5V` (`pin 1`).
+- Abre `Apps → GPIO → ESP32 → [WiFi] Scanner` y usa `Up`/`Down` en la lista de escaneo para explorar puntos de acceso cercanos.
+- Pulsa brevemente `OK` para entrar en modo monitor y localizar un AP concreto, mantén `OK` para volver a escanear o pulsa `Back` para salir.
+- En modo monitor, mantén `OK` para reescanear, pulsa brevemente `Back` para volver a la lista o mantén `Back` para salir.
 
 ## Guía detallada
 
@@ -38,7 +44,11 @@ Interfaz para el módulo escáner WiFi basado en ESP8266.
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación estándar de Unleashed y en la compilación e. Para instalarla por separado, descarga el paquete Base desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación **estándar** de Unleashed y en la compilación <span class="ul-build-tag ul-build-e">e</span>. Para instalarla por separado, descarga el paquete Base desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

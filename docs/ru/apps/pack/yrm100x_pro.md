@@ -29,9 +29,12 @@ original: ["https://github.com/AlexeySmirnov74/YRM100X_PRO", "https://github.com
 
 ## Как пользоваться
 
-- Подключите UHF RFID-модуль YRM100X к UART Flipper (`TX` 13 / `RX` 14) и 5V (контакт 1).
-- Откройте `Apps → GPIO → UHF → YRM100X_PRO`, настройте `Configure`, затем запустите `Read (Single)`, `Read (Multi)`, `Read Full` или `Read Forever`.
-- Используйте `Get Info Bank on Tag`, `Check TAG Rewritable` и `Saved Dumps` для записи, клонирования, блокировки или уничтожения меток; данные сохраняются в `/ext/apps_data/yrm100x_pro/`.
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/AlexeySmirnov74/YRM100X_PRO" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
+- Подключите UHF-модуль YRM100/YRM100X по 5-проводному USART (перекрёстные `TX`/`RX` на `pin 13`/`14`, `VCC` на `pin 1` `5V`).
+- Откройте `Apps → GPIO → UHF → YRM100X_PRO`, задайте параметры в `Configure` и запустите `Read (Single)`, `Read (Multi)`, `Read Full` или `Read Forever`.
+- Используйте `Get Info Bank on Tag`, `Check TAG Rewritable` и `Saved Dumps` (`/ext/apps_data/yrm100x_pro/`) для просмотра, правки, блокировки, уничтожения или выборочного клонирования банков EPC, TID, User и Reserved.
+- Запустите `Test UMI Auto` для определения обратимых маркеров `PC3000`/`PC3400` у поддерживаемых моделей TID; Clone проверяет размеры целевых банков, верифицирует запись и откатывает при ошибке.
 
 ## Заметки пака
 
@@ -39,7 +42,11 @@ original: ["https://github.com/AlexeySmirnov74/YRM100X_PRO", "https://github.com
 
 ## Как установить
 
-Предустановлено в сборке Unleashed e. Чтобы добавить в стандартную сборку или сборку c, скачайте Extra-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в сборке Unleashed <span class="ul-build-tag ul-build-e">e</span>. Чтобы добавить в **стандартную** сборку или сборку <span class="ul-build-tag ul-build-c">c</span>, скачайте Extra-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

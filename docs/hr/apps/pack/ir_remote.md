@@ -17,6 +17,8 @@ original: ["https://github.com/Hong5489/ir_remote", "https://github.com/xMasterX
 
 Dodijelite bilo koju tipku IR daljinskog upravljača svakoj tipki D-pada na Flipperu za praktičnije upravljanje.
 
+![Snimka zaslona aplikacije IR Remote na Flipper Zero](/pack/screens/ir_remote.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Extra |
@@ -28,9 +30,11 @@ Dodijelite bilo koju tipku IR daljinskog upravljača svakoj tipki D-pada na Flip
 
 ## Kako koristiti
 
-- Spremite `.txt` datoteke mapiranja tipki u `/ext/infrared/remote` na SD kartici.
-- Otvorite `Apps → Infrared → IR Remote`, odaberite mapiranje i pritisnite ili držite tipke D-pada za slanje dodijeljenih IR/RAW signala.
-- Podržava 5V GPIO (`pin 1`) napajanje pri korištenju vanjskog IR odašiljača.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/Hong5489/ir_remote" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Postavite `.txt` mapiranja u `/ext/infrared/remote` (ili `/ext/ir_remote`): `REMOTE: /ext/infrared/<file>.ir` s nazivima signala za kratak pritisak (`UP`/`DOWN`/`LEFT`/`RIGHT`/`OK`/`BACK`) i držanje (`UPHOLD`..`OKHOLD`).
+- Dodajte `REPEATSIGNAL: false` za isključenje ponavljanja pri držanju, odvojite do 11 daljinskih upravljača u jednoj datoteci praznim retcima i po želji odaberite unutarnji ili vanjski IR (podržan `5V` pin 1).
+- Otvorite `Apps → Infrared → IR Remote`, odaberite `.txt` konfiguraciju, pritisnite ili držite tipke za odašiljanje te držite `Back` za izlaz.
 
 ## Napomene paketa
 
@@ -38,7 +42,11 @@ poboljšanja autora friebel — opcija zadržavanja tipke (Hold) i RAW podrška 
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

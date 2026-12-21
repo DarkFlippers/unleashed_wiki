@@ -17,6 +17,8 @@ original: ["https://github.com/mentoster/Flipper-hero", "https://github.com/xMas
 
 Ритм-аркада на реакцию: вовремя нажимайте нужные стрелки по мере их прокрутки.
 
+![Скриншот Flipper Hero на Flipper Zero](/pack/screens/flipper_hero.png)
+
 | | |
 |---|---|
 | **Пак** | Extra-пак |
@@ -29,13 +31,19 @@ original: ["https://github.com/mentoster/Flipper-hero", "https://github.com/xMas
 
 ## Как пользоваться
 
-- Откройте `Apps → Games → Arcade → Flipper Hero` (пользовательские треки `.fmf` можно поместить в `/ext/apps_data/flipper_hero`).
-- Нажимайте соответствующие стрелки крестовины в такт, когда они проходят по экрану; нажмите `Back` для выхода.
-- Очки и настройки сохраняются в `/ext/apps/Games/game_flipper_hero.save` и `game_flipper_hero_config.save`.
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/mentoster/Flipper-hero" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
+- Откройте `Apps → Games → Arcade → Flipper Hero`, чтобы сыграть в ритм-игру по вводу стрелок в стиле Stratagem Hero (свои треки `.fmf` загружаются из `/ext/apps_data/flipper_hero`).
+- Быстро вводите показанные последовательности стрелок крестовиной, чтобы набирать очки; нажмите `Back` для паузы и меню настроек.
+- Включите `New Strgms:` в настройках, чтобы добавить стратагемы из варбондов и миссий, и нажмите `OK` для сохранения; данные хранятся в `/ext/apps/Games/game_flipper_hero.save` и `game_flipper_hero_config.save`.
 
 ## Как установить
 
-Предустановлено в сборке Unleashed e. Чтобы добавить в стандартную сборку или сборку c, скачайте Extra-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в сборке Unleashed <span class="ul-build-tag ul-build-e">e</span>. Чтобы добавить в **стандартную** сборку или сборку <span class="ul-build-tag ul-build-c">c</span>, скачайте Extra-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

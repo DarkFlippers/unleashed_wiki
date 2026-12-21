@@ -27,12 +27,20 @@ original: ["https://github.com/MinorGlitch/zerofido", "https://github.com/xMaste
 
 ## Как пользоваться
 
-- Подключите Flipper Zero к компьютеру по USB, затем откройте `Apps → Tools → ZeroFIDO`.
-- Зарегистрируйтесь или войдите на сайте с поддержкой FIDO2 / WebAuthn и подтвердите присутствие пользователя на Flipper Zero по запросу.
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/MinorGlitch/zerofido" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
+- Подключите Flipper Zero по USB (или приложите по NFC там, где поддерживается) и откройте `Apps → Tools → ZeroFIDO`.
+- Регистрируйтесь или входите на сайты с поддержкой FIDO2/WebAuthn или устаревшего U2F, подтверждая присутствие пользователя прямо на экране Flipper.
+- Управляйте `ClientPIN`, сохранёнными discoverable passkeys (просмотр и удаление), настройками и сбросом устройства прямо в приложении.
+- Внимание: ZeroFIDO — экспериментальное приложение, всегда держите резервные способы входа в свои аккаунты.
 
 ## Как установить
 
-Предустановлено в сборке Unleashed e. Чтобы добавить в стандартную сборку или сборку c, скачайте Extra-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в сборке Unleashed <span class="ul-build-tag ul-build-e">e</span>. Чтобы добавить в **стандартную** сборку или сборку <span class="ul-build-tag ul-build-c">c</span>, скачайте Extra-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

@@ -17,6 +17,8 @@ original: ["https://github.com/mentoster/Flipper-hero", "https://github.com/xMas
 
 Arkadna igra ritma i refleksa: pritiskajte odgovarajuće smjerne strelice u ritmu dok prolaze zaslonom.
 
+![Snimka zaslona aplikacije Flipper Hero na Flipper Zero](/pack/screens/flipper_hero.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Extra |
@@ -29,13 +31,19 @@ Arkadna igra ritma i refleksa: pritiskajte odgovarajuće smjerne strelice u ritm
 
 ## Kako koristiti
 
-- Otvorite `Apps → Games → Arcade → Flipper Hero` (prilagođene `.fmf` skladbe možete spremiti u `/ext/apps_data/flipper_hero`).
-- Pritišćite odgovarajuće strelice D-pada u ritmu dok prolaze zaslonom; pritisnite `Back` za izlaz.
-- Rezultati i konfiguracija spremaju se u `/ext/apps/Games/game_flipper_hero.save` i `game_flipper_hero_config.save`.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/mentoster/Flipper-hero" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Otvorite `Apps → Games → Arcade → Flipper Hero` za igru tipkanja strelica u stilu Stratagem Hero (prilagođene `.fmf` skladbe učitavaju se iz `/ext/apps_data/flipper_hero`).
+- Brzo unosite prikazane nizove strelica na D-padu za skupljanje bodova; pritisnite `Back` za otvaranje izbornika pauze i postavki.
+- Uključite ili isključite `New Strgms:` u postavkama za dodavanje warbond i misijskih stratagema te pritisnite `OK` za spremanje; podaci se pohranjuju u `/ext/apps/Games/game_flipper_hero.save` i `game_flipper_hero_config.save`.
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

@@ -17,6 +17,8 @@ original: ["https://github.com/grugnoymeme/flipperzero-stepcounter-fap", "https:
 
 Шагомер на базе модуля Memsic2125.
 
+![Скриншот [Mx2125] Step Counter на Flipper Zero](/pack/screens/stepcounter.png)
+
 | | |
 |---|---|
 | **Пак** | Extra-пак |
@@ -33,7 +35,11 @@ original: ["https://github.com/grugnoymeme/flipperzero-stepcounter-fap", "https:
 
 ## Как установить
 
-Предустановлено в сборке Unleashed e. Чтобы добавить в стандартную сборку или сборку c, скачайте Extra-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в сборке Unleashed <span class="ul-build-tag ul-build-e">e</span>. Чтобы добавить в **стандартную** сборку или сборку <span class="ul-build-tag ul-build-c">c</span>, скачайте Extra-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

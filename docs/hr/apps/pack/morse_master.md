@@ -17,6 +17,8 @@ original: ["https://github.com/w84death/morse-master", "https://github.com/xMast
 
 Naučite Morseovu abecedu pomoću ovog skupa alata.
 
+![Snimka zaslona aplikacije Morse Master na Flipper Zero](/pack/screens/morse_master.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Extra |
@@ -28,13 +30,20 @@ Naučite Morseovu abecedu pomoću ovog skupa alata.
 
 ## Kako koristiti
 
-- Otvorite `Apps → Media → Morse Master` za pokretanje alata za učenje Morseove abecede.
-- Koristite D-pad i `OK` za odabir načina rada i vježbanje Morseovih nizova.
-- Pritisnite `Back` za povratak u izbornik ili izlaz.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/w84death/morse-master" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Otvorite `Apps → Media → Morse Master` i odaberite `Learning Mode` ili `Practice Mode` (`Up`/`Down` za kretanje izbornicima, `OK` za odabir, `Back` za povratak).
+- U načinu `Learning Mode` pritisnite `Left` za slova (`A-Z`), `Right` za brojeve (`0-9`), `Up`/`Down` za pregled znakova i `OK` za reprodukciju Morseovog zvuka.
+- U načinu `Practice Mode` kratko pritisnite `OK` za točku (crveni LED) i dugo pritisnite `OK` za crticu (plavi LED) za dekodiranje Morseovog koda uživo.
+- U načinu `Practice Mode` pritisnite `Left` za unos razmaka, `Right` za brisanje unosa i `Up`/`Down` za podešavanje glasnoće.
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

@@ -17,6 +17,8 @@ original: ["https://github.com/zacharyweiss/magspoof_flipper", "https://github.c
 
 Omogućuje bežični prijenos podataka magnetne trake.
 
+![Snimka zaslona aplikacije MagSpoof na Flipper Zero](/pack/screens/magspoof.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Extra |
@@ -27,9 +29,12 @@ Omogućuje bežični prijenos podataka magnetne trake.
 
 ## Kako koristiti
 
-- Spojite MagSpoof odašiljačku zavojnicu/upravljački sklop (ili čitač) na podesive Flipper GPIO pinove i po potrebi 5V (pin 1).
-- Spremite datoteke magnetskih zapisa u `/ext/mag` ili `/ext/magspoof`, zatim otvorite `Apps → GPIO → MagSpoof`.
-- Konfigurirajte `Input pin`, `Output pin`, `TX via`, `Clock`, `Track`, `Reverse`, `Repeat` i `Interpacket`, zatim odaberite `Emulate`.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/zacharyweiss/magspoof_flipper" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Spojite MagSpoof H-most/zavojnicu za odašiljanje (npr. Multi Pass, flipspoof, Electronic Cats Magspoof; samo emulira, ne čita) na zadane GPIO pinove `A7`, `A6`, `A4` (moguće promijeniti) i po potrebi `5V` (pin 1).
+- Prvo pokretanje stvara `/ext/apps_data/magspoof/` s oglednim `.mag` predlošcima (čita i `/ext/mag` ili `/ext/magspoof`); otvorite `Apps → GPIO → MagSpoof`.
+- Konfigurirajte `Input pin`, `Output pin`, `TX via` (GPIO ili eksperimentalni unutarnji RFID/NFC/RF/Piezo), `Clock`, `Track`, `Reverse`, `Repeat` i `Interpacket`, zatim odaberite `Emulate`.
+- Postavite kut zavojnice izravno iznad glave čitača i isprobajte blage promjene kuta/dubine kod oklopljenih čitača.
 
 ## Napomene paketa
 
@@ -37,7 +42,11 @@ Način čitanja autora hummusec + ispravci GPIO-a i napajanja.
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

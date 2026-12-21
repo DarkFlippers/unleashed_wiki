@@ -30,9 +30,12 @@ App allows you to display various barcodes on flipper screen.
 
 ## How to use
 
-- Open `Apps → Tools → Barcode App` and choose `Create Barcode` to generate UPC-A, EAN-8/13, Code 39/128/128C, Codabar, or QR codes.
-- Use `Load Barcode` or `Edit Barcode` to open and update saved `.txt` barcode files in `/ext/apps_data/barcodes`.
-- Consult `Error Codes Info` if a barcode fails input validation.
+<p class="ul-pack-manual-src">Usage notes distilled from the <a href="https://github.com/Kingal1337/flipper-barcode-generator" target="_blank" rel="noopener">upstream documentation</a>.</p>
+
+- Open `Apps → Tools → Barcode App` and choose `Create Barcode` (`Left`/`Right` selects format), `Load Barcode`, or `Edit Barcode` (scroll to the bottom of the edit form to delete).
+- Supports `UPC-A` (11/12 digits), `EAN-8` (7/8), `EAN-13` (12/13), `Code 39`, `Codabar`, `Code 128` (Set B), `Code 128C`, and Version 1 `QR Code` (up to 41 digits, 25 alphanumeric, or 17 ASCII chars).
+- Data keyboards restrict keys to valid format characters; UPC/EAN auto-calculate check digits when given the shorter length, Code 128C auto-pads odd counts, and spaces/hyphens are ignored.
+- Saved `.txt` entries live in `/ext/apps_data/barcodes`; check `Error Codes Info` if validation fails.
 
 ## Detailed guide
 
@@ -40,7 +43,11 @@ App allows you to display various barcodes on flipper screen.
 
 ## How to get it
 
-Preinstalled in the default Unleashed build and the e build. To install separately, download the Base pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the **default** Unleashed build and the <span class="ul-build-tag ul-build-e">e</span> build. To install separately, download the Base pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

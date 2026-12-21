@@ -17,6 +17,8 @@ original: ["https://github.com/at0m-b0mb/Specter-FlipperZero", "https://github.c
 
 Gegenüberwachungs-Scan: erkennt passiv aktive 13,56-MHz-NFC-Leser- und Skimmer-Felder in der Nähe (versteckte POS-Skimmer, manipulierte Türleser) mithilfe des integrierten NFC-Chips.
 
+![Specter-Screenshot auf dem Flipper Zero](/pack/screens/specter.png)
+
 | | |
 |---|---|
 | **Pack** | Extra-Pack |
@@ -28,13 +30,20 @@ Gegenüberwachungs-Scan: erkennt passiv aktive 13,56-MHz-NFC-Leser- und Skimmer-
 
 ## Verwendung
 
-- Öffne `Apps → NFC → Specter` und starte `Sweep - find it` zur passiven Erkennung aktiver 13,56-MHz-Felder oder `Fingerprint - type` zur Leser-Klassifizierung.
-- Passe `Sensitivity`, `Survey time`, `Meter scale` und Alarmmodi (`Sound`, `Vibrate`, `LED`, `Stealth`) für deinen Scan an.
-- Aktiviere `Save findings`, um Funde in `/ext/apps_data/specter/logbook.csv` und `logbook.txt` zu speichern, oder lösche den Verlauf mit `Clear logbook...`.
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/at0m-b0mb/Specter-FlipperZero" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Öffne `Apps → NFC → Specter`, um aktive 13,56-MHz-NFC-Felder passiv ohne eigenes Senden zu erkennen.
+- Wähle `Sweep` zum Orten eines Lesers, `Fingerprint` zur Klassifizierung seines Verhaltens, `Site Survey` für einen Raumcheck oder `Watch Mode` zur unbeaufsichtigten Überwachung.
+- Passe `Sensitivity`, `Survey time`, `Meter scale` und Alarme (`Sound`, `Vibrate`, `LED`, `Stealth`) an deine Umgebung an.
+- Aktiviere `Save findings`, um Funde in `/ext/apps_data/specter/logbook.csv` und `logbook.txt` zu protokollieren, oder leere sie mit `Clear logbook...`.
 
 ## Bezug & Installation
 
-Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder <span class="ul-build-tag ul-build-c">c</span>-Build hinzuzufügen, das Extra-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

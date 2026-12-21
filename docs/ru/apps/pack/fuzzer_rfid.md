@@ -30,8 +30,11 @@ original: ["https://github.com/DarkFlippers/Multi_Fuzzer", "https://github.com/x
 
 ## Как пользоваться
 
-- Откройте `Apps → RFID → RFID Fuzzer` и выберите протокол 125 кГц вместе со встроенным списком UID или пользовательским словарём `.txt` из `/ext/rfidfuzzer`.
-- Поднесите Flipper к RFID-считывателю, чтобы проверить стандартные/частые UID и оценить реакцию считывателя.
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/DarkFlippers/Multi_Fuzzer" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
+- Откройте `Apps → RFID → RFID Fuzzer` и выберите протокол `125 kHz` (EM4100, HIDProx, PAC/Stanley, H10301, IoProxXSF, Paradox, Indala26, Viking, Pyramid, Keri, Jablotron, Electra, Idteck, Gallagher, Nexwatch).
+- Выберите `Default Values`, `Load UIDs from file` (`.txt` в `/ext/rfidfuzzer`), `Load file` (перебор байтов ключа FlipperFormat) или `BFCustomer ID` (перебор одного байта).
+- Настройте задержку (`TD`) и время эмуляции (`EmT`) в диапазоне `0.00`–`8.00s` (короткое `±0.01s`, длинное `±0.10s`); приложение управляет RFID-трактом напрямую, поэтому слишком короткие тайминги могут не распознаваться считывателем.
 
 ## Заметки пака
 
@@ -43,7 +46,11 @@ original: ["https://github.com/DarkFlippers/Multi_Fuzzer", "https://github.com/x
 
 ## Как установить
 
-Предустановлено в стандартной сборке Unleashed и сборке e. Для отдельной установки скачайте Base-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в **стандартной** сборке Unleashed и сборке <span class="ul-build-tag ul-build-e">e</span>. Для отдельной установки скачайте Base-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

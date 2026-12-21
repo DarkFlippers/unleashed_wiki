@@ -17,6 +17,8 @@ original: ["https://github.com/xumbax/GPS-Track", "https://github.com/xMasterX/a
 
 GPS NMEA tracker with breadcrumb navigation.
 
+![GPS Track screenshot on Flipper Zero](/pack/screens/gps_track.png)
+
 | | |
 |---|---|
 | **Pack** | Extra Pack |
@@ -29,12 +31,20 @@ GPS NMEA tracker with breadcrumb navigation.
 
 ## How to use
 
-- Connect an external NMEA GPS receiver to Flipper UART (`TX` 13 / `RX` 14) and 5V (pin 1).
-- Open `Apps → GPIO → GPS → GPS Track` to view live GPS fixes and follow breadcrumb navigation; data saves under `/ext/apps_data`.
+<p class="ul-pack-manual-src">Usage notes distilled from the <a href="https://github.com/xumbax/GPS-Track" target="_blank" rel="noopener">upstream documentation</a>.</p>
+
+- Connect an NMEA 0183 GPS module to Flipper GPIO: `VCC` → pin `9` (`3.3V`), `GND` → pin `11`, GPS `TX` → pin `14` (`RX`), and optional GPS `RX` → pin `13` (`TX`).
+- Open `Apps → GPIO → GPS → GPS Track` to view coordinates, speed, course, altitude, satellites, and local time; LED flashes red (no signal), blue (signal, no fix), or green (fix).
+- Use `Breadcrumbs (CRUMBS)` to auto-log points (1 min after fix, then every 10 min / ≥50 m) and backtrack via arrow + LED (green <15°, yellow/cyan 15–45°, magenta/blue 45–90°, red >90°).
+- Supports area measurement (up to 30 adaptive vertices in v2.0) or NMEA dump diagnostics (v1.0); data saves under `/ext/apps_data`.
 
 ## How to get it
 
-Preinstalled in the Unleashed e build. To add it to a default or c build, download the Extra pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the Unleashed <span class="ul-build-tag ul-build-e">e</span> build. To add it to a **default** or <span class="ul-build-tag ul-build-c">c</span> build, download the Extra pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

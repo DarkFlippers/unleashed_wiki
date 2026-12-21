@@ -28,8 +28,12 @@ USB daljinski miš s pravim pogonom kretanja: glatko ubrzanje, prave dijagonale,
 
 ## Kako koristiti
 
-- Spojite Flipper Zero putem USB-a, otvorite `Apps → USB → Better Mouse` i provjerite `Controls` za raspored tipki.
-- Otvorite `Mouse` za glatko ubrzanje, dijagonale i način pomicanja; prilagodite inerciju u `Settings` (sprema se u `/ext/apps_data/bettermouse/bettermouse.settings`).
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/Timon-sys/Bettermouse" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Spojite Flipper putem USB-a i otvorite `Apps → USB → Better Mouse`; aplikacija se izravno pokreće na zaslonu miša s glatkim kretanjem fiksne stope.
+- Kontrole: D-pad pomiče pokazivač (vektorski skalirane dijagonale), `OK` za lijevi klik, držanje `OK` uključuje zaključavanje povlačenja (ponovni `OK` otpušta), kratak `Back` za desni klik, držanje `Back` + `OK` prebacuje način pomicanja, a držanje `Back` `0.8s` otvara izbornik.
+- Podesite brzine, ubrzanje, brzinu pomicanja, stopu izvještavanja (zadano `50 Hz`; povećajte za podizanje ograničenja od ~`6350 px/s` za int8 HID), način klizanja (ice mode), obrnuti Y/scroll i vibraciju klika u `Settings`.
+- Postavke se spremaju u `/ext/apps_data/bettermouse/bettermouse.settings`; pritisnite `Back` iz izbornika za izlaz.
 
 ## Napomene paketa
 
@@ -37,7 +41,11 @@ USB daljinski miš s ubrzanjem, dijagonalama, pomicanjem i zamahom.
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

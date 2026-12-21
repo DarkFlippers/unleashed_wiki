@@ -17,6 +17,8 @@ original: ["https://github.com/Defensor7/flipperzero-mfp-reader", "https://githu
 
 Lettore, dumper ed emulatore MIFARE Plus SL3.
 
+![Screenshot di MFP Reader su Flipper Zero](/pack/screens/mfp_reader.png)
+
 | | |
 |---|---|
 | **Pacchetto** | Pacchetto Extra |
@@ -28,13 +30,20 @@ Lettore, dumper ed emulatore MIFARE Plus SL3.
 
 ## Come usarla
 
-- Apri `Apps → NFC → MIFARE → MFP Reader` e seleziona `Read card` tenendo una carta MIFARE Plus SL3 sul retro di Flipper.
-- Visualizza `Card Info` o `View dump`, fai `Save` in `/ext/apps_data/mfp_reader` oppure apri `Saved cards` per usare `Emulate` o `Delete`.
-- Scegli emulazione `Writable` o `Read-only (discard)`; i dump di sola emulazione possono essere inseriti anche in `/ext/mfp_emuonly`.
+<p class="ul-pack-manual-src">Note d'uso riassunte dalla <a href="https://github.com/Defensor7/flipperzero-mfp-reader" target="_blank" rel="noopener">documentazione originale</a>.</p>
+
+- Apri `Apps → NFC → MIFARE → MFP Reader`, seleziona `Read card` e appoggia una carta MIFARE Plus SL3 sul retro di Flipper per vedere `Card Info` (UID, SAK, ATQA, ATS, BCC).
+- Premi `Right` (`Dump`) per avviare un attacco a dizionario usando i dizionari integrati più eventuali `.dic` sulla scheda SD; una griglia live evidenzia i settori con `KeyA` e `KeyB` recuperate.
+- Ispeziona i blocchi in `View dump`, salva dump `.mfp` versionati in `/ext/apps_data/mfp_reader` oppure apri `Saved cards` per fare `Emulate` o `Delete`.
+- Scegli `Writable` (mantiene le scritture del lettore) o `Read-only (discard)` per l'emulazione SL3 completa; i dump solo per emulazione possono anche essere copiati in `/ext/mfp_emuonly`.
 
 ## Come ottenerla
 
-Preinstallata nella build e di Unleashed. Per aggiungerla a una build predefinita o c, scarica il pacchetto Extra dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build <span class="ul-build-tag ul-build-e">e</span> di Unleashed. Per aggiungerla a una build **predefinita** o <span class="ul-build-tag ul-build-c">c</span>, scarica il pacchetto Extra dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

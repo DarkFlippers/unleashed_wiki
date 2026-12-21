@@ -17,6 +17,8 @@ original: ["https://github.com/ezod/flipperzero-rc2014-coleco", "https://github.
 
 Interfaccia con un retrocomputer RC2014 ColecoVision tramite l'header GPIO di Flipper Zero.
 
+![Screenshot di RC2014 ColecoVision su Flipper Zero](/pack/screens/coleco.png)
+
 | | |
 |---|---|
 | **Pacchetto** | Pacchetto Extra |
@@ -27,12 +29,19 @@ Interfaccia con un retrocomputer RC2014 ColecoVision tramite l'header GPIO di Fl
 
 ## Come usarla
 
-- Collega l'interfaccia RC2014 ColecoVision al connettore GPIO di Flipper Zero (usa pin GPIO configurabili e 5V sul pin 1).
-- Apri `Apps → GPIO → RC2014 ColecoVision` per interfacciarti con il sistema retrocomputer collegato.
+<p class="ul-pack-manual-src">Note d'uso riassunte dalla <a href="https://github.com/ezod/flipperzero-rc2014-coleco" target="_blank" rel="noopener">documentazione originale</a>.</p>
+
+- Richiede un RC2014 dotato di scheda video `TMS9918A`, scheda audio `SN76489`, modulo porta controller ColecoVision per RC2014 (8 linee dati + selezione modalità) e scheda di multiplexing GPIO per Flipper.
+- Collega l'interfaccia di multiplexing GPIO al connettore GPIO di Flipper Zero (usa pin GPIO configurabili e `5V` sul pin 1); i moduli ROM paginabili di serie devono essere modificati per gli indirizzi di porta ColecoVision.
+- Apri `Apps → GPIO → RC2014 ColecoVision` per usare Flipper Zero come controller di gioco ColecoVision per l'RC2014.
 
 ## Come ottenerla
 
-Preinstallata nella build e di Unleashed. Per aggiungerla a una build predefinita o c, scarica il pacchetto Extra dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build <span class="ul-build-tag ul-build-e">e</span> di Unleashed. Per aggiungerla a una build **predefinita** o <span class="ul-build-tag ul-build-c">c</span>, scarica il pacchetto Extra dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

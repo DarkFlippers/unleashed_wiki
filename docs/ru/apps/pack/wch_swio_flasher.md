@@ -17,6 +17,8 @@ original: ["https://github.com/sukvojte/wch_swio_flasher", "https://github.com/x
 
 Отладчик и программатор для микроконтроллеров WCH CH32V003.
 
+![Скриншот WHC SWIO Flasher на Flipper Zero](/pack/screens/wch_swio_flasher.png)
+
 | | |
 |---|---|
 | **Пак** | Extra-пак |
@@ -34,7 +36,11 @@ original: ["https://github.com/sukvojte/wch_swio_flasher", "https://github.com/x
 
 ## Как установить
 
-Предустановлено в сборке Unleashed e. Чтобы добавить в стандартную сборку или сборку c, скачайте Extra-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в сборке Unleashed <span class="ul-build-tag ul-build-e">e</span>. Чтобы добавить в **стандартную** сборку или сборку <span class="ul-build-tag ul-build-c">c</span>, скачайте Extra-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

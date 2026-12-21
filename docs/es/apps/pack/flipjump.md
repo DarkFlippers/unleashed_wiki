@@ -17,6 +17,8 @@ original: ["https://github.com/koloideal/FlipJump", "https://github.com/xMasterX
 
 Adaptación de Doodle Jump para Flipper Zero.
 
+![Captura de pantalla de FlipJump en Flipper Zero](/pack/screens/flipjump.png)
+
 | | |
 |---|---|
 | **Paquete** | Paquete Extra |
@@ -29,9 +31,11 @@ Adaptación de Doodle Jump para Flipper Zero.
 
 ## Cómo usarla
 
-- Abre `Apps → Games → Arcade → FlipJump`.
-- Usa `Left`/`Right` para saltar entre plataformas, esquivar enemigos y desbloquear hasta 10 aspectos; pulsa `Back` para salir.
-- El progreso y los aspectos desbloqueados se guardan en `/ext/apps_data/flipjump/save.txt`.
+<p class="ul-pack-manual-src">Instrucciones resumidas de la <a href="https://github.com/koloideal/FlipJump" target="_blank" rel="noopener">documentación original</a>.</p>
+
+- Abre `Apps → Games → Arcade → FlipJump` y sujeta el Flipper en vertical (girado en sentido horario).
+- Usa `Left`/`Right` para saltar entre plataformas estáticas, móviles y rompibles, pisar resortes, esquivar o disparar a enemigos en vuelo (los blindados requieren dos impactos a puntuaciones altas) y pulsa `Back` para salir.
+- Recoge monedas para comprar hasta 10 aspectos en la tienda; récord, monedas, aspectos y sonido/vibración se guardan en `/ext/apps_data/flipjump/save.txt`.
 
 ## Notas del paquete
 
@@ -39,7 +43,11 @@ Adaptación vertical de Doodle Jump con dificultad progresiva, enemigos, 10 aspe
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación e de Unleashed. Para añadirla a una compilación estándar o c, descarga el paquete Extra desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación <span class="ul-build-tag ul-build-e">e</span> de Unleashed. Para añadirla a una compilación **estándar** o <span class="ul-build-tag ul-build-c">c</span>, descarga el paquete Extra desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

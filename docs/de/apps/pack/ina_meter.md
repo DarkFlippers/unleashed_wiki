@@ -17,6 +17,8 @@ original: ["https://github.com/cepetr/flipper-tina", "https://github.com/xMaster
 
 Anwendung zum Auslesen von TI-INAxxx-Sensoren.
 
+![[INA2xx] INA Meter-Screenshot auf dem Flipper Zero](/pack/screens/ina_meter.png)
+
 | | |
 |---|---|
 | **Pack** | Extra-Pack |
@@ -29,13 +31,20 @@ Anwendung zum Auslesen von TI-INAxxx-Sensoren.
 
 ## Verwendung
 
-- Öffne `Apps → GPIO → Sensors → [INA2xx] INA Meter` und prüfe `Wiring info`, um deinen TI-INA2xx-Sensor über I2C (`C0` SCL / `C1` SDA) anzuschließen.
-- Konfiguriere `Sensor Type`, `I2C Address`, `Shunt Resistor`, `V Precision`, `I Precision` und `Averaging` (gespeichert in `/ext/apps_data/ina_meter/config.ini`).
-- Verfolge Live-Messwerte für Spannung, Strom und Leistung auf dem Display.
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/cepetr/flipper-tina" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Verbinde einen TI-`INA219`-, `INA226`- oder `INA228`-I2C-Sensor mit `C0` (`SCL`, Pin 16) und `C1` (`SDA`, Pin 15) (Details unter `Wiring info` in der App).
+- Öffne `Apps → GPIO → Sensors → [INA2xx] INA Meter`; drücke `Left` für Einstellungen (`Sensor Type`, `I2C Address`, `Shunt`, `V/I Precision`, `Averaging` in `/ext/apps_data/ina_meter/config.ini`) und `Back` für die Messanzeige.
+- Halte auf der Messanzeige `Down` gedrückt, um schnell zwischen zwei Shunt-Widerstandswerten umzuschalten, ohne die Einstellungen erneut zu öffnen.
+- Wähle die Präzisionsstufen `Low`/`Medium`/`High`/`Max` (`Averaging` `256`/`1024` auf INA226/INA228) und zeichne CSV-Logs mit Zeitstempel in `/ext/apps_data/ina_meter/logs/` auf.
 
 ## Bezug & Installation
 
-Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder <span class="ul-build-tag ul-build-c">c</span>-Build hinzuzufügen, das Extra-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

@@ -17,6 +17,8 @@ original: ["https://github.com/nostrumuva/secret_toggle.git", "https://github.co
 
 A game that toggles squares.
 
+![Secret Toggle screenshot on Flipper Zero](/pack/screens/secret_toggle.png)
+
 | | |
 |---|---|
 | **Pack** | Extra Pack |
@@ -27,13 +29,19 @@ A game that toggles squares.
 
 ## How to use
 
-- Open `Apps → Games → Secret Toggle` to start the square-toggling puzzle.
-- Move across the grid with the D-pad and press `OK` to toggle squares.
-- Press `Back` to exit.
+<p class="ul-pack-manual-src">Usage notes distilled from the <a href="https://github.com/nostrumuva/secret_toggle.git" target="_blank" rel="noopener">upstream documentation</a>.</p>
+
+- Open `Apps → Games → Secret Toggle` to start the 10-level square-toggling puzzle.
+- Move across the grid with the D-pad and press `OK` to toggle a square (some squares are linked).
+- Turn every square light-colored to clear each level and beat level 10 to win; press `Back` to exit.
 
 ## How to get it
 
-Preinstalled in the Unleashed e build. To add it to a default or c build, download the Extra pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the Unleashed <span class="ul-build-tag ul-build-e">e</span> build. To add it to a **default** or <span class="ul-build-tag ul-build-c">c</span> build, download the Extra pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

@@ -17,6 +17,8 @@ original: ["https://github.com/Defensor7/flipperzero-mfp-reader", "https://githu
 
 Leser, Dumper und Emulator für MIFARE Plus SL3.
 
+![MFP Reader-Screenshot auf dem Flipper Zero](/pack/screens/mfp_reader.png)
+
 | | |
 |---|---|
 | **Pack** | Extra-Pack |
@@ -28,13 +30,20 @@ Leser, Dumper und Emulator für MIFARE Plus SL3.
 
 ## Verwendung
 
-- Öffne `Apps → NFC → MIFARE → MFP Reader` und wähle `Read card`, während du eine MIFARE-Plus-SL3-Karte an den Flipper hältst.
-- Öffne `Card Info` oder `View dump`, speichere mit `Save` in `/ext/apps_data/mfp_reader` oder nutze `Saved cards` für `Emulate` oder `Delete`.
-- Wähle die Emulation als `Writable` oder `Read-only (discard)`; reine Emulations-Dumps können auch in `/ext/mfp_emuonly` abgelegt werden.
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/Defensor7/flipperzero-mfp-reader" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Öffne `Apps → NFC → MIFARE → MFP Reader`, wähle `Read card` und halte eine MIFARE-Plus-SL3-Karte an die Rückseite des Flippers für `Card Info` (UID, SAK, ATQA, ATS, BCC).
+- Drücke `Right` (`Dump`) für einen Wörterbuchangriff mit mitgelieferten Standard- sowie zusätzlichen `.dic`-Dateien von der SD-Karte; ein Live-Raster markiert Sektoren, bei denen sowohl `KeyA` als auch `KeyB` gefunden wurden.
+- Prüfe Blöcke unter `View dump`, speichere versionierte `.mfp`-Dumps in `/ext/apps_data/mfp_reader` oder öffne `Saved cards` zum `Emulate` oder `Delete`.
+- Wähle `Writable` (speichert Schreibvorgänge des Lesers) oder `Read-only (discard)` für vollständige SL3-Emulation; reine Emulations-Dumps können auch in `/ext/mfp_emuonly` abgelegt werden.
 
 ## Bezug & Installation
 
-Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder <span class="ul-build-tag ul-build-c">c</span>-Build hinzuzufügen, das Extra-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

@@ -17,6 +17,8 @@ original: ["https://github.com/hnsvrdmn/flipper-rfid-metal-detector", "https://g
 
 Use the Flipper Zero 125 kHz RFID antenna coil as a short-range proximity metal detector.
 
+![RFID Metal Detector screenshot on Flipper Zero](/pack/screens/rfid_metal_detector.png)
+
 | | |
 |---|---|
 | **Pack** | Extra Pack |
@@ -27,12 +29,19 @@ Use the Flipper Zero 125 kHz RFID antenna coil as a short-range proximity metal 
 
 ## How to use
 
-- Open `Apps → RFID → RFID Metal Detector` to activate short-range metal detection using the onboard 125 kHz RFID coil.
-- Move the back of the Flipper Zero slowly close to surfaces and watch the display respond when metal enters the coil's field.
+<p class="ul-pack-manual-src">Usage notes distilled from the <a href="https://github.com/hnsvrdmn/flipper-rfid-metal-detector" target="_blank" rel="noopener">upstream documentation</a>.</p>
+
+- Open `Apps → RFID → RFID Metal Detector` to use the onboard 125 kHz RFID coil as a short-range induction metal detector.
+- Move the back of the Flipper slowly within a few cm of surfaces and watch the bar graph, pitch, vibration, and LED respond (experimental range is only a few cm).
+- Press `Left`/`Right` to decrease/increase sensitivity, `OK` to cycle alert modes (`Sound+Vibro`, `Sound only`, `Vibro only`, `None`), `Up`/`Down` for Help, and `Back` to exit.
 
 ## How to get it
 
-Preinstalled in the Unleashed e build. To add it to a default or c build, download the Extra pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the Unleashed <span class="ul-build-tag ul-build-e">e</span> build. To add it to a **default** or <span class="ul-build-tag ul-build-c">c</span> build, download the Extra pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

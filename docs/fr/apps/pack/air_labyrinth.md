@@ -17,6 +17,8 @@ original: ["https://github.com/jamisonderek/flipper-zero-tutorials/tree/main/vgm
 
 Jeu de labyrinthe v0.1 compatible avec le capteur de mouvement du Video Game Module.
 
+![Capture d'écran de Air Labyrinth sur Flipper Zero](/pack/screens/air_labyrinth.png)
+
 | | |
 |---|---|
 | **Pack** | Pack Extra |
@@ -29,12 +31,19 @@ Jeu de labyrinthe v0.1 compatible avec le capteur de mouvement du Video Game Mod
 
 ## Utilisation
 
-- Branchez le Video Game Module pour activer la commande par inclinaison via capteur de mouvement.
-- Ouvrez `Apps → Games → Arcade → Air Labyrinth` et inclinez le Flipper pour guider la bille dans le labyrinthe ; appuyez sur `Back` pour quitter.
+<p class="ul-pack-manual-src">Instructions résumées depuis la <a href="https://github.com/jamisonderek/flipper-zero-tutorials/tree/main/vgm/apps/air_labyrinth" target="_blank" rel="noopener">documentation officielle du dépôt</a>.</p>
+
+- Ouvrez `Apps → Games → Arcade → Air Labyrinth` pour guider une bille à travers le labyrinthe.
+- Branchez le Video Game Module pour diriger en inclinant le Flipper Zero, ou jouez directement au D-pad.
+- Appuyez sur `Back` pour quitter.
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed e. Pour l'ajouter à un build par défaut ou c, téléchargez le pack Extra depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed <span class="ul-build-tag ul-build-e">e</span>. Pour l'ajouter à un build **par défaut** ou <span class="ul-build-tag ul-build-c">c</span>, téléchargez le pack Extra depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

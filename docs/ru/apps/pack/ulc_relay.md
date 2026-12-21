@@ -17,6 +17,8 @@ original: ["https://github.com/noproto", "https://github.com/xMasterX/all-the-pl
 
 Ретрансляция аутентификации MIFARE Ultralight C.
 
+![Скриншот UL-C Relay на Flipper Zero](/pack/screens/ulc_relay.png)
+
 | | |
 |---|---|
 | **Пак** | Extra-пак |
@@ -37,7 +39,11 @@ original: ["https://github.com/noproto", "https://github.com/xMasterX/all-the-pl
 
 ## Как установить
 
-Предустановлено в сборке Unleashed e. Чтобы добавить в стандартную сборку или сборку c, скачайте Extra-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в сборке Unleashed <span class="ul-build-tag ul-build-e">e</span>. Чтобы добавить в **стандартную** сборку или сборку <span class="ul-build-tag ul-build-c">c</span>, скачайте Extra-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

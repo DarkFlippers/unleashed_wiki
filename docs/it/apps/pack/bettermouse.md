@@ -28,8 +28,12 @@ Mouse remoto USB con vero motore di movimento: accelerazione fluida, diagonali r
 
 ## Come usarla
 
-- Collega Flipper Zero via USB, apri `Apps → USB → Better Mouse` e controlla `Controls` per la mappatura dei tasti.
-- Apri `Mouse` per accelerazione fluida, diagonali e modalità scorrimento; regola l'inerzia in `Settings` (salvate in `/ext/apps_data/bettermouse/bettermouse.settings`).
+<p class="ul-pack-manual-src">Note d'uso riassunte dalla <a href="https://github.com/Timon-sys/Bettermouse" target="_blank" rel="noopener">documentazione originale</a>.</p>
+
+- Collega Flipper via USB e apri `Apps → USB → Better Mouse`: entra subito nella schermata del mouse a frequenza fissa fluida.
+- Controlli: D-pad muove (diagonali scalate vettorialmente), `OK` clic sinistro, tieni premuto `OK` per attivare/disattivare il trascinamento (un altro `OK` rilascia), tocca `Back` per clic destro, tieni `Back` + `OK` per modalità scorrimento, tieni `Back` `0.8s` per il menu.
+- Regola velocità, rampa di accelerazione, velocità di scorrimento, report rate (predefinito `50 Hz`; alzalo per superare il limite HID int8 di ~`6350 px/s`), modalità ghiaccio/inerzia, inversione Y/scorrimento e vibrazione clic in `Settings`.
+- Le impostazioni vengono salvate in `/ext/apps_data/bettermouse/bettermouse.settings`; premi `Back` dal menu per uscire.
 
 ## Note del pacchetto
 
@@ -37,7 +41,11 @@ Mouse remoto USB con accelerazione, diagonali, scorrimento e inerzia.
 
 ## Come ottenerla
 
-Preinstallata nella build e di Unleashed. Per aggiungerla a una build predefinita o c, scarica il pacchetto Extra dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build <span class="ul-build-tag ul-build-e">e</span> di Unleashed. Per aggiungerla a una build **predefinita** o <span class="ul-build-tag ul-build-c">c</span>, scarica il pacchetto Extra dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

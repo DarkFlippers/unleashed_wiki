@@ -29,9 +29,12 @@ UHF-RFID-Toolkit zum Lesen, Schreiben, Klonen und Verwalten von Tags.
 
 ## Verwendung
 
-- Verbinde ein YRM100X-UHF-RFID-Modul mit Flipper-UART (`TX` 13 / `RX` 14) und 5V (Pin 1).
-- Öffne `Apps → GPIO → UHF → YRM100X_PRO`, passe `Configure` an und starte `Read (Single)`, `Read (Multi)`, `Read Full` oder `Read Forever`.
-- Nutze `Get Info Bank on Tag`, `Check TAG Rewritable` und `Saved Dumps` zum Schreiben, Klonen, Sperren oder Deaktivieren von Tags; Daten liegen in `/ext/apps_data/yrm100x_pro/`.
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/AlexeySmirnov74/YRM100X_PRO" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Verbinde ein YRM100-/YRM100X-UHF-Modul per 5-adrigem USART (gekreuztes `TX`/`RX` an `pin 13`/`14`, `VCC` an `pin 1` `5V`).
+- Öffne `Apps → GPIO → UHF → YRM100X_PRO`, stelle Leseroptionen in `Configure` ein und starte `Read (Single)`, `Read (Multi)`, `Read Full` oder `Read Forever`.
+- Nutze `Get Info Bank on Tag`, `Check TAG Rewritable` und `Saved Dumps` (`/ext/apps_data/yrm100x_pro/`), um EPC-, TID-, User- und Reserved-Bänke zu prüfen, zu bearbeiten, zu sperren, zu deaktivieren oder selektiv zu klonen.
+- Starte `Test UMI Auto`, um reversible `PC3000`/`PC3400`-Marker für unterstützte TID-Modelle zu erlernen; Klonen prüft Zielbankgrößen, verifiziert Schreibvorgänge und macht Fehler rückgängig.
 
 ## Pack-Hinweise
 
@@ -39,7 +42,11 @@ UHF-RFID-Toolkit zum Lesen, Schreiben, Klonen, Sperren und Deaktivieren (Kill) f
 
 ## Bezug & Installation
 
-Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder <span class="ul-build-tag ul-build-c">c</span>-Build hinzuzufügen, das Extra-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

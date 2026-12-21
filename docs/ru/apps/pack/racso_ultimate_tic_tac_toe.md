@@ -17,6 +17,8 @@ original: ["https://games.by.rac.so/flipper-zero", "https://github.com/xMasterX/
 
 Ultimate Tic-Tac-Toe: «крестики-нолики» на большом поле, где каждая клетка сама является полем для крестиков-ноликов!
 
+![Скриншот Ultimate Tic-Tac-Toe на Flipper Zero](/pack/screens/racso_ultimate_tic_tac_toe.png)
+
 | | |
 |---|---|
 | **Пак** | Extra-пак |
@@ -35,7 +37,11 @@ Ultimate Tic-Tac-Toe: «крестики-нолики» на большом по
 
 ## Как установить
 
-Предустановлено в сборке Unleashed e. Чтобы добавить в стандартную сборку или сборку c, скачайте Extra-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в сборке Unleashed <span class="ul-build-tag ul-build-e">e</span>. Чтобы добавить в **стандартную** сборку или сборку <span class="ul-build-tag ul-build-c">c</span>, скачайте Extra-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

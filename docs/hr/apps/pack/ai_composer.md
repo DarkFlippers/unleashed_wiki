@@ -17,6 +17,8 @@ original: ["https://github.com/TheProductAgency/flipper-ai-composer", "https://g
 
 Sićušna neuronska mreža koja sklada nove melodije na Flipperu.
 
+![Snimka zaslona aplikacije AI Composer na Flipper Zero](/pack/screens/ai_composer.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Extra |
@@ -28,9 +30,12 @@ Sićušna neuronska mreža koja sklada nove melodije na Flipperu.
 
 ## Kako koristiti
 
-- Otvorite `Apps → Media → AI Composer` za generiranje novih melodija na uređaju pomoću neuronske mreže.
-- Odaberite ili kombinirajte osam ugrađenih stilova i pratite note na klavirskom prikazu uživo.
-- Spremite generirane melodije kao `.fmf` datoteke u `/ext/apps_data/ai_composer`.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/TheProductAgency/flipper-ai-composer" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Otvorite `Apps → Media → AI Composer` za generiranje izvornih melodija od 8 taktova na uređaju pomoću zvučnika, LED-a i zaslona Flippera (bez dodatnog hardvera).
+- Odaberite ili postotno kombinirajte bilo koja dva od 8 stilova (`Chiptune`, `Blues`, `Classical`, `Folk`, `Game`, `Phonk`, `Hip-Hop`, `Jazz`), uz 5 razina kreativnosti, fiksni/nasumični tonalitet i glasnoću.
+- Pratite skladanje nota na 128-pikselnom piano rollu (1 px po šesnaestinki), zatim ih reproducirajte s pomičnim pokazivačem i treptanjem LED-a na svakom taktu.
+- Spremite melodije kao `.fmf` datoteke u `/ext/apps_data/ai_composer` za reprodukciju u ugrađenom Music Playeru.
 
 ## Napomene paketa
 
@@ -38,7 +43,11 @@ Sićušna neuronska mreža koja sklada nove melodije izravno na uređaju — osa
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

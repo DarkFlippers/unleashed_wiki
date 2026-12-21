@@ -31,12 +31,19 @@ Jednostavan dodatak za Flipper Zero koji pruža brojač koji možete povećavati
 
 ## Kako koristiti
 
-- Otvorite `Apps → Tools → Timers → Counter` za pokretanje brojanja na zaslonu.
-- Pritisnite `Up` za povećanje brojača i `Down` za smanjenje.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/Krulknul/dolphin-counter" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Otvorite `Apps → Tools → Timers → Counter` za brojanje na zaslonu.
+- Pritisnite `Up` za povećanje i `Down` za smanjenje brojača.
+- Dugo pritisnite `OK` za uključivanje ili isključivanje vibracije pri dodavanju, a dugo pritisnite `Back` za poništavanje brojača.
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

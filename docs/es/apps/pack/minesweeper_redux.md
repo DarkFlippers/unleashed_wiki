@@ -17,6 +17,8 @@ original: ["https://github.com/squee72564/F0_Minesweeper_Fap", "https://github.c
 
 Implementación de Buscaminas para Flipper Zero.
 
+![Captura de pantalla de Mine Sweeper en Flipper Zero](/pack/screens/minesweeper_redux.png)
+
 | | |
 |---|---|
 | **Paquete** | Paquete Base |
@@ -29,9 +31,12 @@ Implementación de Buscaminas para Flipper Zero.
 
 ## Cómo usarla
 
-- Abre `Apps → Games → Puzzle → Mine Sweeper` para empezar un tablero o abrir los ajustes del juego.
-- Configura `Difficulty`, `Board Width`, `Board Height`, `Ensure Solvable`, `Wrap`, `Feedback` y `Right For Info`.
-- Muévete por las casillas con la cruceta, usa `OK` para descubrir o marcar minas y pulsa `Back` para abrir el menú o salir.
+<p class="ul-pack-manual-src">Instrucciones resumidas de la <a href="https://github.com/squee72564/F0_Minesweeper_Fap" target="_blank" rel="noopener">documentación original</a>.</p>
+
+- Abre `Apps → Games → Puzzle → Mine Sweeper` para jugar; las esquinas son inicios seguros y, con `Ensure Solvable` activado, `(0,0)` tiene solución garantizada sin adivinar.
+- Usa la cruceta (mantén para seguir moviéndote) para desplazarte, pulsa `OK` para descubrir una casilla y mantén `OK` sobre un número descubierto con las banderas correctas para abrir las casillas adyacentes.
+- Mantén `Back` en una casilla cubierta para poner/quitar bandera, o mantén `Back` en una casilla descubierta para saltar hacia casillas cubiertas cercanas.
+- Pulsa `Back` para abrir ajustes y configurar `Difficulty`, `Board Width`, `Board Height`, `Ensure Solvable`, `Wrap`, `Feedback` y `Right For Info`.
 
 ## Notas del paquete
 
@@ -39,7 +44,11 @@ La versión antigua de @panki27 está publicada en el catálogo oficial; se sust
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación estándar de Unleashed y en la compilación e. Para instalarla por separado, descarga el paquete Base desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación **estándar** de Unleashed y en la compilación <span class="ul-build-tag ul-build-e">e</span>. Para instalarla por separado, descarga el paquete Base desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

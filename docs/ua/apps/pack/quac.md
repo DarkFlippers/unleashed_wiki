@@ -30,9 +30,12 @@ original: ["https://github.com/rdefeo/quac", "https://github.com/xMasterX/all-th
 
 ## Як користуватися
 
-- Відкрийте `Apps → Tools → Quac!`, щоб упорядковувати та запускати Sub-GHz, IR, NFC, RFID, iButton, Picopass і плейлисти з одного меню.
-- Утримуйте `Right` для керування елементами через `* IMPORT ALL *`, `Import Here`, `Import Link Here`, `Create Group`, `Rename` або `Delete`.
-- Натискайте на будь-який запис `.sub`, `.ir`, `.nfc`, `.rfid` або `.ibtn` для передачі чи емуляції та налаштовуйте оформлення в `Settings`.
+<p class="ul-pack-manual-src">Коротку інструкцію складено за <a href="https://github.com/rdefeo/quac" target="_blank" rel="noopener">оригінальною документацією</a>.</p>
+
+- Спершу запишіть сигнали у стандартних застосунках Flipper, а потім відкрийте `Apps → Tools → Quac!`, щоб запускати `.sub`, `.ir`, `.nfc`, `.rfid`, `.ibtn`, `.picopass` і плейлисти з одного меню.
+- Натискайте `OK`, щоб відкрити папку або відтворити сигнал (під час передачі блимає синій світлодіод), `Up`/`Down` для навігації та `Back` для виходу на рівень вище.
+- Утримуйте `Right` на елементі, щоб відкрити `* IMPORT ALL *`, `Import Here`, `Import Link Here`, `Create Group`, `Rename` або `Delete`.
+- Типова тривалість емуляції (`RFID` 2.5 с; `NFC`/`iButton`/`Picopass` 1 с) і параметри оформлення налаштовуються в `Settings`; `.sub`-файли з динамічним кодом автоматично перезберігають стан лічильника після передачі.
 
 ## Примітки пакету
 
@@ -40,7 +43,11 @@ original: ["https://github.com/rdefeo/quac", "https://github.com/xMasterX/all-th
 
 ## Як отримати
 
-Попередньо встановлено у стандартній збірці Unleashed та збірці e. Для окремого встановлення завантажте пакет Base із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у **стандартній** збірці Unleashed та збірці <span class="ul-build-tag ul-build-e">e</span>. Для окремого встановлення завантажте пакет Base із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

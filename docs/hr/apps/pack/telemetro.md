@@ -17,6 +17,8 @@ original: ["https://github.com/alaviation/flipper-telemeter", "https://github.co
 
 Mjeri udaljenost na temelju vremenskog razmaka između munje i groma ili bljeska i praska.
 
+![Snimka zaslona aplikacije Telemeter na Flipper Zero](/pack/screens/telemetro.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Extra |
@@ -29,8 +31,12 @@ Mjeri udaljenost na temelju vremenskog razmaka između munje i groma ili bljeska
 
 ## Kako koristiti
 
-- Otvorite `Apps → Tools → Calculators → Telemeter` i pokrenite mjerenje kada ugledate bljesak munje ili pucnja.
-- Zaustavite mjerenje kada čujete grmljavinu ili prasak kako biste izračunali procijenjenu udaljenost na temelju vremenskog kašnjenja.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/alaviation/flipper-telemeter" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Otvorite `Apps → Tools → Calculators → Telemeter` i tipkama `Up`/`Down` odaberite `Storm` ili `Cannon`.
+- Postavite temperaturu okolnog zraka (`-10` do `40 °C`) tipkama `Left`/`Right` radi prilagodbe formule brzine zvuka, zatim pritisnite `OK` za spremnost.
+- Pritisnite `OK` pri bljesku/plamenu i ponovno `OK` pri grmljavini/prasku za prikaz udaljenosti u metrima, kilometrima i sekundama.
+- Pritisnite `OK` za novo mjerenje ili `Back` za povratak u izbornik i izlaz (procjena ne uzima u obzir vjetar, vlagu ni kašnjenje reakcije).
 
 ## Napomene paketa
 
@@ -38,7 +44,11 @@ udaljenost do oluje ili topa na temelju razmaka između bljeska i zvuka.
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

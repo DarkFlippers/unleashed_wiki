@@ -30,9 +30,12 @@ Quick-action universal remote: organize and fire Sub-GHz, Infrared, NFC, RFID, a
 
 ## How to use
 
-- Open `Apps → Tools → Quac!` to organize and trigger Sub-GHz, IR, NFC, RFID, iButton, Picopass, and playlist actions from one menu.
-- Hold `Right` to manage items via `* IMPORT ALL *`, `Import Here`, `Import Link Here`, `Create Group`, `Rename`, or `Delete`.
-- Click any `.sub`, `.ir`, `.nfc`, `.rfid`, or `.ibtn` entry to transmit or emulate it, and tweak layout options in `Settings`.
+<p class="ul-pack-manual-src">Usage notes distilled from the <a href="https://github.com/rdefeo/quac" target="_blank" rel="noopener">upstream documentation</a>.</p>
+
+- Record signals first in native Flipper apps, then open `Apps → Tools → Quac!` to launch `.sub`, `.ir`, `.nfc`, `.rfid`, `.ibtn`, `.picopass`, and playlist files from one menu.
+- Press `OK` to open a folder or play a signal (blue LED flashes during transmit), `Up`/`Down` to navigate, and `Back` to go up a folder.
+- Hold `Right` on an item for `* IMPORT ALL *`, `Import Here`, `Import Link Here`, `Create Group`, `Rename`, or `Delete`.
+- Default emulation durations (`RFID` 2.5 s; `NFC`/`iButton`/`Picopass` 1 s) and layout options are configurable in `Settings`; rolling-code `.sub` files auto-resave counter state after playback.
 
 ## Pack notes
 
@@ -40,7 +43,11 @@ Various fixes by @WillyJL, Last SubGHz and Link file Fixes by @xMasterX, and fir
 
 ## How to get it
 
-Preinstalled in the default Unleashed build and the e build. To install separately, download the Base pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the **default** Unleashed build and the <span class="ul-build-tag ul-build-e">e</span> build. To install separately, download the Base pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

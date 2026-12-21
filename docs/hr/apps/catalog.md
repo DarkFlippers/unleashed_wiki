@@ -1,138 +1,93 @@
 ---
-title: Aplikacije uključene u Unleashed
+title: Varijante izdanja i uključene aplikacije
 order: 10
 original: [https://github.com/DarkFlippers/unleashed-firmware/blob/dev/ReadMe.md, https://github.com/DarkFlippers/unleashed-firmware/blob/dev/CHANGELOG.md, https://github.com/DarkFlippers/unleashed-firmware/tree/dev/applications/main, https://github.com/DarkFlippers/unleashed-firmware/tree/dev/applications/system]
 sources: [unleashed-readme, unleashed-src]
 ---
-# Aplikacije uključene u Unleashed
+# Varijante izdanja i uključene aplikacije
 
-Instalacija firmvera Unleashed sastoji se od tri sloja aplikacija:
+Svaka instalacija Unleasheda sastoji se od najviše **tri sloja** aplikacija:
 
-1. **Sustavne (ugrađene) aplikacije.** Grade se iz repozitorija firmvera i instaliraju sa svakim ažuriranjem firmvera,
-   bez obzira na to koju varijantu izdanja odaberete.
-2. **Paket Base Apps.** Skup aplikacija zajednice, unaprijed instaliran u zadanom izdanju.
-3. **Paket Extra Apps.** Mnogo veći skup aplikacija zajednice, unaprijed instaliran samo u izdanju `e`.
-
-Povrh toga možete sami instalirati bilo koju drugu aplikaciju; pogledajte [Aplikacije na SD kartici](/hr/apps/sd-card-apps).
+1. **Ugrađene sistemske aplikacije** — dio samog firmvera, instaliraju se u **svakoj** inačici.
+2. **Paket Base (81 aplikacija)** — odabrani alati, senzori i igre zajednice, predinstalirani u **zadanoj** i <span class="ul-build-tag ul-build-e">e</span> inačici.
+3. **Paket Extra (314 aplikacija)** — potpuna zbirka zajednice, predinstalirana samo u <span class="ul-build-tag ul-build-e">e</span> inačici.
 
 ## Varijante izdanja {#build-variants}
 
-Datoteke izdanja nazivaju se `flipper-z-f7-update-(version)(e / c).tgz`:
+Datoteke izdanja zovu se `flipper-z-f7-update-(version)(e / c).tgz`. Slovo na kraju određuje koji su paketi predinstalirani:
 
-| Dio | Značenje |
-|---|---|
-| `flipper-z` | za Flipper Zero |
-| `f7` | hardverski cilj, jednak za svaki Flipper Zero |
-| `update` | paket za ažuriranje: program za ažuriranje, resursi (aplikacije, IR biblioteke itd.) i sam firmver |
-| `(version)` | verzija firmvera |
-| sufiks | koji su paketi aplikacija uključeni (dolje) |
+| Inačica | Sufiks | Sistemske | Paket Base (81) | Paket Extra (314) | Za koga |
+|---|:---:|:---:|:---:|:---:|---|
+| **Zadana** | *(nema)* | Da | Da | Ne | Svakodnevna upotreba s osnovnim aplikacijama |
+| <span class="ul-build-tag ul-build-e">e</span> **Extra** | `e` | Da | Da | Da | Sve predinstalirano (395 aplikacija iz paketa) |
+| <span class="ul-build-tag ul-build-c">c</span> **Clean** | `c` | Da | Ne | Ne | Minimalna instalacija ako sami birate `.fap` datoteke |
 
-| Sufiks | Base Apps | Extra Apps |
-|---|:---:|:---:|
-| nema (` `) | da | ne |
-| `c` | ne | ne |
-| `e` | da | da |
+Najlakši način za instalaciju ili promjenu varijante je [Web Installer](/hr/mobile/web-tools) (pogledajte [Instalacija Unleasheda](/hr/start/install)).
 
-- **` ` (bez slova)** je zadana varijanta: firmver, sustavne aplikacije i paket Base.
-- **`c`**: samo firmver i sustavne aplikacije, bez paketa aplikacija. Odaberite je ako želite sami sastaviti vlastiti skup aplikacija.
-- **`e`**: firmver, sustavne aplikacije, paket Base i paket Extra.
-
-Preporučeni način za instalaciju bilo koje od ovih varijanti jest [Web Installer](/hr/mobile/web-tools); pogledajte i
-[Instalacija firmvera Unleashed](/hr/start/install).
-
-::: tip Unleashed
-Ugrađene aplikacije **nisu** dio paketa Base ni Extra. Ažuriranje firmvera zapisuje ih u mapu `apps/` na
-SD kartici, tako da instaliranje paketa aplikacija nikada ne može prepisati sustavnu aplikaciju niti je vratiti na stariju verziju.
-:::
-
-## Sustavne aplikacije: prikazane u glavnom izborniku
-
-| Aplikacija | Što radi | Autor / podrijetlo |
-|---|---|---|
-| GPIO | Upravljanje GPIO pinovima, USB-UART most i 1-Wire/iButton alati | OFW |
-| iButton | Čitanje, spremanje i emulacija Dallas / Cyfral / Metakom ključeva | OFW |
-| Infrared | Učenje, spremanje i slanje IR signala, univerzalni daljinski upravljači | OFW |
-| NFC | Čitanje, spremanje, emulacija i raščlanjivanje NFC kartica | OFW |
-| 125 kHz RFID | Čitanje, spremanje, emulacija i pisanje LF RFID oznaka | OFW |
-| Bad USB | Izvršavanje Ducky Script skripti preko USB-a i BadKB preko Bluetootha | OFW + BadKB (Willy-JL, ClaraCrazy i suradnici XFW-a) |
-| U2F | Sigurnosni token FIDO U2F preko USB-a, pogledajte [U2F](/hr/apps/u2f) | OFW |
-| Clock | Sat s kontrolom svjetline zaslona, alarmom i osnovnim mjeračem vremena, pogledajte [Clock](/hr/apps/clock) | @nymda, uz @Willy-JL, @mishamyte i @xMasterX |
-| Sub-GHz Remote | Dodjeljivanje do 5 spremljenih `.sub` datoteka tipkama i njihovo slanje, pogledajte [Sub-GHz Remote](/hr/subghz/remote) | @gid9798 i @xMasterX |
-
-Sub-GHz, Archive, Settings i sustavni servisi prevedeni su izravno u binarnu datoteku firmvera.
-
-## Sustavne aplikacije: u mapi Apps
-
-Ovo su `.fap` datoteke pod `Main Menu → Apps`, razvrstane u mape po kategorijama.
-
-| Aplikacija | Mapa | Što radi | Autor / podrijetlo |
-|---|---|---|---|
-| MFKey | NFC | Oporavak MIFARE Classic ključeva iz nonce vrijednosti prikupljenih pomoću Detect Reader, pogledajte [aplikaciju MFKey](/hr/nfc/mfkey-app) | @noproto |
-| T5577 | RFID | Čitanje, uređivanje i pisanje T5577 blokova, brisanje ili uklanjanje lozinke, prisluškivanje lozinke, pogledajte [aplikaciju T5577](/hr/rfid/t5577-app) | @mishamyte |
-| Nice O-Code | Sub-GHz | Oporavak instalaterskog koda daljinskog upravljača Nice O-Code i spremanje kao `.sub`, pogledajte [Nice O-Code](/hr/subghz/nice-o-code) | @xMasterX |
-| Security+ PIN | Sub-GHz | Pronalaženje PIN-a tipkovnice u snimljenom Security+ 2.0 signalu, pogledajte [Security+ PIN](/hr/subghz/secplus-pin) | @xMasterX |
-| Seed Capturer | Sub-GHz | Prikupljanje parova Fix + Hop s daljinskih upravljača FAAC SLH, Genius, Erreka i BFT Mitto za izvanmrežni oporavak Seed vrijednosti, pogledajte [Seed Capturer](/hr/subghz/seed-capturer) | @xMasterX |
-| Remote Analyzer | Sub-GHz | Dekodiranje jednog po jednog daljinskog upravljača na unutarnjem čipu CC1101, uz ugrađeni analizator frekvencija, pogledajte [Remote Analyzer](/hr/subghz/remote-analyzer) | @xMasterX |
-| Sub-GHz RAW Edit | Sub-GHz | Otvaranje RAW `.sub` snimke, pronalaženje signala, skraćivanje, spajanje i dekodiranje, pogledajte [RAW editor](/hr/subghz/raw-editor) | Lechnio |
-| SIM800 | GPIO | Upravljanje GSM modulom SIM800C/SIM800L: pozivi, SMS, imenik, USSD, DTMF, AT terminal, pogledajte [SIM800](/hr/gpio/sim800) | @xMasterX |
-| FindMy Flipper | Bluetooth | BLE lokacijski odašiljač za Apple Find My / Google Find My Device i druge mreže, pogledajte [FindMy Flipper](/hr/apps/find-my-flipper) | @MatthewKuKanich |
-| USB Keyboard & Mouse | USB | HID daljinski upravljač preko USB-a, pogledajte [HID daljinski upravljač](/hr/apps/hid-remote) | OFW |
-| Bluetooth Remote | Bluetooth | HID daljinski upravljač preko Bluetootha, pogledajte [HID daljinski upravljač](/hr/apps/hid-remote) | OFW |
-| Snake Game | Games | Igra Zmija, pogledajte [Snake](/hr/apps/snake) | OFW |
-
-Firmver također sadrži **stilove glavnog izbornika**, male dodatke koje mijenjate u `Settings → Main Menu → Style`
-(pogledajte [Postavke glavnog izbornika](/hr/start/main-menu-settings) i [Stilovi glavnog izbornika](/hr/apps/menu-styles)), te JavaScript
-pokretač za `.js` skripte (pogledajte [JavaScript](/hr/dev/js-about)).
-
-::: info Nedavne promjene
-Od izdanja od 20. studenoga 2026., Sub-GHz RAW Edit isporučuje se s firmverom i više nije dio paketa Extra, a
-SIM800 je nova ugrađena aplikacija (`Apps → GPIO → SIM800`).
+::: tip Ugrađene aplikacije ostaju zaštićene
+Sistemske aplikacije **nisu** dio paketa Base ni Extra. Ažuriranje Unleasheda zapisuje ih odvojeno na SD karticu, pa paket aplikacija nikad ne može prebrisati ugrađenu aplikaciju.
 :::
 
 ## Paketi Base i Extra {#base-and-extra-packs}
 
-Aplikacije zajednice prikuplja @xMasterX u repozitoriju
-[xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/tree/dev): taj repozitorij sadrži potpuni popis
-i izvorni kôd, a njegova stranica [Releases](https://github.com/xMasterX/all-the-plugins/releases/latest) nudi pakete Base i
-Extra kao zasebna preuzimanja, u slučaju da želite dodati paket na `c` izdanje ili ažurirati aplikacije između izdanja
-firmvera.
+Oba paketa održavaju se u [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/tree/dev) i možete ih pregledavati izravno ovdje na wikiju sa snimkama zaslona, shemama spajanja i uputama:
 
-Za ručno dodavanje paketa: preuzmite `.zip` sa [stranice izdanja](https://github.com/xMasterX/all-the-plugins/releases/latest), raspakirajte ga i kopirajte mape aplikacija u
-mapu `apps` na SD kartici (`/ext/apps/`). API verzija paketa mora odgovarati verziji firmvera (`Current API:`
-na vrhu svakog popisa promjena).
+- **[Pregledaj svih 395 aplikacija iz paketa](/hr/apps/pack/)** — filtriraj po paketu, kategoriji ili ključnoj riječi
+- **[Paket Base (81 aplikacija)](/hr/apps/pack/?pack=base)** — uključen u **zadanu** i <span class="ul-build-tag ul-build-e">e</span> inačicu
+- **[Paket Extra (314 aplikacija)](/hr/apps/pack/?pack=extra)** — uključen u <span class="ul-build-tag ul-build-e">e</span> inačicu
 
-Aplikacije na koje upućuje Unleashed ReadMe (svaka se nalazi u jednom od paketa):
+### Ručna instalacija ili ažuriranje paketa
 
-| Aplikacija | Gdje pročitati više |
-|---|---|
-| TOTP (Authenticator) | [opis konfiguracijske datoteke](https://github.com/akopachov/flipper-zero_authenticator/blob/master/docs/conf-file_description.md) |
-| Barcode Generator | [Barcode Generator](/hr/apps/barcode) |
-| Multi Converter | [Multi Converter](/hr/apps/multi-converter) |
-| WAV Player | [primjeri datoteka i kako ih pretvoriti](https://github.com/UberGuidoZ/Flipper/tree/main/Wav_Player#readme) |
-| Sub-GHz Playlist | [skripta za generiranje](https://github.com/darmiel/flipper-scripts/blob/main/playlist/playlist_creator_by_chunk.py) |
-| Sub-GHz Bruteforcer | [Sub-GHz bruteforce](/hr/subghz/bruteforce) |
-| LF RFID / iButton Fuzzer | [RFID fuzzer](/hr/rfid/fuzzer), [iButton fuzzer](/hr/ibutton/fuzzer) |
-| Unitemp (senzori temperature) | [kako koristiti i podržani senzori](https://github.com/quen0n/unitemp-flipperzero#readme) |
-| [NMEA] GPS | [kako koristiti](https://github.com/xMasterX/all-the-plugins/blob/dev/base_pack/gps_nmea_uart/README.md) |
-| i2c Tools | [kako koristiti](https://github.com/xMasterX/all-the-plugins/blob/dev/base_pack/flipper_i2ctools/README.md) |
-| NRF24 aplikacije | [NRF24](/hr/gpio/nrf24) |
-| [WiFi] Scanner, [ESP8266] Deauther, [ESP32] WiFi Marauder, [ESP32-CAM] Camera Suite | [ESP32 i Wi-Fi moduli](/hr/gpio/esp32) |
-| ESP flasher | [FAP "ESP flasher"](https://github.com/0xchocolate/flipperzero-esp-flasher) |
-| Sentry Safe | [Sentry Safe](/hr/apps/sentry-safe) |
+Za dodavanje paketa u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu (ili ažuriranje između izdanja firmvera):
 
-::: warning
-Sadržaj paketa mijenja se između izdanja. Oznaka izdanja trenutačnih paketa ispisana je na vrhu svakog
-popisa promjena za Unleashed (na primjer `Apps: Build tag (20nov2026)`), s poveznicom na najnovije izmjene aplikacija.
-:::
+1. Preuzmite `.zip` paket Base ili Extra sa stranice [izdanja xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest).
+2. Raspakirajte i kopirajte mape kategorija u `/ext/apps/` na microSD kartici.
+3. Provjerite odgovara li API verzija paketa vašem firmveru (`Current API:` na vrhu changeloga).
 
-## Službeni katalog
+## Ugrađene sistemske aplikacije (u svakoj inačici)
 
-Službeni katalog aplikacija za Flipper Zero dostupan je u [Flipper Labu](https://lab.flipper.net/apps) i u
-[mobilnoj aplikaciji Flipper](/hr/mobile/mobile-app). Instalacija iz njega opisana je u
-[Aplikacije na SD kartici](/hr/apps/sd-card-apps#installing-from-the-official-catalog).
+### Glavni izbornik
+
+Sub-GHz, Archive, Settings i glavni servisi ugrađeni su izravno u firmver. U glavnom izborniku dostupne su i ove ugrađene aplikacije:
+
+| Aplikacija | Što radi | Podrijetlo / autori |
+|---|---|---|
+| GPIO | upravljanje GPIO pinovima, USB-UART most, 1-Wire/iButton alati | OFW |
+| iButton | čitanje, spremanje i emulacija Dallas / Cyfral / Metakom ključeva | OFW |
+| Infrared | snimanje, spremanje i slanje IR signala; univerzalni daljinski | OFW |
+| NFC | čitanje, spremanje, emulacija i analiza NFC kartica | OFW |
+| 125 kHz RFID | čitanje, spremanje, emulacija i pisanje LF RFID oznaka | OFW |
+| Bad USB | DuckyScript skripte preko USB-a i BadKB preko Bluetootha | OFW + BadKB (Willy-JL, ClaraCrazy, XFW) |
+| U2F | FIDO U2F sigurnosni ključ preko USB-a ([U2F](/hr/apps/u2f)) | OFW |
+| Clock | noćni sat s podešavanjem svjetline, alarmom i tajmerom ([Clock](/hr/apps/clock)) | @nymda, @Willy-JL, @mishamyte, @xMasterX |
+| Sub-GHz Remote | pridruživanje do 5 spremljenih `.sub` datoteka tipkama ([Sub-GHz Remote](/hr/subghz/remote)) | @gid9798, @xMasterX |
+
+### Unutar `Main Menu → Apps`
+
+| Aplikacija | Mapa | Što radi | Podrijetlo / autori |
+|---|---|---|---|
+| MFKey | NFC | oporavak MIFARE Classic ključeva iz nonceova Detect Readera ([MFKey](/hr/nfc/mfkey-app)) | @noproto |
+| T5577 | RFID | čitanje, uređivanje, pisanje, brisanje i hvatanje lozinki na T5577 ([T5577](/hr/rfid/t5577-app)) | @mishamyte |
+| Nice O-Code | Sub-GHz | oporavak instalaterskog koda za daljinske Nice O-Code ([Nice O-Code](/hr/subghz/nice-o-code)) | @xMasterX |
+| Security+ PIN | Sub-GHz | pronalazak PIN-a tipkovnice iz snimke Security+ 2.0 ([Security+ PIN](/hr/subghz/secplus-pin)) | @xMasterX |
+| Seed Capturer | Sub-GHz | prikupljanje Fix + Hop parova za offline oporavak Seeda ([Seed Capturer](/hr/subghz/seed-capturer)) | @xMasterX |
+| Remote Analyzer | Sub-GHz | dekodiranje daljinskih na internom CC1101 s analizatorom frekvencija ([Remote Analyzer](/hr/subghz/remote-analyzer)) | @xMasterX |
+| Sub-GHz RAW Edit | Sub-GHz | rezanje, spajanje i dekodiranje RAW `.sub` snimki ([RAW uređivač](/hr/subghz/raw-editor)) | Lechnio |
+| SIM800 | GPIO | upravljanje GSM modulom SIM800C/SIM800L: pozivi, SMS, USSD, AT ([SIM800](/hr/gpio/sim800)) | @xMasterX |
+| FindMy Flipper | Bluetooth | BLE lokacijski signal za Apple Find My / Google Find My Device ([FindMy Flipper](/hr/apps/find-my-flipper)) | @MatthewKuKanich |
+| USB Keyboard & Mouse | USB | HID daljinski tipkovnice/miša preko USB-a ([HID daljinski](/hr/apps/hid-remote)) | OFW |
+| Bluetooth Remote | Bluetooth | HID daljinski tipkovnice/miša preko Bluetootha ([HID daljinski](/hr/apps/hid-remote)) | OFW |
+| Snake Game | Games | klasična zmija ([Snake](/hr/apps/snake)) | OFW |
+
+Unleashed također uključuje **stilove glavnog izbornika** (`Settings → Main Menu → Style`, pogledajte [Stilovi glavnog izbornika](/hr/apps/menu-styles)) i **JavaScript pokretač** za `.js` skripte (pogledajte [JavaScript](/hr/dev/js-about)).
+
+## Službeni Flipper katalog aplikacija
+
+Unleashed zadržava kompatibilnost sa službenim API-jem, pa aplikacije možete instalirati i putem [Flipper Laba](https://lab.flipper.net/apps) ili kartice **Apps** u [mobilnoj aplikaciji Flipper](/hr/mobile/mobile-app). Pogledajte [Aplikacije na SD kartici](/hr/apps/sd-card-apps).
 
 ## Povezane stranice
 
+- [Direktorij paketa aplikacija (395 aplikacija)](/hr/apps/pack/)
 - [Aplikacije na SD kartici (.fap)](/hr/apps/sd-card-apps)
 - [Rješavanje problema s aplikacijama](/hr/apps/troubleshoot)
-- [Instalacija firmvera Unleashed](/hr/start/install)
+- [Instalacija Unleasheda](/hr/start/install)

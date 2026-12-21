@@ -17,6 +17,8 @@ original: ["https://github.com/ezod/flipperzero-rc2014-coleco", "https://github.
 
 Interface avec un ordinateur rétro RC2014 ColecoVision via le connecteur GPIO du Flipper Zero.
 
+![Capture d'écran de RC2014 ColecoVision sur Flipper Zero](/pack/screens/coleco.png)
+
 | | |
 |---|---|
 | **Pack** | Pack Extra |
@@ -27,12 +29,19 @@ Interface avec un ordinateur rétro RC2014 ColecoVision via le connecteur GPIO d
 
 ## Utilisation
 
-- Connectez votre interface RC2014 ColecoVision au connecteur GPIO du Flipper Zero (utilise des broches GPIO configurables et le 5V sur la broche 1).
-- Ouvrez `Apps → GPIO → RC2014 ColecoVision` pour communiquer avec votre configuration rétro-informatique connectée.
+<p class="ul-pack-manual-src">Instructions résumées depuis la <a href="https://github.com/ezod/flipperzero-rc2014-coleco" target="_blank" rel="noopener">documentation officielle du dépôt</a>.</p>
+
+- Nécessite un RC2014 équipé d'une carte vidéo `TMS9918A`, d'une carte son `SN76489`, d'un module RC2014 de port manette ColecoVision (8 lignes de données + sélection de mode) et d'une carte de multiplexage GPIO pour Flipper.
+- Connectez l'interface de multiplexage GPIO au connecteur GPIO du Flipper Zero (broches GPIO configurables et `5V` sur la broche 1) ; les modules ROM paginables d'origine doivent être modifiés pour les adresses de ports ColecoVision.
+- Ouvrez `Apps → GPIO → RC2014 ColecoVision` pour utiliser le Flipper Zero comme manette ColecoVision sur le RC2014.
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed e. Pour l'ajouter à un build par défaut ou c, téléchargez le pack Extra depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed <span class="ul-build-tag ul-build-e">e</span>. Pour l'ajouter à un build **par défaut** ou <span class="ul-build-tag ul-build-c">c</span>, téléchargez le pack Extra depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

@@ -30,13 +30,19 @@ Izvršava APDU naredbe iz skriptnih datoteka.
 
 ## Kako koristiti
 
-- Spremite APDU skripte u `/ext/apps_data/nfc_apdu_runner` na SD kartici.
-- Otvorite `Apps → NFC → NFC APDU Runner` i odaberite `Load Script` za izbor skripte.
-- Prislonite ciljnu NFC karticu na stražnju stranu Flippera za izvođenje APDU naredbi i prikaz odgovora.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/SpenserCai/nfc_apdu_runner" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Spremite `.apduscr` skriptne datoteke u `/ext/apps_data/nfc_apdu_runner` sa zaglavljem `Filetype: APDU Script`, `Version: 1`, `CardType: iso14443_4a` (ili `iso14443_4b`) i `Data: ["<HEX>", ...]`.
+- Otvorite `Apps → NFC → NFC APDU Runner`, odaberite `Load Script` i prislonite ciljnu ISO14443-4A/4B karticu na stražnju stranu Flippera za izvršavanje naredbi.
+- Pregledajte APDU odgovore uživo na zaslonu i spremite rezultate izvršavanja u `.apdures` datoteke za dekodiranje predložaka/TLV-a u pratećoj web platformi za analizu NARD.
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

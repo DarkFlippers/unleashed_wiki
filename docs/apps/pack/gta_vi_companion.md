@@ -17,6 +17,8 @@ original: ["https://github.com/RogueMaster/GTA_VI_Companion", "https://github.co
 
 GTA VI guides, secrets, vehicles and collection checklists.
 
+![GTA VI Companion screenshot on Flipper Zero](/pack/screens/gta_vi_companion.png)
+
 | | |
 |---|---|
 | **Pack** | Extra Pack |
@@ -28,8 +30,11 @@ GTA VI guides, secrets, vehicles and collection checklists.
 
 ## How to use
 
-- Open `Apps → Games → GTA VI Companion` to browse guides, PS5/Xbox cheat codes, safe/door codes, secret missions, and splash screens.
-- Check off vehicles and collectibles (saved under `/ext/apps_data/gta_vi_cheats`) or share entries via NFC URL tags.
+<p class="ul-pack-manual-src">Usage notes distilled from the <a href="https://github.com/RogueMaster/GTA_VI_Companion" target="_blank" rel="noopener">upstream documentation</a>.</p>
+
+- Open `Apps → Games → GTA VI Companion` for an offline Story Mode reference and progress tracker (does not connect to the game or modify saves).
+- Browse 16 icon menus across 2 pages: Glitches, PS5/Xbox Cheats, Collections, 74 Safe/Door Codes, 38 Secret Missions, Wish List, Drop-Offs, Vehicles, Garages, Houses/Cribs, Dispatch, Mock Loaders, Quick Guide.
+- Check off collectibles and vehicles (saved to `/ext/apps_data/gta_vi_cheats`) or share entries via NFC URL tags.
 
 ## Pack notes
 
@@ -37,7 +42,11 @@ GTA VI guides, PS5/Xbox cheat codes, safe/door codes, secret missions, vehicle/c
 
 ## How to get it
 
-Preinstalled in the Unleashed e build. To add it to a default or c build, download the Extra pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the Unleashed <span class="ul-build-tag ul-build-e">e</span> build. To add it to a **default** or <span class="ul-build-tag ul-build-c">c</span> build, download the Extra pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

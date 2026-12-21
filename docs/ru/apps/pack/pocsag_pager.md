@@ -30,9 +30,12 @@ original: ["https://github.com/xMasterX/flipper-pager", "https://github.com/xMas
 
 ## Как пользоваться
 
-- Откройте `Apps → Sub-GHz → POCSAG Pager` для приёма трафика POCSAG (по умолчанию `439.9875 MHz`) или настройте `Frequency` и `Hopping`.
-- Для передачи задайте `Freq (OK:edit)`, `RIC`, `Speed (baud)` (`512`/`1200`/`2400`), `Type`, `Polarity` и `Text`, затем выберите `>> Send Message <<`.
-- Сохраняйте и загружайте `.txt`-пресеты в `/ext/apps_data/pocsag_pager/presets` через `Presets (SD)` и `[+] Save Current` (встроенный или внешний CC1101).
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/xMasterX/flipper-pager" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
+- Откройте `Apps → Sub-GHz → POCSAG Pager` для декодирования POCSAG `512`/`1200`/`2400` бод (2FSK, девиация 9.5 кГц; по умолчанию DAPNET `439.9875 MHz`) или настройте `Frequency` и `Hopping` (встроенный или внешний CC1101).
+- Для передачи задайте `Freq (OK:edit)`, `RIC`, `Speed (baud)`, `Type`, `Polarity` и `Text`, затем выберите `>> Send Message <<`.
+- Сохраняйте и загружайте пресеты `.txt` в `/ext/apps_data/pocsag_pager/presets` через `Presets (SD)` и `[+] Save Current`.
+- Добавляйте свои частоты приёма в `/ext/pocsag/settings.txt` раскомментированными 9-значными строками вида `Frequency: 433000000` (добавляются в конец списка частот).
 
 ## Заметки пака
 
@@ -40,7 +43,11 @@ original: ["https://github.com/xMasterX/flipper-pager", "https://github.com/xMas
 
 ## Как установить
 
-Предустановлено в стандартной сборке Unleashed и сборке e. Для отдельной установки скачайте Base-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в **стандартной** сборке Unleashed и сборке <span class="ul-build-tag ul-build-e">e</span>. Для отдельной установки скачайте Base-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

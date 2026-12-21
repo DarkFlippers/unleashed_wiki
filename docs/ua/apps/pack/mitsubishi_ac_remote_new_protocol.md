@@ -17,6 +17,8 @@ original: ["https://github.com/Str4ch/flipperzero-mitsubishi-ac-remote-new-proto
 
 Пульт керування кондиціонерами Mitsubishi (новий протокол).
 
+![Скриншот Mitsubishi (New) на Flipper Zero](/pack/screens/mitsubishi_ac_remote_new_protocol.png)
+
 | | |
 |---|---|
 | **Пакет** | Extra Pack |
@@ -29,13 +31,19 @@ original: ["https://github.com/Str4ch/flipperzero-mitsubishi-ac-remote-new-proto
 
 ## Як користуватися
 
-- Відкрийте `Apps → Infrared → ACs → Mitsubishi (New)` і спрямуйте ІЧ-світлодіод Flipper на сумісний кондиціонер Mitsubishi.
-- Налаштовуйте параметри та надсилайте ІЧ-команди за допомогою хрестовини й `OK`.
-- Налаштування зберігаються у `/ext/apps_data/mitsubishi_ac_remote_new_protocol/settings.txt`.
+<p class="ul-pack-manual-src">Коротку інструкцію складено за <a href="https://github.com/Str4ch/flipperzero-mitsubishi-ac-remote-new-protocol" target="_blank" rel="noopener">оригінальною документацією</a>.</p>
+
+- Відкрийте `Apps → Infrared → ACs → Mitsubishi (New)` і спрямуйте ІЧ-світлодіод Flipper на новішу модель кондиціонера Mitsubishi (перевірено на `SRK20ZSP-S`, `SRK25ZSP-S`, `SRK35ZSP-S`, `SRK45ZSP-S`).
+- Використовуйте хрестовину та `OK`, щоб змінювати параметри й передавати ІЧ-команди.
+- Налаштування автоматично зберігаються у `/ext/apps_data/mitsubishi_ac_remote_new_protocol/settings.txt`.
 
 ## Як отримати
 
-Попередньо встановлено у збірці Unleashed e. Щоб додати до стандартної збірки або збірки c, завантажте пакет Extra із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у збірці Unleashed <span class="ul-build-tag ul-build-e">e</span>. Щоб додати до **стандартної** збірки або збірки <span class="ul-build-tag ul-build-c">c</span>, завантажте пакет Extra із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

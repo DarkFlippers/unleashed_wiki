@@ -17,6 +17,8 @@ original: ["https://github.com/sokogen/flipperzero-htw-ac-remote", "https://gith
 
 Інфрачервоний пульт керування для кондиціонерів HTW.
 
+![Скриншот HTW на Flipper Zero](/pack/screens/htw_ac_remote.png)
+
 | | |
 |---|---|
 | **Пакет** | Extra Pack |
@@ -29,13 +31,20 @@ original: ["https://github.com/sokogen/flipperzero-htw-ac-remote", "https://gith
 
 ## Як користуватися
 
-- Відкрийте `Apps → Infrared → ACs → HTW` і спрямуйте ІЧ-світлодіод Flipper на кондиціонер HTW.
-- Налаштовуйте параметри та надсилайте ІЧ-команди за допомогою хрестовини й `OK`.
-- Стан пульта автоматично зберігається у `/ext/apps_data/htw_ac_remote/state.txt`.
+<p class="ul-pack-manual-src">Коротку інструкцію складено за <a href="https://github.com/sokogen/flipperzero-htw-ac-remote" target="_blank" rel="noopener">оригінальною документацією</a>.</p>
+
+- Відкрийте `Apps → Infrared → ACs → HTW` (вертикальний інтерфейс) і спрямуйте ІЧ-світлодіод Flipper на кондиціонер HTW.
+- Перемикайте рядки кнопками `Up`/`Down`, кнопки в рядку — `Left`/`Right`, `OK` активує/вибирає, а `Back` повертає або виходить.
+- Налаштовуйте `Mode` (`Off`/`Cool`/`Auto`/`Dry`/`Heat`/`Fan`), `Fan` (`Auto`/`Low`/`Med`/`High`), температуру (`17–30°C` через `-`/`+`) та перемикачі (`Swing`, `Turbo`, `Fresh`, `LED`, `Clean`).
+- Використовуйте `Timer` (`Left`/`Right` для `0.5h`–`24h`, `OK` для відправки) для автоматичного ввімкнення/вимкнення та активуйте `Save state` у `Setup` для збереження у `/ext/apps_data/htw_ac_remote/state.txt`.
 
 ## Як отримати
 
-Попередньо встановлено у збірці Unleashed e. Щоб додати до стандартної збірки або збірки c, завантажте пакет Extra із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у збірці Unleashed <span class="ul-build-tag ul-build-e">e</span>. Щоб додати до **стандартної** збірки або збірки <span class="ul-build-tag ul-build-c">c</span>, завантажте пакет Extra із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

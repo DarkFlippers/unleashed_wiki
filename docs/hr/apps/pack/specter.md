@@ -17,6 +17,8 @@ original: ["https://github.com/at0m-b0mb/Specter-FlipperZero", "https://github.c
 
 Protunadzorni alat za pretragu: pasivno otkriva aktivna 13,56 MHz polja NFC čitača i skimmere u blizini (skriveni POS skimmeri, neovlašteni čitači vrata) pomoću ugrađenog NFC čipa.
 
+![Snimka zaslona aplikacije Specter na Flipper Zero](/pack/screens/specter.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Extra |
@@ -28,13 +30,20 @@ Protunadzorni alat za pretragu: pasivno otkriva aktivna 13,56 MHz polja NFC čit
 
 ## Kako koristiti
 
-- Otvorite `Apps → NFC → Specter` i pokrenite `Sweep - find it` za pasivno otkrivanje aktivnih 13.56 MHz polja ili `Fingerprint - type` za klasifikaciju čitača.
-- Podesite `Sensitivity`, `Survey time`, `Meter scale` i načine upozorenja (`Sound`, `Vibrate`, `LED`, `Stealth`) za skeniranje.
-- Omogućite `Save findings` za spremanje otkrića u `/ext/apps_data/specter/logbook.csv` i `logbook.txt`, ili obrišite povijest putem `Clear logbook...`.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/at0m-b0mb/Specter-FlipperZero" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Otvorite `Apps → NFC → Specter` za pasivno otkrivanje aktivnih 13.56 MHz NFC polja bez odašiljanja.
+- Odaberite `Sweep` za precizno lociranje čitača, `Fingerprint` za klasifikaciju njegovog ponašanja, `Site Survey` za provjeru prostorije ili `Watch Mode` za nadzor bez nadzora.
+- Podesite `Sensitivity`, `Survey time`, `Meter scale` i upozorenja (`Sound`, `Vibrate`, `LED`, `Stealth`) prema svom okruženju.
+- Uključite `Save findings` za zapisivanje detekcija u `/ext/apps_data/specter/logbook.csv` i `logbook.txt`, ili ih obrišite putem `Clear logbook...`.
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

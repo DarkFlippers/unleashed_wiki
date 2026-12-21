@@ -17,6 +17,8 @@ original: ["https://github.com/Tobirg/z5flip", "https://github.com/xMasterX/all-
 
 Z5Flip: Schlüsseldatenbank-Editor für IronLogic Z-5R.
 
+![Z5Flip-Screenshot auf dem Flipper Zero](/pack/screens/z5flip.png)
+
 | | |
 |---|---|
 | **Pack** | Extra-Pack |
@@ -29,9 +31,12 @@ Z5Flip: Schlüsseldatenbank-Editor für IronLogic Z-5R.
 
 ## Verwendung
 
-- Verbinde ein IronLogic-Z-5R-I2C-EEPROM (24C64/24C32) mit Flipper `C0` (Pin 16, SCL) und `C1` (Pin 15, SDA).
-- Öffne `Apps → GPIO → Programmers → Z5Flip`, um Schlüsseldatenbank-Einträge zu lesen, zu bearbeiten, zu markieren, zu löschen und zu schreiben.
-- Importiere/exportiere BaseZ5R-`.bin`-Dateien in `/ext/apps_data/z5flip` oder exportiere Schlüssel als `.ibtn` (`/ext/ibutton`) und `.rfid` (`/ext/lfrfid`).
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/Tobirg/z5flip" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Trenne die 12V-Stromversorgung des Z-5R und verbinde seine 2×4-Jumperleiste: `2` (`SDA`)→`C1` (`pin 15`), `6` (`SCL`)→`C0` (`pin 16`), `5` (EEPROM-Strom)→`5V` (`pin 1`), `7`/`8`→`GND` (`pin 18`); lass Pin `1` unverbunden.
+- Öffne `Apps → GPIO → Programmers → Z5Flip` (`Info / connection` zeigt die Belegung) und starte `Read: controller / file` (sichert automatisch `controller_last.bin` oder lädt 4/8-KB-`.bin` aus `/ext/apps_data/z5flip/`).
+- Nutze unter `Base` `Add key` (Normal/Master/Blocking/Inactive per DS1990-iButton, EM4100/H10301-RFID, `.ibtn`/`.rfid` oder 12 Hex-Ziffern) sowie `Set open time`.
+- Nutze `Edit keys list` zum Filtern, Typändern, Löschen oder Exportieren nach `/ext/ibutton/` und `/ext/lfrfid/`, dann `Save to: controller / file / both` (verifiziert mit Backup-Abfrage) oder `Erase controller`.
 
 ## Pack-Hinweise
 
@@ -39,7 +44,11 @@ Liest, bearbeitet und schreibt Schlüsseldatenbanken von IronLogic-Z-5R-Zutritts
 
 ## Bezug & Installation
 
-Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder <span class="ul-build-tag ul-build-c">c</span>-Build hinzuzufügen, das Extra-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

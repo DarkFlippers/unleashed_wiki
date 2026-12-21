@@ -17,6 +17,8 @@ original: ["https://github.com/Menrix/NFC_Apdu_Spy", "https://github.com/xMaster
 
 Emula un badge ISO14443-4A e registra tutti gli APDU inviati da uno smartphone.
 
+![Screenshot di NFC Apdu Spy su Flipper Zero](/pack/screens/nfc_apdu_spy.png)
+
 | | |
 |---|---|
 | **Pacchetto** | Pacchetto Extra |
@@ -28,9 +30,12 @@ Emula un badge ISO14443-4A e registra tutti gli APDU inviati da uno smartphone.
 
 ## Come usarla
 
-- Apri `Apps → NFC → NFC Apdu Spy` per emulare un badge ISO14443-4A / ISO-DEP.
-- Scegli o modifica un profilo `.txt` in `/ext/apps_data/nfc_apdu_spy/profiles`, poi avvicina Flipper a uno smartphone o a un lettore.
-- Osserva APDU e risposte in tempo reale sullo schermo e ispeziona i log `.txt` salvati in `/ext/apps_data/nfc_apdu_spy`.
+<p class="ul-pack-manual-src">Note d'uso riassunte dalla <a href="https://github.com/Menrix/NFC_Apdu_Spy" target="_blank" rel="noopener">documentazione originale</a>.</p>
+
+- Apri `Apps → NFC → NFC Apdu Spy`, scegli un profilo `.txt` in `/ext/apps_data/nfc_apdu_spy/profiles` (oppure `Scan` di un tag reale per crearne uno) e avvia lo sniffing.
+- Avvicina un telefono o lettore a Flipper per emulare il tag ISO14443-4A / ISO-DEP e vedere in tempo reale APDU e risposte bidirezionali; salva i log `.txt` datati in `/ext/apps_data/nfc_apdu_spy` all'uscita.
+- Controlli: `Left`/`Right` o `OK` lungo alternano vista 1-bit/Grigi, `Back` ferma lo sniffing (chiede se salvare) e `OK` lungo nella lista tag rinomina o elimina un profilo.
+- Modifica i profili `.txt` con `# Name`, `UID`, `ATQA`, `SAK`, `ATS` e regole `<APDU> <reply>` (usa `*` come risposta jolly predefinita).
 
 ## Note del pacchetto
 
@@ -38,7 +43,11 @@ Emula un tag ISO14443-4A / ISO-DEP con profili modificabili e registra tutti gli
 
 ## Come ottenerla
 
-Preinstallata nella build e di Unleashed. Per aggiungerla a una build predefinita o c, scarica il pacchetto Extra dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build <span class="ul-build-tag ul-build-e">e</span> di Unleashed. Per aggiungerla a una build **predefinita** o <span class="ul-build-tag ul-build-c">c</span>, scarica il pacchetto Extra dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

@@ -17,6 +17,8 @@ original: ["https://github.com/meshchaninov/flipper-zero-mh-z19", "https://githu
 
 Liest die CO2-Konzentration in Echtzeit (ppm) von einem MH-Z19- / MH-Z19B-Infrarot-Gassensor über UART aus.
 
+![[MH-Z19] CO2 sensor-Screenshot auf dem Flipper Zero](/pack/screens/mh_z19.png)
+
 | | |
 |---|---|
 | **Pack** | Extra-Pack |
@@ -28,12 +30,18 @@ Liest die CO2-Konzentration in Echtzeit (ppm) von einem MH-Z19- / MH-Z19B-Infrar
 
 ## Verwendung
 
-- Verbinde einen MH-Z19- oder MH-Z19B-CO2-Sensor mit `5V` (Pin 1), `GND` und Daten-Pin `A6` (Pin 3).
-- Öffne `Apps → GPIO → Sensors → [MH-Z19] CO2 sensor`, um die aktuelle CO2-Konzentration in ppm auf dem Display abzulesen.
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/meshchaninov/flipper-zero-mh-z19" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Verbinde einen MH-Z19- oder MH-Z19B-CO2-Sensor mit Flipper-GPIO: `5V` (Pin 1) → `5V`, `GND` (Pin 8) → `GND` und `A6` (Pin 3) → `PWM`.
+- Öffne `Apps → GPIO → Sensors → [MH-Z19] CO2 sensor`, um die CO2-Konzentration in Echtzeit in ppm auf dem Display abzulesen.
 
 ## Bezug & Installation
 
-Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder <span class="ul-build-tag ul-build-c">c</span>-Build hinzuzufügen, das Extra-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

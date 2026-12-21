@@ -17,6 +17,8 @@ original: ["https://github.com/VishovVladimir/flipper-zero-tpms", "https://githu
 
 Očitava senzore tlaka u gumama automobila: 39 protokola, tlak, temperatura i signal.
 
+![Snimka zaslona aplikacije TPMS Bridge na Flipper Zero](/pack/screens/tpms_bridge.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Extra |
@@ -29,8 +31,12 @@ Očitava senzore tlaka u gumama automobila: 39 protokola, tlak, temperatura i si
 
 ## Kako koristiti
 
-- Otvorite `Apps → Sub-GHz → Sensors → TPMS Bridge` za osluškivanje automobilskih signala tlaka u gumama kroz 39 podržanih protokola.
-- Pratite dolazna očitanja senzora za tlak u gumama, temperaturu i jačinu signala.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/VishovVladimir/flipper-zero-tpms" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Otvorite `Apps → Sub-GHz → Sensors → TPMS Bridge` za istovremeno skeniranje 39 automobilskih TPMS protokola putem CC1101.
+- Pregledajte otkrivene senzore s razinama signala na zaslonu i otvorite bilo koju stavku za očitanja tlaka, temperature i detalja.
+- Dekodirani okviri također se struje kao JSON po retcima putem USB CLI-ja za opcijsko crtanje grafova na računalu i CSV izvoz.
+- Napomena: Jeep/Citroen i Schrader 3039/Subaru SMD3MA4 dijele preklapajuće formate okvira što može skalirati prikazani tlak.
 
 ## Napomene paketa
 
@@ -38,7 +44,11 @@ Očitava TPMS senzore tlaka u gumama.
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

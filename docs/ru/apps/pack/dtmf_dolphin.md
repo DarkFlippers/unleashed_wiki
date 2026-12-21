@@ -30,12 +30,19 @@ original: ["https://github.com/litui/dtmf_dolphin", "https://github.com/xMasterX
 
 ## Как пользоваться
 
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/litui/dtmf_dolphin" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
 - Откройте `Apps → Tools → DTMF Dolphin` и выберите `Dialer`, `Bluebox`, `Redbox (US)`/`(UK)`/`(CA)` или `Misc`.
-- С помощью крестовины и `OK` воспроизводите выбранные тональные последовательности через динамик Flipper или GPIO `A6` (контакт 3).
+- Используйте крестовину и `OK` для воспроизведения тональных последовательностей через динамик Flipper или GPIO `A6` (контакт 3).
+- Аппаратное примечание: тон `2600 Hz` звучит примерно на `33 Hz` выше из-за ограничений частоты дискретизации, а ШИМ-пищалка Flipper искажает синусоиду, поэтому строгие DTMF-декодеры могут не распознать звук из динамика.
 
 ## Как установить
 
-Предустановлено в стандартной сборке Unleashed и сборке e. Для отдельной установки скачайте Base-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в **стандартной** сборке Unleashed и сборке <span class="ul-build-tag ul-build-e">e</span>. Для отдельной установки скачайте Base-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

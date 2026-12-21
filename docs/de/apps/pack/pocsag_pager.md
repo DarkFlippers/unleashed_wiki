@@ -30,9 +30,12 @@ Empfängt und sendet POCSAG-Nachrichten (512/1200/2400) auf vom CC1101 unterstü
 
 ## Verwendung
 
-- Öffne `Apps → Sub-GHz → POCSAG Pager`, um POCSAG-Signale zu empfangen (Standard `439.9875 MHz`) oder `Frequency` und `Hopping` einzustellen.
-- Zum Senden stelle `Freq (OK:edit)`, `RIC`, `Speed (baud)` (`512`/`1200`/`2400`), `Type`, `Polarity` und `Text` ein und wähle `>> Send Message <<`.
-- Speichere oder lade `.txt`-Presets in `/ext/apps_data/pocsag_pager/presets` über `Presets (SD)` und `[+] Save Current` (interner oder externer CC1101).
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/xMasterX/flipper-pager" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Öffne `Apps → Sub-GHz → POCSAG Pager`, um POCSAG `512`/`1200`/`2400` Baud (2FSK, 9,5 kHz Hub; Standard DAPNET `439.9875 MHz`) zu dekodieren oder `Frequency` und `Hopping` (interner oder externer CC1101) anzupassen.
+- Stelle zum Senden `Freq (OK:edit)`, `RIC`, `Speed (baud)`, `Type`, `Polarity` und `Text` ein und wähle `>> Send Message <<`.
+- Speichere oder lade `.txt`-Vorlagen in `/ext/apps_data/pocsag_pager/presets` über `Presets (SD)` und `[+] Save Current`.
+- Füge eigene RX-Frequenzen hinzu, indem du `/ext/pocsag/settings.txt` mit unkommentierten 9-stelligen Zeilen wie `Frequency: 433000000` anlegst (werden am Ende der Frequenzauswahl angehängt).
 
 ## Pack-Hinweise
 
@@ -40,7 +43,11 @@ Verbesserter Decoder von htotoo.
 
 ## Bezug & Installation
 
-Im Standard-Build und im e-Build von Unleashed vorinstalliert. Zur separaten Installation das Base-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im **Standard**-Build und im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Zur separaten Installation das Base-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

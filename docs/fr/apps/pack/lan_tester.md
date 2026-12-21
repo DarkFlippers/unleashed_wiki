@@ -17,6 +17,8 @@ original: ["https://github.com/dok2d/fz-W5500-lan-analyse", "https://github.com/
 
 Testeur LAN portable et analyseur de sécurité via W5500 : ARP, ping, ping TCP, DHCP, LLDP/CDP, scan de ports, SNMP, synchro NTP, IPMI, TFTP, démarrage/téléchargement PXE, 802.1X, VLAN, détection de serveurs DHCP/RA pirates.
 
+![Capture d'écran de [W5500] LAN Tester sur Flipper Zero](/pack/screens/lan_tester.png)
+
 | | |
 |---|---|
 | **Pack** | Pack Extra |
@@ -29,13 +31,20 @@ Testeur LAN portable et analyseur de sécurité via W5500 : ARP, ping, ping TCP,
 
 ## Utilisation
 
-- Connectez un module Ethernet W5500 en SPI (`A7` MOSI, `A6` MISO, `B3` SCK, `A4` CS) et branchez un câble réseau RJ45.
-- Ouvrez `Apps → GPIO → Testers → [W5500] LAN Tester` pour lancer `Host Info`, `Ping`, `Traceroute`, `Port Scan`, `SNMP GET`, `IPMI Query` ou `Wake-on-LAN`.
-- Les journaux de scan (`.txt`), captures (`/ext/apps_data/lan_tester/pcap`) et paramètres sont sauvegardés dans `/ext/apps_data/lan_tester/`.
+<p class="ul-pack-manual-src">Instructions résumées depuis la <a href="https://github.com/dok2d/fz-W5500-lan-analyse" target="_blank" rel="noopener">documentation officielle du dépôt</a>.</p>
+
+- Connectez un module Ethernet W5500 Lite en SPI (`A7` MOSI, `A6` MISO, `B3` SCK, `A4` CS) et branchez un câble RJ45.
+- Ouvrez `Apps → GPIO → Testers → [W5500] LAN Tester` ; l'en-tête affiche le lien `UP`/`DOWN`, le débit et le duplex, tandis que `Auto Test` enchaîne Lien → DHCP → Ping passerelle → DNS → Internet → LLDP/CDP → ARP (relance auto au rebranchement).
+- Outils : `Link Info`, `DHCP Analyzer`, `ARP Scanner`, `Ping`/`Continuous Ping` (graphe RTT), `Ping Sweep`, `DNS`, `Traceroute`, `Port Scan` (Top-20/100/perso), `LLDP/CDP`, `mDNS/SSDP`, `SNMP`, `IPMI`, `WOL`.
+- Les journaux de scan (`.txt`), captures (`/ext/apps_data/lan_tester/pcap`) et réglages sont enregistrés dans `/ext/apps_data/lan_tester/`.
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed e. Pour l'ajouter à un build par défaut ou c, téléchargez le pack Extra depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed <span class="ul-build-tag ul-build-e">e</span>. Pour l'ajouter à un build **par défaut** ou <span class="ul-build-tag ul-build-c">c</span>, téléchargez le pack Extra depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

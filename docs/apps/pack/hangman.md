@@ -17,6 +17,8 @@ original: ["https://github.com/bolknote/Flipper-Zero-Hangman-Game", "https://git
 
 Classic Hangman word-guessing game (supports Russian and English word lists) on the Flipper Zero.
 
+![Hangman screenshot on Flipper Zero](/pack/screens/hangman.png)
+
 | | |
 |---|---|
 | **Pack** | Extra Pack |
@@ -28,12 +30,18 @@ Classic Hangman word-guessing game (supports Russian and English word lists) on 
 
 ## How to use
 
-- Open `Apps → Games → Puzzle → Hangman` and select the English or Russian word list.
-- Use the D-pad and `OK` to guess letters before running out of tries; press `Back` to exit.
+<p class="ul-pack-manual-src">Usage notes distilled from the <a href="https://github.com/bolknote/Flipper-Zero-Hangman-Game" target="_blank" rel="noopener">upstream documentation</a>.</p>
+
+- Open `Apps → Games → Puzzle → Hangman` and select one of the 4 built-in word lists: English, Spanish, Russian, or Tatar.
+- Use the D-pad and `OK` to guess letters before the gallows finishes drawing; press `Back` to exit.
 
 ## How to get it
 
-Preinstalled in the Unleashed e build. To add it to a default or c build, download the Extra pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the Unleashed <span class="ul-build-tag ul-build-e">e</span> build. To add it to a **default** or <span class="ul-build-tag ul-build-c">c</span> build, download the Extra pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

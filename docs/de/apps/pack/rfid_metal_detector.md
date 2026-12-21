@@ -17,6 +17,8 @@ original: ["https://github.com/hnsvrdmn/flipper-rfid-metal-detector", "https://g
 
 Nutzt die 125-kHz-RFID-Antennenspule des Flipper Zero als Nahbereichs-Metalldetektor.
 
+![RFID Metal Detector-Screenshot auf dem Flipper Zero](/pack/screens/rfid_metal_detector.png)
+
 | | |
 |---|---|
 | **Pack** | Extra-Pack |
@@ -27,12 +29,19 @@ Nutzt die 125-kHz-RFID-Antennenspule des Flipper Zero als Nahbereichs-Metalldete
 
 ## Verwendung
 
-- Öffne `Apps → RFID → RFID Metal Detector`, um die Nahbereichs-Metallerkennung über die eingebaute 125-kHz-RFID-Spule zu starten.
-- Bewege die Rückseite des Flipper Zero langsam nah über Oberflächen und beobachte den Ausschlag auf dem Display, sobald Metall ins Feld gelangt.
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/hnsvrdmn/flipper-rfid-metal-detector" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Öffne `Apps → RFID → RFID Metal Detector`, um die interne 125-kHz-RFID-Spule als Nahbereichs-Induktions-Metalldetektor zu nutzen.
+- Führe die Rückseite des Flippers langsam wenige Zentimeter über Oberflächen und beobachte Balkenanzeige, Tonhöhe, Vibration und LED (experimentelle Reichweite beträgt nur wenige Zentimeter).
+- Drücke `Left`/`Right` zum Verringern/Erhöhen der Empfindlichkeit, `OK` zum Wechseln der Alarmmodi (`Sound+Vibro`, `Sound only`, `Vibro only`, `None`), `Up`/`Down` für Hilfe und `Back` zum Beenden.
 
 ## Bezug & Installation
 
-Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder <span class="ul-build-tag ul-build-c">c</span>-Build hinzuzufügen, das Extra-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

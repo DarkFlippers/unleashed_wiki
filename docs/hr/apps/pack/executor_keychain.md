@@ -17,6 +17,8 @@ original: ["https://github.com/EstebanFuentealba/Flipper-Keyller.git", "https://
 
 Echo Keyller / Executor Keychain.
 
+![Snimka zaslona aplikacije Flipper Keyller na Flipper Zero](/pack/screens/executor_keychain.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Extra |
@@ -28,12 +30,18 @@ Echo Keyller / Executor Keychain.
 
 ## Kako koristiti
 
-- Otvorite `Apps → Media → Flipper Keyller` za pokretanje aplikacije Echo Keyller / Executor Keychain.
-- Koristite D-pad i `OK` za pokretanje interakcija na zaslonu te pritisnite `Back` za izlaz.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/EstebanFuentealba/Flipper-Keyller.git" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Otvorite `Apps → Media → Flipper Keyller` za reprodukciju 8 retro laserskih zvučnih efekata Echo Keyller / Executor Keychain iz 1980-ih.
+- Kontrole: pritisnite `Left`/`Right`/`Up`/`Down` za promjenu između 8 vrsta zvukova, držite `OK` za reprodukciju zvuka i pritisnite `Back` za izlaz.
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

@@ -17,6 +17,8 @@ original: ["https://github.com/DavidB445/fz_fordradiocodes", "https://github.com
 
 Generatore di codici di sblocco per autoradio Ford serie 'M' e 'V'!
 
+![Screenshot di Ford Radio Codes su Flipper Zero](/pack/screens/fordradiocode.png)
+
 | | |
 |---|---|
 | **Pacchetto** | Pacchetto Extra |
@@ -29,8 +31,11 @@ Generatore di codici di sblocco per autoradio Ford serie 'M' e 'V'!
 
 ## Come usarla
 
-- Copia `radiocodes.bin` dal repository originale in `apps_data/fordradiocodes/radiocodes.bin` (o `/ext/apps_data/fordradiocode` se richiesto).
-- Apri `Apps → Tools → Calculators → Ford Radio Codes` e inserisci il numero di serie `M` o `V` della tua autoradio Ford per generare il codice di sblocco.
+<p class="ul-pack-manual-src">Note d'uso riassunte dalla <a href="https://github.com/DavidB445/fz_fordradiocodes" target="_blank" rel="noopener">documentazione originale</a>.</p>
+
+- Avvia una volta `Apps → Tools → Calculators → Ford Radio Codes` per creare `/ext/apps_data/fordradiocode/`, poi copia `radiocodes.bin` dal repository in quella cartella.
+- Usa `Up` e `Down` per inserire il numero di serie `M` o `V` della tua autoradio Ford.
+- Leggi il codice di sblocco a 4 cifre generato direttamente sullo schermo.
 
 ## Note del pacchetto
 
@@ -38,7 +43,11 @@ Richiede apps_data/fordradiocodes/radiocodes.bin (reperibile nel repository orig
 
 ## Come ottenerla
 
-Preinstallata nella build e di Unleashed. Per aggiungerla a una build predefinita o c, scarica il pacchetto Extra dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build <span class="ul-build-tag ul-build-e">e</span> di Unleashed. Per aggiungerla a una build **predefinita** o <span class="ul-build-tag ul-build-c">c</span>, scarica il pacchetto Extra dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

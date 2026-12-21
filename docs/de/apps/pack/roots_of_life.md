@@ -31,13 +31,19 @@ Ein Zen-Puzzlespiel für den Flipper Zero, entstanden beim GlobalGameJam23 (Them
 
 ## Verwendung
 
-- Öffne `Apps → Games → Simulation → Roots of Life`, um das ruhige Wurzelwachstums-Puzzle zu starten.
-- Interagiere mit Steuerkreuz und `OK` mit den Feldern und löse jedes Level in deinem eigenen Tempo.
-- Drücke `Back` zum Beenden.
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/Xorboo/root-of-life" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Öffne `Apps → Games → Simulation → Roots of Life` und drücke `OK`, um das entspannte Wurzelwachstums-Puzzle zu starten.
+- Bewege 3×3-Wurzelstücke mit dem Steuerkreuz (`✔️` oder `❌` oben rechts zeigt gültige Verbindungen) und sammle rotierende Wasserpunkte für Bonuspunkte.
+- Drücke `OK`, um ein gültiges Teil zu platzieren oder ein nicht platzierbares neu auszuwürfeln (Neuwürfe sind begrenzt, ohne weitere endet das Spiel); drücke `Back` zum Beenden.
 
 ## Bezug & Installation
 
-Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder <span class="ul-build-tag ul-build-c">c</span>-Build hinzuzufügen, das Extra-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

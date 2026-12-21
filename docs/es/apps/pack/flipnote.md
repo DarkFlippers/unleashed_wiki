@@ -30,9 +30,12 @@ Un editor de texto real para Flipper Zero. Abre, edita y guarda archivos directa
 
 ## Cómo usarla
 
-- Abre `Apps → Tools → Editors → FlipNote` y usa `Open`, `Save` o `Save As` para trabajar con archivos de texto en tu tarjeta SD.
-- Edita texto con el teclado de símbolos extendidos, desplázate horizontalmente con `Left`/`Right` y ajusta el zoom (`0.25×`–`2.00×`) o la numeración de líneas.
-- Usa `Find`, `Find & Replace`, `Copy`/`Paste line`, `Delete row` y `Goto Row` para navegar y editar archivos grandes con fluidez.
+<p class="ul-pack-manual-src">Instrucciones resumidas de la <a href="https://github.com/morty517/flipnote" target="_blank" rel="noopener">documentación original</a>.</p>
+
+- Abre `Apps → Tools → Editors → FlipNote`; lee archivos grandes de la SD mediante un búfer virtual de ~80 líneas con números de fila activables y 8 niveles de zoom (`0.25×`–`2.00×`).
+- Editor: `Up`/`Down` cambia de línea, `Left`/`Right` desplaza horizontalmente, toque en `OK` añade línea en blanco, pulsación larga en `OK` edita (símbolos `: " / \ | ? *`), toque en `Back` abre el menú, pulsación larga en `Back` sale.
+- Menú: `Left`/`Right` alterna las pestañas `F` (Archivo), `E` (Editar) y `V` (Ver), `Up`/`Down` selecciona, `OK` ejecuta y `Back` cierra.
+- Usa `Save As` con ruta completa (p. ej. `/ext/notes/todo.txt`) o nombre de archivo, y `E` para `Find` (`Up`/`Down` salta entre coincidencias, `Back` sale), `Find+Replace`, `Copy Line`, `Paste Line`, `Delete row` y `Goto Row`.
 
 ## Notas del paquete
 
@@ -40,7 +43,11 @@ Un editor de texto real para Flipper Zero. Abre, edita y guarda archivos directa
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación estándar de Unleashed y en la compilación e. Para instalarla por separado, descarga el paquete Base desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación **estándar** de Unleashed y en la compilación <span class="ul-build-tag ul-build-e">e</span>. Para instalarla por separado, descarga el paquete Base desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

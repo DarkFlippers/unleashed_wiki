@@ -17,6 +17,8 @@ original: ["https://github.com/SimplyMinimal/FlipperZero-Etch-A-Sketch", "https:
 
 Pretvorite Flipper Zero u igračku za crtanje Etch A Sketch.
 
+![Snimka zaslona aplikacije Etch A Sketch na Flipper Zero](/pack/screens/etch.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Extra |
@@ -29,12 +31,19 @@ Pretvorite Flipper Zero u igračku za crtanje Etch A Sketch.
 
 ## Kako koristiti
 
-- Otvorite `Apps → Games → Arcade → Etch A Sketch`.
-- Koristite D-pad za crtanje neprekidnih linija na zaslonu, `OK` za radnje i `Back` za izlaz.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/SimplyMinimal/FlipperZero-Etch-A-Sketch" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Otvorite `Apps → Games → Arcade → Etch A Sketch` za crtanje neprekidnih jednolinijskih skica finim kistom.
+- Držite D-pad za neprekidno crtanje, koristite `OK` za radnje i pritisnite `Back` za izlaz.
+- LED Flippera svijetli crveno dok je način crtanja aktivan, uz vibraciju i zvučnu povratnu informaciju.
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

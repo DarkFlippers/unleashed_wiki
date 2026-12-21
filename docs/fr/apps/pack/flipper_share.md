@@ -30,13 +30,19 @@ Transfert direct de fichiers entre Flipper via Sub-GHz.
 
 ## Utilisation
 
-- Sur le Flipper récepteur, ouvrez `Apps → Sub-GHz → Flipper Share` et sélectionnez `Receive`.
-- Sur le Flipper émetteur, sélectionnez `Send`, choisissez un fichier et appuyez sur `OK` pour démarrer le transfert Sub-GHz.
+<p class="ul-pack-manual-src">Instructions résumées depuis la <a href="https://github.com/lomalkin/flipper-zero-apps/blob/-/flipper_share" target="_blank" rel="noopener">documentation officielle du dépôt</a>.</p>
+
+- Sur le Flipper récepteur, ouvrez `Apps → Sub-GHz → Flipper Share` et sélectionnez `Receive` ; sur l'émetteur, sélectionnez `Send`, choisissez un fichier et appuyez sur `OK`.
+- Transfère tout fichier sans matériel additionnel via le CC1101 interne à ~700 o/s avec protocole reprenable et vérification d'intégrité ; gère la diffusion pour plusieurs récepteurs simultanés.
 - Attendez la fin de la vérification MD5 ; les fichiers reçus sont enregistrés dans `/ext/inbox/`.
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed par défaut et le build e. Pour l'installer séparément, téléchargez le pack Base depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed **par défaut** et le build <span class="ul-build-tag ul-build-e">e</span>. Pour l'installer séparément, téléchargez le pack Base depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

@@ -17,6 +17,8 @@ original: ["https://github.com/arha/flipper-dcf77", "https://github.com/xMasterX
 
 Funkuhr-Emulator-Labor mit DCF77, MSF, WWVB, JJY und weiteren Signalen sowie zahlreichen Debug-Funktionen.
 
+![DCF77 Transmitter-Screenshot auf dem Flipper Zero](/pack/screens/dcf77.png)
+
 | | |
 |---|---|
 | **Pack** | Extra-Pack |
@@ -29,13 +31,20 @@ Funkuhr-Emulator-Labor mit DCF77, MSF, WWVB, JJY und weiteren Signalen sowie zah
 
 ## Verwendung
 
-- Öffne `Apps → Tools → Clocks → DCF77 Transmitter`, wähle ein Zeitsignal (`DCF77`, `WWVB`, `MSF`, `JJY`, `BPC`, `BSF` oder `HBG`) unter `Signal & LF` und starte mit `Start`.
-- Nutze `Advanced` für `Time warp` (Zeit anhalten, umkehren oder skalieren), `Tx Ratio` oder eine eigene LF-Frequenz (`20–200 kHz`).
-- Aktiviere `SubGHz`- oder `Debug`-Ausgänge (konfigurierbares GPIO-Basisband/RF, LED, Summer); Einstellungen werden unter `/ext/apps_data/dcf77` gespeichert.
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/arha/flipper-dcf77" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Öffne `Apps → Tools → Clocks → DCF77 Transmitter`, wähle ein Protokoll (`DCF77`, `WWVB`, `MSF`, `JJY`, `BPC`, `BSF` oder `HBG`) unter `Signal & LF` und starte mit `Start`.
+- Nutze `Advanced` für `Time warp` (Pausieren, Rückwärtslauf oder Skalieren von Minuten pro Echtsekunde), `Tx Ratio` (`x/y`-Frames zur Simulation schlechten Empfangs) oder benutzerdefinierte LF-Frequenz (`20–200 kHz`).
+- Die interne LF-Reichweite bei `77.5 kHz` ist sehr gering; probiere `125 kHz` (Resonanzfrequenz des Flippers) direkt an der Uhr oder schließe einen abgestimmten Ferritstab/Transistortreiber an den GPIO-RF-Ausgang an.
+- Aktiviere `SubGHz` (hörbar am Handfunkgerät) oder `Debug`-Ausgänge (konfigurierbares GPIO-Basisband/RF, LED, Summer); Einstellungen werden in `/ext/apps_data/dcf77` gespeichert.
 
 ## Bezug & Installation
 
-Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder <span class="ul-build-tag ul-build-c">c</span>-Build hinzuzufügen, das Extra-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

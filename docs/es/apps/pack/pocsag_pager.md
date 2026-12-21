@@ -30,9 +30,12 @@ Recibe y transmite mensajes POCSAG 512/1200/2400 en las frecuencias compatibles 
 
 ## Cómo usarla
 
-- Abre `Apps → Sub-GHz → POCSAG Pager` para recibir tráfico POCSAG (por defecto `439.9875 MHz`) o ajusta `Frequency` y `Hopping`.
-- Para transmitir, configura `Freq (OK:edit)`, `RIC`, `Speed (baud)` (`512`/`1200`/`2400`), `Type`, `Polarity` y `Text`, y elige `>> Send Message <<`.
-- Guarda o carga preajustes `.txt` en `/ext/apps_data/pocsag_pager/presets` mediante `Presets (SD)` y `[+] Save Current` (CC1101 interno o externo).
+<p class="ul-pack-manual-src">Instrucciones resumidas de la <a href="https://github.com/xMasterX/flipper-pager" target="_blank" rel="noopener">documentación original</a>.</p>
+
+- Abre `Apps → Sub-GHz → POCSAG Pager` para decodificar POCSAG a `512`/`1200`/`2400` baudios (2FSK, desv. 9.5 kHz; DAPNET por defecto `439.9875 MHz`) o ajustar `Frequency` y `Hopping` (CC1101 interno o externo).
+- Para transmitir, configura `Freq (OK:edit)`, `RIC`, `Speed (baud)`, `Type`, `Polarity` y `Text`, y selecciona `>> Send Message <<`.
+- Guarda o recupera preajustes `.txt` en `/ext/apps_data/pocsag_pager/presets` mediante `Presets (SD)` y `[+] Save Current`.
+- Añade frecuencias RX personalizadas creando `/ext/pocsag/settings.txt` con líneas sin comentar de 9 dígitos como `Frequency: 433000000` (se añaden al final del selector de frecuencias).
 
 ## Notas del paquete
 
@@ -40,7 +43,11 @@ Decodificador mejorado por htotoo.
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación estándar de Unleashed y en la compilación e. Para instalarla por separado, descarga el paquete Base desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación **estándar** de Unleashed y en la compilación <span class="ul-build-tag ul-build-e">e</span>. Para instalarla por separado, descarga el paquete Base desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

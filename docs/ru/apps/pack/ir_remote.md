@@ -17,6 +17,8 @@ original: ["https://github.com/Hong5489/ir_remote", "https://github.com/xMasterX
 
 Привязка любых кнопок ИК-пульта к кнопкам крестовины Flipper — альтернативный способ использовать Flipper как ИК-пульт.
 
+![Скриншот IR Remote на Flipper Zero](/pack/screens/ir_remote.png)
+
 | | |
 |---|---|
 | **Пак** | Extra-пак |
@@ -28,9 +30,11 @@ original: ["https://github.com/Hong5489/ir_remote", "https://github.com/xMasterX
 
 ## Как пользоваться
 
-- Поместите `.txt`-файлы привязки кнопок в `/ext/infrared/remote` на SD-карте.
-- Откройте `Apps → Infrared → IR Remote`, выберите раскладку и нажимайте или удерживайте кнопки крестовины для отправки привязанных ИК/RAW-сигналов.
-- Поддерживается питание 5V GPIO (`pin 1`) при использовании внешнего ИК-излучателя.
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/Hong5489/ir_remote" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
+- Поместите файлы `.txt` с привязками в `/ext/infrared/remote` (или `/ext/ir_remote`): `REMOTE: /ext/infrared/<file>.ir` и имена сигналов для коротких (`UP`/`DOWN`/`LEFT`/`RIGHT`/`OK`/`BACK`) и длинных (`UPHOLD`..`OKHOLD`) нажатий.
+- Добавьте `REPEATSIGNAL: false` для отключения повтора при удержании, разделяйте до 11 пультов в одном файле пустыми строками и при желании выберите внутренний или внешний ИК (поддерживается `5V`, контакт 1).
+- Откройте `Apps → Infrared → IR Remote`, выберите конфиг `.txt`, нажимайте или удерживайте кнопки для передачи и удерживайте `Back` для выхода.
 
 ## Заметки пака
 
@@ -38,7 +42,11 @@ original: ["https://github.com/Hong5489/ir_remote", "https://github.com/xMasterX
 
 ## Как установить
 
-Предустановлено в сборке Unleashed e. Чтобы добавить в стандартную сборку или сборку c, скачайте Extra-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в сборке Unleashed <span class="ul-build-tag ul-build-e">e</span>. Чтобы добавить в **стандартную** сборку или сборку <span class="ul-build-tag ul-build-c">c</span>, скачайте Extra-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

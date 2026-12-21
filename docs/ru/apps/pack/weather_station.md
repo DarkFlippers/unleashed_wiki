@@ -17,6 +17,8 @@ original: ["https://github.com/xMasterX/all-the-plugins/tree/dev/base_pack/weath
 
 Приём погодных данных с широкого спектра беспроводных Sub-1GHz датчиков.
 
+![Скриншот Weather Station на Flipper Zero](/pack/screens/weather_station.png)
+
 | | |
 |---|---|
 | **Пак** | Base-пак |
@@ -38,7 +40,11 @@ original: ["https://github.com/xMasterX/all-the-plugins/tree/dev/base_pack/weath
 
 ## Как установить
 
-Предустановлено в стандартной сборке Unleashed и сборке e. Для отдельной установки скачайте Base-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в **стандартной** сборке Unleashed и сборке <span class="ul-build-tag ul-build-e">e</span>. Для отдельной установки скачайте Base-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

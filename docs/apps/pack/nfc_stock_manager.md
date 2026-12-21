@@ -17,6 +17,8 @@ original: ["https://github.com/Endika/flipper-nfc-stock", "https://github.com/xM
 
 Manage inventory items via NFC tags.
 
+![NFC Stock Manager screenshot on Flipper Zero](/pack/screens/nfc_stock_manager.png)
+
 | | |
 |---|---|
 | **Pack** | Extra Pack |
@@ -28,13 +30,20 @@ Manage inventory items via NFC tags.
 
 ## How to use
 
-- Open `Apps → NFC → NFC Stock Manager` and select `Scan tag` to add or update inventory items by tapping their NFC tags.
-- Browse `Inventory` to `Edit` or `Delete` records, or manage `.bin` databases in `/ext/apps_data/nfc_stock_manager` via `New database` and `Switch existing`.
-- Use `Select warehouse` to organize stock, `Export CSV` to save reports, or `Reset stock to 0` / `Clear all inventory` to start fresh.
+<p class="ul-pack-manual-src">Usage notes distilled from the <a href="https://github.com/Endika/flipper-nfc-stock" target="_blank" rel="noopener">upstream documentation</a>.</p>
+
+- Open `Apps → NFC → NFC Stock Manager` and select `Scan tag` to open an existing item by UID (editing stock, minimum stock, and location) or create a new item.
+- Browse `Inventory` to list, `Edit`, or `Delete` items, or use `Reset stock to 0` / `Clear all inventory` when starting fresh.
+- Under `Settings → Select warehouse`, run `New database`, `Switch existing`, or `Rename current` for `.bin` files in `/ext/apps_data/nfc_stock_manager` (`default.bin`, `active_db.txt`).
+- Run `Settings → Export CSV` to export the active warehouse database to `.csv`.
 
 ## How to get it
 
-Preinstalled in the Unleashed e build. To add it to a default or c build, download the Extra pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the Unleashed <span class="ul-build-tag ul-build-e">e</span> build. To add it to a **default** or <span class="ul-build-tag ul-build-c">c</span> build, download the Extra pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

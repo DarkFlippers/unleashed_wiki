@@ -17,6 +17,8 @@ original: ["https://github.com/xMasterX/all-the-plugins/tree/dev/base_pack/weath
 
 Recibe datos meteorológicos de una amplia gama de sensores remotos Sub-1GHz compatibles.
 
+![Captura de pantalla de Weather Station en Flipper Zero](/pack/screens/weather_station.png)
+
 | | |
 |---|---|
 | **Paquete** | Paquete Base |
@@ -38,7 +40,11 @@ Compatibilidad con radio externa añadida + lectura de archivos RAW (decodifica 
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación estándar de Unleashed y en la compilación e. Para instalarla por separado, descarga el paquete Base desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación **estándar** de Unleashed y en la compilación <span class="ul-build-tag ul-build-e">e</span>. Para instalarla por separado, descarga el paquete Base desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

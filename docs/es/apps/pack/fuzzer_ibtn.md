@@ -30,8 +30,11 @@ Fuzzer para lectores iButton.
 
 ## Cómo usarla
 
-- Abre `Apps → iButton → iButton Fuzzer` y selecciona un protocolo (`DS1990` Dallas, `Metakom` o `Cyfral`) más una lista integrada o un diccionario `.txt` en `/ext/ibtnfuzzer`.
-- Apoya los contactos iButton del Flipper en tu lector para probar UID predeterminados o frecuentes y evaluar sus respuestas.
+<p class="ul-pack-manual-src">Instrucciones resumidas de la <a href="https://github.com/DarkFlippers/Multi_Fuzzer" target="_blank" rel="noopener">documentación original</a>.</p>
+
+- Abre `Apps → iButton → iButton Fuzzer` y elige un protocolo (`DS1990` Dallas, `Metakom` o `Cyfral`).
+- Selecciona un modo de ataque: `Default Values` (lista integrada), `Load UIDs from file` (`.txt` personalizado en `/ext/ibtnfuzzer`), `Load file` (iteración de bytes de llave FlipperFormat) o `BFCustomer ID` (fuerza bruta de un byte).
+- Ajusta Time Delay (`TD`) y Emulation Time (`EmT`) de `0.00` a `8.00s` (pulsación corta `±0.01s`, larga `±0.10s`; `0.00` usa el retardo mínimo no nulo) mientras apoyas los contactos en el lector.
 
 ## Notas del paquete
 
@@ -43,7 +46,11 @@ original de xMasterX.
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación estándar de Unleashed y en la compilación e. Para instalarla por separado, descarga el paquete Base desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación **estándar** de Unleashed y en la compilación <span class="ul-build-tag ul-build-e">e</span>. Para instalarla por separado, descarga el paquete Base desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

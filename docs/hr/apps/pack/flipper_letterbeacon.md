@@ -17,6 +17,8 @@ original: ["https://github.com/nmrr/flipperzero-rfidbeacon", "https://github.com
 
 `Slovni/brojčani Morseov signalni odašiljač na 125 kHz / 13,56 MHz`.
 
+![Snimka zaslona aplikacije Letter Beacon na Flipper Zero](/pack/screens/flipper_letterbeacon.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Extra |
@@ -27,12 +29,19 @@ original: ["https://github.com/nmrr/flipperzero-rfidbeacon", "https://github.com
 
 ## Kako koristiti
 
-- Otvorite `Apps → Tools → Letter Beacon` i podesite slova ili brojeve te frekvencijski pojas (`125 kHz` ili `13.56 MHz`).
-- Pokrenite odašiljanje za emitiranje Morseova signala putem RFID ili NFC antene Flippera Zero.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/nmrr/flipperzero-rfidbeacon" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Otvorite `Apps → Tools → Letter Beacon`, odaberite slova (`A`–`Z`), brojeve (`0`–`9`) ili simbole, brzinu Morseovog koda i pojas (`125 kHz` RFID ili `13.56 MHz` NFC).
+- Pokrenite odašiljanje za emitiranje Morseovog signala putem RFID ili NFC antene Flippera Zero.
+- Tipičan domet prijma s malom petljastom antenom iznosi ~5 m na `125 kHz` (~15 m s pojačanom petljom) i ~50 m na `13.56 MHz`.
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

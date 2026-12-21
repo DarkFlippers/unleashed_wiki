@@ -17,6 +17,8 @@ original: ["https://github.com/Wet-wr-Labs/claupper", "https://github.com/xMaste
 
 Einhand-Bluetooth-Fernbedienung für KI-Coding-Agenten (Claude Code). 5-Tasten-Steuerkreuz, Makros, Offline-Handbuch und Quiz.
 
+![Agentic Remote-Screenshot auf dem Flipper Zero](/pack/screens/claude_remote_ble.png)
+
 | | |
 |---|---|
 | **Pack** | Extra-Pack |
@@ -28,13 +30,20 @@ Einhand-Bluetooth-Fernbedienung für KI-Coding-Agenten (Claude Code). 5-Tasten-S
 
 ## Verwendung
 
-- Öffne `Apps → Bluetooth → Agentic Remote` und kopple den Flipper per Bluetooth mit dem Host, auf dem Claude Code läuft.
-- Steuere deinen KI-Coding-Agenten einhändig über das 5-Tasten-Steuerkreuz oder blättere im integrierten Offline-Handbuch und Quiz.
-- Passe Makros an, indem du `/ext/apps_data/claude_remote_ble/macros.txt` bearbeitest.
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/Wet-wr-Labs/claupper" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Öffne `Apps → Bluetooth → Agentic Remote`, kopple per Bluetooth mit Computer oder Smartphone und wähle in `Settings` `Mac`, `Windows` oder `Linux`, damit die Hotkeys zu deinem OS passen.
+- Steuere Claude Code einhändig: Optionen `1`/`2`/`3` für Genehmigen/Ablehnen/Alternativen, `OK` bestätigt, `Down` startet Spracheingabe, Doppelklick `Up`/`Down` scrollt, Doppelklick `OK` wechselt Terminalfenster.
+- Halte `Left`+`Down` für eigene Makros aus `/ext/apps_data/claude_remote_ble/macros.txt` oder stöbere im integrierten Offline-Handbuch und Quiz.
+- Führe optional `npx github:Wet-wr-Labs/claupper` auf deinem Host aus, um den `/claupper`-3-Optionen-Prompt-Skill und 7 bearbeitbare Makro-Vorlagen für die SD-Karte zu installieren.
 
 ## Bezug & Installation
 
-Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder <span class="ul-build-tag ul-build-c">c</span>-Build hinzuzufügen, das Extra-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

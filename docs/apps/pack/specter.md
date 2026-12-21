@@ -17,6 +17,8 @@ original: ["https://github.com/at0m-b0mb/Specter-FlipperZero", "https://github.c
 
 Counter-surveillance bug-sweep: passively senses active 13.56 MHz NFC reader/skimmer fields nearby (hidden POS skimmers, rogue door readers) using the onboard NFC chip.
 
+![Specter screenshot on Flipper Zero](/pack/screens/specter.png)
+
 | | |
 |---|---|
 | **Pack** | Extra Pack |
@@ -28,13 +30,20 @@ Counter-surveillance bug-sweep: passively senses active 13.56 MHz NFC reader/ski
 
 ## How to use
 
-- Open `Apps → NFC → Specter` and run `Sweep - find it` to passively sense active 13.56 MHz fields, or `Fingerprint - type` to classify a reader.
-- Tune `Sensitivity`, `Survey time`, `Meter scale`, and alert modes (`Sound`, `Vibrate`, `LED`, `Stealth`) for your sweep.
-- Enable `Save findings` to log detections to `/ext/apps_data/specter/logbook.csv` and `logbook.txt`, or wipe history with `Clear logbook...`.
+<p class="ul-pack-manual-src">Usage notes distilled from the <a href="https://github.com/at0m-b0mb/Specter-FlipperZero" target="_blank" rel="noopener">upstream documentation</a>.</p>
+
+- Open `Apps → NFC → Specter` to passively detect active 13.56 MHz NFC fields without transmitting.
+- Choose `Sweep` to pinpoint a reader, `Fingerprint` to classify its behavior, `Site Survey` for a room check, or `Watch Mode` for unattended monitoring.
+- Tune `Sensitivity`, `Survey time`, `Meter scale`, and alerts (`Sound`, `Vibrate`, `LED`, `Stealth`) to fit your environment.
+- Enable `Save findings` to log detections to `/ext/apps_data/specter/logbook.csv` and `logbook.txt`, or clear them with `Clear logbook...`.
 
 ## How to get it
 
-Preinstalled in the Unleashed e build. To add it to a default or c build, download the Extra pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the Unleashed <span class="ul-build-tag ul-build-e">e</span> build. To add it to a **default** or <span class="ul-build-tag ul-build-c">c</span> build, download the Extra pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

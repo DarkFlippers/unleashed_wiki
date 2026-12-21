@@ -29,9 +29,12 @@ original: ["https://github.com/AlexeySmirnov74/YRM100X_PRO", "https://github.com
 
 ## Як користуватися
 
-- Підключіть UHF RFID-модуль YRM100X до UART Flipper (`TX` 13 / `RX` 14) і 5V (пін 1).
-- Відкрийте `Apps → GPIO → UHF → YRM100X_PRO`, налаштуйте `Configure`, а потім запустіть `Read (Single)`, `Read (Multi)`, `Read Full` або `Read Forever`.
-- Використовуйте `Get Info Bank on Tag`, `Check TAG Rewritable` і `Saved Dumps` для запису, клонування, блокування або знищення міток; дані зберігаються в `/ext/apps_data/yrm100x_pro/`.
+<p class="ul-pack-manual-src">Коротку інструкцію складено за <a href="https://github.com/AlexeySmirnov74/YRM100X_PRO" target="_blank" rel="noopener">оригінальною документацією</a>.</p>
+
+- Підключіть UHF-модуль YRM100/YRM100X через 5-дротовий USART (перехрещені `TX`/`RX` на `pin 13`/`14`, `VCC` на `pin 1` `5V`).
+- Відкрийте `Apps → GPIO → UHF → YRM100X_PRO`, задайте параметри зчитувача в `Configure` і запустіть `Read (Single)`, `Read (Multi)`, `Read Full` або `Read Forever`.
+- Використовуйте `Get Info Bank on Tag`, `Check TAG Rewritable` і `Saved Dumps` (`/ext/apps_data/yrm100x_pro/`), щоб переглядати, редагувати, блокувати, знищувати або вибірково клонувати банки EPC, TID, User і Reserved.
+- Запустіть `Test UMI Auto` для визначення оборотних маркерів `PC3000`/`PC3400` на підтримуваних моделях TID; функція Clone перевіряє розміри цільових банків, верифікує запис і відкочує зміни при помилці.
 
 ## Примітки пакету
 
@@ -39,7 +42,11 @@ original: ["https://github.com/AlexeySmirnov74/YRM100X_PRO", "https://github.com
 
 ## Як отримати
 
-Попередньо встановлено у збірці Unleashed e. Щоб додати до стандартної збірки або збірки c, завантажте пакет Extra із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у збірці Unleashed <span class="ul-build-tag ul-build-e">e</span>. Щоб додати до **стандартної** збірки або збірки <span class="ul-build-tag ul-build-c">c</span>, завантажте пакет Extra із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

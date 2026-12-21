@@ -17,6 +17,8 @@ original: ["https://github.com/vad7/nrf24scan", "https://github.com/xMasterX/all
 
 Escanea canales de 2.4 GHz con nRF24L01+ para descubrir dispositivos inalámbricos activos y registrar sus direcciones.
 
+![Captura de pantalla de NRF24 Scanner en Flipper Zero](/pack/screens/nrf24_scanner.png)
+
 | | |
 |---|---|
 | **Paquete** | Paquete Extra |
@@ -28,13 +30,20 @@ Escanea canales de 2.4 GHz con nRF24L01+ para descubrir dispositivos inalámbric
 
 ## Cómo usarla
 
-- Conecta un módulo de radio nRF24L01+ al SPI del Flipper (`A7` MOSI, `A6` MISO, `B3` SCK, `A4` CS), `B2` (pin 6) y 5V (pin 1) si es necesario.
-- Abre `Apps → GPIO → NRF24 → NRF24 Scanner` para barrer canales de 2.4 GHz en busca de transmisores nRF24 activos.
-- Las direcciones detectadas se guardan como archivos `.txt` en `/ext/nrf24scan`.
+<p class="ul-pack-manual-src">Instrucciones resumidas de la <a href="https://github.com/vad7/nrf24scan" target="_blank" rel="noopener">documentación original</a>.</p>
+
+- Conecta un módulo nRF24L01+ al GPIO del Flipper: `2/A7`→MOSI, `3/A6`→MISO, `4/A4`→CSN, `5/B3`→SCK, `6/B2`→CE, `8/GND`→GND, `9/3V3`→VCC (deja IRQ sin conectar; añade un condensador de 3.3–10 µF entre VCC/GND si es inestable).
+- Abre `Apps → GPIO → NRF24 → NRF24 Scanner`; arranca en modo `sniff` buscando paquetes Enhanced ShockBurst válidos o crudos (payload RAW máx. de 23 bytes).
+- Usa `Up`/`Down` para navegar menús, `Left`/`Right` para ajustar opciones (CRC de 1/2 bytes, ESB, payload mínimo) o vista de lista, toque en `OK` para elegir modo y pulsación larga en `OK` para acciones secundarias.
+- Las direcciones detectadas y registros se guardan como `.txt` en `/ext/nrf24scan` y pueden reenviarse.
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación e de Unleashed. Para añadirla a una compilación estándar o c, descarga el paquete Extra desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación <span class="ul-build-tag ul-build-e">e</span> de Unleashed. Para añadirla a una compilación **estándar** o <span class="ul-build-tag ul-build-c">c</span>, descarga el paquete Extra desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

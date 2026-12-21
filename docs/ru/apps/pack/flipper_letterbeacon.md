@@ -17,6 +17,8 @@ original: ["https://github.com/nmrr/flipperzero-rfidbeacon", "https://github.com
 
 `Буквенно-цифровой маяк Морзе на частотах 125 кГц / 13,56 МГц`.
 
+![Скриншот Letter Beacon на Flipper Zero](/pack/screens/flipper_letterbeacon.png)
+
 | | |
 |---|---|
 | **Пак** | Extra-пак |
@@ -27,12 +29,19 @@ original: ["https://github.com/nmrr/flipperzero-rfidbeacon", "https://github.com
 
 ## Как пользоваться
 
-- Откройте `Apps → Tools → Letter Beacon` и задайте буквы или цифры, а также частотный диапазон (`125 kHz` или `13.56 MHz`).
-- Запустите передачу, чтобы излучать маяк азбуки Морзе через RFID- или NFC-антенну Flipper Zero.
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/nmrr/flipperzero-rfidbeacon" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
+- Откройте `Apps → Tools → Letter Beacon`, выберите буквы (`A`–`Z`), цифры (`0`–`9`) или символы, скорость Морзе и диапазон (`125 kHz` RFID или `13.56 MHz` NFC).
+- Запустите передачу, чтобы излучать маяк азбукой Морзе через RFID- или NFC-антенну Flipper Zero.
+- Типичная дальность приёма на малую рамочную антенну составляет ~5 м на `125 kHz` (~15 м с усилителем) и ~50 м на `13.56 MHz`.
 
 ## Как установить
 
-Предустановлено в сборке Unleashed e. Чтобы добавить в стандартную сборку или сборку c, скачайте Extra-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в сборке Unleashed <span class="ul-build-tag ul-build-e">e</span>. Чтобы добавить в **стандартную** сборку или сборку <span class="ul-build-tag ul-build-c">c</span>, скачайте Extra-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

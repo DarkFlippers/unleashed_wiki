@@ -28,9 +28,12 @@ Lee etiquetas RFID/NFC y escribe sus UIDs como teclado HID por USB o Bluetooth. 
 
 ## Cómo usarla
 
-- Abre `Apps → Tools → Flipper Wedge`, entra en `Settings` y elige `Output:` (USB o Bluetooth mediante `Pair Bluetooth...`) más `KB Layout:`.
-- Selecciona uno de los 5 modos de escaneo (`Start Mode:`) y acerca una etiqueta NFC o RFID para escribir su UID o registro de texto NDEF como entrada de teclado HID.
-- Ajusta `Byte Delimiter:`, `Append Enter:`, `NDEF Max Len:` y `Log to SD:` (los registros se guardan en `/ext/apps_data/flipper_wedge/scan_log.txt`; las distribuciones en `layouts/`).
+<p class="ul-pack-manual-src">Instrucciones resumidas de la <a href="https://github.com/DangerousThings/flipper-wedge" target="_blank" rel="noopener">documentación original</a>.</p>
+
+- Abre `Apps → Tools → Flipper Wedge`, entra en `Settings` y elige `Output:` (USB HID, Bluetooth mediante `Pair Bluetooth...` o salida dual simultánea) junto con `KB Layout:` internacional (desde `layouts/`).
+- Elige una de las 5 opciones de `Start Mode:` (`NFC Only`, `RFID Only`, `NDEF Mode`, `NFC + RFID` o `RFID + NFC`) y acerca una etiqueta para escribir su UID o registro de texto NDEF.
+- Admite RFID `125 kHz` (EM4100, HID Prox, Indala) y NFC `13.56 MHz` (ISO14443A/B, MIFARE Classic/Ultralight, NTAG, NDEF Type 2/4/5).
+- Configura `Byte Delimiter:` (espacio, dos puntos, guion, ninguno), `Append Enter:`, `NDEF Max Len:` (`250`/`500`/`1000`), nivel de vibración y `Log to SD:` (`/ext/apps_data/flipper_wedge/scan_log.txt`).
 
 ## Notas del paquete
 
@@ -38,7 +41,11 @@ Lee etiquetas NFC/RFID y escribe sus UIDs como teclado HID por USB o Bluetooth.
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación e de Unleashed. Para añadirla a una compilación estándar o c, descarga el paquete Extra desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación <span class="ul-build-tag ul-build-e">e</span> de Unleashed. Para añadirla a una compilación **estándar** o <span class="ul-build-tag ul-build-c">c</span>, descarga el paquete Extra desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

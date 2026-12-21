@@ -17,6 +17,8 @@ original: ["https://github.com/bolknote/Flipper-Zero-Hangman-Game", "https://git
 
 Osluškuje pakete bežičnih tipkovnica i miševa na 2,4 GHz pomoću vanjskog radio modula nRF24L01+.
 
+![Snimka zaslona aplikacije Sniffer MS na Flipper Zero](/pack/screens/nrf24_sniffer_ms.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Extra |
@@ -33,7 +35,11 @@ Osluškuje pakete bežičnih tipkovnica i miševa na 2,4 GHz pomoću vanjskog ra
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

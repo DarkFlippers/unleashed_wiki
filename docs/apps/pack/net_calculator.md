@@ -17,6 +17,8 @@ original: ["https://www.wolfror.com/products/netcalculator-for-flipper-zero", "h
 
 Offline IPv4 VLSM subnet calculator.
 
+![Net Calculator screenshot on Flipper Zero](/pack/screens/net_calculator.png)
+
 | | |
 |---|---|
 | **Pack** | Extra Pack |
@@ -28,8 +30,12 @@ Offline IPv4 VLSM subnet calculator.
 
 ## How to use
 
-- Open `Apps → Tools → Net Calculator` and use `Add host request` to specify each subnet's required host count.
-- Select `Calculate` to compute IPv4 VLSM subnets, or choose `Reset` to clear all requests.
+<p class="ul-pack-manual-src">Usage notes distilled from the <a href="https://github.com/WolfRorDev/Net-Calculator-for-Flipper-Zero" target="_blank" rel="noopener">upstream documentation</a>.</p>
+
+- Open `Apps → Tools → Net Calculator`, set the parent network `IP` (4 decimal octets, auto-normalized to network address) and `Prefix` (`/8` to `/30`).
+- Select `Add host request` to add up to 16 subnet host counts (auto-sorted largest to smallest with overflow detection).
+- Open `Requests` (`Up`/`Down` to select, `OK` to remove) to edit the list, or choose `Reset` to clear all entries.
+- Select `Calculate` to compute offline IPv4 VLSM network, first/last usable host, and broadcast addresses.
 
 ## Pack notes
 
@@ -37,7 +43,11 @@ IP subnet / network calculator.
 
 ## How to get it
 
-Preinstalled in the Unleashed e build. To add it to a default or c build, download the Extra pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the Unleashed <span class="ul-build-tag ul-build-e">e</span> build. To add it to a **default** or <span class="ul-build-tag ul-build-c">c</span> build, download the Extra pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

@@ -30,9 +30,12 @@ original: ["https://github.com/morty517/flipnote", "https://github.com/xMasterX/
 
 ## Як користуватися
 
-- Відкрийте `Apps → Tools → Editors → FlipNote` і використовуйте `Open`, `Save` або `Save As` для роботи з текстовими файлами на SD-карті.
-- Редагуйте текст за допомогою клавіатури з розширеним набором символів, прокручуйте горизонтально кнопками `Left`/`Right` і налаштовуйте масштаб (`0.25×`–`2.00×`) або нумерацію рядків.
-- Використовуйте `Find`, `Find & Replace`, `Copy`/`Paste line`, `Delete row` і `Goto Row` для зручної навігації та редагування великих файлів.
+<p class="ul-pack-manual-src">Коротку інструкцію складено за <a href="https://github.com/morty517/flipnote" target="_blank" rel="noopener">оригінальною документацією</a>.</p>
+
+- Відкрийте `Apps → Tools → Editors → FlipNote`; потоково читає великі файли з SD-карти через віртуальний буфер на ~80 рядків із перемиканням нумерації рядків і 8 рівнями масштабу (`0.25×`–`2.00×`).
+- Редактор: `Up`/`Down` переходить по рядках, `Left`/`Right` прокручує горизонтально, коротке `OK` додає порожній рядок, довге `OK` редагує (символи `: " / \ | ? *`), коротке `Back` відкриває меню, довге `Back` виходить.
+- Меню: `Left`/`Right` перемикає вкладки `F` (File), `E` (Edit) і `V` (View), `Up`/`Down` вибирає пункт, `OK` запускає, `Back` закриває.
+- Використовуйте `Save As` із повним шляхом (наприклад, `/ext/notes/todo.txt`) чи іменем файлу, а у вкладці `E` — `Find` (`Up`/`Down` стрибає по збігах, `Back` виходить), `Find+Replace`, `Copy Line`, `Paste Line`, `Delete row` і `Goto Row`.
 
 ## Примітки пакету
 
@@ -40,7 +43,11 @@ original: ["https://github.com/morty517/flipnote", "https://github.com/xMasterX/
 
 ## Як отримати
 
-Попередньо встановлено у стандартній збірці Unleashed та збірці e. Для окремого встановлення завантажте пакет Base із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у **стандартній** збірці Unleashed та збірці <span class="ul-build-tag ul-build-e">e</span>. Для окремого встановлення завантажте пакет Base із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

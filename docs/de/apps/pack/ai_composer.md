@@ -17,6 +17,8 @@ original: ["https://github.com/TheProductAgency/flipper-ai-composer", "https://g
 
 Ein winziges neuronales Netz, das neue Melodien direkt auf dem Flipper komponiert.
 
+![AI Composer-Screenshot auf dem Flipper Zero](/pack/screens/ai_composer.png)
+
 | | |
 |---|---|
 | **Pack** | Extra-Pack |
@@ -28,9 +30,12 @@ Ein winziges neuronales Netz, das neue Melodien direkt auf dem Flipper komponier
 
 ## Verwendung
 
-- Öffne `Apps → Media → AI Composer`, um direkt auf dem Gerät neue Melodien per neuronalem Netz zu erzeugen.
-- Wähle oder mische acht integrierte Stile und verfolge die Noten live in der Piano-Roll-Ansicht.
-- Speichere erzeugte Melodien als `.fmf`-Dateien unter `/ext/apps_data/ai_composer`.
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/TheProductAgency/flipper-ai-composer" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Öffne `Apps → Media → AI Composer`, um eigene 8-Takt-Melodien direkt auf dem Gerät über Lautsprecher, LED und Display des Flippers zu erzeugen (keine externe Hardware nötig).
+- Wähle oder mische prozentual zwei beliebige von 8 Stilen (`Chiptune`, `Blues`, `Classical`, `Folk`, `Game`, `Phonk`, `Hip-Hop`, `Jazz`) sowie 5 Kreativitätsstufen, feste/zufällige Tonart und Lautstärke.
+- Verfolge die Komposition auf der 128-Pixel-Pianorolle (1 px pro Sechzehntelnote) und spiele sie anschließend mit beweglichem Playhead und LED-Blinken bei jedem Takt ab.
+- Speichere Melodien als `.fmf`-Dateien unter `/ext/apps_data/ai_composer` zur Wiedergabe im integrierten Music Player.
 
 ## Pack-Hinweise
 
@@ -38,7 +43,11 @@ Winziges neuronales Netz, das Melodien direkt auf dem Gerät komponiert – acht
 
 ## Bezug & Installation
 
-Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder <span class="ul-build-tag ul-build-c">c</span>-Build hinzuzufügen, das Extra-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

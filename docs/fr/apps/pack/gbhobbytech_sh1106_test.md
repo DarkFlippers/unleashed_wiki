@@ -17,6 +17,8 @@ original: ["https://github.com/gbhobbytech/ssd1306_test", "https://github.com/xM
 
 Outil de diagnostic pour écrans OLED I2C SH1106 128x64.
 
+![Capture d'écran de SH1106 Test sur Flipper Zero](/pack/screens/gbhobbytech_sh1106_test.png)
+
 | | |
 |---|---|
 | **Pack** | Pack Extra |
@@ -29,9 +31,11 @@ Outil de diagnostic pour écrans OLED I2C SH1106 128x64.
 
 ## Utilisation
 
-- Connectez un écran OLED I2C SH1106 128×64 aux broches I2C du Flipper (`C0` SCL / `C1` SDA).
-- Ouvrez `Apps → GPIO → Displays → SH1106 Test` pour lancer le scanner I2C, les mires de test, le benchmark FPS, le tableau horloge/statut et les démos de défilement.
-- L'état sauvegardé est stocké dans `/ext/apps_data/gbhobbytech_sh1106_test`.
+<p class="ul-pack-manual-src">Instructions résumées depuis la <a href="https://github.com/gbhobbytech/ssd1306_test" target="_blank" rel="noopener">documentation officielle du dépôt</a>.</p>
+
+- Câblez un écran OLED I2C SH1106 128×64 sur `GND` (broche 18), `3.3V` (broche 9), `SCL` `C0` (broche 16) et `SDA` `C1` (broche 15) ; gardez les lignes de données I2C en logique `3.3V` (évitez `5V` sauf si requis pour VCC uniquement).
+- Ouvrez `Apps → GPIO → Displays → SH1106 Test` pour lancer le scanner/détecteur I2C, le benchmark FPS, l'écran Horloge + État (batterie/date/nom, compatible bande jaune) et les mires pixels morts/grille/zones couleur.
+- Ajustez contraste (`0`–`255`), inversion, retournement H/V, allumage forcé, alimentation, mode mono/bande jaune ou défilement matériel horizontal/diagonal à 8 vitesses ; enregistré dans `/ext/apps_data/gbhobbytech_sh1106_test`.
 
 ## Notes du pack
 
@@ -39,7 +43,11 @@ Diagnostic d'écrans OLED I2C SH1106 128x64 : tableau horloge/statut, mires de t
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed e. Pour l'ajouter à un build par défaut ou c, téléchargez le pack Extra depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed <span class="ul-build-tag ul-build-e">e</span>. Pour l'ajouter à un build **par défaut** ou <span class="ul-build-tag ul-build-c">c</span>, téléchargez le pack Extra depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

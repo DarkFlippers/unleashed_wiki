@@ -17,6 +17,8 @@ original: ["https://github.com/Hoasker/flipper-theme-manager", "https://github.c
 
 Upravljajte temama animacija dupina sa SD kartice.
 
+![Snimka zaslona aplikacije Theme Manager na Flipper Zero](/pack/screens/theme_manager.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Extra |
@@ -27,12 +29,20 @@ Upravljajte temama animacija dupina sa SD kartice.
 
 ## Kako koristiti
 
-- Spremite tematske pakete animacija dupina u `/ext/animation_packs` ili `/ext/my_anims`, zatim otvorite `Apps → Tools → Theme Manager`.
-- Odaberite temu za instalaciju u `/ext/dolphin` ili `>> Restore Previous <<` za vraćanje iz `/ext/dolphin_backup`.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/Hoasker/flipper-theme-manager" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Postavite mape tema u `/ext/animation_packs/` (Pack `[P]` s `manifest.txt`, Anim Pack `[A]` s `Anims/` ili Single `[S]` s `meta.txt` + `frame_*.bm`).
+- Otvorite `Apps → Tools → Theme Manager` za pregled animiranih pretpregleda, veličine i provjere valjanosti (neispravni paketi prikazuju `[!P]` i ne mogu se primijeniti).
+- Pritisnite `Up` na zaslonu Info teme za označavanje favorita (`*`), brisanje neželjenih paketa ili primjenu teme u `/ext/dolphin/`.
+- Primjena automatski izrađuje sigurnosnu kopiju mape `/ext/dolphin/` i pokreće 5-sekundno odbrojavanje do ponovnog pokretanja (odaberite `Later` za otkazivanje); koristite `Restore Previous` za povratak.
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

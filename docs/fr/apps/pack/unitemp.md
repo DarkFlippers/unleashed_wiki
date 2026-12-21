@@ -17,6 +17,8 @@ original: ["https://github.com/quen0n/unitemp-flipperzero", "https://github.com/
 
 Lecteur universel de capteurs de température.
 
+![Capture d'écran de Temp sensors reader sur Flipper Zero](/pack/screens/unitemp.png)
+
 | | |
 |---|---|
 | **Pack** | Pack Base |
@@ -29,9 +31,12 @@ Lecteur universel de capteurs de température.
 
 ## Utilisation
 
-- Connectez un capteur numérique pris en charge (DHT11/22, DS18B20, BMP280, HTU21x, etc.) via I2C, SPI, 1-Wire ou une broche GPIO configurable.
-- Ouvrez `Apps → GPIO → Sensors → Temp sensors reader`, choisissez `Add a new sensor`, définissez `Model`, `Name` ainsi que la broche ou `I2C address`, puis `Save`.
-- Modifiez les unités de température et de pression dans `Settings` ; les définitions des capteurs sont enregistrées dans `/ext/unitemp/sensors.cfg`.
+<p class="ul-pack-manual-src">Instructions résumées depuis la <a href="https://github.com/quen0n/unitemp-flipperzero" target="_blank" rel="noopener">documentation officielle du dépôt</a>.</p>
+
+- Câblez les capteurs sur `3V3` (`pin 9`) et `GND` (`8`/`11`/`18`) : Single/1-Wire `Data` sur GPIO (`pin 17` `1W` de préférence) ; SPI `MOSI` `A7`/`2`, `MISO` `A6`/`3`, `SCK` `B3`/`5`, `CS` GPIO ; ou I2C.
+- Ouvrez `Apps → GPIO → Sensors → Temp sensors reader`, choisissez `Add a new sensor`, configurez `Model`, `Name` ainsi que la broche ou `I2C address`, puis `Save`.
+- Lisez en direct température, humidité, pression, CO2, indice de chaleur, point de rosée et indicateurs de qualité environnementale.
+- Changez les unités (`°C`/`°F`, `mmHg`/`inHg`/`kPa`/`hPa`) dans `Settings` ; les capteurs enregistrés sont stockés dans `/ext/unitemp/sensors.cfg`.
 
 ## Notes du pack
 
@@ -39,7 +44,11 @@ DHT11/22, DS18B20, BMP280, HTU21x et plus encore.
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed par défaut et le build e. Pour l'installer séparément, téléchargez le pack Base depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed **par défaut** et le build <span class="ul-build-tag ul-build-e">e</span>. Pour l'installer séparément, téléchargez le pack Base depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

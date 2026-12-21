@@ -17,6 +17,8 @@ original: ["https://github.com/sokogen/flipperzero-htw-ac-remote", "https://gith
 
 ИК-пульт для кондиционеров HTW.
 
+![Скриншот HTW на Flipper Zero](/pack/screens/htw_ac_remote.png)
+
 | | |
 |---|---|
 | **Пак** | Extra-пак |
@@ -29,13 +31,20 @@ original: ["https://github.com/sokogen/flipperzero-htw-ac-remote", "https://gith
 
 ## Как пользоваться
 
-- Откройте `Apps → Infrared → ACs → HTW` и направьте ИК-диод Flipper на кондиционер HTW.
-- Используйте крестовину и `OK` для настройки параметров и отправки ИК-команд.
-- Состояние пульта сохраняется автоматически в `/ext/apps_data/htw_ac_remote/state.txt`.
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/sokogen/flipperzero-htw-ac-remote" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
+- Откройте `Apps → Infrared → ACs → HTW` (вертикальная ориентация) и направьте ИК-светодиод Flipper на кондиционер HTW.
+- Переходите по строкам кнопками `Up`/`Down`, по кнопкам в строке — `Left`/`Right`, `OK` активирует/выбирает, `Back` возвращает или выходит.
+- Настраивайте `Mode` (`Off`/`Cool`/`Auto`/`Dry`/`Heat`/`Fan`), `Fan` (`Auto`/`Low`/`Med`/`High`), температуру (`17–30°C` через `-`/`+`) и функции (`Swing`, `Turbo`, `Fresh`, `LED`, `Clean`).
+- Используйте `Timer` (`Left`/`Right` от `0.5h` до `24h`, `OK` для отправки) для авто-включения/выключения и включите `Save state` в `Setup` для сохранения в `/ext/apps_data/htw_ac_remote/state.txt`.
 
 ## Как установить
 
-Предустановлено в сборке Unleashed e. Чтобы добавить в стандартную сборку или сборку c, скачайте Extra-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в сборке Unleashed <span class="ul-build-tag ul-build-e">e</span>. Чтобы добавить в **стандартную** сборку или сборку <span class="ul-build-tag ul-build-c">c</span>, скачайте Extra-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

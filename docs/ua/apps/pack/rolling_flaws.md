@@ -17,6 +17,8 @@ original: ["https://github.com/jamisonderek/flipper-zero-tutorials/tree/main/sub
 
 Приймач динамічного коду (версія 1.5), призначений для вивчення вразливостей rolling code.
 
+![Скриншот Subghz Rolling Flaws на Flipper Zero](/pack/screens/rolling_flaws.png)
+
 | | |
 |---|---|
 | **Пакет** | Base Pack |
@@ -27,13 +29,19 @@ original: ["https://github.com/jamisonderek/flipper-zero-tutorials/tree/main/sub
 
 ## Як користуватися
 
-- Відкрийте `Apps → Sub-GHz → Subghz Rolling Flaws` і в `Config` задайте `Frequency`, `Protocol`, `Replay attack` та `Window [next]`/`Window [future]`.
-- Виберіть `Sync Remote`, щоб прив'язати тестовий пульт, а потім відкрийте `Receive Signals` і спостерігайте, як імітований приймач реагує на кожну атаку.
+<p class="ul-pack-manual-src">Коротку інструкцію складено за <a href="https://github.com/jamisonderek/flipper-zero-tutorials/tree/main/subghz/apps/rolling-flaws" target="_blank" rel="noopener">оригінальною документацією</a>.</p>
+
+- Відкрийте `Apps → Sub-GHz → Subghz Rolling Flaws` (навчальний симулятор динамічних кодів) і зайдіть у `Config`, щоб задати `Frequency`, `Protocol`, `Replay attack`, `Window [next]` і `Window [future]`.
+- Виберіть `Sync Remote` для прив'язки тестового пульта, а потім у `Receive Signals` тестуйте вразливості Replay, Cloning, Window-Next, Future (2 сусідні коди), Rollback, KGB та ENC00 KeeLoq.
 - Використовуйте `Transmit Signal` або `Reset count to 0` між навчальними сценаріями.
 
 ## Як отримати
 
-Попередньо встановлено у стандартній збірці Unleashed та збірці e. Для окремого встановлення завантажте пакет Base із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у **стандартній** збірці Unleashed та збірці <span class="ul-build-tag ul-build-e">e</span>. Для окремого встановлення завантажте пакет Base із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

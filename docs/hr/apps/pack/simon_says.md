@@ -17,6 +17,8 @@ original: ["https://github.com/SimplyMinimal/FlipperZero-SimonSays", "https://gi
 
 Igra pamćenja nizova: pratite obrazac smjerova i ponavljajte sve dulje nizove.
 
+![Snimka zaslona aplikacije Simon Says na Flipper Zero](/pack/screens/simon_says.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Extra |
@@ -28,13 +30,19 @@ Igra pamćenja nizova: pratite obrazac smjerova i ponavljajte sve dulje nizove.
 
 ## Kako koristiti
 
-- Otvorite `Apps → Games → Puzzle → Simon Says` i pratite svaki niz smjerova.
-- Ponavljajte niz pomoću D-pada dok svakom rundom postaje sve dulji.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/SimplyMinimal/FlipperZero-SimonSays" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Otvorite `Apps → Games → Puzzle → Simon Says` i pratite svaki niz smjerova (LED svijetli crveno dok Simon pokazuje uzorak).
+- Ponovite uzorak pomoću D-pada dok niz u svakoj rundi postaje sve dulji.
 - Pritisnite `Back` za izlaz.
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

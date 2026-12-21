@@ -17,6 +17,8 @@ original: ["https://github.com/coolshrimp/flipperzero-mp3-player", "https://gith
 
 Riproduce file MP3 tramite l'altoparlante interno, un amplificatore I2S MAX98357A o un PAM8403 filtrato.
 
+![Screenshot di MP3 Player su Flipper Zero](/pack/screens/mp3_player.png)
+
 | | |
 |---|---|
 | **Pacchetto** | Pacchetto Extra |
@@ -28,13 +30,20 @@ Riproduce file MP3 tramite l'altoparlante interno, un amplificatore I2S MAX98357
 
 ## Come usarla
 
-- Copia i file MP3 in `/ext/music` sulla scheda SD, poi apri `Apps → Media → Players → MP3 Player`.
-- Riproduci le tracce tramite l'altoparlante interno, un amplificatore I2S MAX98357A o un PAM8403 filtrato.
-- Collega l'hardware audio esterno ai GPIO `A4`/`A6`/`A7`/`B3` e 5V (`pin 1`); le impostazioni si salvano in `/ext/apps_data/mp3_player`.
+<p class="ul-pack-manual-src">Note d'uso riassunte dalla <a href="https://github.com/coolshrimp/flipperzero-mp3-player" target="_blank" rel="noopener">documentazione originale</a>.</p>
+
+- Copia i file MP3 in `/ext/music` (o scegli un'altra cartella tramite il selettore integrato) e apri `Apps → Media → Players → MP3 Player`.
+- Seleziona un'uscita alla volta (`Internal`, `MAX98357A` o `PAM8403`) con volume, ripetizione e schema pinout in-app; le impostazioni vengono salvate in `/ext/apps_data/mp3_player`.
+- Collega l'hardware esterno ai GPIO `A4`/`A6`/`A7`/`B3` e `5V` (pin 1); `PAM8403` emette un flusso PDM a 500 kHz su `pin 3`/`PA6` e richiede un filtro passa-basso RC esterno.
+- La riproduzione dallo speaker piezo interno è molto bassa e a bassa fedeltà per limiti hardware; per un audio forte e pulito si consiglia un amplificatore I2S esterno `MAX98357A`.
 
 ## Come ottenerla
 
-Preinstallata nella build e di Unleashed. Per aggiungerla a una build predefinita o c, scarica il pacchetto Extra dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build <span class="ul-build-tag ul-build-e">e</span> di Unleashed. Per aggiungerla a una build **predefinita** o <span class="ul-build-tag ul-build-c">c</span>, scarica il pacchetto Extra dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

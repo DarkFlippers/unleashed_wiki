@@ -31,13 +31,20 @@ Gioco Yahtzee per Flipper Zero.
 
 ## Come usarla
 
-- Apri `Apps → Games → Board → Yatzee` e premi `Up` per tirare i dadi (fino a 3 tiri per turno).
-- Spostati con `Left`/`Right` e premi `OK` per bloccare i dadi tra un tiro e l'altro.
-- Spostati oltre i dadi sul segnapunti per vedere l'anteprima del punteggio, poi premi `Down` per confermarlo.
+<p class="ul-pack-manual-src">Note d'uso riassunte dalla <a href="https://github.com/emfleak/flipperzero-yatzee" target="_blank" rel="noopener">documentazione originale</a>.</p>
+
+- Apri `Apps → Games → Board → Yatzee` e premi `Up` per lanciare (fino a 3 lanci per turno, dopodiché devi segnare un punteggio).
+- Spostati tra i dadi con `Left`/`Right` e premi `OK` per tenere i dadi per il lancio successivo.
+- Scorri `Left`/`Right` oltre i dadi sulla scheda segnapunti per vedere l'anteprima dei punti, poi premi `Down` per confermare la categoria sottolineata.
+- Categorie: `1`–`6`, `3k`/`4k` (somma dadi), `Fh` (25), `Sm` (30), `Lg` (40), `Ch` (totale) e `Yz` (50, più +100 per ogni Yahtzee extra aggiunto al totale).
 
 ## Come ottenerla
 
-Preinstallata nella build e di Unleashed. Per aggiungerla a una build predefinita o c, scarica il pacchetto Extra dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build <span class="ul-build-tag ul-build-e">e</span> di Unleashed. Per aggiungerla a una build **predefinita** o <span class="ul-build-tag ul-build-c">c</span>, scarica il pacchetto Extra dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

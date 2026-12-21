@@ -17,6 +17,8 @@ original: ["https://github.com/alaviation/flipper-telemeter", "https://github.co
 
 Misst die Entfernung anhand der Verzögerung zwischen Blitz und Donner oder Mündungsfeuer und Knall.
 
+![Telemeter-Screenshot auf dem Flipper Zero](/pack/screens/telemetro.png)
+
 | | |
 |---|---|
 | **Pack** | Extra-Pack |
@@ -29,8 +31,12 @@ Misst die Entfernung anhand der Verzögerung zwischen Blitz und Donner oder Mün
 
 ## Verwendung
 
-- Öffne `Apps → Tools → Calculators → Telemeter` und starte die Zeitmessung beim Sichten eines Blitzes oder Mündungsfeuers.
-- Stoppe die Messung beim Hören von Donner oder Knall, um die geschätzte Entfernung aus der Laufzeitdifferenz zu berechnen.
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/alaviation/flipper-telemeter" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Öffne `Apps → Tools → Calculators → Telemeter` und wähle mit `Up`/`Down` `Storm` oder `Cannon`.
+- Stelle mit `Left`/`Right` die Umgebungstemperatur (`-10` bis `40 °C`) für die Schallgeschwindigkeitsformel ein und drücke `OK` zum Scharfschalten.
+- Drücke beim Blitz/Mündungsfeuer `OK` und beim Donner/Knall erneut `OK`, um die Entfernung in Metern, Kilometern und Sekunden abzulesen.
+- Drücke `OK` für eine weitere Messung oder `Back` für Menü/Beenden (die Schätzung ignoriert Wind, Luftfeuchtigkeit und Reaktionszeit).
 
 ## Pack-Hinweise
 
@@ -38,7 +44,11 @@ Entfernung zu einem Gewitter oder einer Kanone über die Verzögerung zwischen B
 
 ## Bezug & Installation
 
-Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder <span class="ul-build-tag ul-build-c">c</span>-Build hinzuzufügen, das Extra-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

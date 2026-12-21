@@ -17,6 +17,8 @@ original: ["https://github.com/alaviation/flipper-pulse", "https://github.com/xM
 
 Im Takt des Pulses tippen, um die Herzfrequenz zu messen; Live-BPM, sperrt den Wert nach 20 Sekunden.
 
+![Pulse BPM-Screenshot auf dem Flipper Zero](/pack/screens/pulse_bpm.png)
+
 | | |
 |---|---|
 | **Pack** | Extra-Pack |
@@ -29,12 +31,19 @@ Im Takt des Pulses tippen, um die Herzfrequenz zu messen; Live-BPM, sperrt den W
 
 ## Verwendung
 
-- Öffne `Apps → Tools → Timers → Pulse BPM`, während du den Puls fühlst.
-- Tippe im Takt jedes Herzschlags für Live-BPM; der Messwert wird nach 20 Sekunden automatisch fixiert.
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/alaviation/flipper-pulse" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Öffne `Apps → Tools → Timers → Pulse BPM`, ertaste deinen Puls an Handgelenk oder Hals und drücke beim ersten Schlag `OK`, um den 20-Sekunden-Timer zu starten.
+- Tippe bei jedem Schlag `OK` für die Live-BPM-Anzeige (Eingaben unter 250 ms Abstand werden zum Entprellen ignoriert); der Messwert wird nach 20 Sekunden automatisch fixiert.
+- Drücke nach dem Fixieren `OK` für eine neue Messung oder `Back`/`Left` zum Beenden (nur Zeithilfe, kein Medizinprodukt).
 
 ## Bezug & Installation
 
-Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder <span class="ul-build-tag ul-build-c">c</span>-Build hinzuzufügen, das Extra-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

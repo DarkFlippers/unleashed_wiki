@@ -17,6 +17,8 @@ original: ["https://github.com/apfxtech/FlipperTowerDefense.git", "https://githu
 
 Гра у жанрі Tower Defense, портована з Arduboy.
 
+![Скриншот Tower Defense на Flipper Zero](/pack/screens/microtd.png)
+
 | | |
 |---|---|
 | **Пакет** | Extra Pack |
@@ -29,13 +31,20 @@ original: ["https://github.com/apfxtech/FlipperTowerDefense.git", "https://githu
 
 ## Як користуватися
 
-- Відкрийте `Apps → Games → Arcade → Tower Defense`, щоб запустити порт гри захисту вежами з Arduboy.
-- Розставляйте й покращуйте вежі проти хвиль ворогів за допомогою хрестовини та `OK`.
-- Збереження гри зберігаються на SD-карті у `/ext/apps_data/microtd`.
+<p class="ul-pack-manual-src">Коротку інструкцію складено за <a href="https://github.com/apfxtech/FlipperTowerDefense.git" target="_blank" rel="noopener">оригінальною документацією</a>.</p>
+
+- Відкрийте `Apps → Games → Arcade → Tower Defense` і виберіть одну з 5 нескінченних карт (одинарні, подвійні або розгалужені шляхи; 10–30 життів; $8–$22 стартових грошей).
+- Хрестовиною й `OK` між хвилями ставте та покращуйте вежі: `Guard`, `Cannon` (шкода по площі, не б'є кажанів), `Ice` (заморожує), `Electro` (шкода/шок) і `Sniper`.
+- Витримуйте дедалі сильніші хвилі (до 50 ворогів із лідерами хвиль, що відроджуються), доки не закінчаться життя; ваш результат — найвищий досягнутий раунд.
+- Рекорди та збереження гри зберігаються у `/ext/apps_data/microtd`.
 
 ## Як отримати
 
-Попередньо встановлено у збірці Unleashed e. Щоб додати до стандартної збірки або збірки c, завантажте пакет Extra із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у збірці Unleashed <span class="ul-build-tag ul-build-e">e</span>. Щоб додати до **стандартної** збірки або збірки <span class="ul-build-tag ul-build-c">c</span>, завантажте пакет Extra із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

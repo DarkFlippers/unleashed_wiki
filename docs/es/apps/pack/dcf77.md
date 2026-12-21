@@ -17,6 +17,8 @@ original: ["https://github.com/arha/flipper-dcf77", "https://github.com/xMasterX
 
 Laboratorio emulador de relojes radiocontrolados con DCF77, MSF, WWVB, JJY y otros, además de numerosas funciones de depuración.
 
+![Captura de pantalla de DCF77 Transmitter en Flipper Zero](/pack/screens/dcf77.png)
+
 | | |
 |---|---|
 | **Paquete** | Paquete Extra |
@@ -29,13 +31,20 @@ Laboratorio emulador de relojes radiocontrolados con DCF77, MSF, WWVB, JJY y otr
 
 ## Cómo usarla
 
-- Abre `Apps → Tools → Clocks → DCF77 Transmitter`, elige una señal horaria (`DCF77`, `WWVB`, `MSF`, `JJY`, `BPC`, `BSF` o `HBG`) en `Signal & LF` y pulsa `Start`.
-- Usa `Advanced` para configurar `Time warp` (pausar, invertir o escalar la velocidad del tiempo), `Tx Ratio` o una frecuencia LF personalizada (`20–200 kHz`).
-- Activa salidas `SubGHz` o `Debug` (banda base/RF en GPIO configurable, LED, zumbador); los ajustes se guardan en `/ext/apps_data/dcf77`.
+<p class="ul-pack-manual-src">Instrucciones resumidas de la <a href="https://github.com/arha/flipper-dcf77" target="_blank" rel="noopener">documentación original</a>.</p>
+
+- Abre `Apps → Tools → Clocks → DCF77 Transmitter`, elige un protocolo (`DCF77`, `WWVB`, `MSF`, `JJY`, `BPC`, `BSF` o `HBG`) en `Signal & LF` y pulsa `Start`.
+- Usa `Advanced` para `Time warp` (pausar, invertir o escalar minutos por segundo real), `Tx Ratio` (tramas `x/y` para simular mala recepción) o frecuencia LF personalizada (`20–200 kHz`).
+- El alcance LF interno a `77.5 kHz` es muy débil; prueba `125 kHz` (frecuencia resonante del Flipper) cerca del reloj, o conecta una varilla de ferrita sintonizada/driver con transistor a la salida RF GPIO.
+- Activa salidas `SubGHz` (audible en radio portátil) o `Debug` (banda base/RF GPIO configurable, LED, zumbador); los ajustes se guardan en `/ext/apps_data/dcf77`.
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación e de Unleashed. Para añadirla a una compilación estándar o c, descarga el paquete Extra desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación <span class="ul-build-tag ul-build-e">e</span> de Unleashed. Para añadirla a una compilación **estándar** o <span class="ul-build-tag ul-build-c">c</span>, descarga el paquete Extra desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

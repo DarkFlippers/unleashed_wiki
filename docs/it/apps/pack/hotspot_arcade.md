@@ -17,6 +17,8 @@ original: ["https://github.com/tarikbc/hotspot-arcade", "https://github.com/xMas
 
 Ospita un hotspot di giochi multiplayer offline su una scheda Wi-Fi ESP32 (dev board S2 ufficiale, WROOM o C5).
 
+![Screenshot di Hotspot Arcade su Flipper Zero](/pack/screens/hotspot_arcade.png)
+
 | | |
 |---|---|
 | **Pacchetto** | Pacchetto Extra |
@@ -29,13 +31,19 @@ Ospita un hotspot di giochi multiplayer offline su una scheda Wi-Fi ESP32 (dev b
 
 ## Come usarla
 
-- Collega una scheda ESP32 supportata (Official Dev Board, WROOM o C5) via UART (`TX` 13 / `RX` 14) e 5V (pin 1).
-- Apri `Apps → GPIO → ESP32 → Hotspot Arcade`, scegli il modello della tua scheda e avvia l'hotspot di giochi multigiocatore offline.
-- Avvia party game tra cui `Trivia`, `Would You Rather`, `Word Scramble`, `Spectrum`, `Kiss Marry Kill` e `Secrets`.
+<p class="ul-pack-manual-src">Note d'uso riassunte dalla <a href="https://github.com/tarikbc/hotspot-arcade" target="_blank" rel="noopener">documentazione originale</a>.</p>
+
+- Collega una scheda ESP32 supportata (WiFi Dev Board ufficiale `ESP32-S2`, `ESP32 WROOM` o `ESP32-C5`) via UART (`TX` 13 / `RX` 14) e `5V` (pin 1).
+- Apri `Apps → GPIO → ESP32 → Hotspot Arcade`, scegli il modello di scheda e avvia l'AP Wi-Fi aperto; i telefoni vicini accedono dal browser tramite captive portal senza internet né app da installare.
+- Flipper gestisce lobby e classifica mentre l'ESP32 ospita 20 giochi da telefono (`Trivia` da pacchetti SD, `Would You Rather`, `Word Scramble`, `Spectrum`, `Kiss Marry Kill`, `Secrets`) con avatar emoji e reazioni.
 
 ## Come ottenerla
 
-Preinstallata nella build e di Unleashed. Per aggiungerla a una build predefinita o c, scarica il pacchetto Extra dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build <span class="ul-build-tag ul-build-e">e</span> di Unleashed. Per aggiungerla a una build **predefinita** o <span class="ul-build-tag ul-build-c">c</span>, scarica il pacchetto Extra dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

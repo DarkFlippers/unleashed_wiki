@@ -17,6 +17,8 @@ original: ["https://github.com/Gl1tchub/Flipperzero-SD-SPI", "https://github.com
 
 Gestione del blocco SPI per schede SD.
 
+![Screenshot di SD SPI su Flipper Zero](/pack/screens/sd_spi_app.png)
+
 | | |
 |---|---|
 | **Pacchetto** | Pacchetto Extra |
@@ -27,13 +29,20 @@ Gestione del blocco SPI per schede SD.
 
 ## Come usarla
 
-- Collega un breakout esterno per scheda SD alla SPI di Flipper (`A7` MOSI, `A6` MISO, `B3` SCK, `A4` CS).
-- Apri `Apps → GPIO → SD SPI` ed esegui `SD Init` o `SD Status` per controllare la scheda collegata.
-- Configura `Password` ed esegui `SD Lock`, `SD Unlock` o `SD Force Erase`; i dati dell'app vengono salvati in `/ext/apps_data/sdspi`.
+<p class="ul-pack-manual-src">Note d'uso riassunte dalla <a href="https://github.com/Gl1tchub/Flipperzero-SD-SPI" target="_blank" rel="noopener">documentazione originale</a>.</p>
+
+- Collega un breakout SD esterno alla SPI di Flipper: `9/3.3V`→`+3.3V`, `8/GND`→`GND`, `2/A7`→MOSI, `3/A6`→MISO, `4/A4`→CS, `5/B3`→SCK.
+- Apri `Apps → GPIO → SD SPI` ed esegui `SD Init` ogni volta che inserisci una scheda; verifica che `R1` mostri `NO ERROR` in `SD Status` prima di eseguire comandi CMD42.
+- Imposta `Password` ed esegui `SD Lock` o `SD Unlock`; `SD Force Erase` rimuove una password sconosciuta ma cancella permanentemente tutti i dati sulla scheda.
+- Dopo il primo salvataggio la password viene memorizzata in `/ext/apps_data/sdspi/pwd.txt`, modificabile esternamente per usare caratteri non disponibili sulla tastiera di Flipper.
 
 ## Come ottenerla
 
-Preinstallata nella build e di Unleashed. Per aggiungerla a una build predefinita o c, scarica il pacchetto Extra dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build <span class="ul-build-tag ul-build-e">e</span> di Unleashed. Per aggiungerla a una build **predefinita** o <span class="ul-build-tag ul-build-c">c</span>, scarica il pacchetto Extra dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

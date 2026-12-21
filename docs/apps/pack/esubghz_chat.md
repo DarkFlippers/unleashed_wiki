@@ -30,13 +30,20 @@ Send text messages over Sub-GHz radio to another Flippers.
 
 ## How to use
 
-- Open `Apps → Sub-GHz → Enhanced Sub-Ghz Chat`, pick a key mode (`No encryption`, `Password`, `Hex Key`, `Generate Key`, or `Read Key from NFC`), and enter the frequency in Hz.
-- Enter a message (or leave blank to open chat view directly); press `Back` to type again and `Right` to show the hex key for pairing another Flipper.
-- In chat view, hold `OK` to lock the keyboard and press `Back` three times quickly to unlock (`5V GPIO (pin 1)` is supported for external RF boards).
+<p class="ul-pack-manual-src">Usage notes distilled from the <a href="https://github.com/twisted-pear/esubghz_chat" target="_blank" rel="noopener">upstream documentation</a>.</p>
+
+- Open `Apps → Sub-GHz → Enhanced Sub-Ghz Chat`, pick a key mode (`No encryption`, `Password`, `Hex Key`, `Generate Key`, or `Read Key from NFC`), and enter the frequency in `Hz`.
+- Enter a message (or leave blank to open chat view directly); press `Back` to type again and `Right` to display the hex key or share it via NFC to pair another Flipper.
+- In chat view, hold `OK` to lock the keyboard and press `Back` three times quickly to unlock (`5V GPIO` pin 1 supported for external RF modules).
+- In `No encryption` mode, it interoperates with Flipper's built-in CLI Sub-GHz chat (raw CLI escape sequences will appear in chat).
 
 ## How to get it
 
-Preinstalled in the Unleashed e build. To add it to a default or c build, download the Extra pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the Unleashed <span class="ul-build-tag ul-build-e">e</span> build. To add it to a **default** or <span class="ul-build-tag ul-build-c">c</span> build, download the Extra pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

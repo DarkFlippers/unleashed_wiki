@@ -17,6 +17,8 @@ original: ["https://github.com/kbembedded/Flipper-Zero-Game-Boy-Pokemon-Trading"
 
 Pokémon-Tausch zwischen Flipper Zero und Game Boy, unterstützt nicht-japanische Spiele der Generationen I und II.
 
+![Pokemon Trade Tool-Screenshot auf dem Flipper Zero](/pack/screens/pokemon.png)
+
 | | |
 |---|---|
 | **Pack** | Extra-Pack |
@@ -28,9 +30,12 @@ Pokémon-Tausch zwischen Flipper Zero und Game Boy, unterstützt nicht-japanisch
 
 ## Verwendung
 
-- Verbinde ein Game-Boy-Link-Kabel mit konfigurierbaren Flipper-GPIO-Pins und weise `SI`/`SO` unter `Select EXT Pinout` zu.
-- Öffne `Apps → GPIO → Pokemon Trade Tool`, wähle `Gen I (R/B/Y non-JPN)` oder `Gen II (G/S/C non-JPN)` und stelle `Select Types`, `Select Moves` und das Geschlecht ein.
-- Wähle `Trade PKMN` für den Tausch mit dem Game Boy oder `Reset Connection`, falls die Verbindung neu gestartet werden muss.
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/kbembedded/Flipper-Zero-Game-Boy-Pokemon-Trading" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Verbinde ein Game-Boy-Color-Linkkabel (oder GB-Link-Modul) mit Flipper-GPIO und weise `SI`/`SO` unter `Select EXT Pinout` zu.
+- Öffne `Apps → GPIO → Pokemon Trade Tool` und wähle `Gen I (R/B/Y non-JPN)` oder `Gen II (G/S/C non-JPN)` – tausche NICHT mit japanischen Modulen, da Spielstände beschädigt oder gelöscht werden können.
+- Passe Pokémon, Spitzname, Level, Attacken, EV/IV, OT-Name/ID, Gen-I-Typen oder Gen-II-Item, Shiny-Status, Geschlecht, Pokérus und Icognito-Form an.
+- Starte `Trade PKMN` (getauschte Pokémon bleiben im Flipper-Speicher, sodass du aussteigen, sie bearbeiten und zurücktauschen kannst) oder starte die Verbindung mit `Reset Connection` neu.
 
 ## Pack-Hinweise
 
@@ -38,7 +43,11 @@ Updates von R4g3D.
 
 ## Bezug & Installation
 
-Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder <span class="ul-build-tag ul-build-c">c</span>-Build hinzuzufügen, das Extra-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

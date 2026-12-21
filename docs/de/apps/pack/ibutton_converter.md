@@ -17,6 +17,8 @@ original: ["https://github.com/Leptopt1los/ibutton_converter", "https://github.c
 
 Konverter von Cyfral und Metakom zu Dallas.
 
+![iButton Converter-Screenshot auf dem Flipper Zero](/pack/screens/ibutton_converter.png)
+
 | | |
 |---|---|
 | **Pack** | Base-Pack |
@@ -34,7 +36,11 @@ Konverter von Cyfral und Metakom zu Dallas.
 
 ## Bezug & Installation
 
-Im Standard-Build und im e-Build von Unleashed vorinstalliert. Zur separaten Installation das Base-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im **Standard**-Build und im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Zur separaten Installation das Base-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

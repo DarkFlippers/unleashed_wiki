@@ -17,6 +17,8 @@ original: ["https://github.com/nostrumuva/secret_toggle.git", "https://github.co
 
 Головоломка з перемиканням квадратів.
 
+![Скриншот Secret Toggle на Flipper Zero](/pack/screens/secret_toggle.png)
+
 | | |
 |---|---|
 | **Пакет** | Extra Pack |
@@ -27,13 +29,19 @@ original: ["https://github.com/nostrumuva/secret_toggle.git", "https://github.co
 
 ## Як користуватися
 
-- Відкрийте `Apps → Games → Secret Toggle`, щоб запустити головоломку з перемиканням квадратів.
-- Пересувайтеся сіткою хрестовиною та натискайте `OK` для перемикання клітинок.
-- Натисніть `Back` для виходу.
+<p class="ul-pack-manual-src">Коротку інструкцію складено за <a href="https://github.com/nostrumuva/secret_toggle.git" target="_blank" rel="noopener">оригінальною документацією</a>.</p>
+
+- Відкрийте `Apps → Games → Secret Toggle`, щоб почати 10-рівневу головоломку з перемикання клітинок.
+- Переміщуйтеся полем хрестовиною й натискайте `OK`, щоб перемкнути клітинку (деякі клітинки пов'язані між собою).
+- Зробіть усі клітинки світлими, щоб пройти рівень, і здолайте 10-й рівень для перемоги; натисніть `Back` для виходу.
 
 ## Як отримати
 
-Попередньо встановлено у збірці Unleashed e. Щоб додати до стандартної збірки або збірки c, завантажте пакет Extra із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у збірці Unleashed <span class="ul-build-tag ul-build-e">e</span>. Щоб додати до **стандартної** збірки або збірки <span class="ul-build-tag ul-build-c">c</span>, завантажте пакет Extra із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

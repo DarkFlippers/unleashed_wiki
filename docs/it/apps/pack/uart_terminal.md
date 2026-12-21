@@ -31,9 +31,11 @@ Controlla vari dispositivi tramite l'interfaccia UART di Flipper Zero.
 
 ## Come usarla
 
-- Collega il dispositivo seriale alla UART di Flipper (`TX 13` / `RX 14` o la coppia di pin UART alternativa) e a `GND`.
-- Apri `Apps → GPIO → UART → UART Terminal`, scegli baud rate e pin UART e leggi i dati in tempo reale in modalità testo o esadecimale.
-- Trasmetti comandi di testo, comandi AT, comandi rapidi o pacchetti binari esadecimali grezzi direttamente dal terminale.
+<p class="ul-pack-manual-src">Note d'uso riassunte dalla <a href="https://github.com/cool4uma/UART_Terminal/tree/main" target="_blank" rel="noopener">documentazione originale</a>.</p>
+
+- Collega la UART incrociata: Flipper `pin 13` (`TX`) → `RX` dispositivo, `pin 14` (`RX`) → `TX` dispositivo e `pin 8`/`18` (`GND`) → `GND` (evita di collegare a caldo l'alimentazione da `3V3` `pin 9`).
+- Apri `Apps → GPIO → UART → UART Terminal`, configura baud rate e pin UART e monitora i log in ingresso in modalità testo o esadecimale.
+- Invia comandi di testo, AT, rapidi o esadecimali grezzi tramite la tastiera console integrata (tieni premuti i tasti per simboli extra).
 
 ## Note del pacchetto
 
@@ -41,7 +43,11 @@ Nuova modalità e altri miglioramenti di @rnadyrshin.
 
 ## Come ottenerla
 
-Preinstallata nella build predefinita di Unleashed e nella build e. Per installarla separatamente, scarica il pacchetto Base dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build **predefinita** di Unleashed e nella build <span class="ul-build-tag ul-build-e">e</span>. Per installarla separatamente, scarica il pacchetto Base dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

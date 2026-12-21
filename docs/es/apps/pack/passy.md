@@ -17,6 +17,8 @@ original: ["https://github.com/bettse/passy", "https://github.com/xMasterX/all-t
 
 Lee pasaportes electrónicos y documentos de viaje eMRTD por NFC mediante autenticación BAC.
 
+![Captura de pantalla de Passport Reader en Flipper Zero](/pack/screens/passy.png)
+
 | | |
 |---|---|
 | **Paquete** | Paquete Extra |
@@ -28,12 +30,19 @@ Lee pasaportes electrónicos y documentos de viaje eMRTD por NFC mediante autent
 
 ## Cómo usarla
 
-- Abre `Apps → NFC → Passport Reader` e introduce los datos de autenticación BAC requeridos de tu documento de viaje.
-- Apoya la parte trasera del Flipper Zero plana contra el pasaporte electrónico o chip eMRTD para autenticarlo y leerlo por NFC.
+<p class="ul-pack-manual-src">Instrucciones resumidas de la <a href="https://github.com/bettse/passy" target="_blank" rel="noopener">documentación original</a>.</p>
+
+- Abre `Apps → NFC → Passport Reader` e introduce las credenciales MRZ BAC del pasaporte: número de pasaporte, fecha de nacimiento y fecha de caducidad.
+- Apoya la parte trasera del Flipper Zero plana sobre el chip NFC del pasaporte electrónico / eMRTD para autenticar y leer sus datos.
+- Activa el modo `Debug` del Flipper para desbloquear el menú oculto `Advanced` e inspeccionar grupos de datos (DG) adicionales.
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación e de Unleashed. Para añadirla a una compilación estándar o c, descarga el paquete Extra desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación <span class="ul-build-tag ul-build-e">e</span> de Unleashed. Para añadirla a una compilación **estándar** o <span class="ul-build-tag ul-build-c">c</span>, descarga el paquete Extra desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

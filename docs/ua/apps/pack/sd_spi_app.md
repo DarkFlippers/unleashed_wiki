@@ -17,6 +17,8 @@ original: ["https://github.com/Gl1tchub/Flipperzero-SD-SPI", "https://github.com
 
 Керування блокуванням SD-карт через SPI.
 
+![Скриншот SD SPI на Flipper Zero](/pack/screens/sd_spi_app.png)
+
 | | |
 |---|---|
 | **Пакет** | Extra Pack |
@@ -27,13 +29,20 @@ original: ["https://github.com/Gl1tchub/Flipperzero-SD-SPI", "https://github.com
 
 ## Як користуватися
 
-- Підключіть зовнішній адаптер SD-карти до SPI Flipper (`A7` MOSI, `A6` MISO, `B3` SCK, `A4` CS).
-- Відкрийте `Apps → GPIO → SD SPI` і виконайте `SD Init` або `SD Status`, щоб перевірити підключену карту.
-- Задайте `Password` і запустіть `SD Lock`, `SD Unlock` або `SD Force Erase`; дані застосунку зберігаються у `/ext/apps_data/sdspi`.
+<p class="ul-pack-manual-src">Коротку інструкцію складено за <a href="https://github.com/Gl1tchub/Flipperzero-SD-SPI" target="_blank" rel="noopener">оригінальною документацією</a>.</p>
+
+- Підключіть зовнішній модуль SD-карти до SPI Flipper: `9/3.3V`→`+3.3V`, `8/GND`→`GND`, `2/A7`→MOSI, `3/A6`→MISO, `4/A4`→CS, `5/B3`→SCK.
+- Відкрийте `Apps → GPIO → SD SPI` і запускайте `SD Init` щоразу при підключенні карти; переконайтеся, що `R1` показує `NO ERROR` у `SD Status` перед виконанням команд CMD42.
+- Задайте `Password` і виконайте `SD Lock` або `SD Unlock`; `SD Force Erase` скидає невідомий пароль, але безповоротно стирає всі дані на карті.
+- Після першого збереження пароль записується в `/ext/apps_data/sdspi/pwd.txt`, який можна редагувати зовні для використання символів, недоступних на клавіатурі Flipper.
 
 ## Як отримати
 
-Попередньо встановлено у збірці Unleashed e. Щоб додати до стандартної збірки або збірки c, завантажте пакет Extra із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у збірці Unleashed <span class="ul-build-tag ul-build-e">e</span>. Щоб додати до **стандартної** збірки або збірки <span class="ul-build-tag ul-build-c">c</span>, завантажте пакет Extra із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

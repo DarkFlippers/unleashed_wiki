@@ -17,6 +17,8 @@ original: ["https://github.com/bolknote/Flipper-Zero-Hangman-Game", "https://git
 
 Sub-GHz analizator frekvencija izdvojen iz Unleashed firmvera s podrškom za vanjske CC1101 module.
 
+![Snimka zaslona aplikacije Frequency Analyzer na Flipper Zero](/pack/screens/freq_analyzer_ext.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Extra |
@@ -34,7 +36,11 @@ Sub-GHz analizator frekvencija izdvojen iz Unleashed firmvera s podrškom za van
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

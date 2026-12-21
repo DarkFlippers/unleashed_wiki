@@ -17,6 +17,8 @@ original: ["https://github.com/bolknote/Flipper-Zero-Hangman-Game", "https://git
 
 Read dual-axis tilt and acceleration values from a Memsic Mx2125 thermal accelerometer connected to GPIO.
 
+![[Mx2125] Accelerometer screenshot on Flipper Zero](/pack/screens/memsic_2125.png)
+
 | | |
 |---|---|
 | **Pack** | Extra Pack |
@@ -33,7 +35,11 @@ Read dual-axis tilt and acceleration values from a Memsic Mx2125 thermal acceler
 
 ## How to get it
 
-Preinstalled in the Unleashed e build. To add it to a default or c build, download the Extra pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the Unleashed <span class="ul-build-tag ul-build-e">e</span> build. To add it to a **default** or <span class="ul-build-tag ul-build-c">c</span> build, download the Extra pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

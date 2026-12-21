@@ -17,6 +17,8 @@ original: ["https://github.com/OuinOuin74/nrf24tool", "https://github.com/xMaste
 
 Утиліта для роботи з nRF24L01.
 
+![Скриншот NRF24 Tool на Flipper Zero](/pack/screens/nrf24tool.png)
+
 | | |
 |---|---|
 | **Пакет** | Extra Pack |
@@ -29,13 +31,20 @@ original: ["https://github.com/OuinOuin74/nrf24tool", "https://github.com/xMaste
 
 ## Як користуватися
 
-- Підключіть модуль nRF24L01+ до SPI Flipper (`A7` MOSI, `A6` MISO, `B3` SCK, `A4` CS) і `B2` (пін 6).
-- Відкрийте `Apps → GPIO → NRF24 → NRF24 Tool` і виберіть `Reception`, `Emission`, `Sniffer` або `Bad Mouse`.
-- Списки адрес, налаштування та логи RX/TX зберігаються в `/ext/apps_data/nrf24tool/`; `Bad Mouse` використовує `.txt`-скрипти й `.kl`-розкладки з `/ext/badusb`.
+<p class="ul-pack-manual-src">Коротку інструкцію складено за <a href="https://github.com/OuinOuin74/nrf24tool" target="_blank" rel="noopener">оригінальною документацією</a>.</p>
+
+- Підключіть модуль nRF24L01+ до SPI Flipper (`A7` MOSI, `A6` MISO, `B3` SCK, `A4` CS) і `B2` (пін 6), а потім відкрийте `Apps → GPIO → NRF24 → NRF24 Tool`.
+- Використовуйте `Emission` (TX) для надсилання власних пакетів у hex, ASCII або пакетом із текстового файлу з логуванням, а `Reception` (RX) — для захоплення пакетів (`OK` перемикає відображення hex/ASCII).
+- Використовуйте `Sniffer` для пасивного виявлення та збереження адрес приймачів Unifying, а потім запускайте `Bad Mouse` для ін'єкції клавіатурних скриптів.
+- Списки адрес, налаштування та логи RX/TX зберігаються в `/ext/apps_data/nrf24tool/`; `Bad Mouse` використовує скрипти `.txt` і розкладки `.kl` із `/ext/badusb`.
 
 ## Як отримати
 
-Попередньо встановлено у збірці Unleashed e. Щоб додати до стандартної збірки або збірки c, завантажте пакет Extra із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у збірці Unleashed <span class="ul-build-tag ul-build-e">e</span>. Щоб додати до **стандартної** збірки або збірки <span class="ul-build-tag ul-build-c">c</span>, завантажте пакет Extra із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

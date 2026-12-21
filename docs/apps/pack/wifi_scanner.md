@@ -17,6 +17,8 @@ original: ["https://github.com/SequoiaSan/FlipperZero-WiFi-Scanner_Module", "htt
 
 WiFi scanner module interface, based on ESP8266.
 
+![[WiFi] Scanner screenshot on Flipper Zero](/pack/screens/wifi_scanner.png)
+
 | | |
 |---|---|
 | **Pack** | Base Pack |
@@ -29,8 +31,12 @@ WiFi scanner module interface, based on ESP8266.
 
 ## How to use
 
-- Attach a compatible ESP8266 WiFi scanner module via UART (`TX 13` / `RX 14`) and `5V` GPIO (pin 1).
-- Open `Apps → GPIO → ESP32 → [WiFi] Scanner` to scan and display nearby wireless networks.
+<p class="ul-pack-manual-src">Usage notes distilled from the <a href="https://github.com/SequoiaSan/FlipperZero-WiFi-Scanner_Module" target="_blank" rel="noopener">upstream documentation</a>.</p>
+
+- Attach an ESP8266 (e.g., Wemos D1 Mini, preferred) or ESP32 flashed with WiFi Scanner firmware via UART (`TX` pin 13 / `RX` pin 14) and `5V` (`pin 1`).
+- Open `Apps → GPIO → ESP32 → [WiFi] Scanner` and use `Up`/`Down` on the scan list to browse nearby access points.
+- Short-press `OK` to enter monitor mode for locating a specific AP, hold `OK` to rescan, or press `Back` to exit.
+- In monitor mode, hold `OK` to rescan, short-press `Back` to return to the scan list, or hold `Back` to exit.
 
 ## Detailed guide
 
@@ -38,7 +44,11 @@ WiFi scanner module interface, based on ESP8266.
 
 ## How to get it
 
-Preinstalled in the default Unleashed build and the e build. To install separately, download the Base pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the **default** Unleashed build and the <span class="ul-build-tag ul-build-e">e</span> build. To install separately, download the Base pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

@@ -17,6 +17,8 @@ original: ["https://github.com/mrq1911/pwnpal", "https://github.com/xMasterX/all
 
 Un pwnagotchi completo en tu Flipper + ESP32: entabla amistad con otros pwnagotchis por pwngrid, captura handshakes WPA/WPA2 y PMKIDs, descubre SSIDs ocultos, realiza wardriving con GPS y desarrolla su propia personalidad. Solo para uso autorizado; captura y deauth vienen desactivados tras una confirmación de consentimiento.
 
+![Captura de pantalla de Pwnpal en Flipper Zero](/pack/screens/pwnpal.png)
+
 | | |
 |---|---|
 | **Paquete** | Paquete Extra |
@@ -29,9 +31,12 @@ Un pwnagotchi completo en tu Flipper + ESP32: entabla amistad con otros pwnagotc
 
 ## Cómo usarla
 
-- Conecta una placa ESP32 compatible por UART (`TX` 13 / `RX` 14) y 5V (pin 1).
-- Abre `Apps → GPIO → ESP32 → Pwnpal` para escanear puntos de acceso, interactuar con nodos pwngrid y registrar sesiones de wardriving con GPS.
-- La captura de handshakes/PMKID y el deauth permanecen desactivados tras un aviso de consentimiento (solo uso autorizado); los `.pcap` y registros CSV se guardan en `/ext/apps_data/pwnpal/`.
+<p class="ul-pack-manual-src">Instrucciones resumidas de la <a href="https://github.com/mrq1911/pwnpal" target="_blank" rel="noopener">documentación original</a>.</p>
+
+- Conecta una placa Wi-Fi ESP32 flasheada con el fork Marauder de pwnpal (p. ej. Feberis Pro o ESP32/S2/S3 compatible) por UART (`TX` 13 / `RX` 14) y `5V` (pin 1).
+- Abre `Apps → GPIO → ESP32 → Pwnpal` para emitir/rastrear pares pwngrid, explorar APs con barras de señal y QR de mapa, y elegir los modos `Wardrive` (solo PMKID), `Roam`, `Siege` o `Auto`.
+- La asociación voluntaria (PMKID), deauth dirigido (handshakes) y revelado de ESSID ocultos requieren confirmación previa (solo uso autorizado); activa el ciclo de trabajo de ahorro de batería si hace falta.
+- Las capturas se guardan en `/ext/apps_data/pwnpal/` como archivos `.pcap` por BSSID (listos para hashcat `-m 22000`) y registros GPS `wardrive.csv` compatibles con WiGLE.
 
 ## Notas del paquete
 
@@ -39,7 +44,11 @@ Un pwnagotchi completo en Flipper + ESP32: entabla amistad con otros pwnagotchis
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación e de Unleashed. Para añadirla a una compilación estándar o c, descarga el paquete Extra desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación <span class="ul-build-tag ul-build-e">e</span> de Unleashed. Para añadirla a una compilación **estándar** o <span class="ul-build-tag ul-build-c">c</span>, descarga el paquete Extra desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

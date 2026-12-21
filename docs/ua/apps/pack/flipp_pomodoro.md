@@ -31,12 +31,19 @@ original: ["https://github.com/Th3Un1q3/flipp_pomodoro", "https://github.com/xMa
 
 ## Як користуватися
 
-- Відкрийте `Apps → Tools → Timers → Flipp Pomodoro`, щоб працювати за таймером інтервалів фокусування та відпочинку.
-- Керуйте запуском і переходом між етапами за підказками на екрані; налаштування зберігаються в `/ext/apps_data/flipp_pomodoro/flipp_pomodoro.conf`.
+<p class="ul-pack-manual-src">Коротку інструкцію складено за <a href="https://github.com/Th3Un1q3/flipp_pomodoro" target="_blank" rel="noopener">оригінальною документацією</a>.</p>
+
+- Відкрийте `Apps → Tools → Timers → Flipp Pomodoro`, щоб запускати таймери інтервалів `Focus` і `Rest` (короткі та довгі перерви) з керуванням на екрані.
+- Налаштуйте тривалість фокусу, короткої та довгої перерв і режим сповіщень (`Buzz Mode`) у меню параметрів; вхід у налаштування ставить активний таймер на паузу.
+- Параметри автоматично зберігаються у `/ext/apps_data/flipp_pomodoro/flipp_pomodoro.conf` і завантажуються після перезапуску, або вийдіть із налаштувань без збереження, щоб скасувати зміни.
 
 ## Як отримати
 
-Попередньо встановлено у збірці Unleashed e. Щоб додати до стандартної збірки або збірки c, завантажте пакет Extra із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у збірці Unleashed <span class="ul-build-tag ul-build-e">e</span>. Щоб додати до **стандартної** збірки або збірки <span class="ul-build-tag ul-build-c">c</span>, завантажте пакет Extra із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

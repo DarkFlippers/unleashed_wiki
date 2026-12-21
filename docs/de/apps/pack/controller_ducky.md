@@ -28,8 +28,12 @@ Controller Ducky verwandelt deinen Flipper Zero in einen USB-Gamecontroller mit 
 
 ## Verwendung
 
-- Lege `.txt`-Ducky-Gameplay-Skripte in `/ext/apps_data/controller_ducky/scripts` ab, verbinde den Flipper per USB und öffne `Apps → USB → Controller Ducky`.
-- Wähle einen Controller-Modus (Switch Pro, DualSense oder Xbox/XInput), um Live-Eingaben zu senden oder automatisierte Skripte auszuführen.
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/eric-m-holub/controller-ducky" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Lege Ducky-Gameplay-`.txt`-Skripte in `/ext/apps_data/controller_ducky/scripts` ab, öffne `Apps → USB → Controller Ducky` und wähle `Switch Pro`, `DualSense (PS5)` oder `Xbox`.
+- Verbinde den Flipper per USB mit Konsole oder PC (getestet inkl. Switch 2), warte auf die Host-Erkennung und wähle `Controller Mode`, `Ducky Mode` oder `Switch Controller`.
+- Halte im `Controller Mode` `OK` gedrückt, um durch 6 Tastenlayouts zu wechseln, während die Live-Controller-Grafik die gesendeten Eingaben anzeigt.
+- `Switch Controller`, `Back` im Haupt-/Verbindungsbildschirm oder Abziehen (`Connection Lost`) beendet die Emulation und stellt den normalen Flipper-USB-Modus wieder her.
 
 ## Pack-Hinweise
 
@@ -37,7 +41,11 @@ Kabelgebundener USB-Gamecontroller-Emulator (Switch Pro, DualSense, Xbox/XInput)
 
 ## Bezug & Installation
 
-Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder <span class="ul-build-tag ul-build-c">c</span>-Build hinzuzufügen, das Extra-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

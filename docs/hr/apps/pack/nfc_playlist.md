@@ -17,6 +17,8 @@ original: ["https://github.com/acegoal07/FlipperZero_NFC_Playlist/tree/main", "h
 
 Alat za uzastopno pokretanje popisa NFC kartica.
 
+![Snimka zaslona aplikacije NFC Playlist na Flipper Zero](/pack/screens/nfc_playlist.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Extra |
@@ -28,13 +30,20 @@ Alat za uzastopno pokretanje popisa NFC kartica.
 
 ## Kako koristiti
 
-- Otvorite `Apps → NFC → NFC Playlist`, odaberite `Create Playlist` ili `Edit playlist` i dodajte `.nfc` kopije iz `/ext/nfc/` na `.txt` popis.
-- Koristite `Move Item` i `Remove Line` za uređivanje stavki, zatim odaberite `Select playlist` za automatski prolazak kroz svaku karticu.
-- Prilagodite `Emulate time`, `Delay time` i `LED Indicator` u `Settings`; popisi se spremaju u `/ext/apps_data/nfc_playlist/playlists`.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/acegoal07/FlipperZero_NFC_Playlist/tree/main" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Otvorite `Apps → NFC → NFC Playlist` i koristite `Create Playlist`, `Edit playlist`, `Rename` ili `Delete` (`Add`/`Remove`/`Move` stavke) za upravljanje popisima.
+- Datoteke popisa `.txt` navode po jednu `.nfc` putanju u svakom retku (npr. `/ext/nfc/link.nfc`) u `/ext/apps_data/nfc_playlist/playlists` (ili drugoj mapi na SD kartici).
+- Odaberite `Select playlist` za automatsko kruženje i emuliranje svake `.nfc` kartice.
+- Konfigurirajte `Emulate time`, `Delay time`, `LED indicator`, `Skip errors`, `Loop`, `Time controls` i `User controls` (ručno preskakanje/vraćanje) u `Settings`, zatim pokrenite `Save settings`.
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

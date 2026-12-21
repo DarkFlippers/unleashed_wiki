@@ -17,6 +17,8 @@ original: ["https://github.com/arha/flipper-dcf77", "https://github.com/xMasterX
 
 Лабораторія емуляції радіогодинників із підтримкою DCF77, MSF, WWVB, JJY та інших стандартів, а також розширеним налагодженням.
 
+![Скриншот DCF77 Transmitter на Flipper Zero](/pack/screens/dcf77.png)
+
 | | |
 |---|---|
 | **Пакет** | Extra Pack |
@@ -29,13 +31,20 @@ original: ["https://github.com/arha/flipper-dcf77", "https://github.com/xMasterX
 
 ## Як користуватися
 
-- Відкрийте `Apps → Tools → Clocks → DCF77 Transmitter`, виберіть сигнал часу (`DCF77`, `WWVB`, `MSF`, `JJY`, `BPC`, `BSF` або `HBG`) у `Signal & LF` і натисніть `Start`.
-- У `Advanced` налаштуйте `Time warp` (пауза, зворотний хід або масштабування швидкості часу), `Tx Ratio` чи власну НЧ-частоту (`20–200 kHz`).
-- Увімкніть виходи `SubGHz` або `Debug` (налаштовуваний GPIO baseband/RF, LED, зумер); налаштування зберігаються у `/ext/apps_data/dcf77`.
+<p class="ul-pack-manual-src">Коротку інструкцію складено за <a href="https://github.com/arha/flipper-dcf77" target="_blank" rel="noopener">оригінальною документацією</a>.</p>
+
+- Відкрийте `Apps → Tools → Clocks → DCF77 Transmitter`, виберіть протокол (`DCF77`, `WWVB`, `MSF`, `JJY`, `BPC`, `BSF` або `HBG`) у `Signal & LF` і натисніть `Start`.
+- Використовуйте `Advanced` для `Time warp` (пауза, реверс або масштабування хвилин за реальну секунду), `Tx Ratio` (`x/y` кадрів для імітації слабкого прийому) або власної LF-частоти (`20–200 kHz`).
+- Внутрішня дальність LF на `77.5 kHz` дуже мала; спробуйте `125 kHz` (резонансна частота Flipper) впритул до годинника або підключіть налаштований феритовий стрижень/транзисторний драйвер до RF-виходу GPIO.
+- Увімкніть виходи `SubGHz` (чутно на портативному радіо) або `Debug` (налаштовуваний GPIO baseband/RF, світлодіод, зумер); параметри зберігаються у `/ext/apps_data/dcf77`.
 
 ## Як отримати
 
-Попередньо встановлено у збірці Unleashed e. Щоб додати до стандартної збірки або збірки c, завантажте пакет Extra із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у збірці Unleashed <span class="ul-build-tag ul-build-e">e</span>. Щоб додати до **стандартної** збірки або збірки <span class="ul-build-tag ul-build-c">c</span>, завантажте пакет Extra із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

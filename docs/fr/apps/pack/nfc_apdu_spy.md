@@ -17,6 +17,8 @@ original: ["https://github.com/Menrix/NFC_Apdu_Spy", "https://github.com/xMaster
 
 Émule un badge ISO14443-4A et journalise tous les APDU envoyés par un téléphone.
 
+![Capture d'écran de NFC Apdu Spy sur Flipper Zero](/pack/screens/nfc_apdu_spy.png)
+
 | | |
 |---|---|
 | **Pack** | Pack Extra |
@@ -28,9 +30,12 @@ original: ["https://github.com/Menrix/NFC_Apdu_Spy", "https://github.com/xMaster
 
 ## Utilisation
 
-- Ouvrez `Apps → NFC → NFC Apdu Spy` pour émuler un badge ISO14443-4A / ISO-DEP.
-- Choisissez ou modifiez un profil `.txt` dans `/ext/apps_data/nfc_apdu_spy/profiles`, puis présentez le Flipper à un téléphone ou un lecteur.
-- Observez les APDU et réponses en direct à l'écran et consultez les journaux `.txt` enregistrés dans `/ext/apps_data/nfc_apdu_spy`.
+<p class="ul-pack-manual-src">Instructions résumées depuis la <a href="https://github.com/Menrix/NFC_Apdu_Spy" target="_blank" rel="noopener">documentation officielle du dépôt</a>.</p>
+
+- Ouvrez `Apps → NFC → NFC Apdu Spy`, choisissez un profil `.txt` dans `/ext/apps_data/nfc_apdu_spy/profiles` (ou faites `Scan` sur un vrai tag pour en créer un) et lancez l'espionnage.
+- Approchez un téléphone ou un lecteur du Flipper pour émuler le tag ISO14443-4A / ISO-DEP et voir en direct les APDU bidirectionnels et réponses ; enregistrez les journaux `.txt` horodatés dans `/ext/apps_data/nfc_apdu_spy` à la sortie.
+- Commandes : `Left`/`Right` ou appui long `OK` basculent la vue 1 bit/Niveaux de gris, `Back` arrête la capture (propose de sauvegarder) et appui long `OK` dans la liste des tags renomme ou supprime un profil.
+- Éditez les profils `.txt` avec `# Name`, `UID`, `ATQA`, `SAK`, `ATS` et des règles `<APDU> <reply>` (utilisez `*` comme réponse par défaut générique).
 
 ## Notes du pack
 
@@ -38,7 +43,11 @@ original: ["https://github.com/Menrix/NFC_Apdu_Spy", "https://github.com/xMaster
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed e. Pour l'ajouter à un build par défaut ou c, téléchargez le pack Extra depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed <span class="ul-build-tag ul-build-e">e</span>. Pour l'ajouter à un build **par défaut** ou <span class="ul-build-tag ul-build-c">c</span>, téléchargez le pack Extra depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

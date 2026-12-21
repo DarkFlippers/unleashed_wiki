@@ -17,6 +17,8 @@ original: ["https://github.com/TheProductAgency/flipper-ai-composer", "https://g
 
 Мініатюрна нейромережа, що складає нові мелодії прямо на Flipper.
 
+![Скриншот AI Composer на Flipper Zero](/pack/screens/ai_composer.png)
+
 | | |
 |---|---|
 | **Пакет** | Extra Pack |
@@ -28,9 +30,12 @@ original: ["https://github.com/TheProductAgency/flipper-ai-composer", "https://g
 
 ## Як користуватися
 
-- Відкрийте `Apps → Media → AI Composer`, щоб генерувати нові мелодії прямо на пристрої за допомогою нейромережі.
-- Вибирайте або поєднуйте вісім вбудованих стилів і спостерігайте за відтворенням нот на інтерактивному piano roll.
-- Зберігайте згенеровані мелодії як `.fmf`-файли у `/ext/apps_data/ai_composer`.
+<p class="ul-pack-manual-src">Коротку інструкцію складено за <a href="https://github.com/TheProductAgency/flipper-ai-composer" target="_blank" rel="noopener">оригінальною документацією</a>.</p>
+
+- Відкрийте `Apps → Media → AI Composer`, щоб генерувати оригінальні 8-тактові мелодії прямо на пристрої за допомогою динаміка, світлодіода й екрана Flipper (зовнішнє обладнання не потрібне).
+- Виберіть або змішайте у відсотках будь-які два з 8 стилів (`Chiptune`, `Blues`, `Classical`, `Folk`, `Game`, `Phonk`, `Hip-Hop`, `Jazz`), а також 5 рівнів креативності, фіксовану/випадкову тональність і гучність.
+- Спостерігайте за створенням нот на 128-піксельному piano roll (1 піксель на шістнадцяту ноту), а потім відтворюйте композицію з рухомим курсором і миготінням світлодіода на кожному такті.
+- Зберігайте мелодії як файли `.fmf` у `/ext/apps_data/ai_composer` для відтворення у вбудованому Music Player.
 
 ## Примітки пакету
 
@@ -38,7 +43,11 @@ original: ["https://github.com/TheProductAgency/flipper-ai-composer", "https://g
 
 ## Як отримати
 
-Попередньо встановлено у збірці Unleashed e. Щоб додати до стандартної збірки або збірки c, завантажте пакет Extra із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у збірці Unleashed <span class="ul-build-tag ul-build-e">e</span>. Щоб додати до **стандартної** збірки або збірки <span class="ul-build-tag ul-build-c">c</span>, завантажте пакет Extra із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

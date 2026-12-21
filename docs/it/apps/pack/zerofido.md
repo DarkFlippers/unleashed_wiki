@@ -27,12 +27,20 @@ Implementazione di chiave di sicurezza FIDO2 / WebAuthn per l'autenticazione sen
 
 ## Come usarla
 
-- Collega Flipper Zero al computer via USB, poi apri `Apps → Tools → ZeroFIDO`.
-- Registrati o accedi a un sito FIDO2 / WebAuthn e conferma la presenza utente su Flipper Zero quando richiesto.
+<p class="ul-pack-manual-src">Note d'uso riassunte dalla <a href="https://github.com/MinorGlitch/zerofido" target="_blank" rel="noopener">documentazione originale</a>.</p>
+
+- Collega Flipper Zero via USB (o avvicinalo via NFC dove supportato) e apri `Apps → Tools → ZeroFIDO`.
+- Registrati o accedi su siti FIDO2/WebAuthn o U2F legacy e approva le richieste di presenza utente direttamente sullo schermo di Flipper.
+- Gestisci `ClientPIN`, passkey rilevabili salvate (visualizza dettagli o elimina), impostazioni e reset del dispositivo dall'app.
+- Attenzione: ZeroFIDO è sperimentale — mantieni sempre metodi di accesso di backup per i tuoi account.
 
 ## Come ottenerla
 
-Preinstallata nella build e di Unleashed. Per aggiungerla a una build predefinita o c, scarica il pacchetto Extra dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build <span class="ul-build-tag ul-build-e">e</span> di Unleashed. Per aggiungerla a una build **predefinita** o <span class="ul-build-tag ul-build-c">c</span>, scarica il pacchetto Extra dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

@@ -17,6 +17,8 @@ original: ["https://github.com/sokogen/flipperzero-htw-ac-remote", "https://gith
 
 Infrarot-Fernbedienung für HTW-Klimaanlagen.
 
+![HTW-Screenshot auf dem Flipper Zero](/pack/screens/htw_ac_remote.png)
+
 | | |
 |---|---|
 | **Pack** | Extra-Pack |
@@ -29,13 +31,20 @@ Infrarot-Fernbedienung für HTW-Klimaanlagen.
 
 ## Verwendung
 
-- Öffne `Apps → Infrared → ACs → HTW` und richte die IR-LED des Flippers auf eine HTW-Klimaanlage.
-- Passe Einstellungen mit Steuerkreuz und `OK` an und sende IR-Befehle.
-- Der Zustand der Fernbedienung wird automatisch in `/ext/apps_data/htw_ac_remote/state.txt` gespeichert.
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/sokogen/flipperzero-htw-ac-remote" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Öffne `Apps → Infrared → ACs → HTW` (vertikales Layout) und richte die Flipper-IR-LED auf eine HTW-Klimaanlage.
+- Navigiere Zeilen mit `Up`/`Down`, Tasten innerhalb einer Zeile mit `Left`/`Right`, aktiviere/wähle mit `OK` und kehre mit `Back` zurück oder beende.
+- Stelle `Mode` (`Off`/`Cool`/`Auto`/`Dry`/`Heat`/`Fan`), `Fan` (`Auto`/`Low`/`Med`/`High`), Temperatur (`17–30°C` per `-`/`+`) und Optionen (`Swing`, `Turbo`, `Fresh`, `LED`, `Clean`) ein.
+- Nutze `Timer` (`Left`/`Right` für `0.5h`–`24h`, `OK` zum Senden) für automatisches Ein-/Ausschalten und aktiviere `Save state` unter `Setup` zum Speichern in `/ext/apps_data/htw_ac_remote/state.txt`.
 
 ## Bezug & Installation
 
-Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder <span class="ul-build-tag ul-build-c">c</span>-Build hinzuzufügen, das Extra-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

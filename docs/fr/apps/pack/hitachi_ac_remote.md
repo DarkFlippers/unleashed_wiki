@@ -17,6 +17,8 @@ original: ["https://github.com/dogtopus/flipperzero-hitachi-ac-remote", "https:/
 
 Télécommande pour climatiseur Hitachi.
 
+![Capture d'écran de Hitachi sur Flipper Zero](/pack/screens/hitachi_ac_remote.png)
+
 | | |
 |---|---|
 | **Pack** | Pack Extra |
@@ -29,13 +31,19 @@ Télécommande pour climatiseur Hitachi.
 
 ## Utilisation
 
-- Ouvrez `Apps → Infrared → ACs → Hitachi` et pointez la LED IR du Flipper vers un climatiseur Hitachi.
-- Utilisez le D-pad et `OK` pour envoyer des commandes, ou configurez `Side`, `Timer step`, `Allow auto` et `Reset settings`.
-- Les préférences sont enregistrées dans `/ext/apps_data/hitachi_ac_remote/settings.txt`.
+<p class="ul-pack-manual-src">Instructions résumées depuis la <a href="https://github.com/dogtopus/flipperzero-hitachi-ac-remote" target="_blank" rel="noopener">documentation officielle du dépôt</a>.</p>
+
+- Ouvrez `Apps → Infrared → ACs → Hitachi` et pointez la LED IR du Flipper vers un climatiseur Hitachi utilisant un protocole série `PC-LHxx` (série `PC-LH3` et variantes `PC-LH6Q`).
+- Utilisez le D-pad et `OK` pour envoyer des commandes ou configurer `Side`, `Timer step`, `Allow auto` et `Reset settings`.
+- Les préférences sont enregistrées automatiquement dans `/ext/apps_data/hitachi_ac_remote/settings.txt`.
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed e. Pour l'ajouter à un build par défaut ou c, téléchargez le pack Extra depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed <span class="ul-build-tag ul-build-e">e</span>. Pour l'ajouter à un build **par défaut** ou <span class="ul-build-tag ul-build-c">c</span>, téléchargez le pack Extra depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

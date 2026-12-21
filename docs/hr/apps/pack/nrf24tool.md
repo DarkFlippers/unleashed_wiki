@@ -17,6 +17,8 @@ original: ["https://github.com/OuinOuin74/nrf24tool", "https://github.com/xMaste
 
 Pomoćna aplikacija za nRF24L01+.
 
+![Snimka zaslona aplikacije NRF24 Tool na Flipper Zero](/pack/screens/nrf24tool.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Extra |
@@ -29,13 +31,20 @@ Pomoćna aplikacija za nRF24L01+.
 
 ## Kako koristiti
 
-- Spojite modul nRF24L01+ na Flipper SPI (`A7` MOSI, `A6` MISO, `B3` SCK, `A4` CS) i `B2` (pin 6).
-- Otvorite `Apps → GPIO → NRF24 → NRF24 Tool` i odaberite `Reception`, `Emission`, `Sniffer` ili `Bad Mouse`.
-- Popisi adresa, postavke i RX/TX zapisi nalaze se u `/ext/apps_data/nrf24tool/`; `Bad Mouse` koristi `.txt` skripte i `.kl` rasporede iz `/ext/badusb`.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/OuinOuin74/nrf24tool" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Spojite modul nRF24L01+ na Flipper SPI (`A7` MOSI, `A6` MISO, `B3` SCK, `A4` CS) i `B2` (pin 6), zatim otvorite `Apps → GPIO → NRF24 → NRF24 Tool`.
+- Koristite `Emission` (TX) za slanje prilagođenih paketa u heksadecimalnom, ASCII ili serijskom obliku iz tekstualne datoteke uz zapisivanje, te `Reception` (RX) za hvatanje paketa (`OK` prebacuje hex/ASCII prikaz).
+- Koristite `Sniffer` za pasivno otkrivanje i spremanje adresa Unifying prijamnika, zatim pokrenite `Bad Mouse` za ubrizgavanje tipkovničkih skripti.
+- Popisi adresa, postavke i RX/TX zapisi spremaju se u `/ext/apps_data/nrf24tool/`; `Bad Mouse` koristi `.txt` skripte i `.kl` rasporede iz `/ext/badusb`.
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

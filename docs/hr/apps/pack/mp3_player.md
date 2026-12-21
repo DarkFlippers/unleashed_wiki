@@ -17,6 +17,8 @@ original: ["https://github.com/coolshrimp/flipperzero-mp3-player", "https://gith
 
 Reproducirajte MP3 datoteke putem ugrađenog zvučnika, I2S pojačala MAX98357A ili filtriranog pojačala PAM8403.
 
+![Snimka zaslona aplikacije MP3 Player na Flipper Zero](/pack/screens/mp3_player.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Extra |
@@ -28,13 +30,20 @@ Reproducirajte MP3 datoteke putem ugrađenog zvučnika, I2S pojačala MAX98357A 
 
 ## Kako koristiti
 
-- Kopirajte MP3 datoteke u `/ext/music` na SD kartici, zatim otvorite `Apps → Media → Players → MP3 Player`.
-- Reproducirajte zapise putem ugrađenog zvučnika, I2S pojačala MAX98357A ili filtriranog PAM8403.
-- Spojite vanjski audio hardver na GPIO `A4`/`A6`/`A7`/`B3` i 5V (`pin 1`); postavke se spremaju u `/ext/apps_data/mp3_player`.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/coolshrimp/flipperzero-mp3-player" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Postavite MP3 datoteke u `/ext/music` (ili odaberite drugu mapu putem ugrađenog birača mapa) i otvorite `Apps → Media → Players → MP3 Player`.
+- Odaberite jedan izlaz odjednom (`Internal`, `MAX98357A` ili `PAM8403`) uz postavke glasnoće, ponavljanja i pregled pinova u aplikaciji; postavke se spremaju u `/ext/apps_data/mp3_player`.
+- Spojite vanjski hardver na GPIO `A4`/`A6`/`A7`/`B3` i `5V` (pin 1); `PAM8403` daje 500 kHz PDM signal na `pin 3`/`PA6` i zahtijeva vanjski RC niskopropusni filtar.
+- Reprodukcija na unutarnjem piezo zvučniku vrlo je tiha i niske vjernosti zbog hardverskih ograničenja; za glasan i čist zvuk preporučuje se vanjsko I2S pojačalo `MAX98357A`.
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

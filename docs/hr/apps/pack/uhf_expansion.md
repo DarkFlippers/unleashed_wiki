@@ -17,6 +17,8 @@ original: ["https://github.com/mtoolstec/fz-uhf-expansion", "https://github.com/
 
 Čitač za inventuru UHF RFID oznaka putem GPIO UART sučelja.
 
+![Snimka zaslona aplikacije UHF Expansion na Flipper Zero](/pack/screens/uhf_expansion.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Extra |
@@ -29,9 +31,12 @@ original: ["https://github.com/mtoolstec/fz-uhf-expansion", "https://github.com/
 
 ## Kako koristiti
 
-- Spojite MTools UHF proširnu ploču na Flipper UART (`TX` 13 / `RX` 14) te upravljačke pinove `A7` (pin 2) i `C0` (pin 16).
-- Otvorite `Apps → GPIO → UHF → UHF Expansion` za inventurno skeniranje, filtriranje EPC-ova, čitanje/pisanje memorije oznaka i odabir regionalnih postavki (FCC, ETSI, CHN, prilagođeno).
-- Spremljene biblioteke oznaka čuvaju se u `/ext/apps_data/uhf_expansion/`.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/mtoolstec/fz-uhf-expansion" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Spojite MTools UHF proširenje putem USART-a (115200 bauda): `pin 13` (`TX`)→`RX`, `pin 14` (`RX`)→`TX`, `pin 16` (`C0`)→aktivno-niski `RST`, `3.3V`→`VCC`, `pin 18` (`GND`)→`GND`.
+- Otvorite `Apps → GPIO → UHF → UHF Expansion` za `Inventory Scan` (uključujući oznake bez EPC-a putem TID-a), `TID Decoder`, `EPC Fuzzing` i `EPC ASCII` (12-znakovni 96-bitni EPC uređivač).
+- Koristite `EPC Filter` za zvučni signal/prikaz ASCII podudaranja bez obzira na veličinu slova (`Back` uređuje filtar, `Right` prebacuje prikaz samo popisa) te selektivno čitajte/pišite EPC, TID ili User banke.
+- Konfigurirajte regionalne predloške (`FCC`, `ETSI`, `CHN`, prilagođeno) i RF snagu `0`–`20 dBm`; spremljene biblioteke oznaka nalaze se u `/ext/apps_data/uhf_expansion/`.
 
 ## Napomene paketa
 
@@ -39,7 +44,11 @@ Inventura UHF RFID oznaka, čitanje/pisanje memorije oznake, EPC filtriranje, re
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

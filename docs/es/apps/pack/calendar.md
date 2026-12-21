@@ -17,6 +17,8 @@ original: ["https://github.com/bolknote/Flipper-Zero-Hangman-Game", "https://git
 
 Visor sencillo de calendario mensual en Flipper Zero usando el reloj en tiempo real interno.
 
+![Captura de pantalla de Calendar en Flipper Zero](/pack/screens/calendar.png)
+
 | | |
 |---|---|
 | **Paquete** | Paquete Extra |
@@ -32,7 +34,11 @@ Visor sencillo de calendario mensual en Flipper Zero usando el reloj en tiempo r
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación e de Unleashed. Para añadirla a una compilación estándar o c, descarga el paquete Extra desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación <span class="ul-build-tag ul-build-e">e</span> de Unleashed. Para añadirla a una compilación **estándar** o <span class="ul-build-tag ul-build-c">c</span>, descarga el paquete Extra desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

@@ -17,6 +17,8 @@ original: ["https://github.com/serjantlk/MQ-3-Alcometer", "https://github.com/xM
 
 Éthylotest basé sur un capteur MQ-3 avec étalonnage dynamique du zéro et échelle de taux d'alcoolémie.
 
+![Capture d'écran de MQ-3 Alcometer sur Flipper Zero](/pack/screens/alcohol_sensor.png)
+
 | | |
 |---|---|
 | **Pack** | Pack Extra |
@@ -29,9 +31,13 @@ original: ["https://github.com/serjantlk/MQ-3-Alcometer", "https://github.com/xM
 
 ## Utilisation
 
-- Connectez un module capteur d'alcool MQ-3 externe au 5V (broche 1), GND et GPIO (`A7` broche 2 / `C3` broche 7) du Flipper.
-- Ouvrez `Apps → GPIO → Sensors → MQ-3 Alcometer`, laissez l'étalonnage dynamique du zéro se stabiliser et testez les mesures d'haleine sur l'échelle.
-- Les relevés sont enregistrés dans `/ext/apps_data/alcohol_sensor/measuring.log`.
+<p class="ul-pack-manual-src">Instructions résumées depuis la <a href="https://github.com/serjantlk/MQ-3-Alcometer" target="_blank" rel="noopener">documentation officielle du dépôt</a>.</p>
+
+- Câblez un module MQ-3 : `VCC` → broche 1 (`5V`), `GND` → broche 8 (`GND`), `HEATER` → `A7` (broche 2), `AOUT` → `C3` (broche 7, ADC ; utilisez un pont diviseur afin que `AOUT` ne dépasse jamais `2.048V`).
+- Ouvrez `Apps → GPIO → Sensors → MQ-3 Alcometer`, appuyez sur `OK` pour le préchauffage de 30 s avec mise à zéro automatique, puis rappuyez sur `OK` et soufflez pendant la mesure de 10 s.
+- Les résultats affichent la concentration maximale, une échelle d'intoxication à 5 niveaux (`Sober` à `Critical`) et le temps estimé avant retour à la sobriété ; le chauffage s'éteint automatiquement après 60 s d'inactivité.
+- Commandes : `OK` lance un nouveau test, `Back` revient/quitte, `Left` ouvre le journal de mesures (`Up`/`Down` défilent, `OK` efface après confirmation).
+- Les mesures sont ajoutées à `/ext/apps_data/alcohol_sensor/measuring.log` au format `DD.MM.YY HH:MM - X.XXX mg/l`.
 
 ## Notes du pack
 
@@ -39,7 +45,11 @@ original: ["https://github.com/serjantlk/MQ-3-Alcometer", "https://github.com/xM
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed e. Pour l'ajouter à un build par défaut ou c, téléchargez le pack Extra depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed <span class="ul-build-tag ul-build-e">e</span>. Pour l'ajouter à un build **par défaut** ou <span class="ul-build-tag ul-build-c">c</span>, téléchargez le pack Extra depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

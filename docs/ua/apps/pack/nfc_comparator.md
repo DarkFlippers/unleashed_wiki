@@ -17,6 +17,8 @@ original: ["https://github.com/acegoal07/FlipperZero_NFC_Comparator", "https://g
 
 Інструмент для перевірки відповідності фізичної NFC-картки збереженій цифровій копії.
 
+![Скриншот NFC Comparator на Flipper Zero](/pack/screens/nfc_comparator.png)
+
 | | |
 |---|---|
 | **Пакет** | Extra Pack |
@@ -28,13 +30,20 @@ original: ["https://github.com/acegoal07/FlipperZero_NFC_Comparator", "https://g
 
 ## Як користуватися
 
+<p class="ul-pack-manual-src">Коротку інструкцію складено за <a href="https://github.com/acegoal07/FlipperZero_NFC_Comparator" target="_blank" rel="noopener">оригінальною документацією</a>.</p>
+
 - Відкрийте `Apps → NFC → NFC Comparator` і виберіть `Compare Tools` або `Finder Tools`.
-- Через `Select NFC Card` виберіть збережений `.nfc`-файл із `/ext/nfc`, а потім запустіть `Start Physical` або `Start Digital` для пошуку збігу.
-- Увімкніть `Recursive Search` та інші опції в `Settings` під час сканування підтек у `/ext/nfc`.
+- Використовуйте `Select NFC Card`, щоб вибрати `.nfc`-файл із `/ext/nfc`, а потім запустіть `Start Physical` (перевіряє UID, довжину UID, протокол) або `Start Digital` (додатково порівнює дані NFC).
+- Використовуйте `Finder Tools`, щоб знайти відповідні збережені `.nfc`-файли для відсканованої фізичної карти або знайти цифрові дублікати (включно з частковими збігами з однаковим UID і >80% збігом даних).
+- Відкрийте `Settings`, щоб увімкнути або вимкнути `Recursive Search` (типово ввімкнено) для сканування підпапок у `/ext/nfc`.
 
 ## Як отримати
 
-Попередньо встановлено у збірці Unleashed e. Щоб додати до стандартної збірки або збірки c, завантажте пакет Extra із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у збірці Unleashed <span class="ul-build-tag ul-build-e">e</span>. Щоб додати до **стандартної** збірки або збірки <span class="ul-build-tag ul-build-c">c</span>, завантажте пакет Extra із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

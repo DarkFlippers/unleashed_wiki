@@ -17,6 +17,8 @@ original: ["https://github.com/xMasterX/all-the-plugins/tree/dev/base_pack/avr_i
 
 Aplikacija za programiranje (flashing) AVR mikrokontrolera.
 
+![Snimka zaslona aplikacije AVR Flasher na Flipper Zero](/pack/screens/avr_isp.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Base |
@@ -33,7 +35,11 @@ Aplikacija za programiranje (flashing) AVR mikrokontrolera.
 
 ## Kako preuzeti
 
-Predinstalirano u zadanoj Unleashed inačici i e inačici. Za zasebnu instalaciju preuzmite paket Base iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u **zadanoj** Unleashed inačici i <span class="ul-build-tag ul-build-e">e</span> inačici. Za zasebnu instalaciju preuzmite paket Base iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

@@ -17,6 +17,8 @@ original: ["https://github.com/Endika/flipper-nfc-stock", "https://github.com/xM
 
 Учёт и управление инвентарём с помощью NFC-меток.
 
+![Скриншот NFC Stock Manager на Flipper Zero](/pack/screens/nfc_stock_manager.png)
+
 | | |
 |---|---|
 | **Пак** | Extra-пак |
@@ -28,13 +30,20 @@ original: ["https://github.com/Endika/flipper-nfc-stock", "https://github.com/xM
 
 ## Как пользоваться
 
-- Откройте `Apps → NFC → NFC Stock Manager` и выберите `Scan tag`, чтобы добавлять или обновлять позиции на складе прикладыванием NFC-меток.
-- Откройте `Inventory` для `Edit` или `Delete` записей либо управляйте `.bin`-базами в `/ext/apps_data/nfc_stock_manager` через `New database` и `Switch existing`.
-- Используйте `Select warehouse` для сортировки по складам, `Export CSV` для выгрузки отчётов или `Reset stock to 0` / `Clear all inventory` для сброса.
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/Endika/flipper-nfc-stock" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
+- Откройте `Apps → NFC → NFC Stock Manager` и выберите `Scan tag`, чтобы открыть существующую позицию по UID (правка остатка, минимума и локации) или создать новую.
+- Откройте `Inventory` для просмотра, `Edit` или `Delete` позиций, либо используйте `Reset stock to 0` / `Clear all inventory` для сброса склада.
+- В `Settings → Select warehouse` доступны `New database`, `Switch existing` и `Rename current` для файлов `.bin` в `/ext/apps_data/nfc_stock_manager` (`default.bin`, `active_db.txt`).
+- Запустите `Settings → Export CSV` для экспорта активной базы склада в `.csv`.
 
 ## Как установить
 
-Предустановлено в сборке Unleashed e. Чтобы добавить в стандартную сборку или сборку c, скачайте Extra-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в сборке Unleashed <span class="ul-build-tag ul-build-e">e</span>. Чтобы добавить в **стандартную** сборку или сборку <span class="ul-build-tag ul-build-c">c</span>, скачайте Extra-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

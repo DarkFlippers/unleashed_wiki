@@ -17,6 +17,8 @@ original: ["https://github.com/Dmitry422/subghz_wardriving", "https://github.com
 
 Сбор и автосохранение Sub-GHz-сигналов с GPS-модулем (NMEA-UART) на базе наработок из Momentum FW (от @WillyJL).
 
+![Скриншот Sub-GHz WarDriving на Flipper Zero](/pack/screens/subghz_wardriving.png)
+
 | | |
 |---|---|
 | **Пак** | Base-пак |
@@ -33,7 +35,11 @@ original: ["https://github.com/Dmitry422/subghz_wardriving", "https://github.com
 
 ## Как установить
 
-Предустановлено в стандартной сборке Unleashed и сборке e. Для отдельной установки скачайте Base-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в **стандартной** сборке Unleashed и сборке <span class="ul-build-tag ul-build-e">e</span>. Для отдельной установки скачайте Base-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

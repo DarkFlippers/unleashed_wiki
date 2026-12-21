@@ -17,6 +17,8 @@ original: ["https://github.com/mrc19056/flipper-race-game", "https://github.com/
 
 3-lane racing game with power-ups, combos, and night mode.
 
+![Race Game screenshot on Flipper Zero](/pack/screens/race_game.png)
+
 | | |
 |---|---|
 | **Pack** | Extra Pack |
@@ -28,13 +30,20 @@ original: ["https://github.com/mrc19056/flipper-race-game", "https://github.com/
 
 ## How to use
 
-- Open `Apps → Games → Arcade → Race Game` to start a 3-lane race.
-- Use the D-pad and `OK` to switch lanes, collect power-ups, build combos, and handle night mode.
-- High scores are saved automatically to `/ext/apps_data/race_game/highscore.dat`.
+<p class="ul-pack-manual-src">Usage notes distilled from the <a href="https://github.com/mrc19056/flipper-race-game" target="_blank" rel="noopener">upstream documentation</a>.</p>
+
+- Open `Apps → Games → Arcade → Race Game` and use `Up`/`Down` and `OK` in the menu to toggle `SOUND`, `NIGHT` (inverted colors), and `EASY`/`NORMAL`/`HARD`, then choose `START`.
+- Press `Left`/`Right` to switch across 3 lanes, dodging motorcycles, sedans, and 2-lane boss trucks across 3 lives (`Back` pauses during play or exits from menu).
+- Collect coins for combo multipliers plus shield (invincibility), magnet (auto-collect coins), and fuel (+1 life) power-ups.
+- High scores save automatically to `/ext/apps_data/race_game/highscore.dat`.
 
 ## How to get it
 
-Preinstalled in the Unleashed e build. To add it to a default or c build, download the Extra pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the Unleashed <span class="ul-build-tag ul-build-e">e</span> build. To add it to a **default** or <span class="ul-build-tag ul-build-c">c</span> build, download the Extra pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

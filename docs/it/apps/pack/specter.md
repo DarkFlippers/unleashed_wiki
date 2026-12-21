@@ -17,6 +17,8 @@ original: ["https://github.com/at0m-b0mb/Specter-FlipperZero", "https://github.c
 
 Bonifica di contro-sorveglianza: rileva passivamente campi attivi di lettori/skimmer NFC a 13,56 MHz nelle vicinanze (skimmer POS nascosti, lettori porte non autorizzati) tramite il chip NFC integrato.
 
+![Screenshot di Specter su Flipper Zero](/pack/screens/specter.png)
+
 | | |
 |---|---|
 | **Pacchetto** | Pacchetto Extra |
@@ -28,13 +30,20 @@ Bonifica di contro-sorveglianza: rileva passivamente campi attivi di lettori/ski
 
 ## Come usarla
 
-- Apri `Apps → NFC → Specter` ed esegui `Sweep - find it` per rilevare passivamente campi attivi a 13.56 MHz, oppure `Fingerprint - type` per classificare un lettore.
-- Regola `Sensitivity`, `Survey time`, `Meter scale` e le modalità di avviso (`Sound`, `Vibrate`, `LED`, `Stealth`) per la scansione.
-- Attiva `Save findings` per registrare i rilevamenti in `/ext/apps_data/specter/logbook.csv` e `logbook.txt`, oppure cancella la cronologia con `Clear logbook...`.
+<p class="ul-pack-manual-src">Note d'uso riassunte dalla <a href="https://github.com/at0m-b0mb/Specter-FlipperZero" target="_blank" rel="noopener">documentazione originale</a>.</p>
+
+- Apri `Apps → NFC → Specter` per rilevare passivamente campi NFC attivi a 13.56 MHz senza trasmettere.
+- Scegli `Sweep` per localizzare un lettore, `Fingerprint` per classificarne il comportamento, `Site Survey` per un controllo ambientale o `Watch Mode` per monitoraggio non presidiato.
+- Regola `Sensitivity`, `Survey time`, `Meter scale` e avvisi (`Sound`, `Vibrate`, `LED`, `Stealth`) in base all'ambiente.
+- Attiva `Save findings` per registrare i rilevamenti in `/ext/apps_data/specter/logbook.csv` e `logbook.txt`, oppure svuotali con `Clear logbook...`.
 
 ## Come ottenerla
 
-Preinstallata nella build e di Unleashed. Per aggiungerla a una build predefinita o c, scarica il pacchetto Extra dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build <span class="ul-build-tag ul-build-e">e</span> di Unleashed. Per aggiungerla a una build **predefinita** o <span class="ul-build-tag ul-build-c">c</span>, scarica il pacchetto Extra dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

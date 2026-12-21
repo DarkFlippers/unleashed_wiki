@@ -17,6 +17,8 @@ original: ["https://github.com/htotoo/NRF24ChannelScanner", "https://github.com/
 
 Scansiona la banda 2,4 GHz per rilevare l'utilizzo dei canali.
 
+![Screenshot di Channel Scanner su Flipper Zero](/pack/screens/nrf24channelscanner.png)
+
 | | |
 |---|---|
 | **Pacchetto** | Pacchetto Extra |
@@ -28,12 +30,20 @@ Scansiona la banda 2,4 GHz per rilevare l'utilizzo dei canali.
 
 ## Come usarla
 
-- Collega un modulo nRF24L01+ alla SPI di Flipper (`A7` MOSI, `A6` MISO, `B3` SCK, `A4` CS), `B2` (pin 6) e 5V (pin 1) se necessario.
-- Apri `Apps → GPIO → NRF24 → Channel Scanner` per visualizzare in tempo reale l'occupazione dei canali a 2.4 GHz sullo spettro.
+<p class="ul-pack-manual-src">Note d'uso riassunte dalla <a href="https://github.com/htotoo/NRF24ChannelScanner" target="_blank" rel="noopener">documentazione originale</a>.</p>
+
+- Collega un modulo nRF24L01+: `2/A7`→MOSI, `3/A6`→MISO, `4/A4`→CSN, `5/B3`→SCK, `6/B2`→CE, `8/GND`→GND, `9/3V3`→VCC (IRQ scollegato; aggiungi un condensatore da 3.3–10 µF tra VCC/GND se instabile).
+- Apri `Apps → GPIO → NRF24 → Channel Scanner`, premi brevemente `OK` per avviare/fermare una scansione o tieni premuto `OK` per una scansione continua fino all'arresto.
+- A scansione ferma premi `Left`/`Right` per ispezionare le frequenze dei canali (breve avanza di 1, prolungata di 10); usa `Up`/`Down` per cambiare il tempo di permanenza sul canale (consigliato `150 us`).
+- Tieni premuto `Back` per uscire.
 
 ## Come ottenerla
 
-Preinstallata nella build e di Unleashed. Per aggiungerla a una build predefinita o c, scarica il pacchetto Extra dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build <span class="ul-build-tag ul-build-e">e</span> di Unleashed. Per aggiungerla a una build **predefinita** o <span class="ul-build-tag ul-build-c">c</span>, scarica il pacchetto Extra dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

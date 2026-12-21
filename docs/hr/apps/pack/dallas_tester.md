@@ -30,9 +30,12 @@ Tester samo za čitanje za Dallas iButton ključeve i prazne ključeve: mjeri vr
 
 ## Kako koristiti
 
-- Otvorite `Apps → iButton → Dallas Tester` i odaberite `Test` (mjerni alat samo za čitanje; nikada ne zapisuje na ključeve).
-- Prislonite Dallas iButton ključ ili prazni medij (DS1990A, RW1990, TM1990) na iButton kontakte Flippera.
-- Provjerite `FAM` (`01` za DS1990), `CRC ok` i medijan `tPDL` (~100–160 µs označava pouzdan prazni medij za stroge portafone).
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/DarkFlippers/flipper-dallas-tester" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Otvorite `Apps → iButton → Dallas Tester`, odaberite `Test` (mjerni alat samo za čitanje; nikada ne zapisuje) i prislonite DS1990A/RW1990/TM1990 ključ ili praznu kopiju na iButton kontakte Flippera.
+- Provjerite `FAM` (`01` za DS1990), `CRC ok`, medijan `tPDL` (`~100–160 µs` je ispravno; klonovi oko `80–90 µs` ne prolaze stroge portafone poput Vizita), raspon `lo`-`hi` i podrhtavanje `sdN` (`sd0`–`sd2` je stabilno).
+- Prikazuje i medijan kašnjenja `tPDH` te `n=N` valjanih impulsa od 24 resetiranja po seriji.
+- Jedan zeleni treptaj LED-a potvrđuje detekciju ključa; `Bus low / Check contacts` označava kratki spoj ili zaglavljenu 1-Wire sabirnicu.
 
 ## Napomene paketa
 
@@ -40,7 +43,11 @@ Mjerni instrument samo za čitanje za tPDL i family code za iButton / Dallas klj
 
 ## Kako preuzeti
 
-Predinstalirano u zadanoj Unleashed inačici i e inačici. Za zasebnu instalaciju preuzmite paket Base iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u **zadanoj** Unleashed inačici i <span class="ul-build-tag ul-build-e">e</span> inačici. Za zasebnu instalaciju preuzmite paket Base iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

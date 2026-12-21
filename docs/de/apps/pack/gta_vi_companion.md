@@ -17,6 +17,8 @@ original: ["https://github.com/RogueMaster/GTA_VI_Companion", "https://github.co
 
 GTA-VI-Guides, Geheimnisse, Fahrzeuge und Sammel-Checklisten.
 
+![GTA VI Companion-Screenshot auf dem Flipper Zero](/pack/screens/gta_vi_companion.png)
+
 | | |
 |---|---|
 | **Pack** | Extra-Pack |
@@ -28,8 +30,11 @@ GTA-VI-Guides, Geheimnisse, Fahrzeuge und Sammel-Checklisten.
 
 ## Verwendung
 
-- Öffne `Apps → Games → GTA VI Companion` für Guides, PS5-/Xbox-Cheatcodes, Tresor-/Türcodes, geheime Missionen und Splash-Screens.
-- Hake Fahrzeuge und Sammelobjekte ab (gespeichert unter `/ext/apps_data/gta_vi_cheats`) oder teile Einträge über NFC-URL-Tags.
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/RogueMaster/GTA_VI_Companion" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Öffne `Apps → Games → GTA VI Companion` als Offline-Story-Mode-Referenz und Fortschrittstracker (verbindet sich nicht mit dem Spiel und verändert keine Spielstände).
+- Durchstöbere 16 Icon-Menüs auf 2 Seiten: Glitches, PS5/Xbox-Cheats, Sammlungen, 74 Safe-/Türcodes, 38 geheime Missionen, Wunschliste, Drop-Offs, Fahrzeuge, Garagen, Häuser/Verstecke, Dispatch, Mock-Loader und Kurzguide.
+- Hake Sammelobjekte und Fahrzeuge ab (gespeichert in `/ext/apps_data/gta_vi_cheats`) oder teile Einträge über NFC-URL-Tags.
 
 ## Pack-Hinweise
 
@@ -37,7 +42,11 @@ GTA-VI-Guides, PS5/Xbox-Cheatcodes, Tresor-/Türcodes, geheime Missionen, Fahrze
 
 ## Bezug & Installation
 
-Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder <span class="ul-build-tag ul-build-c">c</span>-Build hinzuzufügen, das Extra-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

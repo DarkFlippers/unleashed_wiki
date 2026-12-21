@@ -17,6 +17,8 @@ original: ["https://github.com/Menrix/NFC_Apdu_Spy", "https://github.com/xMaster
 
 Эмулирует пропуск ISO14443-4A и записывает все APDU-команды от телефона.
 
+![Скриншот NFC Apdu Spy на Flipper Zero](/pack/screens/nfc_apdu_spy.png)
+
 | | |
 |---|---|
 | **Пак** | Extra-пак |
@@ -28,9 +30,12 @@ original: ["https://github.com/Menrix/NFC_Apdu_Spy", "https://github.com/xMaster
 
 ## Как пользоваться
 
-- Откройте `Apps → NFC → NFC Apdu Spy`, чтобы эмулировать карту ISO14443-4A / ISO-DEP.
-- Выберите или отредактируйте `.txt`-профиль в `/ext/apps_data/nfc_apdu_spy/profiles`, затем поднесите Flipper к телефону или считывателю.
-- Отслеживайте APDU-команды и ответы на экране в реальном времени и просматривайте сохранённые `.txt`-логи в `/ext/apps_data/nfc_apdu_spy`.
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/Menrix/NFC_Apdu_Spy" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
+- Откройте `Apps → NFC → NFC Apdu Spy`, выберите профиль `.txt` в `/ext/apps_data/nfc_apdu_spy/profiles` (или `Scan` реальной метки для создания профиля) и начните перехват.
+- Поднесите телефон или считыватель к Flipper для эмуляции метки ISO14443-4A / ISO-DEP и просмотра двустороннего обмена APDU в реальном времени; при выходе логи `.txt` с датой сохраняются в `/ext/apps_data/nfc_apdu_spy`.
+- Управление: `Left`/`Right` или длинное `OK` переключает 1-битный/серый режим, `Back` останавливает перехват (с запросом сохранения), длинное `OK` в списке переименовывает или удаляет профиль.
+- Редактируйте `.txt`-профили с полями `# Name`, `UID`, `ATQA`, `SAK`, `ATS` и правилами `<APDU> <reply>` (`*` задаёт ответ по умолчанию).
 
 ## Заметки пака
 
@@ -38,7 +43,11 @@ original: ["https://github.com/Menrix/NFC_Apdu_Spy", "https://github.com/xMaster
 
 ## Как установить
 
-Предустановлено в сборке Unleashed e. Чтобы добавить в стандартную сборку или сборку c, скачайте Extra-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в сборке Unleashed <span class="ul-build-tag ul-build-e">e</span>. Чтобы добавить в **стандартную** сборку или сборку <span class="ul-build-tag ul-build-c">c</span>, скачайте Extra-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

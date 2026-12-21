@@ -30,9 +30,12 @@ Permette di visualizzare diversi tipi di codici a barre sullo schermo di Flipper
 
 ## Come usarla
 
-- Apri `Apps → Tools → Barcode App` e scegli `Create Barcode` per generare codici UPC-A, EAN-8/13, Code 39/128/128C, Codabar o QR.
-- Usa `Load Barcode` o `Edit Barcode` per aprire e aggiornare i file `.txt` salvati in `/ext/apps_data/barcodes`.
-- Consulta `Error Codes Info` se un codice a barre non supera la validazione dei dati.
+<p class="ul-pack-manual-src">Note d'uso riassunte dalla <a href="https://github.com/Kingal1337/flipper-barcode-generator" target="_blank" rel="noopener">documentazione originale</a>.</p>
+
+- Apri `Apps → Tools → Barcode App` e scegli `Create Barcode` (`Left`/`Right` seleziona il formato), `Load Barcode` o `Edit Barcode` (scorri fino in fondo al modulo di modifica per eliminare).
+- Supporta `UPC-A` (11/12 cifre), `EAN-8` (7/8), `EAN-13` (12/13), `Code 39`, `Codabar`, `Code 128` (Set B), `Code 128C` e `QR Code` Versione 1 (fino a 41 cifre, 25 alfanumerici o 17 caratteri ASCII).
+- Le tastiere limitano i tasti ai caratteri validi per il formato; UPC/EAN calcolano automaticamente la cifra di controllo con la lunghezza ridotta, Code 128C esegue il padding dei conteggi dispari e spazi/trattini sono ignorati.
+- I file `.txt` salvati si trovano in `/ext/apps_data/barcodes`; consulta `Error Codes Info` se la validazione fallisce.
 
 ## Guida dettagliata
 
@@ -40,7 +43,11 @@ Permette di visualizzare diversi tipi di codici a barre sullo schermo di Flipper
 
 ## Come ottenerla
 
-Preinstallata nella build predefinita di Unleashed e nella build e. Per installarla separatamente, scarica il pacchetto Base dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build **predefinita** di Unleashed e nella build <span class="ul-build-tag ul-build-e">e</span>. Per installarla separatamente, scarica il pacchetto Base dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

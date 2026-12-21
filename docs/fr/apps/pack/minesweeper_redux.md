@@ -17,6 +17,8 @@ original: ["https://github.com/squee72564/F0_Minesweeper_Fap", "https://github.c
 
 Implémentation du Démineur pour Flipper Zero.
 
+![Capture d'écran de Mine Sweeper sur Flipper Zero](/pack/screens/minesweeper_redux.png)
+
 | | |
 |---|---|
 | **Pack** | Pack Base |
@@ -29,9 +31,12 @@ Implémentation du Démineur pour Flipper Zero.
 
 ## Utilisation
 
-- Ouvrez `Apps → Games → Puzzle → Mine Sweeper` pour démarrer une grille ou accéder aux réglages.
-- Configurez `Difficulty`, `Board Width`, `Board Height`, `Ensure Solvable`, `Wrap`, `Feedback` et `Right For Info`.
-- Déplacez-vous sur les cases avec le D-pad, utilisez `OK` pour révéler ou marquer les mines, et appuyez sur `Back` pour ouvrir le menu ou quitter.
+<p class="ul-pack-manual-src">Instructions résumées depuis la <a href="https://github.com/squee72564/F0_Minesweeper_Fap" target="_blank" rel="noopener">documentation officielle du dépôt</a>.</p>
+
+- Ouvrez `Apps → Games → Puzzle → Mine Sweeper` pour jouer ; les coins sont des départs sûrs, et avec `Ensure Solvable` activé, `(0,0)` est garanti résoluble sans hasard.
+- Utilisez le D-pad (maintenir pour continuer à avancer) pour vous déplacer, appuyez sur `OK` pour révéler une case et maintenez `OK` sur un chiffre entouré du bon nombre de drapeaux pour dégager les cases voisines.
+- Maintenez `Back` sur une case cachée pour placer/retirer un drapeau, ou maintenez `Back` sur une case découverte pour sauter vers les cases cachées voisines.
+- Appuyez sur `Back` pour ouvrir les réglages et ajuster `Difficulty`, `Board Width`, `Board Height`, `Ensure Solvable`, `Wrap`, `Feedback` et `Right For Info`.
 
 ## Notes du pack
 
@@ -39,7 +44,11 @@ L'ancienne version par @panki27 est publiée dans le catalogue officiel et sera 
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed par défaut et le build e. Pour l'installer séparément, téléchargez le pack Base depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed **par défaut** et le build <span class="ul-build-tag ul-build-e">e</span>. Pour l'installer séparément, téléchargez le pack Base depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

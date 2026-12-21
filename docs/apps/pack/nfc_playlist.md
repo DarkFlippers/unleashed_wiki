@@ -17,6 +17,8 @@ original: ["https://github.com/acegoal07/FlipperZero_NFC_Playlist/tree/main", "h
 
 A Tool used to running through a list of NFC cards.
 
+![NFC Playlist screenshot on Flipper Zero](/pack/screens/nfc_playlist.png)
+
 | | |
 |---|---|
 | **Pack** | Extra Pack |
@@ -28,13 +30,20 @@ A Tool used to running through a list of NFC cards.
 
 ## How to use
 
-- Open `Apps → NFC → NFC Playlist`, choose `Create Playlist` or `Edit playlist`, and add `.nfc` dumps from `/ext/nfc/` into a `.txt` list.
-- Use `Move Item` and `Remove Line` to manage entries, then pick `Select playlist` to cycle through each card automatically.
-- Adjust `Emulate time`, `Delay time`, and `LED Indicator` in `Settings`; playlists save to `/ext/apps_data/nfc_playlist/playlists`.
+<p class="ul-pack-manual-src">Usage notes distilled from the <a href="https://github.com/acegoal07/FlipperZero_NFC_Playlist/tree/main" target="_blank" rel="noopener">upstream documentation</a>.</p>
+
+- Open `Apps → NFC → NFC Playlist` and use `Create Playlist`, `Edit playlist`, `Rename`, or `Delete` (`Add`/`Remove`/`Move` items) to manage lists.
+- Playlist `.txt` files list one `.nfc` path per line (e.g. `/ext/nfc/link.nfc`) in `/ext/apps_data/nfc_playlist/playlists` (or another SD folder).
+- Pick `Select playlist` to cycle through and emulate each `.nfc` card automatically.
+- Configure `Emulate time`, `Delay time`, `LED indicator`, `Skip errors`, `Loop`, `Time controls`, and `User controls` (manual skip/rewind) in `Settings`, then run `Save settings`.
 
 ## How to get it
 
-Preinstalled in the Unleashed e build. To add it to a default or c build, download the Extra pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the Unleashed <span class="ul-build-tag ul-build-e">e</span> build. To add it to a **default** or <span class="ul-build-tag ul-build-c">c</span> build, download the Extra pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

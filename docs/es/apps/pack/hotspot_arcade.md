@@ -17,6 +17,8 @@ original: ["https://github.com/tarikbc/hotspot-arcade", "https://github.com/xMas
 
 Aloja un punto de acceso de juegos multijugador sin conexión en una placa WiFi ESP32 (placa de desarrollo oficial S2, WROOM o C5).
 
+![Captura de pantalla de Hotspot Arcade en Flipper Zero](/pack/screens/hotspot_arcade.png)
+
 | | |
 |---|---|
 | **Paquete** | Paquete Extra |
@@ -29,13 +31,19 @@ Aloja un punto de acceso de juegos multijugador sin conexión en una placa WiFi 
 
 ## Cómo usarla
 
-- Conecta una placa ESP32 compatible (Official Dev Board, WROOM o C5) por UART (`TX` 13 / `RX` 14) y 5V (pin 1).
-- Abre `Apps → GPIO → ESP32 → Hotspot Arcade`, elige tu modelo de placa e inicia el punto de acceso multijugador sin conexión.
-- Lanza juegos en grupo como `Trivia`, `Would You Rather`, `Word Scramble`, `Spectrum`, `Kiss Marry Kill` y `Secrets`.
+<p class="ul-pack-manual-src">Instrucciones resumidas de la <a href="https://github.com/tarikbc/hotspot-arcade" target="_blank" rel="noopener">documentación original</a>.</p>
+
+- Conecta una placa ESP32 compatible (WiFi Dev Board oficial `ESP32-S2`, `ESP32 WROOM` o `ESP32-C5`) por UART (`TX` 13 / `RX` 14) y `5V` (pin 1).
+- Abre `Apps → GPIO → ESP32 → Hotspot Arcade`, elige tu modelo de placa e inicia el punto de acceso Wi-Fi abierto; los móviles cercanos se unen mediante portal cautivo en su navegador sin internet ni instalar apps.
+- El Flipper gestiona la sala y el marcador mientras el ESP32 aloja 20 juegos controlados desde el móvil (`Trivia` desde paquetes en SD, `Would You Rather`, `Word Scramble`, `Spectrum`, `Kiss Marry Kill`, `Secrets`) con avatares emoji y reacciones.
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación e de Unleashed. Para añadirla a una compilación estándar o c, descarga el paquete Extra desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación <span class="ul-build-tag ul-build-e">e</span> de Unleashed. Para añadirla a una compilación **estándar** o <span class="ul-build-tag ul-build-c">c</span>, descarga el paquete Extra desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

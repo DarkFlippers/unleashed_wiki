@@ -17,6 +17,8 @@ original: ["https://github.com/Hong5489/ir_remote", "https://github.com/xMasterX
 
 Asigna cualquier botón de un mando IR a los botones de la cruceta del Flipper, ofreciendo otra forma de usarlo como mando a distancia.
 
+![Captura de pantalla de IR Remote en Flipper Zero](/pack/screens/ir_remote.png)
+
 | | |
 |---|---|
 | **Paquete** | Paquete Extra |
@@ -28,9 +30,11 @@ Asigna cualquier botón de un mando IR a los botones de la cruceta del Flipper, 
 
 ## Cómo usarla
 
-- Coloca archivos `.txt` de asignación de botones en `/ext/infrared/remote` en la tarjeta SD.
-- Abre `Apps → Infrared → IR Remote`, elige una asignación y pulsa o mantén botones de la cruceta para enviar señales IR/RAW vinculadas.
-- Admite alimentación GPIO de 5V (`pin 1`) al usar un emisor IR externo.
+<p class="ul-pack-manual-src">Instrucciones resumidas de la <a href="https://github.com/Hong5489/ir_remote" target="_blank" rel="noopener">documentación original</a>.</p>
+
+- Coloca mapeos `.txt` en `/ext/infrared/remote` (o `/ext/ir_remote`): `REMOTE: /ext/infrared/<file>.ir` con nombres de señal corta (`UP`/`DOWN`/`LEFT`/`RIGHT`/`OK`/`BACK`) y larga (`UPHOLD`..`OKHOLD`).
+- Añade `REPEATSIGNAL: false` para desactivar la repetición al mantener pulsado, separa hasta 11 mandos en un mismo archivo con líneas en blanco y selecciona opcionalmente IR interno o externo (admite `5V` pin 1).
+- Abre `Apps → Infrared → IR Remote`, elige un archivo `.txt`, pulsa o mantén botones para transmitir y mantén `Back` para salir.
 
 ## Notas del paquete
 
@@ -38,7 +42,11 @@ Mejoras por friebel: opción de mantener pulsado y soporte RAW por d4ve10.
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación e de Unleashed. Para añadirla a una compilación estándar o c, descarga el paquete Extra desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación <span class="ul-build-tag ul-build-e">e</span> de Unleashed. Para añadirla a una compilación **estándar** o <span class="ul-build-tag ul-build-c">c</span>, descarga el paquete Extra desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

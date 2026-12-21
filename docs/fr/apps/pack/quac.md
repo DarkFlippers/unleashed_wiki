@@ -30,9 +30,12 @@ Télécommande universelle à action rapide : organisez et lancez des actions Su
 
 ## Utilisation
 
-- Ouvrez `Apps → Tools → Quac!` pour organiser et déclencher vos actions Sub-GHz, IR, NFC, RFID, iButton, Picopass et listes de lecture depuis un seul menu.
-- Maintenez `Right` pour gérer les éléments via `* IMPORT ALL *`, `Import Here`, `Import Link Here`, `Create Group`, `Rename` ou `Delete`.
-- Cliquez sur n'importe quelle entrée `.sub`, `.ir`, `.nfc`, `.rfid` ou `.ibtn` pour l'émettre ou l'émuler, et personnalisez l'affichage dans `Settings`.
+<p class="ul-pack-manual-src">Instructions résumées depuis la <a href="https://github.com/rdefeo/quac" target="_blank" rel="noopener">documentation officielle du dépôt</a>.</p>
+
+- Enregistrez d'abord vos signaux dans les applications natives du Flipper, puis ouvrez `Apps → Tools → Quac!` pour lancer des fichiers `.sub`, `.ir`, `.nfc`, `.rfid`, `.ibtn`, `.picopass` et playlists depuis un seul menu.
+- Appuyez sur `OK` pour ouvrir un dossier ou jouer un signal (la LED bleue clignote pendant l'émission), `Up`/`Down` pour naviguer et `Back` pour remonter d'un dossier.
+- Maintenez `Right` sur un élément pour `* IMPORT ALL *`, `Import Here`, `Import Link Here`, `Create Group`, `Rename` ou `Delete`.
+- Les durées d'émulation par défaut (`RFID` 2,5 s ; `NFC`/`iButton`/`Picopass` 1 s) et l'affichage se règlent dans `Settings` ; les fichiers `.sub` à code tournant réenregistrent automatiquement leur compteur après lecture.
 
 ## Notes du pack
 
@@ -40,7 +43,11 @@ Divers correctifs par @WillyJL, correctifs Sub-GHz récents et fichiers Link par
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed par défaut et le build e. Pour l'installer séparément, téléchargez le pack Base depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed **par défaut** et le build <span class="ul-build-tag ul-build-e">e</span>. Pour l'installer séparément, téléchargez le pack Base depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

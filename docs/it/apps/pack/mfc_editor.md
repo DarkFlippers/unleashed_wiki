@@ -17,6 +17,8 @@ original: ["https://github.com/TollyH/flipper-apps/tree/main/mfc-editor", "https
 
 Applicazione per visualizzare e modificare file .nfc MIFARE Classic.
 
+![Screenshot di MIFARE Classic Editor su Flipper Zero](/pack/screens/mfc_editor.png)
+
 | | |
 |---|---|
 | **Pacchetto** | Pacchetto Base |
@@ -29,8 +31,12 @@ Applicazione per visualizzare e modificare file .nfc MIFARE Classic.
 
 ## Come usarla
 
-- Apri `Apps → NFC → MIFARE → MIFARE Classic Editor` e carica un dump `.nfc` MIFARE Classic salvato.
-- Modifica `UID`, `BCC`, `Manufacturer Bytes`, `Key A`, `Key B`, `Access Bits` o `User Byte`, quindi salva il dump modificato.
+<p class="ul-pack-manual-src">Note d'uso riassunte dalla <a href="https://github.com/TollyH/flipper-apps/tree/main/mfc-editor" target="_blank" rel="noopener">documentazione originale</a>.</p>
+
+- Apri `Apps → NFC → MIFARE → MIFARE Classic Editor` e carica un dump `.nfc` MIFARE Classic Mini (0.3K), 1K o 4K salvato (UID da 4 o 7 byte).
+- Naviga i dati per settore e blocco per modificare blocchi grezzi o campi dedicati (`UID`, `BCC`, `Manufacturer Bytes`, `Key A`, `Key B`, `Access Bits`, `User Byte`).
+- Sulle carte con UID a 4 byte usa il controllo `BCC` integrato per rilevare e correggere byte BCC non validi; se esiste un file shadow `.shd` di emulazione, scegli se modificare il file `.nfc` o `.shd`.
+- I valori tra parentesi degli access bit mostrano i bit di controllo attesi e si correggono automaticamente in modifica; bit di controllo errati bloccano un intero settore sulle carte reali e una `Key B` leggibile non può autenticare.
 
 ## Note del pacchetto
 
@@ -38,7 +44,11 @@ modifica i dump direttamente su Flipper.
 
 ## Come ottenerla
 
-Preinstallata nella build predefinita di Unleashed e nella build e. Per installarla separatamente, scarica il pacchetto Base dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build **predefinita** di Unleashed e nella build <span class="ul-build-tag ul-build-e">e</span>. Per installarla separatamente, scarica il pacchetto Base dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

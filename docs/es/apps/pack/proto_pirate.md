@@ -17,6 +17,8 @@ original: ["https://github.com/RocketGod-git/ProtoPirate", "https://github.com/x
 
 Decodifica señales de mandos de coche por Sub-GHz.
 
+![Captura de pantalla de ProtoPirate en Flipper Zero](/pack/screens/proto_pirate.png)
+
 | | |
 |---|---|
 | **Paquete** | Paquete Base |
@@ -28,9 +30,11 @@ Decodifica señales de mandos de coche por Sub-GHz.
 
 ## Cómo usarla
 
-- Abre `Apps → Sub-GHz → ProtoPirate` y elige un preajuste de receptor AM o FM acorde con el mando de coche objetivo.
-- Pulsa el botón del mando cerca del Flipper (CC1101 interno o externo) para decodificar y descifrar los datos de la llave (solo análisis; sin emulación).
-- Encuentra las capturas guardadas en `/ext/apps_data/proto_pirate/saved`.
+<p class="ul-pack-manual-src">Instrucciones resumidas de la <a href="https://github.com/RocketGod-git/ProtoPirate" target="_blank" rel="noopener">documentación original</a>.</p>
+
+- Abre `Apps → Sub-GHz → ProtoPirate` y elige un preajuste receptor AM o FM acorde al mando de coche objetivo (admite Chrysler, Fiat, Ford, Honda, Kia, Mazda, PSA, Renault, Subaru, Suzuki, VW y más).
+- Pulsa el botón del mando cerca del Flipper (CC1101 interno o externo) para decodificar y analizar tramas de código rodante en 315 / 433.92 / 434.25 MHz.
+- La transmisión de señales está desactivada por defecto para evitar desincronizar accidentalmente tu mando; las capturas guardadas están en `/ext/apps_data/proto_pirate/saved`.
 
 ## Notas del paquete
 
@@ -38,7 +42,11 @@ Kit de análisis de mandos que puede decodificar y descifrar claves (sin emulaci
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación estándar de Unleashed y en la compilación e. Para instalarla por separado, descarga el paquete Base desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación **estándar** de Unleashed y en la compilación <span class="ul-build-tag ul-build-e">e</span>. Para instalarla por separado, descarga el paquete Base desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

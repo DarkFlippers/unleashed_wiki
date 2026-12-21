@@ -17,6 +17,8 @@ original: ["https://github.com/Defensor7/flipperzero-mfp-reader", "https://githu
 
 Čitač, dumper i emulator kartica MIFARE Plus SL3.
 
+![Snimka zaslona aplikacije MFP Reader na Flipper Zero](/pack/screens/mfp_reader.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Extra |
@@ -28,13 +30,20 @@ original: ["https://github.com/Defensor7/flipperzero-mfp-reader", "https://githu
 
 ## Kako koristiti
 
-- Otvorite `Apps → NFC → MIFARE → MFP Reader` i odaberite `Read card` dok držite MIFARE Plus SL3 karticu uz Flipper.
-- Pregledajte `Card Info` ili `View dump`, odaberite `Save` u `/ext/apps_data/mfp_reader` ili otvorite `Saved cards` za `Emulate` ili `Delete`.
-- Odaberite emulaciju `Writable` ili `Read-only (discard)`; kopije samo za emulaciju mogu se spremiti i u `/ext/mfp_emuonly`.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/Defensor7/flipperzero-mfp-reader" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Otvorite `Apps → NFC → MIFARE → MFP Reader`, odaberite `Read card` i prislonite MIFARE Plus SL3 karticu na stražnju stranu Flippera za prikaz `Card Info` (UID, SAK, ATQA, ATS, BCC).
+- Pritisnite `Right` (`Dump`) za pokretanje rječničkog napada pomoću ugrađenih zadanih vrijednosti i dodatnih `.dic` datoteka na SD kartici; mreža uživo označava sektore s pronađenim `KeyA` i `KeyB`.
+- Pregledajte blokove u `View dump`, spremite verzionirane `.mfp` kopije u `/ext/apps_data/mfp_reader` ili otvorite `Saved cards` za `Emulate` ili `Delete`.
+- Odaberite `Writable` (sprema zapise čitača) ili `Read-only (discard)` za potpunu SL3 emulaciju; kopije namijenjene samo emulaciji mogu se smjestiti i u `/ext/mfp_emuonly`.
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

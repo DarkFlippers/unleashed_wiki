@@ -17,6 +17,8 @@ original: ["https://github.com/vad7/nrf24scan", "https://github.com/xMasterX/all
 
 Scannt 2,4-GHz-Kanäle per nRF24L01+, um aktive Funkgeräte zu finden und deren Adressen zu protokollieren.
 
+![NRF24 Scanner-Screenshot auf dem Flipper Zero](/pack/screens/nrf24_scanner.png)
+
 | | |
 |---|---|
 | **Pack** | Extra-Pack |
@@ -28,13 +30,20 @@ Scannt 2,4-GHz-Kanäle per nRF24L01+, um aktive Funkgeräte zu finden und deren 
 
 ## Verwendung
 
-- Verbinde ein nRF24L01+-Funkmodul mit Flipper-SPI (`A7` MOSI, `A6` MISO, `B3` SCK, `A4` CS), `B2` (Pin 6) und bei Bedarf 5V (Pin 1).
-- Öffne `Apps → GPIO → NRF24 → NRF24 Scanner`, um 2,4-GHz-Kanäle nach aktiven nRF24-Sendern abzusuchen.
-- Erkannte Adressen werden als `.txt`-Dateien in `/ext/nrf24scan` gespeichert.
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/vad7/nrf24scan" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Verbinde ein nRF24L01+-Modul mit Flipper-GPIO: `2/A7`→MOSI, `3/A6`→MISO, `4/A4`→CSN, `5/B3`→SCK, `6/B2`→CE, `8/GND`→GND, `9/3V3`→VCC (IRQ unverbunden lassen; bei Instabilität 3,3–10-µF-Kondensator zwischen VCC/GND setzen).
+- Öffne `Apps → GPIO → NRF24 → NRF24 Scanner`; die App startet im `sniff`-Modus und sucht nach gültigen Enhanced-ShockBurst- oder Rohpaketen (max. 23-Byte-RAW-Payload).
+- Navigiere Menüs mit `Up`/`Down`, passe Einstellungen (1/2-Byte-CRC, ESB, Mindest-Payload) oder Listenansicht mit `Left`/`Right` an, wähle den Modus mit kurzem `OK` und sekundäre Aktionen mit langem `OK`.
+- Erkannte Adressen und Logs werden als `.txt`-Dateien in `/ext/nrf24scan` gespeichert und können erneut gesendet werden.
 
 ## Bezug & Installation
 
-Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder <span class="ul-build-tag ul-build-c">c</span>-Build hinzuzufügen, das Extra-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

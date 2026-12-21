@@ -17,6 +17,8 @@ original: ["https://github.com/Z4urce/flipper-camera", "https://github.com/xMast
 
 Пряма трансляція та фотозйомка з модуля ESP32-CAM.
 
+![Скриншот Camera на Flipper Zero](/pack/screens/camera.png)
+
 | | |
 |---|---|
 | **Пакет** | Extra Pack |
@@ -28,13 +30,19 @@ original: ["https://github.com/Z4urce/flipper-camera", "https://github.com/xMast
 
 ## Як користуватися
 
-- Підключіть модуль ESP32-CAM до UART Flipper (`TX` 13 / `RX` 14).
-- Відкрийте `Apps → GPIO → ESP32 → Camera`, щоб переглядати відеопотік наживо й робити знімки.
-- Зняті зображення у форматі `.bmp` зберігаються у `/ext/DCIM`.
+<p class="ul-pack-manual-src">Коротку інструкцію складено за <a href="https://github.com/Z4urce/flipper-camera" target="_blank" rel="noopener">оригінальною документацією</a>.</p>
+
+- Підключіть модуль `ESP32-CAM` до UART Flipper (`TX` 13 / `RX` 14) і відкрийте `Apps → GPIO → ESP32 → Camera` для перегляду зображення наживо.
+- Керування: `Up`/`Down` регулює контраст, `Left` інвертує кольори, `Right` перемикає дизеринг, `OK` робить знімок, а `Back` закриває застосунок.
+- Зняті фото у форматі `.bmp` зберігаються в `/ext/DCIM`.
 
 ## Як отримати
 
-Попередньо встановлено у збірці Unleashed e. Щоб додати до стандартної збірки або збірки c, завантажте пакет Extra із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у збірці Unleashed <span class="ul-build-tag ul-build-e">e</span>. Щоб додати до **стандартної** збірки або збірки <span class="ul-build-tag ul-build-c">c</span>, завантажте пакет Extra із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

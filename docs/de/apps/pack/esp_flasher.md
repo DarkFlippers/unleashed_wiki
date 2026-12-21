@@ -17,6 +17,8 @@ original: ["https://github.com/0xchocolate/flipperzero-esp-flasher", "https://gi
 
 QuickFlash-Modus und weitere Änderungen von @WillyJL, Marauder-Firmware-Quelle, BlackMagic-Firmware-Quelle.
 
+![ESP Flasher-Screenshot auf dem Flipper Zero](/pack/screens/esp_flasher.png)
+
 | | |
 |---|---|
 | **Pack** | Extra-Pack |
@@ -28,12 +30,20 @@ QuickFlash-Modus und weitere Änderungen von @WillyJL, Marauder-Firmware-Quelle,
 
 ## Verwendung
 
-- Verbinde dein ESP-Board mit Flipper-UART (`TX` 13 / `RX` 14), 5V (Pin 1) und optionalen Boot-/Reset-GPIO-Pins.
-- Öffne `Apps → GPIO → ESP32 → ESP Flasher`, um Firmware (z. B. Marauder oder BlackMagic) im Standard- oder QuickFlash-Modus zu flashen.
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/0xchocolate/flipperzero-esp-flasher" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Verbinde ein ESP-Zielgerät (`ESP32`, `ESP8266`, `ESP32-S2`/`S3`, `ESP32-C2`/`C3`, `ESP32-H2` oder Wi-Fi Devboard) mit Flipper-UART (`TX` 13 / `RX` 14), `5V` (Pin 1) sowie optionalen Boot-/Reset-Pins.
+- Öffne `Apps → GPIO → ESP32 → ESP Flasher`, um Firmware ohne PC direkt von der SD-Karte im Standard- oder `QuickFlash`-Modus zu flashen.
+- Kopiere für Marauder auf dem Wi-Fi Devboard die 3 Binaries (`0x1000` Bootloader, `0x8000` Partitionen, `0x10000` Firmware; `Boot App` wird nicht benötigt, während andere ESP-Boards meist alle 4 Dateien nutzen).
+- Mit Vorsicht verwenden: Die Flash-Speicher-Offsets sind pro ESP-Chipfamilie fest einprogrammiert.
 
 ## Bezug & Installation
 
-Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder <span class="ul-build-tag ul-build-c">c</span>-Build hinzuzufügen, das Extra-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

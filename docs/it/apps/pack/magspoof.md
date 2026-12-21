@@ -17,6 +17,8 @@ original: ["https://github.com/zacharyweiss/magspoof_flipper", "https://github.c
 
 Permette la trasmissione wireless dei dati di bande magnetiche.
 
+![Screenshot di MagSpoof su Flipper Zero](/pack/screens/magspoof.png)
+
 | | |
 |---|---|
 | **Pacchetto** | Pacchetto Extra |
@@ -27,9 +29,12 @@ Permette la trasmissione wireless dei dati di bande magnetiche.
 
 ## Come usarla
 
-- Collega la bobina/driver di trasmissione MagSpoof (o un lettore) ai pin GPIO configurabili di Flipper e a 5V (pin 1) secondo necessità.
-- Posiziona i file delle tracce magnetiche in `/ext/mag` o `/ext/magspoof`, poi apri `Apps → GPIO → MagSpoof`.
-- Configura `Input pin`, `Output pin`, `TX via`, `Clock`, `Track`, `Reverse`, `Repeat` e `Interpacket`, quindi scegli `Emulate`.
+<p class="ul-pack-manual-src">Note d'uso riassunte dalla <a href="https://github.com/zacharyweiss/magspoof_flipper" target="_blank" rel="noopener">documentazione originale</a>.</p>
+
+- Collega una scheda TX MagSpoof con ponte H/bobina (es. Multi Pass, flipspoof, Electronic Cats Magspoof; emula soltanto, non legge) ai GPIO predefiniti `A7`, `A6`, `A4` (rimappabili) e `5V` (pin 1) se necessario.
+- Il primo avvio crea `/ext/apps_data/magspoof/` con modelli `.mag` di esempio (legge anche `/ext/mag` o `/ext/magspoof`); apri `Apps → GPIO → MagSpoof`.
+- Configura `Input pin`, `Output pin`, `TX via` (GPIO oppure RFID/NFC/RF/Piezo interni sperimentali), `Clock`, `Track`, `Reverse`, `Repeat` e `Interpacket`, quindi seleziona `Emulate`.
+- Posiziona l'angolo della bobina direttamente sopra la testina di lettura e prova leggere variazioni di angolazione o distanza sui lettori schermati.
 
 ## Note del pacchetto
 
@@ -37,7 +42,11 @@ Modalità lettura di hummusec + correzioni GPIO e alimentazione.
 
 ## Come ottenerla
 
-Preinstallata nella build e di Unleashed. Per aggiungerla a una build predefinita o c, scarica il pacchetto Extra dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build <span class="ul-build-tag ul-build-e">e</span> di Unleashed. Per aggiungerla a una build **predefinita** o <span class="ul-build-tag ul-build-c">c</span>, scarica il pacchetto Extra dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

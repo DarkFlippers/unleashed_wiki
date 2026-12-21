@@ -17,6 +17,8 @@ original: ["https://github.com/spandox2/droidbeacon", "https://github.com/xMaste
 
 Емуляція BLE-маяків локацій парку Galaxy's Edge для дроїдів Droid Depot.
 
+![Скриншот Droid Beacon на Flipper Zero](/pack/screens/droidbeacon.png)
+
 | | |
 |---|---|
 | **Пакет** | Extra Pack |
@@ -28,12 +30,20 @@ original: ["https://github.com/spandox2/droidbeacon", "https://github.com/xMaste
 
 ## Як користуватися
 
-- Відкрийте `Apps → Bluetooth → Droid Beacon` і виберіть локаційний маяк парку Galaxy's Edge для емуляції.
-- Тримайте ввімкненого дроїда Droid Depot поблизу, щоб викликати BLE-реакції, прив'язані до локації.
+<p class="ul-pack-manual-src">Коротку інструкцію складено за <a href="https://github.com/spandox2/droidbeacon" target="_blank" rel="noopener">оригінальною документацією</a>.</p>
+
+- Відкрийте `Apps → Bluetooth → Droid Beacon`, натисніть `Next` на заставці та виберіть локацію (`Market`, `Droid Depot`, `Resistance`, `Rides`, `Cantina`, `Dok Ondar / Savi's` або `First Order`).
+- Піднесіть Flipper до ввімкненого BLE-дроїда Droid Depot (серії R або BB); він відреагує за кілька секунд.
+- Натисніть `Stop` або `Back` після завершення.
+- Лише для домашнього використання — не запускайте всередині парків Disney, де маяки можуть заважати дроїдам інших відвідувачів.
 
 ## Як отримати
 
-Попередньо встановлено у збірці Unleashed e. Щоб додати до стандартної збірки або збірки c, завантажте пакет Extra із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у збірці Unleashed <span class="ul-build-tag ul-build-e">e</span>. Щоб додати до **стандартної** збірки або збірки <span class="ul-build-tag ul-build-c">c</span>, завантажте пакет Extra із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

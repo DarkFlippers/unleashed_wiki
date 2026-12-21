@@ -28,9 +28,12 @@ USB Audio Class 1 zvučna kartica: stereo 16-bit do 96 kHz / 24-bit do 48 kHz, I
 
 ## Kako koristiti
 
-- Otvorite `Apps → USB → USB I2S Audio` i provjerite `Wiring` za spajanje vanjskog I2S DAC-a (i opcijskog MCLK-a) na GPIO konektor.
-- Konfigurirajte `Clock` i `Settings`, zatim spojite Flipper na računalo putem USB-a za prijenos 16-bit/96 kHz ili 24-bit/48 kHz zvuka.
-- Pratite aktivnu brzinu uzorkovanja, glasnoću računala i stanje utišavanja u prikazu `Status`.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/xMasterX/flipper_i2s" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Spojite 3.3V Philips I2S DAC: `pin 5` (`PB3`)→`BCK`, `pin 4` (`PA4`)→`LRCK`/`WS`, `pin 7` (`PC3`)→`DIN`, `pin 9` (`3V3`)→`VCC`, `pin 8`→`GND`.
+- Za zadani takt `Internal` (bez MCLK-a): spojite `PCM5102A` (`SCK`/`FMT`/`FLT`/`DEMP`→`GND`, `XSMT`→`3V3`) ili `MAX98357A` (`SD`→`VIN`); `TDA1541A` zahtijeva 16-bitni način i vanjsko napajanje.
+- Otvorite `Apps → USB → USB I2S Audio`, konfigurirajte `Clock` (`Internal`, MCLK izlaz ili vanjski oscilator) i `Settings`, zatim spojite putem USB-a (UAC1 bez upravljačkih programa).
+- Struji stereo 16-bitni (`32–96 kHz`) ili 24-bitni (`32–48 kHz`) zvuk; provjerite `Status` za stopu uzorkovanja, popunjenost međuspremnika, prekide, glasnoću/utišavanje računala i L/R mjerače.
 
 ## Napomene paketa
 
@@ -38,7 +41,11 @@ USB Audio Class 1 zvučna kartica za I2S DAC na GPIO konektoru — stereo 16-bit
 
 ## Kako preuzeti
 
-Predinstalirano u zadanoj Unleashed inačici i e inačici. Za zasebnu instalaciju preuzmite paket Base iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u **zadanoj** Unleashed inačici i <span class="ul-build-tag ul-build-e">e</span> inačici. Za zasebnu instalaciju preuzmite paket Base iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

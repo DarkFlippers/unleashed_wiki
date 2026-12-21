@@ -17,6 +17,8 @@ original: ["https://github.com/alaviation/flipper-telemeter", "https://github.co
 
 Измерение расстояния по задержке между вспышкой молнии и громом (или вспышкой и звуком выстрела).
 
+![Скриншот Telemeter на Flipper Zero](/pack/screens/telemetro.png)
+
 | | |
 |---|---|
 | **Пак** | Extra-пак |
@@ -29,8 +31,12 @@ original: ["https://github.com/alaviation/flipper-telemeter", "https://github.co
 
 ## Как пользоваться
 
-- Откройте `Apps → Tools → Calculators → Telemeter` и запустите отсчёт, когда увидите вспышку молнии или выстрела.
-- Остановите отсчёт, когда услышите гром или хлопок, чтобы вычислить примерное расстояние по задержке звука.
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/alaviation/flipper-telemeter" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
+- Откройте `Apps → Tools → Calculators → Telemeter` и выберите `Storm` или `Cannon` кнопками `Up`/`Down`.
+- Задайте температуру воздуха (от `-10` до `40 °C`) кнопками `Left`/`Right` для поправки скорости звука, затем нажмите `OK` для готовности.
+- Нажмите `OK` при вспышке и снова `OK` при громе или хлопке, чтобы увидеть расстояние в метрах, километрах и секундах.
+- Нажмите `OK` для нового замера или `Back` для возврата в меню и выхода (расчёт не учитывает ветер, влажность и задержку реакции).
 
 ## Заметки пака
 
@@ -38,7 +44,11 @@ original: ["https://github.com/alaviation/flipper-telemeter", "https://github.co
 
 ## Как установить
 
-Предустановлено в сборке Unleashed e. Чтобы добавить в стандартную сборку или сборку c, скачайте Extra-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в сборке Unleashed <span class="ul-build-tag ul-build-e">e</span>. Чтобы добавить в **стандартную** сборку или сборку <span class="ul-build-tag ul-build-c">c</span>, скачайте Extra-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

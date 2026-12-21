@@ -17,6 +17,8 @@ original: ["https://github.com/bolknote/Flipper-Zero-Hangman-Game", "https://git
 
 Esegue in batch comandi di scansione, sniffing e iniezione nRF24L01+ da script salvati sulla scheda SD.
 
+![Screenshot di NRF24 Batch su Flipper Zero](/pack/screens/nrf24_batch.png)
+
 | | |
 |---|---|
 | **Pacchetto** | Pacchetto Extra |
@@ -34,7 +36,11 @@ Esegue in batch comandi di scansione, sniffing e iniezione nRF24L01+ da script s
 
 ## Come ottenerla
 
-Preinstallata nella build e di Unleashed. Per aggiungerla a una build predefinita o c, scarica il pacchetto Extra dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build <span class="ul-build-tag ul-build-e">e</span> di Unleashed. Per aggiungerla a una build **predefinita** o <span class="ul-build-tag ul-build-c">c</span>, scarica il pacchetto Extra dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

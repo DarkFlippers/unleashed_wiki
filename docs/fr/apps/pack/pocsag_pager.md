@@ -30,9 +30,12 @@ Reçoit et transmet des messages POCSAG 512/1200/2400 sur les fréquences prises
 
 ## Utilisation
 
-- Ouvrez `Apps → Sub-GHz → POCSAG Pager` pour recevoir le trafic POCSAG (`439.9875 MHz` par défaut) ou régler `Frequency` et `Hopping`.
-- Pour émettre, réglez `Freq (OK:edit)`, `RIC`, `Speed (baud)` (`512`/`1200`/`2400`), `Type`, `Polarity` et `Text`, puis choisissez `>> Send Message <<`.
-- Enregistrez ou rappelez des préréglages `.txt` dans `/ext/apps_data/pocsag_pager/presets` via `Presets (SD)` et `[+] Save Current` (CC1101 interne ou externe).
+<p class="ul-pack-manual-src">Instructions résumées depuis la <a href="https://github.com/xMasterX/flipper-pager" target="_blank" rel="noopener">documentation officielle du dépôt</a>.</p>
+
+- Ouvrez `Apps → Sub-GHz → POCSAG Pager` pour décoder le POCSAG `512`/`1200`/`2400` bauds (2FSK, déviation 9,5 kHz ; DAPNET `439.9875 MHz` par défaut) ou régler `Frequency` et `Hopping` (CC1101 interne ou externe).
+- Pour émettre, définissez `Freq (OK:edit)`, `RIC`, `Speed (baud)`, `Type`, `Polarity` et `Text`, puis sélectionnez `>> Send Message <<`.
+- Enregistrez ou rappelez des préréglages `.txt` dans `/ext/apps_data/pocsag_pager/presets` via `Presets (SD)` et `[+] Save Current`.
+- Ajoutez des fréquences RX personnalisées en créant `/ext/pocsag/settings.txt` avec des lignes décommentées à 9 chiffres comme `Frequency: 433000000` (ajoutées en fin de sélecteur de fréquence).
 
 ## Notes du pack
 
@@ -40,7 +43,11 @@ Meilleur décodeur par htotoo.
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed par défaut et le build e. Pour l'installer séparément, téléchargez le pack Base depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed **par défaut** et le build <span class="ul-build-tag ul-build-e">e</span>. Pour l'installer séparément, téléchargez le pack Base depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

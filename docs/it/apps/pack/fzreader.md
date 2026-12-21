@@ -17,6 +17,8 @@ original: ["https://github.com/Leptopt1los/fzreader", "https://github.com/xMaste
 
 Lettore di e-book per file EPUB.
 
+![Screenshot di FZReader su Flipper Zero](/pack/screens/fzreader.png)
+
 | | |
 |---|---|
 | **Pacchetto** | Pacchetto Extra |
@@ -28,8 +30,12 @@ Lettore di e-book per file EPUB.
 
 ## Come usarla
 
-- Copia i libri `.epub` sulla scheda SD, poi apri `Apps → Tools → FZReader` e seleziona un libro (supporta caratteri latini e cirillici).
-- Regola la dimensione del testo o salta per capitolo/pagina durante la lettura; la posizione si salva automaticamente in `/ext/apps_data/fzreader/state.txt`.
+<p class="ul-pack-manual-src">Note d'uso riassunte dalla <a href="https://github.com/Leptopt1los/fzreader" target="_blank" rel="noopener">documentazione originale</a>.</p>
+
+- Copia libri `.epub` non cifrati sulla scheda SD, poi apri `Apps → Tools → FZReader` e scegli un libro (supporta alfabeto latino e cirillico; niente ZIP64, immagini o layout a tabelle).
+- Controlli di lettura: `Left`/`Right` gira pagina, tieni premuto `Up`/`Down` cambia la dimensione del font, `OK` apre info libro e salto pagina, `Back` sceglie un altro libro e tieni `Back` salva la posizione ed esce.
+- Nella schermata info/salto tocca `Left`/`Right` per spostarti di 1 pagina o tieni premuto per accelerare (`1`→`2`→`4`→...→`64` pagine), premi `OK` per saltare, `Back` per annullare o tieni `Back` per salvare e uscire.
+- Posizione di lettura e dimensione del font vengono salvate in `/ext/apps_data/fzreader/state.txt` e riaprono automaticamente l'ultimo libro se percorso e dimensione coincidono.
 
 ## Note del pacchetto
 
@@ -37,7 +43,11 @@ Lettore di libri EPUB: supporto cirillico e latino, dimensione font regolabile, 
 
 ## Come ottenerla
 
-Preinstallata nella build e di Unleashed. Per aggiungerla a una build predefinita o c, scarica il pacchetto Extra dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build <span class="ul-build-tag ul-build-e">e</span> di Unleashed. Per aggiungerla a una build **predefinita** o <span class="ul-build-tag ul-build-c">c</span>, scarica il pacchetto Extra dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

@@ -17,6 +17,8 @@ original: ["https://github.com/mel4mi/Marauder-GUI-Flipper", "https://github.com
 
 Popratna aplikacija za ESP32 Marauder — Wi-Fi/BT napadi, detektori i mrežni alati putem UART-a.
 
+![Snimka zaslona aplikacije Marauder GUI na Flipper Zero](/pack/screens/marauder_gui.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Extra |
@@ -29,9 +31,12 @@ Popratna aplikacija za ESP32 Marauder — Wi-Fi/BT napadi, detektori i mrežni a
 
 ## Kako koristiti
 
-- Spojite ESP32 ploču s firmverom Marauder putem UART-a (`TX` 13 / `RX` 14) i 5V (pin 1).
-- Otvorite `Apps → GPIO → ESP32 → Marauder GUI` za pristup izbornicima Wi-Fi/BT napada, detektora, PMKID, Recon, GPS i Tools.
-- Spremajte `.pcap` snimke na SD karticu i pregledavajte ih u ugrađenom `.pcap` pregledniku; podaci aplikacije nalaze se u `/ext/apps_data/marauder_gui`.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/mel4mi/Marauder-GUI-Flipper" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Spojite ESP32 Marauder ploču na Flipper UART (`TX` pin 13 → Marauder `RX`, `RX` pin 14 → Marauder `TX`, zajednički `GND`; `3.3V` logika na `115200` bauda bez pretvarača razine; `5V` pin 1 ako napajate ploču).
+- Otvorite `Apps → GPIO → ESP32 → Marauder GUI` za upravljanje serijskim CLI-jem Maraudera putem izbornika Flippera bez tipkanja naredbi.
+- Pokrećite skeniranje pristupnih točaka s višestrukim odabirom `Select APs`, Wi-Fi napade (Deauth, Probe Flood, AP Clone, SAE Flood, CSA, Assoc Sleep), Wi-Fi Spam, serijski Evil Portal/Karma, 7 BLE spam načina i tražilo/spoof za AirTag.
+- Koristite 10 detektora uživo (Pineapple, Deauth, MAC Monitor, Flipper, Pwnagotchi, Meta naočale, BLE skimmer, Flock kamera) i ugrađeni `.pcap` preglednik; podaci se spremaju u `/ext/apps_data/marauder_gui`.
 
 ## Napomene paketa
 
@@ -39,7 +44,11 @@ Popratna aplikacija za ESP32 Marauder s izbornicima — hvatanje PCAP zapisa na 
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

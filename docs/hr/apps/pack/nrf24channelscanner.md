@@ -17,6 +17,8 @@ original: ["https://github.com/htotoo/NRF24ChannelScanner", "https://github.com/
 
 Skenira zauzetost 2,4 GHz frekvencijskog pojasa.
 
+![Snimka zaslona aplikacije Channel Scanner na Flipper Zero](/pack/screens/nrf24channelscanner.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Extra |
@@ -28,12 +30,20 @@ Skenira zauzetost 2,4 GHz frekvencijskog pojasa.
 
 ## Kako koristiti
 
-- Spojite modul nRF24L01+ na Flipper SPI (`A7` MOSI, `A6` MISO, `B3` SCK, `A4` CS), `B2` (pin 6) i 5V (pin 1) ako je potrebno.
-- Otvorite `Apps → GPIO → NRF24 → Channel Scanner` za pregled zauzetosti 2.4 GHz kanala uživo duž spektra.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/htotoo/NRF24ChannelScanner" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Spojite modul nRF24L01+: `2/A7`→MOSI, `3/A6`→MISO, `4/A4`→CSN, `5/B3`→SCK, `6/B2`→CE, `8/GND`→GND, `9/3V3`→VCC (IRQ nespojen; dodajte kondenzator 3.3–10 µF između VCC/GND ako radi nestabilno).
+- Otvorite `Apps → GPIO → NRF24 → Channel Scanner`, kratko pritisnite `OK` za pokretanje/zaustavljanje pretraživanja ili dugo pritisnite `OK` za beskonačno skeniranje do zaustavljanja.
+- Kada je zaustavljeno, pritisnite `Left`/`Right` za pregled frekvencija kanala (kratak pritisak pomiče za 1, dug za 10); koristite `Up`/`Down` za promjenu vremena zadržavanja po kanalu (preporučeno `150 us`).
+- Dugo pritisnite `Back` za izlaz.
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

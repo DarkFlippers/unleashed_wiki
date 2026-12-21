@@ -17,6 +17,8 @@ original: ["https://github.com/jamisonderek/flipper-zero-tutorials/tree/main/vgm
 
 Гра-лабіринт v0.1 із підтримкою датчика руху Video Game Module.
 
+![Скриншот Air Labyrinth на Flipper Zero](/pack/screens/air_labyrinth.png)
+
 | | |
 |---|---|
 | **Пакет** | Extra Pack |
@@ -29,12 +31,19 @@ original: ["https://github.com/jamisonderek/flipper-zero-tutorials/tree/main/vgm
 
 ## Як користуватися
 
-- Під'єднайте Video Game Module, щоб увімкнути керування нахилом через датчик руху.
-- Відкрийте `Apps → Games → Arcade → Air Labyrinth` і нахиляйте Flipper, щоб пройти лабіринт; натисніть `Back` для виходу.
+<p class="ul-pack-manual-src">Коротку інструкцію складено за <a href="https://github.com/jamisonderek/flipper-zero-tutorials/tree/main/vgm/apps/air_labyrinth" target="_blank" rel="noopener">оригінальною документацією</a>.</p>
+
+- Відкрийте `Apps → Games → Arcade → Air Labyrinth`, щоб провести кульку крізь лабіринт.
+- Під'єднайте Video Game Module, щоб керувати нахилами Flipper Zero, або грайте безпосередньо хрестовиною.
+- Натисніть `Back` для виходу.
 
 ## Як отримати
 
-Попередньо встановлено у збірці Unleashed e. Щоб додати до стандартної збірки або збірки c, завантажте пакет Extra із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у збірці Unleashed <span class="ul-build-tag ul-build-e">e</span>. Щоб додати до **стандартної** збірки або збірки <span class="ul-build-tag ul-build-c">c</span>, завантажте пакет Extra із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

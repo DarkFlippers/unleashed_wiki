@@ -30,9 +30,12 @@ Tester in sola lettura per chiavi e blank Dallas iButton: misura il tempo basso 
 
 ## Come usarla
 
-- Apri `Apps → iButton → Dallas Tester` e scegli `Test` (strumento da banco in sola lettura; non scrive mai sulle chiavi).
-- Appoggia una chiave o un blank Dallas iButton (DS1990A, RW1990, TM1990) sui contatti iButton di Flipper.
-- Verifica `FAM` (`01` per DS1990), `CRC ok` e la mediana `tPDL` (~100–160 µs indica un blank affidabile per citofoni esigenti).
+<p class="ul-pack-manual-src">Note d'uso riassunte dalla <a href="https://github.com/DarkFlippers/flipper-dallas-tester" target="_blank" rel="noopener">documentazione originale</a>.</p>
+
+- Apri `Apps → iButton → Dallas Tester`, seleziona `Test` (misuratore da banco in sola lettura, non scrive mai) e appoggia una chiave o blank DS1990A/RW1990/TM1990 ai contatti iButton di Flipper.
+- Verifica `FAM` (`01` per DS1990), `CRC ok`, `tPDL` mediano (`~100–160 µs` è sano; cloni intorno a `80–90 µs` falliscono sui citofoni restrittivi come Vizit), intervallo `lo`-`hi` e jitter `sdN` (`sd0`–`sd2` indica stabilità).
+- Mostra inoltre il ritardo `tPDH` mediano e `n=N` impulsi validi su 24 reset per batch.
+- Un singolo lampeggio verde del LED conferma il rilevamento della chiave; `Bus low / Check contacts` indica un bus 1-Wire in corto o bloccato.
 
 ## Note del pacchetto
 
@@ -40,7 +43,11 @@ Misuratore da banco in sola lettura di tPDL e family code per chiavi e blank iBu
 
 ## Come ottenerla
 
-Preinstallata nella build predefinita di Unleashed e nella build e. Per installarla separatamente, scarica il pacchetto Base dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build **predefinita** di Unleashed e nella build <span class="ul-build-tag ul-build-e">e</span>. Per installarla separatamente, scarica il pacchetto Base dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

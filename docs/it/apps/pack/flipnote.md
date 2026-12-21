@@ -30,9 +30,12 @@ Un vero editor di testo per Flipper Zero. Apri, modifica e salva file direttamen
 
 ## Come usarla
 
-- Apri `Apps → Tools → Editors → FlipNote` e usa `Open`, `Save` o `Save As` per lavorare con i file di testo sulla scheda SD.
-- Modifica il testo con la tastiera a simboli estesi, scorri orizzontalmente con `Left`/`Right` e regola zoom (`0.25×`–`2.00×`) o numeri di riga.
-- Usa `Find`, `Find & Replace`, `Copy`/`Paste line`, `Delete row` e `Goto Row` per navigare e modificare file lunghi comodamente.
+<p class="ul-pack-manual-src">Note d'uso riassunte dalla <a href="https://github.com/morty517/flipnote" target="_blank" rel="noopener">documentazione originale</a>.</p>
+
+- Apri `Apps → Tools → Editors → FlipNote`: gestisce file grandi da scheda SD tramite un buffer virtuale di ~80 righe con numeri di riga attivabili e 8 livelli di zoom (`0.25×`–`2.00×`).
+- Editor: `Up`/`Down` sposta tra le righe, `Left`/`Right` scorre in orizzontale, `OK` breve aggiunge una riga vuota, `OK` lungo modifica (simboli `: " / \ | ? *`), `Back` breve apre il menu, `Back` lungo esce.
+- Menu: `Left`/`Right` cambia le schede `F` (File), `E` (Edit) e `V` (View), `Up`/`Down` seleziona, `OK` esegue e `Back` chiude.
+- Usa `Save As` con un percorso completo (es. `/ext/notes/todo.txt`) o un nome file, ed `E` per `Find` (`Up`/`Down` salta tra i risultati, `Back` esce), `Find+Replace`, `Copy Line`, `Paste Line`, `Delete row` e `Goto Row`.
 
 ## Note del pacchetto
 
@@ -40,7 +43,11 @@ Un vero editor di testo per Flipper Zero. Apri, modifica e salva file direttamen
 
 ## Come ottenerla
 
-Preinstallata nella build predefinita di Unleashed e nella build e. Per installarla separatamente, scarica il pacchetto Base dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build **predefinita** di Unleashed e nella build <span class="ul-build-tag ul-build-e">e</span>. Per installarla separatamente, scarica il pacchetto Base dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

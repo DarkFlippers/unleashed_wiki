@@ -17,6 +17,8 @@ original: ["https://github.com/Erbonator3000/flipper-fighter-jet", "https://gith
 
 Аркадний шутер: керуйте винищувачем, ухиляйтеся від ворожого вогню та збивайте противників.
 
+![Скриншот Fighter Jet на Flipper Zero](/pack/screens/fighterjet.png)
+
 | | |
 |---|---|
 | **Пакет** | Extra Pack |
@@ -28,12 +30,18 @@ original: ["https://github.com/Erbonator3000/flipper-fighter-jet", "https://gith
 
 ## Як користуватися
 
-- Відкрийте `Apps → Games → Arcade → Fighter Jet`.
-- Керуйте винищувачем хрестовиною, ухиляйтеся від ворожого вогню, натискайте `OK` для пострілу та `Back` для виходу.
+<p class="ul-pack-manual-src">Коротку інструкцію складено за <a href="https://github.com/Erbonator3000/flipper-fighter-jet" target="_blank" rel="noopener">оригінальною документацією</a>.</p>
+
+- Відкрийте `Apps → Games → Arcade → Fighter Jet`, щоб літати й збивати ворогів, зберігаючи своє здоров'я.
+- Керування: `Left`/`Right` — поворот, `Down` — гальмування/сповільнення, `OK` — постріл, утримання `Back` — вихід.
 
 ## Як отримати
 
-Попередньо встановлено у збірці Unleashed e. Щоб додати до стандартної збірки або збірки c, завантажте пакет Extra із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у збірці Unleashed <span class="ul-build-tag ul-build-e">e</span>. Щоб додати до **стандартної** збірки або збірки <span class="ul-build-tag ul-build-c">c</span>, завантажте пакет Extra із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

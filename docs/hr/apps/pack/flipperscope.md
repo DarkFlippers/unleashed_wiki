@@ -17,6 +17,8 @@ original: ["https://github.com/anfractuosity/flipperscope", "https://github.com/
 
 Osciloskop — dovedite signal na pin 16/PC0 napona od 0 V do 2,5 V i masu na pin 18/GND.
 
+![Snimka zaslona aplikacije Scope na Flipper Zero](/pack/screens/flipperscope.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Extra |
@@ -29,8 +31,12 @@ Osciloskop — dovedite signal na pin 16/PC0 napona od 0 V do 2,5 V i masu na pi
 
 ## Kako koristiti
 
-- Dovedite ulazni signal (0V do maks. 2.5V) na pin 16 (`PC0`) i spojite masu na pin 18 (`GND`).
-- Otvorite `Apps → GPIO → Testers → Scope`, podesite `Time period`, `Scale`, `FFT window` i `Measurement` u `Setup`, zatim odaberite `Run`.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/anfractuosity/flipperscope" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Spojite ulazni signal (`0V` do najviše `2.5V`) na pin 16 (`PC0`), a masu na pin 18 (`GND`).
+- Otvorite `Apps → GPIO → Testers → Scope`, konfigurirajte `Time period`, `Scale`, `FFT window` i `Measurement` pod `Setup`, zatim odaberite `Run`.
+- Pritisnite `OK` za pauziranje/nastavak prikaza uživo; mjeri frekvenciju (Hz), min/maks/`Vpp` napon i provodi FFT spektralnu analizu.
+- Spremljene `.dat` snimke sadrže sirove little-endian 16-bitne nepredznačene (`<H`) ADC uzorke pretvorive formulom `(raw / 2500) * 2.5 V`.
 
 ## Napomene paketa
 
@@ -38,7 +44,11 @@ Ispravke problema s furi_bus autora @xMasterX.
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

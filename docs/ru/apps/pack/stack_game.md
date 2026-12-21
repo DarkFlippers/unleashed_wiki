@@ -17,6 +17,8 @@ original: ["https://github.com/bergr22/Stack", "https://github.com/xMasterX/all-
 
 Игра на реакцию и ритм по строительству башни из блоков.
 
+![Скриншот Stack на Flipper Zero](/pack/screens/stack_game.png)
+
 | | |
 |---|---|
 | **Пак** | Extra-пак |
@@ -39,7 +41,11 @@ original: ["https://github.com/bergr22/Stack", "https://github.com/xMasterX/all-
 
 ## Как установить
 
-Предустановлено в сборке Unleashed e. Чтобы добавить в стандартную сборку или сборку c, скачайте Extra-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в сборке Unleashed <span class="ul-build-tag ul-build-e">e</span>. Чтобы добавить в **стандартную** сборку или сборку <span class="ul-build-tag ul-build-c">c</span>, скачайте Extra-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

@@ -17,6 +17,8 @@ original: ["https://github.com/dappermint/samsung-ac-remote-flipper-app", "https
 
 Інфрачервоний пульт для кондиціонерів із протоколом Samsung.
 
+![Скриншот Samsung (Full) на Flipper Zero](/pack/screens/samsung_ac_remote.png)
+
 | | |
 |---|---|
 | **Пакет** | Extra Pack |
@@ -29,13 +31,19 @@ original: ["https://github.com/dappermint/samsung-ac-remote-flipper-app", "https
 
 ## Як користуватися
 
-- Відкрийте `Apps → Infrared → ACs → Samsung (Full)` і спрямуйте ІЧ-світлодіод Flipper на кондиціонер із протоколом Samsung.
-- Налаштовуйте параметри та надсилайте ІЧ-команди за допомогою хрестовини й `OK`.
-- Стан пульта автоматично зберігається у `/ext/apps_data/samsung_ac_remote/state.txt`.
+<p class="ul-pack-manual-src">Коротку інструкцію складено за <a href="https://github.com/dappermint/samsung-ac-remote-flipper-app" target="_blank" rel="noopener">оригінальною документацією</a>.</p>
+
+- Відкрийте `Apps → Infrared → ACs → Samsung (Full)` і спрямуйте ІЧ-світлодіод Flipper на кондиціонер Samsung.
+- Хрестовиною та `OK` керуйте `Power` (увімк./вимк.), `Mode` (`cool`/`heat`/`dry`/`fan`/`auto`), `Temp +/-` (`16`–`30 °C`, заблоковано в режимі вентилятора), `Fan` (`auto`/`low`/`med`/`high`) і вертикальним `Swing`.
+- Кожне натискання надсилає повний кадр стану кондиціонера Samsung; стан автоматично зберігається у `/ext/apps_data/samsung_ac_remote/state.txt`.
 
 ## Як отримати
 
-Попередньо встановлено у збірці Unleashed e. Щоб додати до стандартної збірки або збірки c, завантажте пакет Extra із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у збірці Unleashed <span class="ul-build-tag ul-build-e">e</span>. Щоб додати до **стандартної** збірки або збірки <span class="ul-build-tag ul-build-c">c</span>, завантажте пакет Extra із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

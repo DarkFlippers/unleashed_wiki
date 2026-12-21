@@ -28,9 +28,12 @@ Lit des tags RFID/NFC et saisit leurs UID comme un clavier HID en USB ou Bluetoo
 
 ## Utilisation
 
-- Ouvrez `Apps → Tools → Flipper Wedge`, entrez dans `Settings` et choisissez `Output:` (USB ou Bluetooth via `Pair Bluetooth...`) ainsi que `KB Layout:`.
-- Sélectionnez l'un des 5 modes de scan (`Start Mode:`) et passez un badge NFC ou RFID pour saisir son UID ou son texte NDEF en clavier HID.
-- Ajustez `Byte Delimiter:`, `Append Enter:`, `NDEF Max Len:` et `Log to SD:` (les journaux sont enregistrés dans `/ext/apps_data/flipper_wedge/scan_log.txt` ; les dispositions dans `layouts/`).
+<p class="ul-pack-manual-src">Instructions résumées depuis la <a href="https://github.com/DangerousThings/flipper-wedge" target="_blank" rel="noopener">documentation officielle du dépôt</a>.</p>
+
+- Ouvrez `Apps → Tools → Flipper Wedge`, entrez dans `Settings` et choisissez `Output:` (USB HID, Bluetooth via `Pair Bluetooth...` ou double sortie simultanée) ainsi que la disposition `KB Layout:` (depuis `layouts/`).
+- Choisissez l'une des 5 options `Start Mode:` (`NFC Only`, `RFID Only`, `NDEF Mode`, `NFC + RFID` ou `RFID + NFC`) et présentez un tag pour saisir son UID ou son enregistrement texte NDEF.
+- Prend en charge le RFID `125 kHz` (EM4100, HID Prox, Indala) et le NFC `13.56 MHz` (ISO14443A/B, MIFARE Classic/Ultralight, NTAG, NDEF Type 2/4/5).
+- Configurez `Byte Delimiter:` (espace, deux-points, tiret, aucun), `Append Enter:`, `NDEF Max Len:` (`250`/`500`/`1000`), le niveau de vibration et `Log to SD:` (`/ext/apps_data/flipper_wedge/scan_log.txt`).
 
 ## Notes du pack
 
@@ -38,7 +41,11 @@ Lit les tags NFC/RFID et saisit leurs UID en clavier HID via USB ou Bluetooth.
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed e. Pour l'ajouter à un build par défaut ou c, téléchargez le pack Extra depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed <span class="ul-build-tag ul-build-e">e</span>. Pour l'ajouter à un build **par défaut** ou <span class="ul-build-tag ul-build-c">c</span>, téléchargez le pack Extra depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

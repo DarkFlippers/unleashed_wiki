@@ -17,6 +17,8 @@ original: ["https://github.com/tomxposed/flipper-bounce", "https://github.com/xM
 
 Bounce façon Nokia : roulez, sautez, récupérez tous les anneaux et atteignez la sortie.
 
+![Capture d'écran de Bounce sur Flipper Zero](/pack/screens/bounce.png)
+
 | | |
 |---|---|
 | **Pack** | Pack Extra |
@@ -29,9 +31,12 @@ Bounce façon Nokia : roulez, sautez, récupérez tous les anneaux et atteignez 
 
 ## Utilisation
 
-- Ouvrez `Apps → Games → Arcade → Bounce`.
-- Utilisez le D-pad et `OK` pour rouler et sauter à travers les niveaux en collectant tous les anneaux avant la sortie ; appuyez sur `Back` pour quitter.
-- La progression est sauvegardée dans `/ext/apps_data/bounce/bounce.save`.
+<p class="ul-pack-manual-src">Instructions résumées depuis la <a href="https://github.com/tomxposed/flipper-bounce" target="_blank" rel="noopener">documentation officielle du dépôt</a>.</p>
+
+- Ouvrez `Apps → Games → Arcade → Bounce` ; sur l'écran titre, utilisez `Left`/`Right` pour choisir un niveau débloqué, `Up`/`Down` pour alterner entre niveau et son, et `Back` pour quitter.
+- En jeu : `Left`/`Right` font rouler, `Up` ou `OK` font sauter (maintenir pour rebondir en continu), `Down` plonge dans l'eau et `Back` met en pause (`Resume`, `Restart level`, `Title screen`).
+- Passez dans tous les anneaux pour ouvrir la sortie en évitant les pics/ennemis ; touchez les drapeaux de contrôle pour le point de réapparition, utilisez les ressorts pour sauter de 5 cases et récupérez les cœurs pour des vies supplémentaires (3 au départ).
+- Les niveaux débloqués, le meilleur score et le réglage du son sont sauvegardés dans `/ext/apps_data/bounce/bounce.save`.
 
 ## Notes du pack
 
@@ -39,7 +44,11 @@ Bounce façon Nokia : roulez, sautez, récupérez tous les anneaux et atteignez 
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed e. Pour l'ajouter à un build par défaut ou c, téléchargez le pack Extra depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed <span class="ul-build-tag ul-build-e">e</span>. Pour l'ajouter à un build **par défaut** ou <span class="ul-build-tag ul-build-c">c</span>, téléchargez le pack Extra depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

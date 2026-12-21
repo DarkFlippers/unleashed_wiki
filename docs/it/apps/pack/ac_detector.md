@@ -17,6 +17,8 @@ original: ["https://github.com/xMasterX/flipper_ac", "https://github.com/xMaster
 
 Identifica il protocollo IR utilizzato dal telecomando di un condizionatore.
 
+![Screenshot di AC Detector su Flipper Zero](/pack/screens/ac_detector.png)
+
 | | |
 |---|---|
 | **Pacchetto** | Pacchetto Extra |
@@ -29,9 +31,12 @@ Identifica il protocollo IR utilizzato dal telecomando di un condizionatore.
 
 ## Come usarla
 
-- Apri `Apps → Infrared → ACs → AC Detector` per metterti in ascolto dei segnali IR dei climatizzatori.
-- Punta il telecomando di un climatizzatore verso il ricevitore IR di Flipper e premi un tasto per rilevarne il protocollo.
-- Usa il protocollo rilevato per scegliere il telecomando corrispondente in `Apps → Infrared → ACs`.
+<p class="ul-pack-manual-src">Note d'uso riassunte dalla <a href="https://github.com/xMasterX/flipper_ac" target="_blank" rel="noopener">documentazione originale</a>.</p>
+
+- Apri `Apps → Infrared → ACs → AC Detector` per identificare quale telecomando AC corrisponde al tuo condizionatore.
+- Punta il telecomando originale verso il ricevitore IR di Flipper e premi `Power` per catturare e decodificare il segnale.
+- Il rilevatore indica il protocollo IR reale, i marchi comuni che lo usano e il telecomando da aprire in `Apps → Infrared → ACs`.
+- Esegui sempre il rilevamento invece di scegliere in base al marchio: le unità OEM condividono spesso gli stessi protocolli tra brand diversi (es. Mitsubishi Electric vs Heavy Industries, oppure telecomandi Sharp/Gree che usano Kelvinator).
 
 ## Note del pacchetto
 
@@ -39,7 +44,11 @@ Identifica quale protocollo AC utilizza un telecomando.
 
 ## Come ottenerla
 
-Preinstallata nella build e di Unleashed. Per aggiungerla a una build predefinita o c, scarica il pacchetto Extra dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build <span class="ul-build-tag ul-build-e">e</span> di Unleashed. Per aggiungerla a una build **predefinita** o <span class="ul-build-tag ul-build-c">c</span>, scarica il pacchetto Extra dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

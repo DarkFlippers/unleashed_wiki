@@ -31,13 +31,20 @@ Kartenspiel Klondike Solitaire.
 
 ## Verwendung
 
-- Öffne `Apps → Games → Board → Solitaire`, um eine Klondike-Partie zu geben.
-- Wechsle mit dem Steuerkreuz zwischen Stapeln und wähle mit `OK` Karten zum Aufnehmen oder Ablegen auf Spalten und Zielstapeln.
-- Starte Auto-Solve, sobald alle Karten auf dem Tableau aufgedeckt sind, um das Spiel abzuschließen und deine Zeit zu sehen.
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/doofy-dev/flipper_solitaire" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Öffne `Apps → Games → Board → Solitaire`, um eine Klondike-Partie zu geben und deine Lösungszeit zu messen.
+- Navigiere mit dem Steuerkreuz zwischen Stapeln und drücke `OK` zum Aufnehmen oder Ablegen von Karten (absteigend wechselnde Farben im Tableau, aufsteigende Farben auf den Ablagestapeln).
+- Halte eine Pfeiltaste gedrückt, um zum äußersten Stapel in dieser Richtung zu springen, halte `OK` zum automatischen Ablegen auf den Zielstapel und halte `Back` zum Beenden.
+- Nutze Auto-Solve, sobald alle Tableau-Karten aufgedeckt sind, um das Spiel automatisch zu beenden.
 
 ## Bezug & Installation
 
-Im Standard-Build und im e-Build von Unleashed vorinstalliert. Zur separaten Installation das Base-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im **Standard**-Build und im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Zur separaten Installation das Base-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

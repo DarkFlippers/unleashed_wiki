@@ -17,6 +17,8 @@ original: ["https://github.com/Z4urce/flipper-camera", "https://github.com/xMast
 
 Streaming live e acquisizione foto con ESP32-CAM.
 
+![Screenshot di Camera su Flipper Zero](/pack/screens/camera.png)
+
 | | |
 |---|---|
 | **Pacchetto** | Pacchetto Extra |
@@ -28,13 +30,19 @@ Streaming live e acquisizione foto con ESP32-CAM.
 
 ## Come usarla
 
-- Collega un modulo ESP32-CAM alla UART di Flipper (`TX` 13 / `RX` 14).
-- Apri `Apps → GPIO → ESP32 → Camera` per vedere il feed live e scattare foto.
-- Le immagini `.bmp` acquisite vengono salvate in `/ext/DCIM`.
+<p class="ul-pack-manual-src">Note d'uso riassunte dalla <a href="https://github.com/Z4urce/flipper-camera" target="_blank" rel="noopener">documentazione originale</a>.</p>
+
+- Collega un modulo `ESP32-CAM` alla UART di Flipper (`TX` 13 / `RX` 14) e apri `Apps → GPIO → ESP32 → Camera` per l'anteprima dal vivo.
+- Controlli: `Up`/`Down` regolano il contrasto, `Left` inverte i colori, `Right` attiva/disattiva il dithering, `OK` scatta una foto e `Back` chiude l'app.
+- Le foto `.bmp` scattate vengono salvate in `/ext/DCIM`.
 
 ## Come ottenerla
 
-Preinstallata nella build e di Unleashed. Per aggiungerla a una build predefinita o c, scarica il pacchetto Extra dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build <span class="ul-build-tag ul-build-e">e</span> di Unleashed. Per aggiungerla a una build **predefinita** o <span class="ul-build-tag ul-build-c">c</span>, scarica il pacchetto Extra dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

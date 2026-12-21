@@ -17,6 +17,8 @@ original: ["https://github.com/SimplyMinimal/FlipperZero-Etch-A-Sketch", "https:
 
 Turn the Flipper Zero into an Etch A Sketch.
 
+![Etch A Sketch screenshot on Flipper Zero](/pack/screens/etch.png)
+
 | | |
 |---|---|
 | **Pack** | Extra Pack |
@@ -29,12 +31,19 @@ Turn the Flipper Zero into an Etch A Sketch.
 
 ## How to use
 
-- Open `Apps → Games → Arcade → Etch A Sketch`.
-- Use the D-pad to sketch continuous lines on the display, `OK` for actions, and `Back` to exit.
+<p class="ul-pack-manual-src">Usage notes distilled from the <a href="https://github.com/SimplyMinimal/FlipperZero-Etch-A-Sketch" target="_blank" rel="noopener">upstream documentation</a>.</p>
+
+- Open `Apps → Games → Arcade → Etch A Sketch` to draw continuous single-line sketches with a fine brush.
+- Hold the D-pad to draw continuously, use `OK` for actions, and press `Back` to exit.
+- The Flipper LED turns red when draw mode is active, accompanied by vibration and audio feedback.
 
 ## How to get it
 
-Preinstalled in the Unleashed e build. To add it to a default or c build, download the Extra pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the Unleashed <span class="ul-build-tag ul-build-e">e</span> build. To add it to a **default** or <span class="ul-build-tag ul-build-c">c</span> build, download the Extra pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

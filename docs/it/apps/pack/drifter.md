@@ -17,6 +17,8 @@ original: ["https://github.com/jean-edouard/drifter", "https://github.com/xMaste
 
 Guida un'imbarcazione lungo un fiume tortuoso evitando gli ostacoli in questo gioco arcade.
 
+![Screenshot di Drifter su Flipper Zero](/pack/screens/drifter.png)
+
 | | |
 |---|---|
 | **Pacchetto** | Pacchetto Extra |
@@ -29,13 +31,19 @@ Guida un'imbarcazione lungo un fiume tortuoso evitando gli ostacoli in questo gi
 
 ## Come usarla
 
-- Apri `Apps → Games → Arcade → Drifter`.
-- Usa il D-pad per guidare la barca lungo il fiume tortuoso evitando gli ostacoli; premi `Back` per uscire.
-- I record vengono salvati in `/ext/apps_data/drifter/highscore`.
+<p class="ul-pack-manual-src">Note d'uso riassunte dalla <a href="https://github.com/jean-edouard/drifter" target="_blank" rel="noopener">documentazione originale</a>.</p>
+
+- Apri `Apps → Games → Arcade → Drifter` per guidare la barca lungo il fiume tortuoso.
+- Controlli: tieni premuto `Left`/`Right` per derapare (pressioni più lunghe applicano una derapata maggiore), premi `OK` dopo uno schianto per iniziare una nuova partita e `Back` per uscire.
+- Il moltiplicatore di punteggio aumenta continuamente quando non premi alcun tasto; i record vengono salvati in `/ext/apps_data/drifter/highscore`.
 
 ## Come ottenerla
 
-Preinstallata nella build e di Unleashed. Per aggiungerla a una build predefinita o c, scarica il pacchetto Extra dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build <span class="ul-build-tag ul-build-e">e</span> di Unleashed. Per aggiungerla a una build **predefinita** o <span class="ul-build-tag ul-build-c">c</span>, scarica il pacchetto Extra dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

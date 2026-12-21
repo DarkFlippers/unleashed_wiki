@@ -30,9 +30,12 @@ Envoie un signal Sub-GHz unique ou répété à un intervalle donné.
 
 ## Utilisation
 
-- Ouvrez `Apps → Sub-GHz → Sub-GHz Scheduler` et choisissez `New Schedule` (ou `Load Schedule` pour les fichiers `.sch` dans `/ext/subghz_scheduler`).
-- Sélectionnez un fichier `.sub` ou une liste `.txt` et définissez l'intervalle `H:M:S` (`Left`/`Right` pour le champ, `Up`/`Down` pour la valeur, `OK` pour enregistrer).
-- Configurez la base de temps (`Relative`/`Precise`), le mode (`Normal`/`Immediate`/`One-Shot`), le nombre d'émissions (`x1`–`x6`) et le délai avant démarrage.
+<p class="ul-pack-manual-src">Instructions résumées depuis la <a href="https://github.com/shalebridge/flipper-subghz-scheduler" target="_blank" rel="noopener">documentation officielle du dépôt</a>.</p>
+
+- Ouvrez `Apps → Sub-GHz → Sub-GHz Scheduler` et choisissez `New Schedule` ou `Load Schedule` (fichiers `.sch` dans `/ext/subghz_scheduler`).
+- Choisissez un fichier `.sub` ou une playlist `.txt` et réglez `H:M:S` (`00:00:01`–`99:59:59`) : `Left`/`Right` choisissent le champ, `Up`/`Down` changent la valeur, `OK` enregistre, `Back` annule.
+- Réglez la cadence (`Relative` fin-à-début ou `Precise` début-à-début), le mode (`Normal`/`Immediate`/`One-Shot`), le nombre d'émissions (`x1`–`x6`), le délai (`0–1000 ms`, pas de `50 ms`) et la radio.
+- Pour les playlists `.txt`, réglez `Step` sur `All` ou `One` avec planification `Uniform`, `Per Line` (`00:00:00` groupe les lignes) ou horaire quotidien `Time` (`HH:MM:SS`).
 
 ## Notes du pack
 
@@ -40,7 +43,11 @@ Refonte par @xMasterX pour fonctionner avec tous les types de clés.
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed par défaut et le build e. Pour l'installer séparément, téléchargez le pack Base depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed **par défaut** et le build <span class="ul-build-tag ul-build-e">e</span>. Pour l'installer séparément, téléchargez le pack Base depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

@@ -31,8 +31,11 @@ Radi s Geigerovom cijevi J305 na vanjskoj ploči.
 
 ## Kako koristiti
 
-- Spojite vanjsku ploču Geigerovog brojača J305 na `5V` (pin 1), `GND` i impulsni ulaz `A7` (pin 2).
-- Otvorite `Apps → GPIO → Sensors → [J305] Geiger Counter` za prikaz očitanja uživo; vremenski označeni zapisi spremaju se kao `/ext/geiger-*.csv`.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/nmrr/flipperzero-geigercounter" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Spojite vanjsku pločicu Geigerovog brojača J305 na `5V` (pin 1), `GND` i impulsni ulaz `A7` (pin 2); premosnikom spojite `A4` na `A7` za testiranje aplikacije bez Geiger pločice.
+- Otvorite `Apps → GPIO → Sensors → [J305] Geiger Counter` za prikaz očitanja uživo, automatski skaliranih grafova i više razina zumiranja; vremenski označeni zapisi spremaju se kao `/ext/geiger-*.csv`.
+- Cijev J305 detektira samo beta i gama zrake (ne alfa zrake); očitanja `Sv`/`Rad` koriste faktor pretvorbe gama zračenja `0.0081` i približna su.
 
 ## Napomene paketa
 
@@ -40,7 +43,11 @@ radi s vanjskim modulom!
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

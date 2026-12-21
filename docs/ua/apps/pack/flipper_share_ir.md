@@ -30,13 +30,19 @@ original: ["https://github.com/lomalkin/flipper-zero-apps/blob/-/flipper_share_i
 
 ## Як користуватися
 
-- На приймальному Flipper відкрийте `Apps → Infrared → Flipper Share IR` і виберіть `Receive via IR`.
-- На відправному Flipper виберіть `Send via IR`, оберіть файл і натисніть `OK`.
-- Тримайте верхні ІЧ-віконця обох пристроїв спрямованими одне на одне до завершення перевірки MD5; отримані файли зберігаються у `/ext/inbox/`.
+<p class="ul-pack-manual-src">Коротку інструкцію складено за <a href="https://github.com/lomalkin/flipper-zero-apps/blob/-/flipper_share_ir" target="_blank" rel="noopener">оригінальною документацією</a>.</p>
+
+- На Flipper-приймачі відкрийте `Apps → Infrared → Flipper Share IR` і виберіть `Receive via IR`; на відправнику виберіть `Send via IR`, вкажіть файл і натисніть `OK`.
+- Тримайте верхні ІЧ-вікна обох пристроїв спрямованими одне на одне; передача йде у напівдуплексі зі швидкістю ~130 Б/с на відстані до ~30 м у прямій видимості без фонових ІЧ-завад.
+- Використовує протокол із докачуванням і таймінгами, підібраними так, щоб не спрацьовували телевізори чи кондиціонери; перевірені за MD5 файли зберігаються в `/ext/inbox/`.
 
 ## Як отримати
 
-Попередньо встановлено у стандартній збірці Unleashed та збірці e. Для окремого встановлення завантажте пакет Base із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у **стандартній** збірці Unleashed та збірці <span class="ul-build-tag ul-build-e">e</span>. Для окремого встановлення завантажте пакет Base із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

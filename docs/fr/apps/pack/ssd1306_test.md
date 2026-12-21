@@ -17,6 +17,8 @@ original: ["https://github.com/martinbogo/ssd1306_test", "https://github.com/xMa
 
 Outil de diagnostic pour écrans OLED I2C SSD1306 (128x64, variantes à bande jaune et monochromes).
 
+![Capture d'écran de SSD1306 Test sur Flipper Zero](/pack/screens/ssd1306_test.png)
+
 | | |
 |---|---|
 | **Pack** | Pack Extra |
@@ -29,13 +31,20 @@ Outil de diagnostic pour écrans OLED I2C SSD1306 (128x64, variantes à bande ja
 
 ## Utilisation
 
-- Branchez un écran OLED I2C SSD1306 128×64 (monochrome ou à bande jaune) aux broches I2C du Flipper (`C0` SCL / `C1` SDA).
-- Ouvrez `Apps → GPIO → Displays → SSD1306 Test` pour lancer les écrans de diagnostic et vérifier l'affichage OLED.
-- L'état de l'application est enregistré dans `/ext/apps_data/ssd1306_test`.
+<p class="ul-pack-manual-src">Instructions résumées depuis la <a href="https://github.com/martinbogo/ssd1306_test" target="_blank" rel="noopener">documentation officielle du dépôt</a>.</p>
+
+- Câblez l'écran OLED SSD1306 : `VCC` → `3.3V` (`pin 9`), `GND` → `pin 18`, `SCL` → `C0` (`pin 16`), `SDA` → `C1` (`pin 15`) (gardez les lignes I2C compatibles 3,3 V).
+- Ouvrez `Apps → GPIO → Displays → SSD1306 Test` pour détecter automatiquement l'adresse I2C et lancer les diagnostics ou l'écran en direct Horloge + État.
+- Testez pixels et affichage avec des mires (blanc/noir, damier, lignes, bordure, zone couleur, remplissage page, dégradé, formes/texte) et le défilement matériel à 8 vitesses.
+- Réglez le contraste (`0`–`255`), les commandes inversion/retournement/alimentation ou le mode mono vs bande jaune ; l'état est enregistré dans `/ext/apps_data/ssd1306_test`.
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed e. Pour l'ajouter à un build par défaut ou c, téléchargez le pack Extra depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed <span class="ul-build-tag ul-build-e">e</span>. Pour l'ajouter à un build **par défaut** ou <span class="ul-build-tag ul-build-c">c</span>, téléchargez le pack Extra depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

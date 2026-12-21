@@ -30,9 +30,12 @@ Pravi uređivač teksta za Flipper Zero. Otvarajte, uređujte i spremajte datote
 
 ## Kako koristiti
 
-- Otvorite `Apps → Tools → Editors → FlipNote` i koristite `Open`, `Save` ili `Save As` za rad s tekstualnim datotekama na SD kartici.
-- Uređujte tekst tipkovnicom s proširenim simbolima, pomičite se vodoravno tipkama `Left`/`Right` i prilagodite zum (`0.25×`–`2.00×`) ili brojeve redaka.
-- Koristite `Find`, `Find & Replace`, `Copy`/`Paste line`, `Delete row` i `Goto Row` za lako kretanje i uređivanje velikih datoteka.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/morty517/flipnote" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Otvorite `Apps → Tools → Editors → FlipNote`; učitava velike datoteke sa SD kartice putem virtualnog međuspremnika od ~80 redaka s opcijskim brojevima redaka i 8 razina zumiranja (`0.25×`–`2.00×`).
+- Uređivač: `Up`/`Down` pomiče retke, `Left`/`Right` pomiče vodoravno, kratak `OK` dodaje prazan redak, dug `OK` uređuje (simboli `: " / \ | ? *`), kratak `Back` otvara izbornik, dug `Back` izlazi.
+- Izbornik: `Left`/`Right` prebacuje kartice `F` (File), `E` (Edit) i `V` (View), `Up`/`Down` bira, `OK` pokreće, a `Back` zatvara.
+- Koristite `Save As` s punom putanjom (npr. `/ext/notes/todo.txt`) ili nazivom datoteke, a `E` za `Find` (`Up`/`Down` skače po podudaranjima, `Back` izlazi), `Find+Replace`, `Copy Line`, `Paste Line`, `Delete row` i `Goto Row`.
 
 ## Napomene paketa
 
@@ -40,7 +43,11 @@ Pravi uređivač teksta za Flipper Zero. Otvarajte, uređujte i spremajte datote
 
 ## Kako preuzeti
 
-Predinstalirano u zadanoj Unleashed inačici i e inačici. Za zasebnu instalaciju preuzmite paket Base iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u **zadanoj** Unleashed inačici i <span class="ul-build-tag ul-build-e">e</span> inačici. Za zasebnu instalaciju preuzmite paket Base iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

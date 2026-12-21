@@ -30,8 +30,11 @@ Fuzzer per lettori RFID LF (125 kHz).
 
 ## Come usarla
 
-- Apri `Apps → RFID → RFID Fuzzer` e scegli un protocollo a 125 kHz più una lista UID integrata o un dizionario `.txt` personalizzato da `/ext/rfidfuzzer`.
-- Avvicina Flipper al lettore RFID per testare UID predefiniti/frequenti e valutare il comportamento del lettore.
+<p class="ul-pack-manual-src">Note d'uso riassunte dalla <a href="https://github.com/DarkFlippers/Multi_Fuzzer" target="_blank" rel="noopener">documentazione originale</a>.</p>
+
+- Apri `Apps → RFID → RFID Fuzzer`; scegli un protocollo `125 kHz` (EM4100, HIDProx, PAC/Stanley, H10301, IoProxXSF, Paradox, Indala26, Viking, Pyramid, Keri, Jablotron, Electra, Idteck, Gallagher, Nexwatch).
+- Scegli `Default Values`, `Load UIDs from file` (`.txt` in `/ext/rfidfuzzer`), `Load file` (iterazione byte chiave FlipperFormat) o `BFCustomer ID` (brute-force singolo byte).
+- Regola Time Delay (`TD`) ed Emulation Time (`EmT`) tra `0.00`–`8.00s` (pressione breve `±0.01s`, prolungata `±0.10s`); pilota direttamente l'hardware RFID, quindi tempi troppo bassi possono impedire al lettore di rilevare il campo.
 
 ## Note del pacchetto
 
@@ -43,7 +46,11 @@ originale di Ganapati & xMasterX.
 
 ## Come ottenerla
 
-Preinstallata nella build predefinita di Unleashed e nella build e. Per installarla separatamente, scarica il pacchetto Base dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build **predefinita** di Unleashed e nella build <span class="ul-build-tag ul-build-e">e</span>. Per installarla separatamente, scarica il pacchetto Base dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

@@ -17,6 +17,8 @@ original: ["https://github.com/apfxtech/Flipcraft.git", "https://github.com/xMas
 
 Voxel-inspired survival and crafting mini-game for the Flipper Zero.
 
+![Flipcraft screenshot on Flipper Zero](/pack/screens/flipcraft.png)
+
 | | |
 |---|---|
 | **Pack** | Extra Pack |
@@ -29,12 +31,20 @@ Voxel-inspired survival and crafting mini-game for the Flipper Zero.
 
 ## How to use
 
-- Open `Apps → Games → Simulation → Flipcraft` and enter `Worlds` to `Create` a world (set `Name`, `Seed`, `Gamemode`, or `Templates`) or pick an existing one.
-- Select `Play` to explore and craft using the D-pad and `OK`, or manage worlds with `Info`, `Settings`, `Rename`, and `Delete`.
+<p class="ul-pack-manual-src">Usage notes distilled from the <a href="https://github.com/apfxtech/Flipcraft.git" target="_blank" rel="noopener">upstream documentation</a>.</p>
+
+- Open `Apps → Games → Simulation → Flipcraft` and enter `Worlds` to `Create` a world (`Name`, `Seed`, `Gamemode`, `Terrain`, `Templates`), `Play`, or manage worlds (`Info`, `Settings`, `Rename`, `Delete`).
+- Worlds stream from single `.fcw` SD files in 4 sizes (`128x128` to `1024x1024` blocks) generated deterministically from text seeds.
+- Choose `Gamemode` (`Survival` respawns on death, `Hardmode` deletes world on death, `Creative` infinite blocks/no damage) and `Terrain` (`Normal`, `Flat` with trees/house, or bare `Superflat`).
+- Explore, mine 17 block types, craft at tables, smelt in furnaces, stash items in chests, tame wolves, and survive creepers and dynamite using the D-pad and `OK`.
 
 ## How to get it
 
-Preinstalled in the Unleashed e build. To add it to a default or c build, download the Extra pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the Unleashed <span class="ul-build-tag ul-build-e">e</span> build. To add it to a **default** or <span class="ul-build-tag ul-build-c">c</span> build, download the Extra pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

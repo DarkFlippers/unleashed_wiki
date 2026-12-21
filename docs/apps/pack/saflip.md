@@ -17,6 +17,8 @@ original: ["https://github.com/aaronjamt/saflip", "https://github.com/xMasterX/a
 
 SaFlip Hospitality Tool for Flipper Zero.
 
+![SaFlip screenshot on Flipper Zero](/pack/screens/saflip.png)
+
 | | |
 |---|---|
 | **Pack** | Extra Pack |
@@ -29,13 +31,19 @@ SaFlip Hospitality Tool for Flipper Zero.
 
 ## How to use
 
-- Open `Apps → NFC → Access → SaFlip` and choose `Read Card` to scan a keycard, `Create` to build one, or `Saved` to open a `.nfc` file.
-- Use `Edit`, `Change UID`, or `Info` to inspect and modify fields, then select `Emulate` or `Write`.
-- Store results to `/ext/nfc` with `Save` or `Save as NFC`.
+<p class="ul-pack-manual-src">Usage notes distilled from the <a href="https://github.com/aaronjamt/saflip" target="_blank" rel="noopener">upstream documentation</a>.</p>
+
+- Open `Apps → NFC → Access → SaFlip` to work with MIFARE Classic (MFC) Saflok credentials and locks (`Read Card`, `Create`, or `Saved` `.nfc` files).
+- Inspect or modify Basic Access data, variable keys, UID (`Edit`, `Change UID`, `Info`), or read lock/card log entries in real time.
+- Use `Emulate`, `Write`, `Save`, or `Save as NFC` (to `/ext/nfc`); note `Write` auto-formats for the presented card (ignoring the `Edit`/`Create` card type) and Variable Key `Optional Function` is untested.
 
 ## How to get it
 
-Preinstalled in the Unleashed e build. To add it to a default or c build, download the Extra pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the Unleashed <span class="ul-build-tag ul-build-e">e</span> build. To add it to a **default** or <span class="ul-build-tag ul-build-c">c</span> build, download the Extra pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

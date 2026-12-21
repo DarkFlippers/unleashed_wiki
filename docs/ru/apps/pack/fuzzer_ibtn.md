@@ -30,8 +30,11 @@ original: ["https://github.com/DarkFlippers/Multi_Fuzzer", "https://github.com/x
 
 ## Как пользоваться
 
-- Откройте `Apps → iButton → iButton Fuzzer` и выберите протокол (`DS1990` Dallas, `Metakom` или `Cyfral`), а также встроенный список или словарь `.txt` в `/ext/ibtnfuzzer`.
-- Приложите контакты iButton Flipper к считывателю, чтобы проверить стандартные/частые UID и оценить реакцию считывателя.
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/DarkFlippers/Multi_Fuzzer" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
+- Откройте `Apps → iButton → iButton Fuzzer` и выберите протокол (`DS1990` Dallas, `Metakom` или `Cyfral`).
+- Выберите режим атаки: `Default Values` (встроенный список), `Load UIDs from file` (свой `.txt` в `/ext/ibtnfuzzer`), `Load file` (перебор байтов ключа FlipperFormat) или `BFCustomer ID` (перебор одного байта).
+- Настройте задержку (`TD`) и время эмуляции (`EmT`) от `0.00` до `8.00s` (короткое нажатие `±0.01s`, длинное `±0.10s`; `0.00` задаёт минимальную ненулевую задержку), прижимая контакты к считывателю.
 
 ## Заметки пака
 
@@ -43,7 +46,11 @@ original: ["https://github.com/DarkFlippers/Multi_Fuzzer", "https://github.com/x
 
 ## Как установить
 
-Предустановлено в стандартной сборке Unleashed и сборке e. Для отдельной установки скачайте Base-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в **стандартной** сборке Unleashed и сборке <span class="ul-build-tag ul-build-e">e</span>. Для отдельной установки скачайте Base-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

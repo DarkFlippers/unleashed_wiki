@@ -17,6 +17,8 @@ original: ["https://github.com/dlvoy/flipper-zero-vexed", "https://github.com/xM
 
 Vexed : jeu de réflexion classique de Palm OS.
 
+![Capture d'écran de Vexed sur Flipper Zero](/pack/screens/game_vexed.png)
+
 | | |
 |---|---|
 | **Pack** | Pack Extra |
@@ -29,13 +31,20 @@ Vexed : jeu de réflexion classique de Palm OS.
 
 ## Utilisation
 
-- Ouvrez `Apps → Games → Puzzle → Vexed` pour jouer au casse-tête classique Palm OS d'association de blocs.
-- Utilisez le D-pad et `OK` pour faire glisser les blocs identiques ensemble jusqu'à vider le plateau.
-- Ajoutez des niveaux personnalisés dans `/ext/apps_data/game_vexed/extra_levels` ; les scores sont enregistrés dans `/ext/apps_data/game_vexed/scores`.
+<p class="ul-pack-manual-src">Instructions résumées depuis la <a href="https://github.com/dlvoy/flipper-zero-vexed" target="_blank" rel="noopener">documentation officielle du dépôt</a>.</p>
+
+- Ouvrez `Apps → Games → Puzzle → Vexed` pour éliminer toutes les briques en un minimum de coups (ajoutez des niveaux dans `/ext/apps_data/game_vexed/extra_levels` ; les scores sont enregistrés dans `/ext/apps_data/game_vexed/scores`).
+- Sélectionnez les briques avec `Left`/`Right` (parcours latéral) et `Up`/`Down` (brique la plus proche au-dessus/en dessous).
+- Si une brique ne peut glisser que dans un sens (cadre clignotant + flèche), appuyez sur `OK` pour la déplacer aussitôt ; si elle peut aller dans les deux sens, appuyez d'abord sur `OK`, puis sur `Left`/`Right`.
+- Les briques sans appui tombent par gravité et les briques identiques adjacentes explosent ; laisser une brique isolée ou bloquée fait perdre le niveau.
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed e. Pour l'ajouter à un build par défaut ou c, téléchargez le pack Extra depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed <span class="ul-build-tag ul-build-e">e</span>. Pour l'ajouter à un build **par défaut** ou <span class="ul-build-tag ul-build-c">c</span>, téléchargez le pack Extra depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

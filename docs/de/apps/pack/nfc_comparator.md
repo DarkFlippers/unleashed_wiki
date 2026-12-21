@@ -17,6 +17,8 @@ original: ["https://github.com/acegoal07/FlipperZero_NFC_Comparator", "https://g
 
 Werkzeug zum Prüfen, ob eine physische NFC-Karte mit einer gespeicherten digitalen Karte übereinstimmt.
 
+![NFC Comparator-Screenshot auf dem Flipper Zero](/pack/screens/nfc_comparator.png)
+
 | | |
 |---|---|
 | **Pack** | Extra-Pack |
@@ -28,13 +30,20 @@ Werkzeug zum Prüfen, ob eine physische NFC-Karte mit einer gespeicherten digita
 
 ## Verwendung
 
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/acegoal07/FlipperZero_NFC_Comparator" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
 - Öffne `Apps → NFC → NFC Comparator` und wähle `Compare Tools` oder `Finder Tools`.
-- Wähle über `Select NFC Card` eine gespeicherte `.nfc`-Datei aus `/ext/nfc` und starte `Start Physical` oder `Start Digital` für den Abgleich.
-- Aktiviere `Recursive Search` und passe Optionen in `Settings` an, wenn Unterordner in `/ext/nfc` durchsucht werden sollen.
+- Wähle mit `Select NFC Card` eine `.nfc`-Datei aus `/ext/nfc` und starte dann `Start Physical` (prüft UID, UID-Länge, Protokoll) oder `Start Digital` (vergleicht zusätzlich NFC-Daten).
+- Nutze `Finder Tools`, um passende gespeicherte `.nfc`-Dateien für eine gescannte physische Karte oder digitale Duplikate zu finden (inkl. Teilübereinstimmungen bei gleicher UID und >80 % Datenübereinstimmung).
+- Öffne `Settings`, um `Recursive Search` (standardmäßig aktiv) zum Durchsuchen von Unterordnern unter `/ext/nfc` umzuschalten.
 
 ## Bezug & Installation
 
-Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder <span class="ul-build-tag ul-build-c">c</span>-Build hinzuzufügen, das Extra-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

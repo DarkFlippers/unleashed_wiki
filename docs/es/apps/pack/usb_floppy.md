@@ -28,12 +28,19 @@ Emula una disquetera USB (UFI) a partir de una imagen de disco de 720K o 1.44M.
 
 ## Cómo usarla
 
-- Coloca imágenes de disquete `.img` de 720K o 1.44M en tu tarjeta SD, conecta por USB y abre `Apps → USB → USB Floppy`.
-- Configura `Transport` y `Write protect`, y luego elige `Select disk image` para montar el archivo `.img` como una disquetera USB UFI.
+<p class="ul-pack-manual-src">Instrucciones resumidas de la <a href="https://github.com/piersroberts/flipperfloppy" target="_blank" rel="noopener">documentación original</a>.</p>
+
+- Coloca imágenes de disquete `.img` de tamaño exacto (`1,474,560` bytes para 1.44M o `737,280` bytes para 720K) en la tarjeta SD.
+- Abre `Apps → USB → USB Floppy`, ajusta `Transport` (`CBI` primero, o `Bulk-Only` si la BIOS no lo detecta) y `Write protect` (solo lectura), y elige `Select disk image`.
+- Para arrancar un PC antiguo, carga primero la imagen, conecta directamente a un puerto USB trasero (sin hubs), activa el soporte USB heredado y arranca desde `USB-FDD` o `USB Floppy`.
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación e de Unleashed. Para añadirla a una compilación estándar o c, descarga el paquete Extra desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación <span class="ul-build-tag ul-build-e">e</span> de Unleashed. Para añadirla a una compilación **estándar** o <span class="ul-build-tag ul-build-c">c</span>, descarga el paquete Extra desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

@@ -17,6 +17,8 @@ original: ["https://github.com/Firefox2100/ami-tool", "https://github.com/xMaste
 
 Інструментарій NTAG215 для Flipper Zero для роботи з мітками, що використовуються в ігрових консолях.
 
+![Скриншот AmiTool на Flipper Zero](/pack/screens/ami_tool.png)
+
 | | |
 |---|---|
 | **Пакет** | Extra Pack |
@@ -29,13 +31,20 @@ original: ["https://github.com/Firefox2100/ami-tool", "https://github.com/xMaste
 
 ## Як користуватися
 
+<p class="ul-pack-manual-src">Коротку інструкцію складено за <a href="https://github.com/Firefox2100/ami-tool" target="_blank" rel="noopener">оригінальною документацією</a>.</p>
+
 - Відкрийте `Apps → NFC → Gaming → AmiTool` і виберіть `Read`, `Generate` (`Select by Name` або `Select by Games`) чи `Blank Tag Emulation`.
-- Для запису виберіть `Emulate`, `Write to Tag` (NTAG215), `Change UID`, `Usage Info` або `Save to Storage` у форматі `.nfc`.
-- Тримайте задню частину Flipper біля зчитувача консолі або фізичної мітки під час емуляції чи запису.
+- Покладіть власний файл `key_retail.bin` у `/ext/apps_data/ami_tool`, щоб увімкнути генерацію персонажів і рандомізацію `Change UID` (у комплект не входить).
+- Для завантаженої мітки виберіть `Emulate`, `Write to Tag` (чиста `NTAG215`), `Change UID`, `Usage Info` або `Save to Storage` як `.nfc`; згенеровані мітки спочатку порожні без даних власника чи гри.
+- Прикладайте задню панель Flipper до зчитувача консолі або фізичної мітки під час емуляції чи запису й спершу робіть резервні копії важливих міток.
 
 ## Як отримати
 
-Попередньо встановлено у збірці Unleashed e. Щоб додати до стандартної збірки або збірки c, завантажте пакет Extra із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у збірці Unleashed <span class="ul-build-tag ul-build-e">e</span>. Щоб додати до **стандартної** збірки або збірки <span class="ul-build-tag ul-build-c">c</span>, завантажте пакет Extra із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

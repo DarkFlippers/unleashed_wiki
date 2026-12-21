@@ -17,6 +17,8 @@ original: ["https://github.com/Tyl3rA/FlipCrypt", "https://github.com/xMasterX/a
 
 Šifrirajte, dešifrirajte i izračunavajte sažetke (hash) teksta pomoću širokog spektra klasičnih i modernih kriptografskih alata.
 
+![Snimka zaslona aplikacije FlipCrypt na Flipper Zero](/pack/screens/flip_crypt.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Extra |
@@ -29,12 +31,20 @@ original: ["https://github.com/Tyl3rA/FlipCrypt", "https://github.com/xMasterX/a
 
 ## Kako koristiti
 
-- Otvorite `Apps → Tools → Crypto → FlipCrypt` i odaberite `Ciphers`, `Hashes`, `Other` ili `Decode Text`.
-- Unesite tekst za obradu, provjerite `Learn` za objašnjenja algoritama i pristupite spremljenim stavkama u `/ext/apps_data/flip_crypt/saved`.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/Tyl3rA/FlipCrypt" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Otvorite `Apps → Tools → Crypto → FlipCrypt` i odaberite `Ciphers`, `Hashes`, `Other`, `Decode Text` ili `Learn`.
+- Uključuje 20 šifri (AES-128, 3DES, Blowfish, Vigenère, Caesar, ROT-13 itd.), 10 sažetaka (SHA-1/224/256/384/512, BLAKE-2s, MurmurHash3) i kodiranja Base16/32/58/64.
+- Na zaslonu rezultata spremite `.txt` izlaze u `/ext/apps_data/flip_crypt/saved/`, emulirajte putem NFC-a (`NTAG215`) ili prikažite QR kod (opcije ovise o duljini izlaza i slobodnom RAM-u).
+- Odspojite `qFlipper` prije generiranja QR kodova kako biste izbjegli rušenje zbog manjka memorije i nemojte se oslanjati na izlaze za sigurnosno kritično šifriranje.
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

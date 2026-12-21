@@ -17,6 +17,8 @@ original: ["https://github.com/xMasterX/all-the-plugins/tree/dev/base_pack/nfc_r
 
 Identify the reader type: NFC (13 MHz) and/or RFID (125 KHz).
 
+![RFID detector screenshot on Flipper Zero](/pack/screens/nfc_rfid_detector.png)
+
 | | |
 |---|---|
 | **Pack** | Base Pack |
@@ -33,7 +35,11 @@ Identify the reader type: NFC (13 MHz) and/or RFID (125 KHz).
 
 ## How to get it
 
-Preinstalled in the default Unleashed build and the e build. To install separately, download the Base pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the **default** Unleashed build and the <span class="ul-build-tag ul-build-e">e</span> build. To install separately, download the Base pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

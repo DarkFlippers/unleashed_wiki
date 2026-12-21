@@ -31,13 +31,19 @@ Un puzzle game zen per Flipper Zero realizzato alla GlobalGameJam23 (tema: Roots
 
 ## Come usarla
 
-- Apri `Apps → Games → Simulation → Roots of Life` per iniziare il puzzle zen di crescita delle radici.
-- Usa il D-pad e `OK` per interagire con le tessere e risolvere ogni livello con calma.
-- Premi `Back` per uscire.
+<p class="ul-pack-manual-src">Note d'uso riassunte dalla <a href="https://github.com/Xorboo/root-of-life" target="_blank" rel="noopener">documentazione originale</a>.</p>
+
+- Apri `Apps → Games → Simulation → Roots of Life` e premi `OK` per avviare il puzzle rilassante di crescita delle radici.
+- Sposta i pezzi di radice 3×3 con il D-pad (`✔️` o `❌` in alto a destra indica una connessione valida) e raccogli le gocce d'acqua rotanti per punti bonus.
+- Premi `OK` per piazzare un pezzo valido o rilanciare un pezzo non posizionabile (i rilanci sono limitati ed esaurirli termina la partita); premi `Back` per uscire.
 
 ## Come ottenerla
 
-Preinstallata nella build e di Unleashed. Per aggiungerla a una build predefinita o c, scarica il pacchetto Extra dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build <span class="ul-build-tag ul-build-e">e</span> di Unleashed. Per aggiungerla a una build **predefinita** o <span class="ul-build-tag ul-build-c">c</span>, scarica il pacchetto Extra dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

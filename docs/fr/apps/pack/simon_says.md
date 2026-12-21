@@ -17,6 +17,8 @@ original: ["https://github.com/SimplyMinimal/FlipperZero-SimonSays", "https://gi
 
 Jeu de mémoire séquentielle : observez la séquence de directions et reproduisez des suites de plus en plus longues.
 
+![Capture d'écran de Simon Says sur Flipper Zero](/pack/screens/simon_says.png)
+
 | | |
 |---|---|
 | **Pack** | Pack Extra |
@@ -28,13 +30,19 @@ Jeu de mémoire séquentielle : observez la séquence de directions et reproduis
 
 ## Utilisation
 
-- Ouvrez `Apps → Games → Puzzle → Simon Says` et observez chaque séquence directionnelle.
-- Reproduisez la séquence avec le D-pad tandis qu'elle s'allonge à chaque manche.
+<p class="ul-pack-manual-src">Instructions résumées depuis la <a href="https://github.com/SimplyMinimal/FlipperZero-SimonSays" target="_blank" rel="noopener">documentation officielle du dépôt</a>.</p>
+
+- Ouvrez `Apps → Games → Puzzle → Simon Says` et observez chaque séquence directionnelle (la LED passe au rouge pendant que Simon joue).
+- Reproduisez le motif au D-pad tandis que la séquence s'allonge à chaque manche.
 - Appuyez sur `Back` pour quitter.
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed e. Pour l'ajouter à un build par défaut ou c, téléchargez le pack Extra depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed <span class="ul-build-tag ul-build-e">e</span>. Pour l'ajouter à un build **par défaut** ou <span class="ul-build-tag ul-build-c">c</span>, téléchargez le pack Extra depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

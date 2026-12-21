@@ -17,6 +17,8 @@ original: ["https://git.mbirth.uk/flipper_zero/sonicare", "https://github.com/xM
 
 Lettore NFC per testine spazzolino Philips Sonicare con azzeramento del contatore di utilizzo.
 
+![Screenshot di Sonicare Head ID su Flipper Zero](/pack/screens/uk_mbirth_sonicare.png)
+
 | | |
 |---|---|
 | **Pacchetto** | Pacchetto Extra |
@@ -33,7 +35,11 @@ Lettore NFC per testine spazzolino Philips Sonicare con azzeramento del contator
 
 ## Come ottenerla
 
-Preinstallata nella build e di Unleashed. Per aggiungerla a una build predefinita o c, scarica il pacchetto Extra dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build <span class="ul-build-tag ul-build-e">e</span> di Unleashed. Per aggiungerla a una build **predefinita** o <span class="ul-build-tag ul-build-c">c</span>, scarica il pacchetto Extra dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

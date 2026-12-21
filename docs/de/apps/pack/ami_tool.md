@@ -17,6 +17,8 @@ original: ["https://github.com/Firefox2100/ami-tool", "https://github.com/xMaste
 
 NTAG215-Toolkit für den Flipper Zero zur Arbeit mit Tags für Spielkonsolen.
 
+![AmiTool-Screenshot auf dem Flipper Zero](/pack/screens/ami_tool.png)
+
 | | |
 |---|---|
 | **Pack** | Extra-Pack |
@@ -29,13 +31,20 @@ NTAG215-Toolkit für den Flipper Zero zur Arbeit mit Tags für Spielkonsolen.
 
 ## Verwendung
 
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/Firefox2100/ami-tool" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
 - Öffne `Apps → NFC → Gaming → AmiTool` und wähle `Read`, `Generate` (`Select by Name` oder `Select by Games`) oder `Blank Tag Emulation`.
-- Wähle bei einem Eintrag `Emulate`, `Write to Tag` (NTAG215), `Change UID`, `Usage Info` oder `Save to Storage` als `.nfc`.
-- Halte die Rückseite des Flippers beim Emulieren oder Schreiben an den Konsolenleser bzw. den physischen Tag.
+- Lege deine eigene `key_retail.bin` in `/ext/apps_data/ami_tool` ab, um Charaktergenerierung und `Change UID`-Randomisierung freizuschalten (nicht enthalten).
+- Wähle bei einem geladenen Tag `Emulate`, `Write to Tag` (leerer `NTAG215`), `Change UID`, `Usage Info` oder `Save to Storage` als `.nfc`; generierte Tags starten leer ohne Besitzer-/Spieldaten.
+- Halte die Rückseite des Flippers beim Emulieren oder Schreiben an den Konsolen-Leser oder physischen Tag und sichere wichtige Tags vorher.
 
 ## Bezug & Installation
 
-Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder <span class="ul-build-tag ul-build-c">c</span>-Build hinzuzufügen, das Extra-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

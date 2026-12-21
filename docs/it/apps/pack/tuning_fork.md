@@ -31,9 +31,12 @@ Genera toni di riferimento precisi sull'altoparlante di Flipper Zero per accorda
 
 ## Come usarla
 
-- Apri `Apps → Media → Instruments → Tuning Fork` per riprodurre toni di riferimento sull'altoparlante.
-- Seleziona le frequenze diapason (`440Hz`, `432Hz`), l'intonazione scientifica (`256Hz`/`512Hz`/`1024Hz`) o i preset per chitarra e basso.
-- Usa `OK` per avviare o fermare un tono e `Back` per tornare indietro.
+<p class="ul-pack-manual-src">Note d'uso riassunte dalla <a href="https://github.com/besya/flipperzero-tuning-fork" target="_blank" rel="noopener">documentazione originale</a>.</p>
+
+- Apri `Apps → Media → Instruments → Tuning Fork` per generare toni di riferimento dallo speaker di Flipper.
+- Scegli preset per chitarra a 6/7 corde (Standard, Drop D/C/A, DADGAD), basso a 4/5 corde, ukulele, banjo o cigar box a 3/4 corde.
+- Include anche diapason (`440Hz`, `436Hz`, `435Hz`, `423.5Hz`, `256Hz`) e Scientific Pitch (da `C0` 16Hz a `C11` 32768Hz).
+- Premi `OK` per avviare o fermare un tono e `Back` per tornare indietro.
 
 ## Note del pacchetto
 
@@ -41,7 +44,11 @@ Correzioni di WillyJL.
 
 ## Come ottenerla
 
-Preinstallata nella build e di Unleashed. Per aggiungerla a una build predefinita o c, scarica il pacchetto Extra dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build <span class="ul-build-tag ul-build-e">e</span> di Unleashed. Per aggiungerla a una build **predefinita** o <span class="ul-build-tag ul-build-c">c</span>, scarica il pacchetto Extra dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

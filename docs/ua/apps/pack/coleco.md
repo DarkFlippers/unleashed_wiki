@@ -17,6 +17,8 @@ original: ["https://github.com/ezod/flipperzero-rc2014-coleco", "https://github.
 
 Взаємодія з ретрокомп’ютером RC2014 ColecoVision через роз’єм GPIO Flipper Zero.
 
+![Скриншот RC2014 ColecoVision на Flipper Zero](/pack/screens/coleco.png)
+
 | | |
 |---|---|
 | **Пакет** | Extra Pack |
@@ -27,12 +29,19 @@ original: ["https://github.com/ezod/flipperzero-rc2014-coleco", "https://github.
 
 ## Як користуватися
 
-- Підключіть інтерфейс RC2014 ColecoVision до роз'єму GPIO Flipper Zero (використовує налаштовувані піни GPIO та 5V на піні 1).
-- Відкрийте `Apps → GPIO → RC2014 ColecoVision` для взаємодії з підключеним ретро-комп'ютером.
+<p class="ul-pack-manual-src">Коротку інструкцію складено за <a href="https://github.com/ezod/flipperzero-rc2014-coleco" target="_blank" rel="noopener">оригінальною документацією</a>.</p>
+
+- Потрібен RC2014 із відеокартою `TMS9918A`, звуковою картою `SN76489`, модулем порту контролера ColecoVision для RC2014 (8 ліній даних + вибір режиму) та платою мультиплексування GPIO Flipper.
+- Підключіть інтерфейс мультиплексування GPIO до роз'єму GPIO Flipper Zero (використовує налаштовувані піни GPIO та `5V` на піні 1); стандартні модулі ПЗП із перемиканням сторінок потрібно модифікувати під адреси портів ColecoVision.
+- Відкрийте `Apps → GPIO → RC2014 ColecoVision`, щоб використовувати Flipper Zero як ігровий контролер ColecoVision для RC2014.
 
 ## Як отримати
 
-Попередньо встановлено у збірці Unleashed e. Щоб додати до стандартної збірки або збірки c, завантажте пакет Extra із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у збірці Unleashed <span class="ul-build-tag ul-build-e">e</span>. Щоб додати до **стандартної** збірки або збірки <span class="ul-build-tag ul-build-c">c</span>, завантажте пакет Extra із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

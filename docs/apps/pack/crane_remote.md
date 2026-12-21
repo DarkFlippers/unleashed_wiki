@@ -17,6 +17,8 @@ original: ["https://github.com/nmatt0/telecrane-contol", "https://github.com/xMa
 
 Sends forged frames to Telecrane-style 2FSK crane remotes (848.93/850.92 MHz).
 
+![Telecrane Control screenshot on Flipper Zero](/pack/screens/crane_remote.png)
+
 | | |
 |---|---|
 | **Pack** | Extra Pack |
@@ -27,12 +29,20 @@ Sends forged frames to Telecrane-style 2FSK crane remotes (848.93/850.92 MHz).
 
 ## How to use
 
-- Open `Apps → Sub-GHz → Telecrane Control` and choose `Sniff RC` to capture a remote or `New RC from Serial` to create one manually.
-- Select a saved profile under `My RCs` to send 2FSK frames (848.93/850.92 MHz); profiles save in `/ext/apps_data/crane_remote` (`5V GPIO (pin 1)` supported).
+<p class="ul-pack-manual-src">Usage notes distilled from the <a href="https://github.com/nmatt0/telecrane-contol" target="_blank" rel="noopener">upstream documentation</a>.</p>
+
+- Open `Apps → Sub-GHz → Telecrane Control` and choose `Sniff RC` (hops channels to capture a live remote's serial), `New RC from Serial`, or `My RCs`.
+- Serial format is `C` + channel hex nibble (`C0`–`CF`) + 6 decimal digits for 3 ID bytes (e.g., `C8123456` = ch8); `ch8` (`848.934 MHz`) and `ch9` (`850.918 MHz`) are on-air verified (`1.9843 MHz` steps).
+- In `My RCs`, hold `OK` on a command (`start`, `stop`, `up`, `down`, `north`, `south`, `east`, `west`, `aux 1-4`) for hold-to-talk 2FSK transmission; releasing sends a short idle tail (except `STOP`).
+- Saved remotes persist in `/ext/apps_data/crane_remote` alongside per-session `debug.log` traces; `5V GPIO` (pin 1) is supported for external RF modules.
 
 ## How to get it
 
-Preinstalled in the Unleashed e build. To add it to a default or c build, download the Extra pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the Unleashed <span class="ul-build-tag ul-build-e">e</span> build. To add it to a **default** or <span class="ul-build-tag ul-build-c">c</span> build, download the Extra pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

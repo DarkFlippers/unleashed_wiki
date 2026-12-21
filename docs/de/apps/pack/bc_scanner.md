@@ -27,12 +27,20 @@ Emuliert einen Barcode-Scanner zum Testen von Registrierkassen. Warum einen Scan
 
 ## Verwendung
 
-- Verbinde den Flipper Zero per USB (oder `UART (TX 13 / RX 14)`) mit einer Kasse oder einem Host und öffne `Apps → USB → BarCode ScannerE`.
-- Wähle oder gib Barcode-Werte auf dem Display ein, um emulierte Scanner-Scans für POS-Tests zu senden.
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/polarikus/flipper-zero_bc_scanner_emulator" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Verbinde den Flipper über USB (emuliert einen `19200`-Baud-COM-Port) oder `UART (TX 13 / RX 14)` und öffne `Apps → USB → BarCode ScannerE`.
+- Speichere für den Dateimodus Klartext-Barcodes (inkl. GS1/GS-Steuerzeichen) mit der Endung `.bc` in `/ext/bcscanner`.
+- Wähle eine `.bc`-Datei und drücke `Run`, um zu senden, bis das Display `100%` erreicht; drücke erneut `Run` zum Wiederholen oder `Back` zum Beenden.
+- Unterstützt zudem eine Android-Begleit-App (`flipper-zero_bc_scanner_emulator-Android-app`), die Barcodes/QR-Codes per Smartphone-Kamera scannt und ohne `.bc`-Dateien über BLE-RPC weiterleitet.
 
 ## Bezug & Installation
 
-Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder <span class="ul-build-tag ul-build-c">c</span>-Build hinzuzufügen, das Extra-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

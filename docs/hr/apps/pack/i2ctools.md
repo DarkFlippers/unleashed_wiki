@@ -17,6 +17,8 @@ original: ["https://github.com/NaejEL/flipperzero-i2ctools", "https://github.com
 
 Skup I2C alata za Flipper Zero.
 
+![Snimka zaslona aplikacije [GPIO] i2c Tools na Flipper Zero](/pack/screens/i2ctools.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Base |
@@ -28,8 +30,10 @@ Skup I2C alata za Flipper Zero.
 
 ## Kako koristiti
 
-- Spojite svoj 3.3V I2C uređaj na `C0` (`SCL`, pin 16), `C1` (`SDA`, pin 15) i `GND`; upotrijebite I2C izolator ako niste sigurni u naponske razine.
-- Otvorite `Apps → GPIO → [GPIO] i2c Tools` za skeniranje adresa, prisluškivanje prometa sabirnice ili pregled povezanih I2C uređaja.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/NaejEL/flipperzero-i2ctools" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Spojite svoj `3.3V` I2C uređaj na `C0` (`SCL`, pin 16), `C1` (`SDA`, pin 15) i `GND`; koristite I2C izolator poput `ISO1541` ako niste sigurni u logički napon ciljnog uređaja.
+- Otvorite `Apps → GPIO → [GPIO] i2c Tools` za pokretanje alata `Scanner` (pronalaženje adresa uređaja), `Sender` (slanje naredbi i čitanje odgovora) ili prisluškivanje prometa na sabirnici.
 
 ## Napomene paketa
 
@@ -37,7 +41,11 @@ C0 -> SCL / C1 -> SDA / GND -> GND.
 
 ## Kako preuzeti
 
-Predinstalirano u zadanoj Unleashed inačici i e inačici. Za zasebnu instalaciju preuzmite paket Base iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u **zadanoj** Unleashed inačici i <span class="ul-build-tag ul-build-e">e</span> inačici. Za zasebnu instalaciju preuzmite paket Base iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

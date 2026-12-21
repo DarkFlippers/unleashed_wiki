@@ -17,6 +17,8 @@ original: ["https://github.com/coolerUA/Sub-Ghz-Playlist-Creator", "https://gith
 
 App zum Erstellen und Bearbeiten von Sub-GHz-Playlists.
 
+![Sub-GHz Playlist Creator-Screenshot auf dem Flipper Zero](/pack/screens/subghz_playlist_creator.png)
+
 | | |
 |---|---|
 | **Pack** | Extra-Pack |
@@ -28,12 +30,19 @@ App zum Erstellen und Bearbeiten von Sub-GHz-Playlists.
 
 ## Verwendung
 
-- Öffne `Apps → Sub-GHz → Files → Sub-GHz Playlist Creator` und wähle `Create` für eine neue Playlist oder `Edit` zum Aktualisieren einer vorhandenen `.txt`-Liste.
-- Füge mit `[+] Add file` `.sub`-Aufnahmen aus `/ext/subghz` hinzu und speichere die Liste mit `[s] Save playlist` in `/ext/subghz/playlist`.
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/coolerUA/Sub-Ghz-Playlist-Creator" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Öffne `Apps → Sub-GHz → Files → Sub-GHz Playlist Creator` und wähle `Create` für eine neue Playlist oder `Edit`, um Einträge einer bestehenden `.txt`-Liste hinzuzufügen/zu entfernen.
+- Wähle mit `[+] Add file` `.sub`-Mitschnitte aus `/ext/subghz` aus und drücke `Back`, wenn die Auswahl abgeschlossen ist.
+- Speichere über `[s] Save playlist` eine einfache `.txt`-Datei (ein vollständiger `.sub`-Pfad pro Zeile) in `/ext/subghz/playlist`.
 
 ## Bezug & Installation
 
-Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder <span class="ul-build-tag ul-build-c">c</span>-Build hinzuzufügen, das Extra-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

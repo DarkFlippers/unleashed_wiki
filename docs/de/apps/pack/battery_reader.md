@@ -17,6 +17,8 @@ original: ["https://github.com/gazirov/battery_reader", "https://github.com/xMas
 
 SBS-Akku-Auslese- und Service-Tool für TI-BQ30/BQ40-Controller.
 
+![I2C BMS Reader-Screenshot auf dem Flipper Zero](/pack/screens/battery_reader.png)
+
 | | |
 |---|---|
 | **Pack** | Extra-Pack |
@@ -28,8 +30,12 @@ SBS-Akku-Auslese- und Service-Tool für TI-BQ30/BQ40-Controller.
 
 ## Verwendung
 
-- Verbinde die SMBus-/I2C-Schnittstelle eines TI-BQ30/BQ40-Smart-Akkus mit Flipper `C0` (Pin 16, SCL), `C1` (Pin 15, SDA) und GND.
-- Öffne `Apps → GPIO → I2C BMS Reader`, um SBS-Akkuwerte auszulesen und Service-Operationen auszuführen.
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/gazirov/battery_reader" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Verbinde eine Smart-Battery-SMBus/I2C-Schnittstelle (nur 3,3V-Logik) mit Flipper `C0` (Pin 16, `SCL`), `C1` (Pin 15, `SDA`) und `GND`; versorge den Akku aus seinem eigenen Pack, niemals über Flipper-GPIO.
+- Öffne `Apps → GPIO → I2C BMS Reader`, um den Bus zu scannen, SBS-Messwerte (Spannung, Strom, Ladung, Kapazität, Zyklen, Einzelzellspannungen) auszulesen und datierte Berichte auf die SD-Karte zu exportieren.
+- Erkennt automatisch DJI-`BQ40z307`/`BQ9003`- und `BQ30z55`/`BQ30z554`-Profile mit DJI/TI-`Unseal`- und `Full Access`-Presets, Halten-zum-Bestätigen für `Clear PF` sowie `Seal / Reset Access`.
+- Sicherheit: Behebe physische Defekte vor dem Löschen von PF, versiegle nach dem Service immer wieder und meide beschädigte Akkus; BQ30-Schreibvorgänge werden blockiert, wenn eine Zelle `< 3600 mV`, `> 4400 mV` oder die Differenz `> 200 mV` beträgt.
 
 ## Pack-Hinweise
 
@@ -37,7 +43,11 @@ SBS-Akku-Auslese-/Service-Tool für TI-BQ30/BQ40-Controller (über I2C).
 
 ## Bezug & Installation
 
-Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder <span class="ul-build-tag ul-build-c">c</span>-Build hinzuzufügen, das Extra-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

@@ -17,6 +17,8 @@ original: ["https://github.com/Tyl3rA/FlipCrypt", "https://github.com/xMasterX/a
 
 Шифрування, розшифрування та хешування тексту за допомогою великого набору класичних і сучасних криптоінструментів.
 
+![Скриншот FlipCrypt на Flipper Zero](/pack/screens/flip_crypt.png)
+
 | | |
 |---|---|
 | **Пакет** | Extra Pack |
@@ -29,12 +31,20 @@ original: ["https://github.com/Tyl3rA/FlipCrypt", "https://github.com/xMasterX/a
 
 ## Як користуватися
 
-- Відкрийте `Apps → Tools → Crypto → FlipCrypt` і виберіть `Ciphers`, `Hashes`, `Other` або `Decode Text`.
-- Введіть текст для обробки, перегляньте `Learn` для пояснення алгоритмів і знайдіть збережені елементи у `/ext/apps_data/flip_crypt/saved`.
+<p class="ul-pack-manual-src">Коротку інструкцію складено за <a href="https://github.com/Tyl3rA/FlipCrypt" target="_blank" rel="noopener">оригінальною документацією</a>.</p>
+
+- Відкрийте `Apps → Tools → Crypto → FlipCrypt` і виберіть `Ciphers`, `Hashes`, `Other`, `Decode Text` або `Learn`.
+- Містить 20 шифрів (AES-128, 3DES, Blowfish, Віженера, Цезаря, ROT-13 тощо), 10 хешів (SHA-1/224/256/384/512, BLAKE-2s, MurmurHash3) та кодування Base16/32/58/64.
+- На екрані результату можна зберегти `.txt` у `/ext/apps_data/flip_crypt/saved/`, емулювати через NFC (`NTAG215`) або показати QR-код (доступність залежить від довжини результату та вільної ОЗП).
+- Від'єднайте `qFlipper` перед генерацією QR-кодів, щоб уникнути збоїв через нестачу пам'яті, і не покладайтеся на результати для критично важливого шифрування.
 
 ## Як отримати
 
-Попередньо встановлено у збірці Unleashed e. Щоб додати до стандартної збірки або збірки c, завантажте пакет Extra із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у збірці Unleashed <span class="ul-build-tag ul-build-e">e</span>. Щоб додати до **стандартної** збірки або збірки <span class="ul-build-tag ul-build-c">c</span>, завантажте пакет Extra із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

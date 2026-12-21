@@ -17,6 +17,8 @@ original: ["https://github.com/OrionW06/Flame-RNG", "https://github.com/xMasterX
 
 Zufallszahlengenerator (RNG) zur Nutzung mit Flammen und anderen Infrarotquellen.
 
+![Flame RNG-Screenshot auf dem Flipper Zero](/pack/screens/flame_rng.png)
+
 | | |
 |---|---|
 | **Pack** | Extra-Pack |
@@ -28,13 +30,19 @@ Zufallszahlengenerator (RNG) zur Nutzung mit Flammen und anderen Infrarotquellen
 
 ## Verwendung
 
-- Öffne `Apps → Infrared → Flame RNG` und richte den IR-Empfänger des Flippers auf eine Flamme oder eine schwankende IR-Quelle.
-- Erfasse IR-Schwankungen über die Bildschirmsteuerung, um Zufallswerte zu erzeugen.
-- Ausgabedaten werden unter `/ext/random_gen` auf der SD-Karte gespeichert.
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/OrionW06/Flame-RNG" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Öffne `Apps → Infrared → Flame RNG` und richte den IR-Empfänger des Flippers auf eine Flamme (z. B. ein Feuerzeug) oder eine andere schwankende IR-Quelle.
+- Erfasse IR-Schwankungen über die Bildschirmsteuerung, um Zufallswerte zu erzeugen und unter `/ext/random_gen` zu speichern.
+- Nur als Proof-of-Concept gedacht: Die aus einer Flamme gewonnene IR-Entropie reicht für kryptografische oder sicherheitskritische Zwecke nicht aus.
 
 ## Bezug & Installation
 
-Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder <span class="ul-build-tag ul-build-c">c</span>-Build hinzuzufügen, das Extra-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

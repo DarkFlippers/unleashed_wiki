@@ -17,6 +17,8 @@ original: ["https://github.com/mrq1911/pwnpal", "https://github.com/xMasterX/all
 
 A full pwnagotchi on your Flipper + ESP32: befriends other pwnagotchis over pwngrid, captures WPA/WPA2 handshakes & PMKIDs, de-cloaks hidden SSIDs, GPS wardrives, and grows a persona. Authorized use only; capture/deauth ship off behind a consent gate.
 
+![Pwnpal screenshot on Flipper Zero](/pack/screens/pwnpal.png)
+
 | | |
 |---|---|
 | **Pack** | Extra Pack |
@@ -29,9 +31,12 @@ A full pwnagotchi on your Flipper + ESP32: befriends other pwnagotchis over pwng
 
 ## How to use
 
-- Attach a compatible ESP32 board over UART (`TX` 13 / `RX` 14) and 5V (pin 1).
-- Open `Apps → GPIO → ESP32 → Pwnpal` to scan APs, interact with pwngrid peers, and log GPS wardriving sessions.
-- Handshake/PMKID capture and deauth stay disabled behind a consent gate (authorized use only); `.pcap` and CSV logs save in `/ext/apps_data/pwnpal/`.
+<p class="ul-pack-manual-src">Usage notes distilled from the <a href="https://github.com/mrq1911/pwnpal" target="_blank" rel="noopener">upstream documentation</a>.</p>
+
+- Attach an ESP32 Wi-Fi board flashed with the pwnpal Marauder fork (e.g. Feberis Pro or compatible ESP32/S2/S3) over UART (`TX` 13 / `RX` 14) and `5V` (pin 1).
+- Open `Apps → GPIO → ESP32 → Pwnpal` to broadcast/sniff pwngrid peers, browse APs with signal bars and map QRs, and choose `Wardrive` (PMKID-only), `Roam`, `Siege`, or `Auto` modes.
+- Opt-in association (PMKID), targeted deauth (handshakes), and hidden ESSID de-cloaking stay behind a consent gate (authorized use only); enable battery-saver duty cycling if needed.
+- Captures save under `/ext/apps_data/pwnpal/` as per-BSSID `.pcap` files (ready for hashcat `-m 22000`) and WiGLE-compatible `wardrive.csv` GPS logs.
 
 ## Pack notes
 
@@ -39,7 +44,11 @@ A full pwnagotchi on Flipper + ESP32 - befriends other pwnagotchis over pwngrid,
 
 ## How to get it
 
-Preinstalled in the Unleashed e build. To add it to a default or c build, download the Extra pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the Unleashed <span class="ul-build-tag ul-build-e">e</span> build. To add it to a **default** or <span class="ul-build-tag ul-build-c">c</span> build, download the Extra pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

@@ -17,6 +17,8 @@ original: ["https://github.com/GMMan/flipperzero-tamagotch-p1", "https://github.
 
 Для роботи потрібен ROM у теці `tama_p1` на SD-карті, перейменований у `rom.bin`. Збереження стану гри від DroomOne; беззвучний режим і налаштування від Round-Pi.
 
+![Скриншот TAMA P1 на Flipper Zero](/pack/screens/tama_p1.png)
+
 | | |
 |---|---|
 | **Пакет** | Extra Pack |
@@ -28,13 +30,19 @@ original: ["https://github.com/GMMan/flipperzero-tamagotch-p1", "https://github.
 
 ## Як користуватися
 
-- Перед запуском скопіюйте сумісний ROM P1 до `/ext/tama_p1/rom.bin` на SD-карті.
-- Відкрийте `Apps → Games → Simulation → TAMA P1` і доглядайте за улюбленцем за допомогою хрестовини та `OK`.
-- Налаштовуйте беззвучний режим та інші параметри в застосунку; стан зберігається у `/ext/tama_p1/save.bin`.
+<p class="ul-pack-manual-src">Коротку інструкцію складено за <a href="https://github.com/GMMan/flipperzero-tamagotch-p1" target="_blank" rel="noopener">оригінальною документацією</a>.</p>
+
+- Розмістіть сумісний ROM Tamagotchi P1 за шляхом `/ext/tama_p1/rom.bin` на SD-карті перед запуском.
+- Відкрийте `Apps → Games → Simulation → TAMA P1` і керуйте улюбленцем кнопками `Left` (A), `OK` (B) і `Right` (C).
+- Утримуйте `Back` для виходу; налаштовуйте звук і параметри всередині застосунку (стан зберігається у `/ext/tama_p1/save.bin`).
 
 ## Як отримати
 
-Попередньо встановлено у збірці Unleashed e. Щоб додати до стандартної збірки або збірки c, завантажте пакет Extra із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у збірці Unleashed <span class="ul-build-tag ul-build-e">e</span>. Щоб додати до **стандартної** збірки або збірки <span class="ul-build-tag ul-build-c">c</span>, завантажте пакет Extra із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

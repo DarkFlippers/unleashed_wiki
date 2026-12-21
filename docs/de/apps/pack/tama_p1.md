@@ -17,6 +17,8 @@ original: ["https://github.com/GMMan/flipperzero-tamagotch-p1", "https://github.
 
 Benötigt das ROM im Ordner `tama_p1` auf der SD-Karte, umbenannt in `rom.bin`. – Modifiziert für Spielstand-Speicherung von DroomOne – Stummmodus & Einstellungen von Round-Pi.
 
+![TAMA P1-Screenshot auf dem Flipper Zero](/pack/screens/tama_p1.png)
+
 | | |
 |---|---|
 | **Pack** | Extra-Pack |
@@ -28,13 +30,19 @@ Benötigt das ROM im Ordner `tama_p1` auf der SD-Karte, umbenannt in `rom.bin`. 
 
 ## Verwendung
 
-- Kopiere vor dem Start eine kompatible P1-ROM nach `/ext/tama_p1/rom.bin` auf der SD-Karte.
-- Öffne `Apps → Games → Simulation → TAMA P1` und pflege dein Haustier mit Steuerkreuz und `OK`.
-- Passe Stummschaltung und Einstellungen in der App an; der Spielstand wird in `/ext/tama_p1/save.bin` gesichert.
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/GMMan/flipperzero-tamagotch-p1" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Lege vor dem Start eine kompatible Tamagotchi-P1-ROM unter `/ext/tama_p1/rom.bin` auf der SD-Karte ab.
+- Öffne `Apps → Games → Simulation → TAMA P1` und steuere das Haustier mit `Left` (A), `OK` (B) und `Right` (C).
+- Halte `Back` zum Beenden gedrückt; Stummschaltung und Einstellungen lassen sich in der App anpassen (Spielstand speichert in `/ext/tama_p1/save.bin`).
 
 ## Bezug & Installation
 
-Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder <span class="ul-build-tag ul-build-c">c</span>-Build hinzuzufügen, das Extra-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

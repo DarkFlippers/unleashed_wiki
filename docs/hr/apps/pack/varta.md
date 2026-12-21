@@ -30,8 +30,12 @@ Aplikacija za rad s ključevima i čitačima Varta-M.
 
 ## Kako koristiti
 
-- Otvorite `Apps → RFID → Varta` i očitajte Varta-M privjesak na stražnjoj strani Flippera ili unesite otisnuti broj privjeska za rekonstrukciju ispravnog ključa.
-- Odaberite `Emulate` za otvaranje kompatibilnih portafona, `Info` za pregled pojedinosti ili `Save T5577 Dump` za spremanje `.rfid` dumpa u `/ext/lfrfid`.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/DarkFlippers/varta" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Otvorite `Apps → RFID → Varta` i odaberite `Read` s Varta-M (`АКД-2020М`) privjeskom na stražnjoj strani Flippera za provjeru ID-a i skrivene oznake protiv kopiranja.
+- Čitanje prijavljuje `Genuine key`, `Unprotected clone` (obična EM4100 kopija koja neće otvoriti vrata), `Not a Varta key` ili `Not an EM4100`.
+- Koristite `Add Manually` za ponovnu izgradnju potpunog radnog ključa koristeći samo ID broj otisnut na privjesku.
+- Pokrenite `Emulate` za otvaranje kompatibilnih portafona, `Info` za pregled polja ili `Save T5577 Dump` za spremanje `.rfid` kopije u `/ext/lfrfid`.
 
 ## Napomene paketa
 
@@ -39,7 +43,11 @@ Aplikacija za rad s ključevima i čitačima Varta-M.
 
 ## Kako preuzeti
 
-Predinstalirano u zadanoj Unleashed inačici i e inačici. Za zasebnu instalaciju preuzmite paket Base iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u **zadanoj** Unleashed inačici i <span class="ul-build-tag ul-build-e">e</span> inačici. Za zasebnu instalaciju preuzmite paket Base iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

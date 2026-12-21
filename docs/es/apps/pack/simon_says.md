@@ -17,6 +17,8 @@ original: ["https://github.com/SimplyMinimal/FlipperZero-SimonSays", "https://gi
 
 Juego de memoria de secuencias: observa el patrón de direcciones y repite secuencias cada vez más largas.
 
+![Captura de pantalla de Simon Says en Flipper Zero](/pack/screens/simon_says.png)
+
 | | |
 |---|---|
 | **Paquete** | Paquete Extra |
@@ -28,13 +30,19 @@ Juego de memoria de secuencias: observa el patrón de direcciones y repite secue
 
 ## Cómo usarla
 
-- Abre `Apps → Games → Puzzle → Simon Says` y observa cada patrón de direcciones.
-- Repite la secuencia con la cruceta a medida que crece en cada ronda.
+<p class="ul-pack-manual-src">Instrucciones resumidas de la <a href="https://github.com/SimplyMinimal/FlipperZero-SimonSays" target="_blank" rel="noopener">documentación original</a>.</p>
+
+- Abre `Apps → Games → Puzzle → Simon Says` y observa cada secuencia direccional (el LED se pone rojo mientras Simon reproduce).
+- Repite el patrón con la cruceta a medida que la secuencia se alarga en cada ronda.
 - Pulsa `Back` para salir.
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación e de Unleashed. Para añadirla a una compilación estándar o c, descarga el paquete Extra desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación <span class="ul-build-tag ul-build-e">e</span> de Unleashed. Para añadirla a una compilación **estándar** o <span class="ul-build-tag ul-build-c">c</span>, descarga el paquete Extra desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

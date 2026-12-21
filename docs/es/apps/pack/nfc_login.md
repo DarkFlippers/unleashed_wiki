@@ -17,6 +17,8 @@ original: ["https://github.com/Play2BReal/NFC-Login", "https://github.com/xMaste
 
 Inicio de sesión en el escritorio mediante NFC usando USB HID o BLE HID.
 
+![Captura de pantalla de NFC Login en Flipper Zero](/pack/screens/nfc_login.png)
+
 | | |
 |---|---|
 | **Paquete** | Paquete Extra |
@@ -28,13 +30,20 @@ Inicio de sesión en el escritorio mediante NFC usando USB HID o BLE HID.
 
 ## Cómo usarla
 
-- Conecta el Flipper Zero a tu ordenador por USB HID o BLE HID y luego abre `Apps → NFC → NFC Login`.
-- Usa `Add NFC Card` para registrar una etiqueta, revisa entradas en `List Cards` y elige `Start Scan` para autenticarte al acercar una etiqueta registrada.
-- Configura el comportamiento en `Settings`; las distribuciones de teclado `.kl` se cargan desde `/ext/badusb/assets/layouts` y los datos de la app están en `/ext/apps_data/nfc_login`.
+<p class="ul-pack-manual-src">Instrucciones resumidas de la <a href="https://github.com/Play2BReal/NFC-Login" target="_blank" rel="noopener">documentación original</a>.</p>
+
+- Conecta el Flipper a tu ordenador por USB HID o BLE HID y abre `Apps → NFC → NFC Login` (el primer inicio ofrece un código de acceso opcional AES-256-CBC vinculado al enclave seguro del Flipper).
+- Elige `Add NFC Card` (o importa desde `.nfc`), ponle nombre, acerca la etiqueta y asigna una contraseña; gestiona las entradas en `List Cards` (almacenadas en `/ext/apps_data/nfc_login`).
+- Selecciona `Start Scan` y acerca una etiqueta registrada para escribir automáticamente su contraseña; pulsa `Back` para detener el escaneo.
+- En `Settings`, cambia entre USB/BLE, ajusta retardos, comportamiento de Intro, distribuciones `.kl` (`/ext/badusb/assets/layouts`) o `Active Scan` (`ON` mantiene el campo activo; `OFF` exige pulsar `OK` en cada lectura).
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación e de Unleashed. Para añadirla a una compilación estándar o c, descarga el paquete Extra desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación <span class="ul-build-tag ul-build-e">e</span> de Unleashed. Para añadirla a una compilación **estándar** o <span class="ul-build-tag ul-build-c">c</span>, descarga el paquete Extra desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

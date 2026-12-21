@@ -17,6 +17,8 @@ original: ["https://github.com/nmatt0/telecrane-contol", "https://github.com/xMa
 
 Отправка сформированных кадров на крановые 2FSK-пульты типа Telecrane (848,93 / 850,92 МГц).
 
+![Скриншот Telecrane Control на Flipper Zero](/pack/screens/crane_remote.png)
+
 | | |
 |---|---|
 | **Пак** | Extra-пак |
@@ -27,12 +29,20 @@ original: ["https://github.com/nmatt0/telecrane-contol", "https://github.com/xMa
 
 ## Как пользоваться
 
-- Откройте `Apps → Sub-GHz → Telecrane Control` и выберите `Sniff RC` для захвата пульта или `New RC from Serial` для ручного создания.
-- Выберите сохранённый профиль в `My RCs` для отправки 2FSK-кадров (848.93/850.92 МГц); профили сохраняются в `/ext/apps_data/crane_remote` (поддерживается `5V GPIO (pin 1)`).
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/nmatt0/telecrane-contol" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
+- Откройте `Apps → Sub-GHz → Telecrane Control` и выберите `Sniff RC` (сканирует каналы для перехвата серийного номера пульта), `New RC from Serial` или `My RCs`.
+- Формат серийника: `C` + hex-цифра канала (`C0`–`CF`) + 6 десятичных цифр для 3 байт ID (например, `C8123456` = ch8); каналы `ch8` (`848.934 MHz`) и `ch9` (`850.918 MHz`) проверены в эфире (шаг `1.9843 MHz`).
+- В `My RCs` удерживайте `OK` на команде (`start`, `stop`, `up`, `down`, `north`, `south`, `east`, `west`, `aux 1-4`) для 2FSK-передачи пока кнопка нажата; отпускание отправляет короткий завершающий пакет (кроме `STOP`).
+- Сохранённые пульты хранятся в `/ext/apps_data/crane_remote` вместе с логами сессий `debug.log`; поддерживается `5V GPIO` (контакт 1) для внешних RF-модулей.
 
 ## Как установить
 
-Предустановлено в сборке Unleashed e. Чтобы добавить в стандартную сборку или сборку c, скачайте Extra-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в сборке Unleashed <span class="ul-build-tag ul-build-e">e</span>. Чтобы добавить в **стандартную** сборку или сборку <span class="ul-build-tag ul-build-c">c</span>, скачайте Extra-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

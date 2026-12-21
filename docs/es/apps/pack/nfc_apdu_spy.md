@@ -17,6 +17,8 @@ original: ["https://github.com/Menrix/NFC_Apdu_Spy", "https://github.com/xMaster
 
 Emula una tarjeta ISO14443-4A y registra todos los comandos APDU enviados desde un teléfono.
 
+![Captura de pantalla de NFC Apdu Spy en Flipper Zero](/pack/screens/nfc_apdu_spy.png)
+
 | | |
 |---|---|
 | **Paquete** | Paquete Extra |
@@ -28,9 +30,12 @@ Emula una tarjeta ISO14443-4A y registra todos los comandos APDU enviados desde 
 
 ## Cómo usarla
 
-- Abre `Apps → NFC → NFC Apdu Spy` para emular una credencial ISO14443-4A / ISO-DEP.
-- Elige o edita un perfil `.txt` en `/ext/apps_data/nfc_apdu_spy/profiles` y acerca el Flipper a un teléfono o lector.
-- Observa los APDU y respuestas en directo en pantalla y revisa los registros `.txt` guardados en `/ext/apps_data/nfc_apdu_spy`.
+<p class="ul-pack-manual-src">Instrucciones resumidas de la <a href="https://github.com/Menrix/NFC_Apdu_Spy" target="_blank" rel="noopener">documentación original</a>.</p>
+
+- Abre `Apps → NFC → NFC Apdu Spy`, elige un perfil `.txt` en `/ext/apps_data/nfc_apdu_spy/profiles` (o usa `Scan` en una etiqueta real para crear uno) e inicia la escucha.
+- Acerca un móvil o lector al Flipper para emular la etiqueta ISO14443-4A / ISO-DEP y ver APDUs y respuestas bidireccionales en vivo; al salir guarda registros `.txt` fechados en `/ext/apps_data/nfc_apdu_spy`.
+- Controles: `Left`/`Right` o pulsación larga en `OK` alternan vista 1-bit/Gris, `Back` detiene el espionaje (ofrece guardar) y mantener `OK` en la lista de etiquetas renombra o elimina un perfil.
+- Edita archivos `.txt` de perfil con `# Name`, `UID`, `ATQA`, `SAK`, `ATS` y reglas `<APDU> <reply>` (usa `*` como respuesta comodín por defecto).
 
 ## Notas del paquete
 
@@ -38,7 +43,11 @@ Emula una etiqueta ISO14443-4A / ISO-DEP con perfiles editables y registra todos
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación e de Unleashed. Para añadirla a una compilación estándar o c, descarga el paquete Extra desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación <span class="ul-build-tag ul-build-e">e</span> de Unleashed. Para añadirla a una compilación **estándar** o <span class="ul-build-tag ul-build-c">c</span>, descarga el paquete Extra desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

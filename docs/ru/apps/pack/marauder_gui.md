@@ -17,6 +17,8 @@ original: ["https://github.com/mel4mi/Marauder-GUI-Flipper", "https://github.com
 
 Приложение-компаньон для ESP32 Marauder: Wi-Fi/BT-атаки, детекторы и сетевые инструменты по UART.
 
+![Скриншот Marauder GUI на Flipper Zero](/pack/screens/marauder_gui.png)
+
 | | |
 |---|---|
 | **Пак** | Extra-пак |
@@ -29,9 +31,12 @@ original: ["https://github.com/mel4mi/Marauder-GUI-Flipper", "https://github.com
 
 ## Как пользоваться
 
-- Подключите плату ESP32 с прошивкой Marauder через UART (`TX` 13 / `RX` 14) и 5V (контакт 1).
-- Откройте `Apps → GPIO → ESP32 → Marauder GUI` для доступа к меню Wi-Fi/BT-атак, детекторов, PMKID, Recon, GPS и Tools.
-- Сохраняйте захваты `.pcap` на SD-карту и просматривайте их во встроенном просмотрщике `.pcap`; данные приложения хранятся в `/ext/apps_data/marauder_gui`.
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/mel4mi/Marauder-GUI-Flipper" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
+- Подключите плату ESP32 Marauder к UART Flipper (`TX` контакт 13 → `RX` Marauder, `RX` контакт 14 → `TX` Marauder, общий `GND`; логика `3.3V` на `115200` бод без преобразователя уровней; `5V` контакт 1 для питания платы).
+- Откройте `Apps → GPIO → ESP32 → Marauder GUI`, чтобы управлять последовательным CLI Marauder через меню Flipper без ввода команд вручную.
+- Запускайте сканирование точек доступа с мультивыбором `Select APs`, Wi-Fi атаки (Deauth, Probe Flood, AP Clone, SAE Flood, CSA, Assoc Sleep), Wi-Fi спам, последовательный Evil Portal/Karma, 7 режимов BLE-спама и поиск/спуфинг AirTag.
+- Используйте 10 детекторов в реальном времени (Pineapple, Deauth, MAC Monitor, Flipper, Pwnagotchi, очки Meta, BLE-скиммер, камеры Flock) и встроенный просмотрщик `.pcap`; данные сохраняются в `/ext/apps_data/marauder_gui`.
 
 ## Заметки пака
 
@@ -39,7 +44,11 @@ original: ["https://github.com/mel4mi/Marauder-GUI-Flipper", "https://github.com
 
 ## Как установить
 
-Предустановлено в сборке Unleashed e. Чтобы добавить в стандартную сборку или сборку c, скачайте Extra-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в сборке Unleashed <span class="ul-build-tag ul-build-e">e</span>. Чтобы добавить в **стандартную** сборку или сборку <span class="ul-build-tag ul-build-c">c</span>, скачайте Extra-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

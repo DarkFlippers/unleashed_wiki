@@ -17,6 +17,8 @@ original: ["https://github.com/mrq1911/pwnpal", "https://github.com/xMasterX/all
 
 Potpuni Pwnagotchi na Flipperu + ESP32: sprijateljuje se s drugim Pwnagotchijima putem pwngrida, hvata WPA/WPA2 rukovanja i PMKID-ove, otkriva skrivene SSID-ove, provodi GPS wardriving i razvija vlastitu osobnost. Samo za ovlaštenu upotrebu; hvatanje i deauth isključeni su iza suglasnosti.
 
+![Snimka zaslona aplikacije Pwnpal na Flipper Zero](/pack/screens/pwnpal.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Extra |
@@ -29,9 +31,12 @@ Potpuni Pwnagotchi na Flipperu + ESP32: sprijateljuje se s drugim Pwnagotchijima
 
 ## Kako koristiti
 
-- Spojite kompatibilnu ESP32 ploču putem UART-a (`TX` 13 / `RX` 14) i 5V (pin 1).
-- Otvorite `Apps → GPIO → ESP32 → Pwnpal` za skeniranje pristupnih točaka, komunikaciju s pwngrid čvorovima i snimanje GPS wardriving sesija.
-- Hvatanje handshake/PMKID paketa i deauth ostaju onemogućeni iza potvrde suglasnosti (samo za ovlaštenu upotrebu); `.pcap` i CSV zapisi spremaju se u `/ext/apps_data/pwnpal/`.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/mrq1911/pwnpal" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Spojite ESP32 Wi-Fi ploču s učitanom pwnpal inačicom Maraudera (npr. Feberis Pro ili kompatibilni ESP32/S2/S3) putem UART-a (`TX` 13 / `RX` 14) i `5V` (pin 1).
+- Otvorite `Apps → GPIO → ESP32 → Pwnpal` za emitiranje/prisluškivanje pwngrid čvorova, pregled pristupnih točaka s jačinom signala i QR kartama te odabir načina `Wardrive` (samo PMKID), `Roam`, `Siege` ili `Auto`.
+- Dobrovoljno pridruživanje (PMKID), ciljano deauth isključivanje (handshakeovi) i otkrivanje skrivenog ESSID-a zahtijevaju potvrdu pristanka (samo za ovlaštenu upotrebu); po potrebi uključite štednju baterije.
+- Snimke se spremaju u `/ext/apps_data/pwnpal/` kao `.pcap` datoteke po BSSID-u (spremne za hashcat `-m 22000`) i WiGLE-kompatibilni GPS zapisi `wardrive.csv`.
 
 ## Napomene paketa
 
@@ -39,7 +44,11 @@ Potpuni Pwnagotchi na Flipperu + ESP32 — sprijateljuje se s drugim Pwnagotchij
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

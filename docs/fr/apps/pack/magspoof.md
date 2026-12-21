@@ -17,6 +17,8 @@ original: ["https://github.com/zacharyweiss/magspoof_flipper", "https://github.c
 
 Permet la transmission sans fil de données de pistes magnétiques.
 
+![Capture d'écran de MagSpoof sur Flipper Zero](/pack/screens/magspoof.png)
+
 | | |
 |---|---|
 | **Pack** | Pack Extra |
@@ -27,9 +29,12 @@ Permet la transmission sans fil de données de pistes magnétiques.
 
 ## Utilisation
 
-- Connectez votre bobine/pilote d'émission MagSpoof (ou lecteur) à des broches GPIO configurables du Flipper et au 5V (broche 1) si nécessaire.
-- Placez les fichiers de pistes magnétiques dans `/ext/mag` ou `/ext/magspoof`, puis ouvrez `Apps → GPIO → MagSpoof`.
-- Configurez `Input pin`, `Output pin`, `TX via`, `Clock`, `Track`, `Reverse`, `Repeat` et `Interpacket`, puis choisissez `Emulate`.
+<p class="ul-pack-manual-src">Instructions résumées depuis la <a href="https://github.com/zacharyweiss/magspoof_flipper" target="_blank" rel="noopener">documentation officielle du dépôt</a>.</p>
+
+- Connectez une carte émettrice MagSpoof à pont en H/bobine (ex. Multi Pass, flipspoof, Electronic Cats Magspoof ; émule uniquement, ne lit pas) aux broches GPIO par défaut `A7`, `A6`, `A4` (remappables) et `5V` (broche 1) si nécessaire.
+- Le premier lancement crée `/ext/apps_data/magspoof/` avec des modèles `.mag` d'exemple (lit aussi `/ext/mag` ou `/ext/magspoof`) ; ouvrez `Apps → GPIO → MagSpoof`.
+- Configurez `Input pin`, `Output pin`, `TX via` (GPIO ou RFID/NFC/RF/Piezo interne expérimental), `Clock`, `Track`, `Reverse`, `Repeat` et `Interpacket`, puis sélectionnez `Emulate`.
+- Placez le coin de la bobine directement sur la tête de lecture du lecteur et ajustez légèrement l'angle/la profondeur sur les lecteurs blindés.
 
 ## Notes du pack
 
@@ -37,7 +42,11 @@ Mode lecture par hummusec - + correctifs GPIO et alimentation.
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed e. Pour l'ajouter à un build par défaut ou c, téléchargez le pack Extra depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed <span class="ul-build-tag ul-build-e">e</span>. Pour l'ajouter à un build **par défaut** ou <span class="ul-build-tag ul-build-c">c</span>, téléchargez le pack Extra depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

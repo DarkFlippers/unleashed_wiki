@@ -17,6 +17,8 @@ original: ["https://github.com/cepetr/flipper-tina", "https://github.com/xMaster
 
 Application for reading TI INAxxx sensors.
 
+![[INA2xx] INA Meter screenshot on Flipper Zero](/pack/screens/ina_meter.png)
+
 | | |
 |---|---|
 | **Pack** | Extra Pack |
@@ -29,13 +31,20 @@ Application for reading TI INAxxx sensors.
 
 ## How to use
 
-- Open `Apps → GPIO → Sensors → [INA2xx] INA Meter` and check `Wiring info` to connect your TI INA2xx sensor via I2C (`C0` SCL / `C1` SDA).
-- Configure `Sensor Type`, `I2C Address`, `Shunt Resistor`, `V Precision`, `I Precision`, and `Averaging` (saved in `/ext/apps_data/ina_meter/config.ini`).
-- Monitor live voltage, current, and power measurements on screen.
+<p class="ul-pack-manual-src">Usage notes distilled from the <a href="https://github.com/cepetr/flipper-tina" target="_blank" rel="noopener">upstream documentation</a>.</p>
+
+- Wire a TI `INA219`, `INA226`, or `INA228` I2C sensor to `C0` (`SCL`, pin 16) and `C1` (`SDA`, pin 15) (check `Wiring info` in-app).
+- Open `Apps → GPIO → Sensors → [INA2xx] INA Meter`; press `Left` for setup (`Sensor Type`, `I2C Address`, `Shunt`, `V/I Precision`, `Averaging` in `/ext/apps_data/ina_meter/config.ini`) and `Back` for gauge.
+- Long-press `Down` on the gauge screen to toggle quickly between two shunt resistor values without re-entering settings.
+- Choose `Low`/`Medium`/`High`/`Max` precision presets (`Averaging` `256`/`1024` on INA226/INA228) and record timestamped CSV logs to `/ext/apps_data/ina_meter/logs/`.
 
 ## How to get it
 
-Preinstalled in the Unleashed e build. To add it to a default or c build, download the Extra pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the Unleashed <span class="ul-build-tag ul-build-e">e</span> build. To add it to a **default** or <span class="ul-build-tag ul-build-c">c</span> build, download the Extra pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

@@ -30,8 +30,11 @@ Fuzzer alat za LF RFID čitače.
 
 ## Kako koristiti
 
-- Otvorite `Apps → RFID → RFID Fuzzer` i odaberite 125 kHz protokol te ugrađeni popis UID-ova ili prilagođeni `.txt` rječnik iz `/ext/rfidfuzzer`.
-- Prislonite Flipper na svoj RFID čitač za testiranje zadanih/čestih UID-ova i provjeru ponašanja čitača.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/DarkFlippers/Multi_Fuzzer" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Otvorite `Apps → RFID → RFID Fuzzer`; odaberite `125 kHz` protokol (EM4100, HIDProx, PAC/Stanley, H10301, IoProxXSF, Paradox, Indala26, Viking, Pyramid, Keri, Jablotron, Electra, Idteck, Gallagher, Nexwatch).
+- Odaberite `Default Values`, `Load UIDs from file` (`.txt` u `/ext/rfidfuzzer`), `Load file` (iteracija bajtova ključa u FlipperFormat datoteci) ili `BFCustomer ID` (brute-force jednog bajta).
+- Podesite vremensko kašnjenje (`TD`) i vrijeme emulacije (`EmT`) u rasponu `0.00`–`8.00s` (kratak pritisak `±0.01s`, dug pritisak `±0.10s`); izravno upravlja RFID hardverom pa vrlo niska vremena mogu spriječiti čitače da detektiraju polje.
 
 ## Napomene paketa
 
@@ -43,7 +46,11 @@ izvorni autori Ganapati i xMasterX.
 
 ## Kako preuzeti
 
-Predinstalirano u zadanoj Unleashed inačici i e inačici. Za zasebnu instalaciju preuzmite paket Base iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u **zadanoj** Unleashed inačici i <span class="ul-build-tag ul-build-e">e</span> inačici. Za zasebnu instalaciju preuzmite paket Base iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

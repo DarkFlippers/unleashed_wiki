@@ -30,8 +30,12 @@ Aplicación para trabajar con llaves y lectores Varta-M.
 
 ## Cómo usarla
 
-- Abre `Apps → RFID → Varta` y lee un llavero Varta-M en la parte trasera del Flipper, o introduce el número impreso en el llavero para reconstruir una clave funcional.
-- Elige `Emulate` para abrir porteros compatibles, `Info` para ver detalles o `Save T5577 Dump` para guardar un volcado `.rfid` en `/ext/lfrfid`.
+<p class="ul-pack-manual-src">Instrucciones resumidas de la <a href="https://github.com/DarkFlippers/varta" target="_blank" rel="noopener">documentación original</a>.</p>
+
+- Abre `Apps → RFID → Varta` y selecciona `Read` con un llavero Varta-M (`АКД-2020М`) en la parte trasera del Flipper para comprobar su ID y marcador anticopia oculto.
+- La lectura informa `Genuine key`, `Unprotected clone` (copia EM4100 simple que no abrirá puertas), `Not a Varta key` o `Not an EM4100`.
+- Usa `Add Manually` para reconstruir una llave completa funcional usando solo el número de ID impreso en un llavero.
+- Ejecuta `Emulate` para abrir porteros compatibles, `Info` para inspeccionar campos o `Save T5577 Dump` para guardar un volcado `.rfid` en `/ext/lfrfid`.
 
 ## Notas del paquete
 
@@ -39,7 +43,11 @@ Lee, identifica y emula llaves de portero automático Варта-М (Varta-M), r
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación estándar de Unleashed y en la compilación e. Para instalarla por separado, descarga el paquete Base desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación **estándar** de Unleashed y en la compilación <span class="ul-build-tag ul-build-e">e</span>. Para instalarla por separado, descarga el paquete Base desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

@@ -17,6 +17,8 @@ original: ["https://github.com/jamisonderek/flipper-zero-tutorials", "https://gi
 
 Extrae los códigos de un mando de garaje Genie a un archivo .GNE y los reproduce para accionar un motor de garaje Genie.
 
+![Captura de pantalla de Genie Door Recorder en Flipper Zero](/pack/screens/genie_record.png)
+
 | | |
 |---|---|
 | **Paquete** | Paquete Extra |
@@ -33,7 +35,11 @@ Extrae los códigos de un mando de garaje Genie a un archivo .GNE y los reproduc
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación e de Unleashed. Para añadirla a una compilación estándar o c, descarga el paquete Extra desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación <span class="ul-build-tag ul-build-e">e</span> de Unleashed. Para añadirla a una compilación **estándar** o <span class="ul-build-tag ul-build-c">c</span>, descarga el paquete Extra desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

@@ -17,6 +17,8 @@ original: ["https://github.com/Sanqui/flipperzero-firmware/tree/hc_sr04", "https
 
 Auslese-App für den Ultraschall-Abstandssensor HC-SR(04).
 
+![[HC-SR] Dist. Sensor-Screenshot auf dem Flipper Zero](/pack/screens/hc_sr04.png)
+
 | | |
 |---|---|
 | **Pack** | Base-Pack |
@@ -38,7 +40,11 @@ Auslese-App für den Ultraschall-Abstandssensor HC-SR(04).
 
 ## Bezug & Installation
 
-Im Standard-Build und im e-Build von Unleashed vorinstalliert. Zur separaten Installation das Base-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im **Standard**-Build und im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Zur separaten Installation das Base-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

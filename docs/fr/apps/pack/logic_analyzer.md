@@ -31,9 +31,11 @@ Utilise le Flipper comme analyseur logique Openbench Logic Sniffer (OLS) dans Pu
 
 ## Utilisation
 
-- Câblez jusqu'à 8 canaux numériques (`C0` en canal 0, `C1` en canal 1, jusqu'à `A7` en canal 7) et connectez le Flipper à votre ordinateur en USB.
-- Ouvrez `Apps → GPIO → Testers → Logic Analyzer`, puis ajoutez un périphérique `Openbench Logic Sniffer (ols)` dans PulseView sur le second port série du Flipper.
-- Armez une capture unique (jusqu'à 16 384 échantillons) dans PulseView ; rouvrez la fenêtre de capture entre deux essais si besoin.
+<p class="ul-pack-manual-src">Instructions résumées depuis la <a href="https://github.com/g3gg0/flipper-logic_analyzer" target="_blank" rel="noopener">documentation officielle du dépôt</a>.</p>
+
+- Câblez jusqu'à 8 canaux numériques (`C0` ch0, `C1` ch1, `C3` ch2, `B2` ch3, `B3` ch4, `A4` ch5, `A6` ch6, `A7` ch7) et connectez le Flipper à votre PC en USB.
+- Ouvrez `Apps → GPIO → Testers → Logic Analyzer`, puis ajoutez un périphérique `Openbench Logic Sniffer (ols)` dans PulseView sur le second port série du Flipper (ou lancez `pulseview -d ols:conn=/dev/ttyACM1`).
+- Armez une capture unique (jusqu'à `16,384` échantillons, ~100 kHz ; tout déclencheur défini s'active sur changement de signal) et fermez/rouvrez la fenêtre de capture PulseView entre deux essais.
 
 ## Notes du pack
 
@@ -41,7 +43,11 @@ Mode d'emploi.
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed e. Pour l'ajouter à un build par défaut ou c, téléchargez le pack Extra depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed <span class="ul-build-tag ul-build-e">e</span>. Pour l'ajouter à un build **par défaut** ou <span class="ul-build-tag ul-build-c">c</span>, téléchargez le pack Extra depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

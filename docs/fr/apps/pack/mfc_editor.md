@@ -17,6 +17,8 @@ original: ["https://github.com/TollyH/flipper-apps/tree/main/mfc-editor", "https
 
 Application pour afficher et modifier les fichiers .nfc MIFARE Classic.
 
+![Capture d'écran de MIFARE Classic Editor sur Flipper Zero](/pack/screens/mfc_editor.png)
+
 | | |
 |---|---|
 | **Pack** | Pack Base |
@@ -29,8 +31,12 @@ Application pour afficher et modifier les fichiers .nfc MIFARE Classic.
 
 ## Utilisation
 
-- Ouvrez `Apps → NFC → MIFARE → MIFARE Classic Editor` et chargez un dump `.nfc` MIFARE Classic enregistré.
-- Modifiez `UID`, `BCC`, `Manufacturer Bytes`, `Key A`, `Key B`, `Access Bits` ou `User Byte`, puis enregistrez votre dump modifié.
+<p class="ul-pack-manual-src">Instructions résumées depuis la <a href="https://github.com/TollyH/flipper-apps/tree/main/mfc-editor" target="_blank" rel="noopener">documentation officielle du dépôt</a>.</p>
+
+- Ouvrez `Apps → NFC → MIFARE → MIFARE Classic Editor` et chargez un dump `.nfc` MIFARE Classic Mini (0,3K), 1K ou 4K (UID de 4 ou 7 octets).
+- Parcourez les données par secteur et bloc pour modifier des blocs bruts ou des champs dédiés (`UID`, `BCC`, `Manufacturer Bytes`, `Key A`, `Key B`, `Access Bits`, `User Byte`).
+- Sur cartes UID 4 octets, utilisez le contrôle `BCC` intégré pour détecter et corriger un octet BCC invalide ; si un fichier shadow `.shd` existe, choisissez d'éditer le `.nfc` ou le `.shd`.
+- Les valeurs entre crochets des bits d'accès indiquent les bits de contrôle attendus et se corrigent automatiquement ; des bits de contrôle invalides désactivent tout le secteur sur vraie carte, et une `Key B` lisible ne peut pas authentifier.
 
 ## Notes du pack
 
@@ -38,7 +44,11 @@ modifier des dumps directement sur le Flipper.
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed par défaut et le build e. Pour l'installer séparément, téléchargez le pack Base depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed **par défaut** et le build <span class="ul-build-tag ul-build-e">e</span>. Pour l'installer séparément, téléchargez le pack Base depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

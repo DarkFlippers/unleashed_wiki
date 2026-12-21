@@ -17,6 +17,8 @@ original: ["https://github.com/schaene/Flipper-DVD-Bounce", "https://github.com/
 
 Classico salvaschermo con il logo DVD che rimbalza sul display di Flipper Zero.
 
+![Screenshot di DVD Bouncer su Flipper Zero](/pack/screens/dvd_bounce.png)
+
 | | |
 |---|---|
 | **Pacchetto** | Pacchetto Extra |
@@ -33,7 +35,11 @@ Classico salvaschermo con il logo DVD che rimbalza sul display di Flipper Zero.
 
 ## Come ottenerla
 
-Preinstallata nella build e di Unleashed. Per aggiungerla a una build predefinita o c, scarica il pacchetto Extra dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build <span class="ul-build-tag ul-build-e">e</span> di Unleashed. Per aggiungerla a una build **predefinita** o <span class="ul-build-tag ul-build-c">c</span>, scarica il pacchetto Extra dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

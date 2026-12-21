@@ -17,6 +17,8 @@ original: ["https://github.com/alaviation/flipper-pulse", "https://github.com/xM
 
 Tapnite u ritmu pulsa za mjerenje broja otkucaja srca; BPM uživo, zaključava se nakon 20 sekundi.
 
+![Snimka zaslona aplikacije Pulse BPM na Flipper Zero](/pack/screens/pulse_bpm.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Extra |
@@ -29,12 +31,19 @@ Tapnite u ritmu pulsa za mjerenje broja otkucaja srca; BPM uživo, zaključava s
 
 ## Kako koristiti
 
-- Otvorite `Apps → Tools → Timers → Pulse BPM` dok mjerite puls.
-- Pritišćite u ritmu svakog otkucaja srca za prikaz BPM-a uživo; očitanje se automatski zaključava nakon 20 sekundi.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/alaviation/flipper-pulse" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Otvorite `Apps → Tools → Timers → Pulse BPM`, opipajte puls na zapešću ili vratu i pritisnite `OK` na prvi otkucaj za pokretanje 20-sekundnog mjerača.
+- Pritišćite `OK` pri svakom otkucaju za ažuriranje BPM-a uživo (pritisci bliži od 250 ms zanemaruju se radi filtriranja); očitanje se automatski zaključava nakon 20 sekundi.
+- Kada se zaključa, pritisnite `OK` za novi početak ili `Back`/`Left` za izlaz (samo pomagalo za mjerenje vremena, nije medicinski uređaj).
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

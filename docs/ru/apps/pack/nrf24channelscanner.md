@@ -17,6 +17,8 @@ original: ["https://github.com/htotoo/NRF24ChannelScanner", "https://github.com/
 
 Сканирует диапазон 2,4 ГГц для анализа занятости каналов.
 
+![Скриншот Channel Scanner на Flipper Zero](/pack/screens/nrf24channelscanner.png)
+
 | | |
 |---|---|
 | **Пак** | Extra-пак |
@@ -28,12 +30,20 @@ original: ["https://github.com/htotoo/NRF24ChannelScanner", "https://github.com/
 
 ## Как пользоваться
 
-- Подключите модуль nRF24L01+ к SPI Flipper (`A7` MOSI, `A6` MISO, `B3` SCK, `A4` CS), `B2` (контакт 6) и 5V (контакт 1), если требуется.
-- Откройте `Apps → GPIO → NRF24 → Channel Scanner`, чтобы видеть занятость каналов диапазона 2.4 ГГц в реальном времени.
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/htotoo/NRF24ChannelScanner" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
+- Подключите модуль nRF24L01+: `2/A7`→MOSI, `3/A6`→MISO, `4/A4`→CSN, `5/B3`→SCK, `6/B2`→CE, `8/GND`→GND, `9/3V3`→VCC (IRQ не подключайте; при сбоях добавьте конденсатор 3.3–10 мкФ на VCC/GND).
+- Откройте `Apps → GPIO → NRF24 → Channel Scanner`, коротко нажмите `OK` для запуска/остановки прохода или удерживайте `OK` для бесконечного сканирования до остановки.
+- На паузе нажимайте `Left`/`Right` для просмотра частот каналов (короткое — шаг 1, длинное — шаг 10); `Up`/`Down` меняет время задержки на канале (рекомендуется `150 us`).
+- Удерживайте `Back` для выхода.
 
 ## Как установить
 
-Предустановлено в сборке Unleashed e. Чтобы добавить в стандартную сборку или сборку c, скачайте Extra-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в сборке Unleashed <span class="ul-build-tag ul-build-e">e</span>. Чтобы добавить в **стандартную** сборку или сборку <span class="ul-build-tag ul-build-c">c</span>, скачайте Extra-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

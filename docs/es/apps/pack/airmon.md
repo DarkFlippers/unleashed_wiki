@@ -31,12 +31,19 @@ Lector de sensores Plantower PMSx003.
 
 ## Cómo usarla
 
-- Conecta un sensor Plantower PMS5003/PMS7003/PMS9003: pin 1 del Flipper (5V) → 5V, pin 11 → GND, pin 13 (TX) → RX del sensor, pin 14 (RX) → TX del sensor.
-- Abre `Apps → GPIO → Sensors → [PMSx003] Airmon` para activar la alimentación GPIO de 5V y supervisar lecturas de calidad del aire en directo por UART.
+<p class="ul-pack-manual-src">Instrucciones resumidas de la <a href="https://github.com/3cky/flipperzero-airmon" target="_blank" rel="noopener">documentación original</a>.</p>
+
+- Conecta un sensor Plantower `PMS5003`/`PMS7003`/`PMS9003`: pin 1 del Flipper (`5V`) → pin 1 del sensor (`5V`), pin 11 (`GND`) → pin 2 (`GND`), pin 13 (`TX`) → pin 4 (`RX`), pin 14 (`RX`) → pin 5 (`TX`).
+- Abre `Apps → GPIO → Sensors → [PMSx003] Airmon` para activar la alimentación GPIO de 5V y supervisar en tiempo real PM1.0/PM2.5/PM10 y el AQI calculado.
+- Pulsa `Left`/`Right` para alternar entre los modos de visualización PM y AQI; el LED del Flipper parpadea en cada lectura con un color acorde al AQI actual.
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación e de Unleashed. Para añadirla a una compilación estándar o c, descarga el paquete Extra desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación <span class="ul-build-tag ul-build-e">e</span> de Unleashed. Para añadirla a una compilación **estándar** o <span class="ul-build-tag ul-build-c">c</span>, descarga el paquete Extra desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

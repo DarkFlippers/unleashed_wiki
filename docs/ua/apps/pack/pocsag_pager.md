@@ -30,9 +30,12 @@ original: ["https://github.com/xMasterX/flipper-pager", "https://github.com/xMas
 
 ## Як користуватися
 
-- Відкрийте `Apps → Sub-GHz → POCSAG Pager` для приймання трафіку POCSAG (типово `439.9875 MHz`) або налаштуйте `Frequency` і `Hopping`.
-- Для передачі задайте `Freq (OK:edit)`, `RIC`, `Speed (baud)` (`512`/`1200`/`2400`), `Type`, `Polarity` і `Text`, а потім виберіть `>> Send Message <<`.
-- Зберігайте або завантажуйте `.txt`-пресети в `/ext/apps_data/pocsag_pager/presets` через `Presets (SD)` і `[+] Save Current` (підтримується внутрішній і зовнішній CC1101).
+<p class="ul-pack-manual-src">Коротку інструкцію складено за <a href="https://github.com/xMasterX/flipper-pager" target="_blank" rel="noopener">оригінальною документацією</a>.</p>
+
+- Відкрийте `Apps → Sub-GHz → POCSAG Pager`, щоб декодувати POCSAG `512`/`1200`/`2400` бод (2FSK, девіація 9.5 кГц; типово DAPNET `439.9875 MHz`) або налаштувати `Frequency` і `Hopping` (внутрішній чи зовнішній CC1101).
+- Для передачі задайте `Freq (OK:edit)`, `RIC`, `Speed (baud)`, `Type`, `Polarity` і `Text`, а потім виберіть `>> Send Message <<`.
+- Зберігайте або викликайте пресети `.txt` у `/ext/apps_data/pocsag_pager/presets` через `Presets (SD)` і `[+] Save Current`.
+- Додавайте власні частоти прийому, створивши `/ext/pocsag/settings.txt` із незакоментованими 9-значними рядками на кшталт `Frequency: 433000000` (додаються в кінець списку частот).
 
 ## Примітки пакету
 
@@ -40,7 +43,11 @@ original: ["https://github.com/xMasterX/flipper-pager", "https://github.com/xMas
 
 ## Як отримати
 
-Попередньо встановлено у стандартній збірці Unleashed та збірці e. Для окремого встановлення завантажте пакет Base із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у **стандартній** збірці Unleashed та збірці <span class="ul-build-tag ul-build-e">e</span>. Для окремого встановлення завантажте пакет Base із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

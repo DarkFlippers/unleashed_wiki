@@ -17,6 +17,8 @@ original: ["https://github.com/RocketGod-git/ProtoPirate", "https://github.com/x
 
 Decode car key fob signals from Sub-GHz.
 
+![ProtoPirate screenshot on Flipper Zero](/pack/screens/proto_pirate.png)
+
 | | |
 |---|---|
 | **Pack** | Base Pack |
@@ -28,9 +30,11 @@ Decode car key fob signals from Sub-GHz.
 
 ## How to use
 
-- Open `Apps → Sub-GHz → ProtoPirate` and choose an AM or FM receiver preset matching your target car key fob.
-- Press the fob button near the Flipper (internal or external CC1101) to decode and decrypt key data (analysis only; no emulation).
-- Find saved captures under `/ext/apps_data/proto_pirate/saved`.
+<p class="ul-pack-manual-src">Usage notes distilled from the <a href="https://github.com/RocketGod-git/ProtoPirate" target="_blank" rel="noopener">upstream documentation</a>.</p>
+
+- Open `Apps → Sub-GHz → ProtoPirate` and choose an AM or FM receiver preset matching your target automotive key fob (supports Chrysler, Fiat, Ford, Honda, Kia, Mazda, PSA, Renault, Subaru, Suzuki, VW, and more).
+- Press the key fob button near the Flipper (internal or external CC1101) to decode and analyze rolling-code frames on 315 / 433.92 / 434.25 MHz.
+- Signal transmission is disabled by default so you cannot accidentally desync your key fob; find saved captures under `/ext/apps_data/proto_pirate/saved`.
 
 ## Pack notes
 
@@ -38,7 +42,11 @@ Keyfob analysis toolkit that can decode and decrypt keys (no emulation).
 
 ## How to get it
 
-Preinstalled in the default Unleashed build and the e build. To install separately, download the Base pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the **default** Unleashed build and the <span class="ul-build-tag ul-build-e">e</span> build. To install separately, download the Base pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

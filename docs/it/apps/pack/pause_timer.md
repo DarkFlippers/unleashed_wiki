@@ -17,6 +17,8 @@ original: ["https://github.com/Matt-London/pause_timer", "https://github.com/xMa
 
 Mette in pausa il programma TV al termine della pausa pubblicitaria.
 
+![Screenshot di Pause Timer su Flipper Zero](/pack/screens/pause_timer.png)
+
 | | |
 |---|---|
 | **Pacchetto** | Pacchetto Extra |
@@ -28,13 +30,19 @@ Mette in pausa il programma TV al termine della pausa pubblicitaria.
 
 ## Come usarla
 
-- Apri `Apps → Infrared → Pause Timer` e imposta la durata del conto alla rovescia per la pausa pubblicitaria.
-- Punta il LED IR di Flipper verso la TV o il lettore multimediale così da inviare la pausa allo scadere del timer.
-- Supporta l'alimentazione 5V GPIO (`pin 1`) quando è collegato un trasmettitore IR esterno.
+<p class="ul-pack-manual-src">Note d'uso riassunte dalla <a href="https://github.com/Matt-London/pause_timer" target="_blank" rel="noopener">documentazione originale</a>.</p>
+
+- Apri `Apps → Infrared → Pause Timer` e premi `LEARN` per registrare un comando IR (es. pausa o spegnimento) dal tuo telecomando (non salvato tra gli avvii).
+- Imposta la durata del conto alla rovescia e premi `START`; tieni il LED IR di Flipper puntato verso la TV o il dispositivo multimediale affinché trasmetta allo scadere.
+- Supporta l'alimentazione GPIO `5V` (pin 1) se usi un trasmettitore IR esterno.
 
 ## Come ottenerla
 
-Preinstallata nella build e di Unleashed. Per aggiungerla a una build predefinita o c, scarica il pacchetto Extra dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build <span class="ul-build-tag ul-build-e">e</span> di Unleashed. Per aggiungerla a una build **predefinita** o <span class="ul-build-tag ul-build-c">c</span>, scarica il pacchetto Extra dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

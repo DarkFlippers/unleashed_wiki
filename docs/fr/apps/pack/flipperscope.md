@@ -17,6 +17,8 @@ original: ["https://github.com/anfractuosity/flipperscope", "https://github.com/
 
 Application oscilloscope : appliquez le signal sur la broche 16/PC0 (tension de 0 V à 2,5 V) et la masse sur la broche 18/GND.
 
+![Capture d'écran de Scope sur Flipper Zero](/pack/screens/flipperscope.png)
+
 | | |
 |---|---|
 | **Pack** | Pack Extra |
@@ -29,8 +31,12 @@ Application oscilloscope : appliquez le signal sur la broche 16/PC0 (tension de 
 
 ## Utilisation
 
-- Appliquez le signal d'entrée (0 V à 2,5 V max) sur la broche 16 (`PC0`) et reliez la masse à la broche 18 (`GND`).
-- Ouvrez `Apps → GPIO → Testers → Scope`, réglez `Time period`, `Scale`, `FFT window` et `Measurement` dans `Setup`, puis choisissez `Run`.
+<p class="ul-pack-manual-src">Instructions résumées depuis la <a href="https://github.com/anfractuosity/flipperscope" target="_blank" rel="noopener">documentation officielle du dépôt</a>.</p>
+
+- Connectez le signal d'entrée (`0V` à `2.5V` max) à la broche 16 (`PC0`) et la masse à la broche 18 (`GND`).
+- Ouvrez `Apps → GPIO → Testers → Scope`, configurez `Time period`, `Scale`, `FFT window` et `Measurement` dans `Setup`, puis sélectionnez `Run`.
+- Appuyez sur `OK` pour mettre en pause/reprendre la trace en direct ; mesure la fréquence (Hz), les tensions min/max/`Vpp` et effectue une analyse spectrale FFT.
+- Les captures `.dat` enregistrées stockent des échantillons ADC bruts 16 bits non signés little-endian (`<H`) convertibles via `(raw / 2500) * 2.5 V`.
 
 ## Notes du pack
 
@@ -38,7 +44,11 @@ Corrections furi_bus par @xMasterX.
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed e. Pour l'ajouter à un build par défaut ou c, téléchargez le pack Extra depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed <span class="ul-build-tag ul-build-e">e</span>. Pour l'ajouter à un build **par défaut** ou <span class="ul-build-tag ul-build-c">c</span>, téléchargez le pack Extra depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

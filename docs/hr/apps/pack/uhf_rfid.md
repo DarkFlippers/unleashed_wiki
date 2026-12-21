@@ -31,9 +31,11 @@ Koristi modul YRM100 za omogućavanje UHF RFID funkcionalnosti.
 
 ## Kako koristiti
 
-- Spojite UHF RFID modul YRM100 na Flipper UART (`TX` 13 / `RX` 14), 5V (pin 1) i `A7` (pin 2).
-- Otvorite `Apps → GPIO → UHF → [YRM100] UHF RFID` i odaberite `Read Tag` ili `Saved` za pregled EPC, TID i USER memorijskih banaka.
-- Koristite `Write` (`Write EPC`, `Write User` itd.) i podesite `Baudrate`, `Power(DBM)` i `Region` u postavkama modula.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/frux-c/uhf_rfid" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Spojite YRM100 UHF modul na Flipper UART (`TX` pin 13 / `RX` pin 14), `5V` (`pin 1`) i `A7` (`pin 2`).
+- Otvorite `Apps → GPIO → UHF → [YRM100] UHF RFID` i pokrenite pojedinačno ili višestruko čitanje oznaka (prikaz popisa) za pregled EPC, TID, USER i otključane RFU (bank 00) memorije.
+- Pregledajte `Saved` kopije, zapišite EPC, USER ili opcijske RFU banke (TID se ne može upisivati ako je zaključan) te podesite `Baudrate`, `Power(DBM)`, `Region` i Frequency Hopping.
 
 ## Napomene paketa
 
@@ -41,7 +43,11 @@ U razvoju (WIP) -> (+ dodao ikonu @xMasterX).
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

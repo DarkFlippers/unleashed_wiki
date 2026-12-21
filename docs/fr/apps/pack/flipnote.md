@@ -30,9 +30,12 @@ Un véritable éditeur de texte pour Flipper Zero. Ouvrez, modifiez et enregistr
 
 ## Utilisation
 
-- Ouvrez `Apps → Tools → Editors → FlipNote` et utilisez `Open`, `Save` ou `Save As` pour travailler sur les fichiers texte de votre carte SD.
-- Modifiez le texte avec le clavier à symboles étendus, faites défiler horizontalement avec `Left`/`Right` et ajustez le zoom (`0.25×`–`2.00×`) ou les numéros de ligne.
-- Utilisez `Find`, `Find & Replace`, `Copy`/`Paste line`, `Delete row` et `Goto Row` pour parcourir et éditer facilement les gros fichiers.
+<p class="ul-pack-manual-src">Instructions résumées depuis la <a href="https://github.com/morty517/flipnote" target="_blank" rel="noopener">documentation officielle du dépôt</a>.</p>
+
+- Ouvrez `Apps → Tools → Editors → FlipNote` ; lit en continu de gros fichiers SD via un tampon virtuel d'environ 80 lignes avec numéros de ligne activables et 8 niveaux de zoom (`0.25×`–`2.00×`).
+- Éditeur : `Up`/`Down` changent de ligne, `Left`/`Right` défilent horizontalement, appui court `OK` ajoute une ligne vide, appui long `OK` édite (symboles `: " / \ | ? *`), appui court `Back` ouvre le menu, appui long `Back` quitte.
+- Menu : `Left`/`Right` changent d'onglet `F` (Fichier), `E` (Édition) et `V` (Vue), `Up`/`Down` sélectionnent, `OK` exécute et `Back` ferme.
+- Utilisez `Save As` avec un chemin complet (ex. `/ext/notes/todo.txt`) ou un nom de fichier, et `E` pour `Find` (`Up`/`Down` sautent aux occurrences, `Back` quitte), `Find+Replace`, `Copy Line`, `Paste Line`, `Delete row` et `Goto Row`.
 
 ## Notes du pack
 
@@ -40,7 +43,11 @@ Un véritable éditeur de texte pour Flipper Zero. Ouvrez, modifiez et enregistr
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed par défaut et le build e. Pour l'installer séparément, téléchargez le pack Base depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed **par défaut** et le build <span class="ul-build-tag ul-build-e">e</span>. Pour l'installer séparément, téléchargez le pack Base depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

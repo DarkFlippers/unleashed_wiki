@@ -17,6 +17,8 @@ original: ["https://github.com/vazgen3201/flipper-subghz-editor", "https://githu
 
 Sub-GHz Editor: uređujte unaprijed definirane frekvencije, prilagođene frekvencije i kodove ključeva u spremljenim Sub-GHz datotekama.
 
+![Snimka zaslona aplikacije Sub-GHz Editor na Flipper Zero](/pack/screens/subghz_editor.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Extra |
@@ -29,9 +31,12 @@ Sub-GHz Editor: uređujte unaprijed definirane frekvencije, prilagođene frekven
 
 ## Kako koristiti
 
-- Otvorite `Apps → Sub-GHz → Files → Sub-GHz Editor` i odaberite `Open .sub File` za učitavanje spremljene snimke iz `/ext/subghz`.
-- Pregledajte `Proto:` i uredite `Freq:` (unaprijed postavljena ili prilagođena frekvencija) ili heksadecimalni `Key:` kod.
-- Odaberite `Save (Overwrite)` za izmjenu `.sub` datoteke na mjestu ili `Save As Copy` kako biste izvornik sačuvali netaknutim.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/vazgen3201/flipper-subghz-editor" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Otvorite `Apps → Sub-GHz → Files → Sub-GHz Editor` i odaberite `Open .sub File` iz `/ext/subghz` (ili otvorite `.sub` izravno putem File Managera).
+- Pregledajte `Proto:`, mijenjajte standardne predloške frekvencija (`315`–`915 MHz`) ili unesite prilagođenu Hz/MHz vrijednost provjerenu za CC1101 pojaseve (`300–348`, `387–464`, `779–928 MHz`).
+- Uredite heksadecimalni `Key:` sadržaj na uređaju uz heksadecimalnu provjeru uživo.
+- Odaberite `Save (Overwrite)` za izravno spremanje preko datoteke ili `Save As Copy` za stvaranje zasebne `_edit.sub` kopije.
 
 ## Napomene paketa
 
@@ -39,7 +44,11 @@ Uređivanje frekvencijskog profila, prilagođene frekvencije i HEX koda ključa 
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

@@ -17,6 +17,8 @@ original: ["https://github.com/DarkFlippers/unleashed-firmware/pull/62", "https:
 
 Radi s popisom Sub-GHz datoteka iz .txt datoteke koja sadrži putanje do ciljnih datoteka.
 
+![Snimka zaslona aplikacije Sub-GHz Playlist na Flipper Zero](/pack/screens/subghz_playlist.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Base |
@@ -37,7 +39,11 @@ Prerada za podršku svim vrstama ključeva autora @xMasterX.
 
 ## Kako preuzeti
 
-Predinstalirano u zadanoj Unleashed inačici i e inačici. Za zasebnu instalaciju preuzmite paket Base iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u **zadanoj** Unleashed inačici i <span class="ul-build-tag ul-build-e">e</span> inačici. Za zasebnu instalaciju preuzmite paket Base iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

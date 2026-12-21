@@ -17,6 +17,8 @@ original: ["https://github.com/Defensor7/flipperzero-mfp-reader", "https://githu
 
 MIFARE Plus SL3 reader, dumper and emulator.
 
+![MFP Reader screenshot on Flipper Zero](/pack/screens/mfp_reader.png)
+
 | | |
 |---|---|
 | **Pack** | Extra Pack |
@@ -28,13 +30,20 @@ MIFARE Plus SL3 reader, dumper and emulator.
 
 ## How to use
 
-- Open `Apps → NFC → MIFARE → MFP Reader` and select `Read card` while holding a MIFARE Plus SL3 card to the Flipper.
-- View `Card Info` or `View dump`, `Save` to `/ext/apps_data/mfp_reader`, or open `Saved cards` to `Emulate` or `Delete`.
-- Pick `Writable` or `Read-only (discard)` emulation; emulation-only dumps can also be placed in `/ext/mfp_emuonly`.
+<p class="ul-pack-manual-src">Usage notes distilled from the <a href="https://github.com/Defensor7/flipperzero-mfp-reader" target="_blank" rel="noopener">upstream documentation</a>.</p>
+
+- Open `Apps → NFC → MIFARE → MFP Reader`, select `Read card`, and hold a MIFARE Plus SL3 card to the Flipper back to view `Card Info` (UID, SAK, ATQA, ATS, BCC).
+- Press `Right` (`Dump`) to run a dictionary attack using bundled defaults plus extra `.dic` files on the SD card; a live grid marks sectors with both `KeyA` and `KeyB` recovered.
+- Inspect blocks in `View dump`, save versioned `.mfp` dumps to `/ext/apps_data/mfp_reader`, or open `Saved cards` to `Emulate` or `Delete`.
+- Choose `Writable` (persists reader writes) or `Read-only (discard)` for full SL3 emulation; emulation-only dumps can also be placed in `/ext/mfp_emuonly`.
 
 ## How to get it
 
-Preinstalled in the Unleashed e build. To add it to a default or c build, download the Extra pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the Unleashed <span class="ul-build-tag ul-build-e">e</span> build. To add it to a **default** or <span class="ul-build-tag ul-build-c">c</span> build, download the Extra pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

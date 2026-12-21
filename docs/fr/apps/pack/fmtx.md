@@ -17,6 +17,8 @@ original: ["https://github.com/yo3gnd/fmtx", "https://github.com/xMasterX/all-th
 
 Transmission expérimentale d'audio MP3 en FM via le CC1101.
 
+![Capture d'écran de FM TX sur Flipper Zero](/pack/screens/fmtx.png)
+
 | | |
 |---|---|
 | **Pack** | Pack Extra |
@@ -28,12 +30,19 @@ Transmission expérimentale d'audio MP3 en FM via le CC1101.
 
 ## Utilisation
 
-- Copiez des fichiers audio `.mp3` sur votre carte SD, puis ouvrez `Apps → Sub-GHz → FM TX`.
-- Sélectionnez une piste avec `Choose file`, réglez `Transmit frequency` dans `Settings`, puis choisissez `Start` pour diffuser en FM via le CC1101.
+<p class="ul-pack-manual-src">Instructions résumées depuis la <a href="https://github.com/yo3gnd/fmtx" target="_blank" rel="noopener">documentation officielle du dépôt</a>.</p>
+
+- Ouvrez `Apps → Sub-GHz → FM TX`, choisissez un `.mp3` via `Choose file` ou branchez en USB pour diffuser un flux audio USB mono à `48 kHz` depuis un hôte.
+- Réglez `Transmit frequency` dans `Settings` et sélectionnez `Start` pour diffuser via le CC1101 interne ou un émetteur externe.
+- Accordez une radio portative ou un talkie-walkie sur la même fréquence pour écouter (preuve de concept de modulation FM par FSK/PDM).
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed e. Pour l'ajouter à un build par défaut ou c, téléchargez le pack Extra depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed <span class="ul-build-tag ul-build-e">e</span>. Pour l'ajouter à un build **par défaut** ou <span class="ul-build-tag ul-build-c">c</span>, téléchargez le pack Extra depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

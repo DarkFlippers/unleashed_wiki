@@ -17,6 +17,8 @@ original: ["https://github.com/Leeak82/Volt-Probe", "https://github.com/xMasterX
 
 Voltmeter, fuse tester and power probe for the Flipper Zero GPIO. ADC 0-2.048 V direct, x6/x11 with an external divider. Fuse test is voltage-presence only, not ohms. Tested on real hardware.
 
+![Volt Probe screenshot on Flipper Zero](/pack/screens/volt_probe.png)
+
 | | |
 |---|---|
 | **Pack** | Extra Pack |
@@ -29,8 +31,13 @@ Voltmeter, fuse tester and power probe for the Flipper Zero GPIO. ADC 0-2.048 V 
 
 ## How to use
 
-- Open `Apps → GPIO → Testers → Volt Probe` and read `Wiring & Safety` first (ADC supports 0–2.048V direct, or x6/x11 via an external divider).
-- Select `Voltmeter` to measure voltage, `Fuse Tester` for voltage-presence checks (not ohms), or `Power Probe` for 5V/3.3V/PB2 output.
+<p class="ul-pack-manual-src">Usage notes distilled from the <a href="https://github.com/Leeak82/Volt-Probe" target="_blank" rel="noopener">upstream documentation</a>.</p>
+
+- Open `Apps → GPIO → Testers → Volt Probe` and read `Wiring & Safety` first; test on a known source (e.g., 1.5 V AA on `x1` `PA7`) before vehicle use.
+- In `Voltmeter`, use `Up`/`Down` to pick sense pin (`PA7`/`2`, `PA6`/`3`, `PA4`/`4`, `PC3`/`7`, `PC1`/`15`, `PC0`/`16`), `Left`/`Right` for range, and `OK` to hold.
+- Ranges: `x1` direct (`0`–`2.048 V`, never exceed `3.3 V` on a pin), `x6` (`10k`+`2k` divider, ~`12.29 V`), `x11` (`10k`+`1k`, ~`22.53 V`).
+- For `Fuse Tester` (power OFF, fuse isolated), wire `3V3` (`pin 9`) → `1k` → fuse → `PA7` (`pin 2`) with `10k` pulldown to `GND` (voltage check, not ohms).
+- Use `Power Probe` for low-current `5V`/`3.3V`/`PB2` outputs only (3.3V pins max 20 mA; cannot drive motors/lamps).
 
 ## Pack notes
 
@@ -38,7 +45,11 @@ GPIO voltmeter (0-2.048V direct, x6/x11 divider), fuse tester & 5V/3.3V/PB2 powe
 
 ## How to get it
 
-Preinstalled in the Unleashed e build. To add it to a default or c build, download the Extra pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the Unleashed <span class="ul-build-tag ul-build-e">e</span> build. To add it to a **default** or <span class="ul-build-tag ul-build-c">c</span> build, download the Extra pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

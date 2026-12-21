@@ -28,12 +28,19 @@ Emulates a USB floppy drive (UFI) from a 720K or 1.44M disk image.
 
 ## How to use
 
-- Place 720K or 1.44M `.img` disk images on your SD card, connect via USB, and open `Apps → USB → USB Floppy`.
-- Set `Transport` and `Write protect`, then pick `Select disk image` to mount the `.img` file as a USB UFI floppy drive.
+<p class="ul-pack-manual-src">Usage notes distilled from the <a href="https://github.com/piersroberts/flipperfloppy" target="_blank" rel="noopener">upstream documentation</a>.</p>
+
+- Place exact-size `.img` floppy images (`1,474,560` bytes for 1.44M or `737,280` bytes for 720K) on the SD card.
+- Open `Apps → USB → USB Floppy`, set `Transport` (`CBI` first, or `Bulk-Only` if BIOS misses it) and `Write protect` (read-only), then pick `Select disk image`.
+- To boot an older PC, load the image first, plug directly into a rear USB port (no hubs), enable USB legacy support, and boot `USB-FDD` or `USB Floppy`.
 
 ## How to get it
 
-Preinstalled in the Unleashed e build. To add it to a default or c build, download the Extra pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the Unleashed <span class="ul-build-tag ul-build-e">e</span> build. To add it to a **default** or <span class="ul-build-tag ul-build-c">c</span> build, download the Extra pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

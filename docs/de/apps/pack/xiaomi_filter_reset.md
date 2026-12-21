@@ -17,6 +17,8 @@ original: ["https://github.com/khmm12/flipper-xiaomi-filter-reset", "https://git
 
 Setzt den Filterlebensdauer-Zähler von NFC-Filtern für Xiaomi-Luftreiniger zurück oder liest ihn aus.
 
+![Xiaomi Filter Reset-Screenshot auf dem Flipper Zero](/pack/screens/xiaomi_filter_reset.png)
+
 | | |
 |---|---|
 | **Pack** | Extra-Pack |
@@ -28,12 +30,19 @@ Setzt den Filterlebensdauer-Zähler von NFC-Filtern für Xiaomi-Luftreiniger zur
 
 ## Verwendung
 
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/khmm12/flipper-xiaomi-filter-reset" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
 - Öffne `Apps → NFC → Xiaomi Filter Reset` und wähle `Check filter life` oder `Reset filter life`.
-- Halte die Rückseite des Flipper Zero an den NFC-Tag des Xiaomi-Luftreinigerfilters, bis der Vorgang abgeschlossen ist.
+- Halte den NTAG213-Sticker/-Chip des Filters (meist am Papprand) flach an die Rückseite des Flippers, bis `Done! Filter life restored to 100%` erscheint.
+- Die App leitet das UID-Passwort des Tags automatisch ab und setzt nur den Nutzungszähler zurück – reinige oder ersetze das physische Filtermedium bei Bedarf.
 
 ## Bezug & Installation
 
-Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder <span class="ul-build-tag ul-build-c">c</span>-Build hinzuzufügen, das Extra-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

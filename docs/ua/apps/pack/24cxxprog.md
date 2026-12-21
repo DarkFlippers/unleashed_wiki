@@ -17,6 +17,8 @@ original: ["https://github.com/kamylwnb/24cxxprog", "https://github.com/xMasterX
 
 Програматор EEPROM 24Cxx через I2C із функціями читання, запису, стирання та створення/відновлення дампів.
 
+![Скриншот 24Cxx Programmer на Flipper Zero](/pack/screens/24cxxprog.png)
+
 | | |
 |---|---|
 | **Пакет** | Extra Pack |
@@ -29,12 +31,20 @@ original: ["https://github.com/kamylwnb/24cxxprog", "https://github.com/xMasterX
 
 ## Як користуватися
 
-- Підключіть мікросхему I2C EEPROM 24Cxx до пінів Flipper `C0` (`SCL`), `C1` (`SDA`), `3.3V` і `GND`.
-- Відкрийте `Apps → GPIO → Programmers → 24Cxx Programmer`, щоб зчитувати, записувати, стирати, дампити або відновлювати файли `.bin` і `.rom` у `/ext/24cxxprog`.
+<p class="ul-pack-manual-src">Коротку інструкцію складено за <a href="https://github.com/kamylwnb/24cxxprog" target="_blank" rel="noopener">оригінальною документацією</a>.</p>
+
+- Підключіть чип I2C EEPROM 24Cxx до пінів Flipper `C0` (`SCL`), `C1` (`SDA`), `3.3V` і `GND`.
+- Відкрийте `Apps → GPIO → Programmers → 24Cxx Programmer`, щоб зчитувати пам'ять (hex-переглядач із прокруткою), записувати певні адреси або стирати окремі байти, сторінки чи весь чип.
+- Створюйте або відновлюйте резервні копії `.bin` і `.rom` у `/ext/24cxxprog` із відображенням прогресу в реальному часі.
+- Налаштуйте I2C-адресу (`0x50`–`0x57`), автоматичний або ручний обсяг пам'яті (`1KB`–`64KB`+) та розмір сторінки (`8`–`256` байт); параметри зберігаються між запусками.
 
 ## Як отримати
 
-Попередньо встановлено у збірці Unleashed e. Щоб додати до стандартної збірки або збірки c, завантажте пакет Extra із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у збірці Unleashed <span class="ul-build-tag ul-build-e">e</span>. Щоб додати до **стандартної** збірки або збірки <span class="ul-build-tag ul-build-c">c</span>, завантажте пакет Extra із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

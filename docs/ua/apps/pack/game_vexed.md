@@ -17,6 +17,8 @@ original: ["https://github.com/dlvoy/flipper-zero-vexed", "https://github.com/xM
 
 Vexed — класична головоломка з Palm OS.
 
+![Скриншот Vexed на Flipper Zero](/pack/screens/game_vexed.png)
+
 | | |
 |---|---|
 | **Пакет** | Extra Pack |
@@ -29,13 +31,20 @@ Vexed — класична головоломка з Palm OS.
 
 ## Як користуватися
 
-- Відкрийте `Apps → Games → Puzzle → Vexed`, щоб зіграти в класичну головоломку Palm OS зі збирання блоків.
-- Зсувайте однакові блоки докупи хрестовиною та `OK`, поки поле не очиститься.
-- Додавайте власні рівні у `/ext/apps_data/game_vexed/extra_levels`; результати зберігаються в `/ext/apps_data/game_vexed/scores`.
+<p class="ul-pack-manual-src">Коротку інструкцію складено за <a href="https://github.com/dlvoy/flipper-zero-vexed" target="_blank" rel="noopener">оригінальною документацією</a>.</p>
+
+- Відкрийте `Apps → Games → Puzzle → Vexed`, щоб прибрати всі блоки за мінімум ходів (додавайте власні рівні в `/ext/apps_data/game_vexed/extra_levels`; результати зберігаються в `/ext/apps_data/game_vexed/scores`).
+- Вибирайте блоки кнопками `Left`/`Right` (перебір по горизонталі) та `Up`/`Down` (найближчий блок зверху/знизу).
+- Якщо блок може рухатися лише в один бік (пульсуюча рамка + стрілка), натисніть `OK` для негайного зсуву; якщо в обидва боки — спершу `OK`, потім `Left`/`Right`.
+- Блоки без опори падають під дією гравітації, а однакові блоки при дотику знищуються; будь-який самотній або заблокований блок означає поразку на рівні.
 
 ## Як отримати
 
-Попередньо встановлено у збірці Unleashed e. Щоб додати до стандартної збірки або збірки c, завантажте пакет Extra із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у збірці Unleashed <span class="ul-build-tag ul-build-e">e</span>. Щоб додати до **стандартної** збірки або збірки <span class="ul-build-tag ul-build-c">c</span>, завантажте пакет Extra із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

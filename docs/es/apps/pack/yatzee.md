@@ -31,13 +31,20 @@ Juego Yahtzee para Flipper Zero.
 
 ## Cómo usarla
 
-- Abre `Apps → Games → Board → Yatzee` y pulsa `Up` para lanzar los dados (hasta 3 tiradas por ronda).
-- Desplázate con `Left`/`Right` y pulsa `OK` para bloquear dados entre tiradas.
-- Baja desde los dados hasta la hoja de puntuación para previsualizar puntos y pulsa `Down` para confirmar una casilla.
+<p class="ul-pack-manual-src">Instrucciones resumidas de la <a href="https://github.com/emfleak/flipperzero-yatzee" target="_blank" rel="noopener">documentación original</a>.</p>
+
+- Abre `Apps → Games → Board → Yatzee` y pulsa `Up` para lanzar (hasta 3 tiradas por ronda, tras las cuales debes puntuar).
+- Muévete entre los dados con `Left`/`Right` y pulsa `OK` para bloquear dados para la siguiente tirada.
+- Desplázate con `Left`/`Right` más allá de los dados hasta la hoja de puntuación para previsualizar puntos y pulsa `Down` para fijar la categoría subrayada.
+- Categorías: `1`–`6`, `3k`/`4k` (suma de dados), `Fh` (25), `Sm` (30), `Lg` (40), `Ch` (total) y `Yz` (50, más +100 por cada Yahtzee adicional sumado al total).
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación e de Unleashed. Para añadirla a una compilación estándar o c, descarga el paquete Extra desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación <span class="ul-build-tag ul-build-e">e</span> de Unleashed. Para añadirla a una compilación **estándar** o <span class="ul-build-tag ul-build-c">c</span>, descarga el paquete Extra desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

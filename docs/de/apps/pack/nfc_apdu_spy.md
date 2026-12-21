@@ -17,6 +17,8 @@ original: ["https://github.com/Menrix/NFC_Apdu_Spy", "https://github.com/xMaster
 
 Emuliert einen ISO14443-4A-Ausweis und protokolliert alle APDUs eines Smartphones.
 
+![NFC Apdu Spy-Screenshot auf dem Flipper Zero](/pack/screens/nfc_apdu_spy.png)
+
 | | |
 |---|---|
 | **Pack** | Extra-Pack |
@@ -28,9 +30,12 @@ Emuliert einen ISO14443-4A-Ausweis und protokolliert alle APDUs eines Smartphone
 
 ## Verwendung
 
-- Öffne `Apps → NFC → NFC Apdu Spy`, um einen ISO14443-4A-/ISO-DEP-Ausweis zu emulieren.
-- Wähle oder bearbeite ein `.txt`-Profil in `/ext/apps_data/nfc_apdu_spy/profiles` und halte den Flipper an ein Smartphone oder einen Leser.
-- Verfolge APDUs und Antworten live auf dem Display und prüfe gespeicherte `.txt`-Logs in `/ext/apps_data/nfc_apdu_spy`.
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/Menrix/NFC_Apdu_Spy" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Öffne `Apps → NFC → NFC Apdu Spy`, wähle ein `.txt`-Profil in `/ext/apps_data/nfc_apdu_spy/profiles` (oder nutze `Scan` an einem echten Tag zum Erstellen) und starte das Mitschneiden.
+- Halte ein Smartphone oder Lesegerät an den Flipper, um den ISO14443-4A-/ISO-DEP-Tag zu emulieren und bidirektionale APDUs samt Antworten live anzuzeigen; speichere beim Beenden Zeitstempel-Logs als `.txt` in `/ext/apps_data/nfc_apdu_spy`.
+- Steuerung: `Left`/`Right` oder langes `OK` wechseln zwischen 1-Bit- und Graustufenansicht, `Back` stoppt (mit Speicherabfrage) und langes `OK` in der Tag-Liste benennt Profile um oder löscht sie.
+- Bearbeite Profil-`.txt`-Dateien mit `# Name`, `UID`, `ATQA`, `SAK`, `ATS` sowie `<APDU> <reply>`-Regeln (nutze `*` als Wildcard-Standardantwort).
 
 ## Pack-Hinweise
 
@@ -38,7 +43,11 @@ Emuliert ein ISO14443-4A-/ISO-DEP-Tag mit bearbeitbaren Profilen und protokollie
 
 ## Bezug & Installation
 
-Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder <span class="ul-build-tag ul-build-c">c</span>-Build hinzuzufügen, das Extra-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

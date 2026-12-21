@@ -17,6 +17,8 @@ original: ["https://github.com/Negenii/flipper-stack-attack", "https://github.co
 
 Spingi le casse, completa le file e non farti schiacciare. Remake del leggendario gioco per cellulari Siemens.
 
+![Screenshot di Stack Attack su Flipper Zero](/pack/screens/stack_attack.png)
+
 | | |
 |---|---|
 | **Pacchetto** | Pacchetto Extra |
@@ -29,13 +31,20 @@ Spingi le casse, completa le file e non farti schiacciare. Remake del leggendari
 
 ## Come usarla
 
-- Apri `Apps → Games → Arcade → Stack Attack` per giocare al gioco di casse in stile Siemens.
-- Usa il D-pad e `OK` per muoverti, saltare e spingere le casse formando righe complete senza farti schiacciare.
-- I record vengono salvati in `/ext/apps_data/stack_attack/hiscore.bin`.
+<p class="ul-pack-manual-src">Note d'uso riassunte dalla <a href="https://github.com/Negenii/flipper-stack-attack" target="_blank" rel="noopener">documentazione originale</a>.</p>
+
+- Apri `Apps → Games → Arcade → Stack Attack` e scegli `Original` (15 FPS, 1 gru) o `Fast` (20 FPS, 2 gru; le righe completate aggiungono gru fino a 5).
+- Premi `Left`/`Right` per camminare e spingere le casse e `Up` o `OK` per saltare eliminando righe complete senza farti schiacciare.
+- Premi `Back` per la pausa (`Continue`, `Options` per audio/LED/vibrazione, `Menu`) o tieni premuto `Back` per uscire.
+- Impostazioni e punteggi record vengono salvati in `/ext/apps_data/stack_attack/` (`hiscore.bin`).
 
 ## Come ottenerla
 
-Preinstallata nella build e di Unleashed. Per aggiungerla a una build predefinita o c, scarica il pacchetto Extra dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build <span class="ul-build-tag ul-build-e">e</span> di Unleashed. Per aggiungerla a una build **predefinita** o <span class="ul-build-tag ul-build-c">c</span>, scarica il pacchetto Extra dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

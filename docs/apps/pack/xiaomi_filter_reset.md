@@ -17,6 +17,8 @@ original: ["https://github.com/khmm12/flipper-xiaomi-filter-reset", "https://git
 
 Reset or check the filter-life counter on Xiaomi air purifier NFC filters.
 
+![Xiaomi Filter Reset screenshot on Flipper Zero](/pack/screens/xiaomi_filter_reset.png)
+
 | | |
 |---|---|
 | **Pack** | Extra Pack |
@@ -28,12 +30,19 @@ Reset or check the filter-life counter on Xiaomi air purifier NFC filters.
 
 ## How to use
 
+<p class="ul-pack-manual-src">Usage notes distilled from the <a href="https://github.com/khmm12/flipper-xiaomi-filter-reset" target="_blank" rel="noopener">upstream documentation</a>.</p>
+
 - Open `Apps → NFC → Xiaomi Filter Reset` and choose `Check filter life` or `Reset filter life`.
-- Hold the back of the Flipper Zero against the NFC tag on the Xiaomi air purifier filter until the operation completes.
+- Hold the filter's NTAG213 sticker/disc (typically on the cardboard rim) flat against the back of the Flipper until `Done! Filter life restored to 100%` appears.
+- The app derives the tag's UID password automatically and resets the usage counter only—clean or replace the physical filter media as needed.
 
 ## How to get it
 
-Preinstalled in the Unleashed e build. To add it to a default or c build, download the Extra pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the Unleashed <span class="ul-build-tag ul-build-e">e</span> build. To add it to a **default** or <span class="ul-build-tag ul-build-c">c</span> build, download the Extra pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

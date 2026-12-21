@@ -17,6 +17,8 @@ original: ["https://github.com/martinbogo/ssd1306_test", "https://github.com/xMa
 
 Diagnostic tool for SSD1306 I2C OLED displays (128x64, yellow-bar and mono variants).
 
+![SSD1306 Test screenshot on Flipper Zero](/pack/screens/ssd1306_test.png)
+
 | | |
 |---|---|
 | **Pack** | Extra Pack |
@@ -29,13 +31,20 @@ Diagnostic tool for SSD1306 I2C OLED displays (128x64, yellow-bar and mono varia
 
 ## How to use
 
-- Wire an SSD1306 128x64 I2C OLED display (mono or yellow-bar) to Flipper I2C pins (`C0` SCL / `C1` SDA).
-- Open `Apps → GPIO → Displays → SSD1306 Test` to run diagnostic screens and verify OLED output.
-- App state is saved under `/ext/apps_data/ssd1306_test`.
+<p class="ul-pack-manual-src">Usage notes distilled from the <a href="https://github.com/martinbogo/ssd1306_test" target="_blank" rel="noopener">upstream documentation</a>.</p>
+
+- Wire the SSD1306 OLED: `VCC` → `3.3V` (`pin 9`), `GND` → `pin 18`, `SCL` → `C0` (`pin 16`), `SDA` → `C1` (`pin 15`) (keep I2C lines 3.3V-tolerant).
+- Open `Apps → GPIO → Displays → SSD1306 Test` to auto-detect the I2C address and run diagnostics or the live Clock + Status Board.
+- Test pixels and layout with patterns (white/black, checkerboard, lines, border, color zone, page fill, gradient, shapes/text) and 8-speed hardware scroll.
+- Adjust contrast (`0`–`255`), invert/flip/power commands, or toggle mono vs yellow-bar mode; state saves under `/ext/apps_data/ssd1306_test`.
 
 ## How to get it
 
-Preinstalled in the Unleashed e build. To add it to a default or c build, download the Extra pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the Unleashed <span class="ul-build-tag ul-build-e">e</span> build. To add it to a **default** or <span class="ul-build-tag ul-build-c">c</span> build, download the Extra pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

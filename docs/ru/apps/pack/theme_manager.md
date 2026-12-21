@@ -17,6 +17,8 @@ original: ["https://github.com/Hoasker/flipper-theme-manager", "https://github.c
 
 Управление темами анимаций дельфина с SD-карты.
 
+![Скриншот Theme Manager на Flipper Zero](/pack/screens/theme_manager.png)
+
 | | |
 |---|---|
 | **Пак** | Extra-пак |
@@ -27,12 +29,20 @@ original: ["https://github.com/Hoasker/flipper-theme-manager", "https://github.c
 
 ## Как пользоваться
 
-- Поместите пакеты анимаций дельфина в `/ext/animation_packs` или `/ext/my_anims`, затем откройте `Apps → Tools → Theme Manager`.
-- Выберите тему для установки в `/ext/dolphin` или нажмите `>> Restore Previous <<` для восстановления из `/ext/dolphin_backup`.
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/Hoasker/flipper-theme-manager" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
+- Поместите папки тем в `/ext/animation_packs/` (Пакет `[P]` с `manifest.txt`, Пакет анимаций `[A]` с `Anims/` или Одиночная `[S]` с `meta.txt` + `frame_*.bm`).
+- Откройте `Apps → Tools → Theme Manager` для просмотра анимированного превью, размера и валидации (некорректные пакеты помечаются `[!P]` и не применяются).
+- Нажмите `Up` на экране информации о теме, чтобы добавить в избранное (`*`), удалить ненужные пакеты или применить тему в `/ext/dolphin/`.
+- При применении автоматически создаётся резервная копия `/ext/dolphin/` и запускается 5-секундный отсчёт перезагрузки (нажмите `Later` для отмены); используйте `Restore Previous` для отката.
 
 ## Как установить
 
-Предустановлено в сборке Unleashed e. Чтобы добавить в стандартную сборку или сборку c, скачайте Extra-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в сборке Unleashed <span class="ul-build-tag ul-build-e">e</span>. Чтобы добавить в **стандартную** сборку или сборку <span class="ul-build-tag ul-build-c">c</span>, скачайте Extra-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

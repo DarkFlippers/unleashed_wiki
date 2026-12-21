@@ -17,6 +17,8 @@ original: ["https://github.com/riney/flip_rob", "https://github.com/xMasterX/all
 
 Flipper aplikacija za upravljanje robotom Nintendo R.O.B. / Family Computer Robot.
 
+![Snimka zaslona aplikacije R.O.B. Control na Flipper Zero](/pack/screens/flip_rob.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Extra |
@@ -33,7 +35,11 @@ Flipper aplikacija za upravljanje robotom Nintendo R.O.B. / Family Computer Robo
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

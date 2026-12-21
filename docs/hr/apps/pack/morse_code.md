@@ -30,12 +30,19 @@ Jednostavan tumač Morseove abecede.
 
 ## Kako koristiti
 
-- Otvorite `Apps → Media → Morse Code` za pokretanje ugrađenog dekodera Morseove abecede.
-- Unosite točke i crtice tipkama Flippera za dekodiranje Morseovih nizova u tekst na zaslonu; pritisnite `Back` za izlaz.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/wh00hw/MorseCodeFAP" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Otvorite `Apps → Media → Morse Code` za pokretanje Morseovog dekodera i tonskog tastera na uređaju.
+- Kratko pritisnite `OK` za točku (Dit), držite `OK` za crticu (Dah), koristite `Left`/`Right` za duljinu točke u milisekundama i `Up`/`Down` za podešavanje glasnoće.
+- Dekodirani tekst prikazuje se na zaslonu; pritisnite `Back` za izlaz.
 
 ## Kako preuzeti
 
-Predinstalirano u zadanoj Unleashed inačici i e inačici. Za zasebnu instalaciju preuzmite paket Base iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u **zadanoj** Unleashed inačici i <span class="ul-build-tag ul-build-e">e</span> inačici. Za zasebnu instalaciju preuzmite paket Base iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

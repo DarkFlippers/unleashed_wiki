@@ -17,6 +17,8 @@ original: ["https://github.com/flipperdevices/flipperzero-good-faps/pull/245/fil
 
 Applicazione per emulare e scrivere tag NFC E-Ink.
 
+![Screenshot di NFC Eink Tags su Flipper Zero](/pack/screens/nfc_eink.png)
+
 | | |
 |---|---|
 | **Pacchetto** | Pacchetto Base |
@@ -37,7 +39,11 @@ di RebornedBrain.
 
 ## Come ottenerla
 
-Preinstallata nella build predefinita di Unleashed e nella build e. Per installarla separatamente, scarica il pacchetto Base dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build **predefinita** di Unleashed e nella build <span class="ul-build-tag ul-build-e">e</span>. Per installarla separatamente, scarica il pacchetto Base dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

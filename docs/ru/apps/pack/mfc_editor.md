@@ -17,6 +17,8 @@ original: ["https://github.com/TollyH/flipper-apps/tree/main/mfc-editor", "https
 
 Приложение для просмотра и редактирования файлов MIFARE Classic .nfc.
 
+![Скриншот MIFARE Classic Editor на Flipper Zero](/pack/screens/mfc_editor.png)
+
 | | |
 |---|---|
 | **Пак** | Base-пак |
@@ -29,8 +31,12 @@ original: ["https://github.com/TollyH/flipper-apps/tree/main/mfc-editor", "https
 
 ## Как пользоваться
 
-- Откройте `Apps → NFC → MIFARE → MIFARE Classic Editor` и загрузите сохранённый дамп MIFARE Classic `.nfc`.
-- Отредактируйте `UID`, `BCC`, `Manufacturer Bytes`, `Key A`, `Key B`, `Access Bits` или `User Byte`, затем сохраните изменённый дамп.
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/TollyH/flipper-apps/tree/main/mfc-editor" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
+- Откройте `Apps → NFC → MIFARE → MIFARE Classic Editor` и загрузите сохранённый дамп `.nfc` MIFARE Classic Mini (0.3K), 1K или 4K (4- или 7-байтный UID).
+- Просматривайте данные по секторам и блокам для правки сырых блоков или отдельных полей (`UID`, `BCC`, `Manufacturer Bytes`, `Key A`, `Key B`, `Access Bits`, `User Byte`).
+- На картах с 4-байтным UID используйте встроенную проверку `BCC` для выявления и исправления неверного байта BCC; если существует теневой файл эмуляции `.shd`, выберите редактирование `.nfc` или `.shd`.
+- Значения в скобках у битов доступа показывают ожидаемые проверочные биты и автоисправляются при правке; неверные биты блокируют весь сектор на реальной карте, а читаемый `Key B` не подходит для аутентификации.
 
 ## Заметки пака
 
@@ -38,7 +44,11 @@ original: ["https://github.com/TollyH/flipper-apps/tree/main/mfc-editor", "https
 
 ## Как установить
 
-Предустановлено в стандартной сборке Unleashed и сборке e. Для отдельной установки скачайте Base-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в **стандартной** сборке Unleashed и сборке <span class="ul-build-tag ul-build-e">e</span>. Для отдельной установки скачайте Base-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

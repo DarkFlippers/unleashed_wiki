@@ -31,13 +31,20 @@ Gioco di carte Solitario Klondike.
 
 ## Come usarla
 
-- Apri `Apps → Games → Board → Solitaire` per distribuire una partita di Klondike.
-- Spostati tra i mazzi con il D-pad e premi `OK` per prendere o posizionare carte sulle colonne alternate e sulle basi per seme.
-- Attiva Auto-Solve quando tutte le carte del tavolo sono scoperte per completare il mazzo e vedere il tempo di risoluzione.
+<p class="ul-pack-manual-src">Note d'uso riassunte dalla <a href="https://github.com/doofy-dev/flipper_solitaire" target="_blank" rel="noopener">documentazione originale</a>.</p>
+
+- Apri `Apps → Games → Board → Solitaire` per distribuire una partita di Klondike e misurare il tempo di risoluzione.
+- Spostati tra le pile con il D-pad e premi `OK` per prendere o posare le carte (colonne decrescenti a colori alternati, basi crescenti per seme).
+- Tieni premuta una freccia per saltare alla pila più lontana in quella direzione, tieni `OK` per inviare automaticamente una carta alla base e tieni `Back` per uscire.
+- Usa Auto-Solve quando tutte le carte del tavolo sono scoperte per completare il mazzo automaticamente.
 
 ## Come ottenerla
 
-Preinstallata nella build predefinita di Unleashed e nella build e. Per installarla separatamente, scarica il pacchetto Base dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build **predefinita** di Unleashed e nella build <span class="ul-build-tag ul-build-e">e</span>. Per installarla separatamente, scarica il pacchetto Base dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

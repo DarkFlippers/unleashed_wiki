@@ -17,6 +17,8 @@ original: ["https://github.com/Str4ch/flipperzero-mitsubishi-ac-remote-new-proto
 
 Mitsubishi Air Conditioner remote control(New).
 
+![Mitsubishi (New) screenshot on Flipper Zero](/pack/screens/mitsubishi_ac_remote_new_protocol.png)
+
 | | |
 |---|---|
 | **Pack** | Extra Pack |
@@ -29,13 +31,19 @@ Mitsubishi Air Conditioner remote control(New).
 
 ## How to use
 
-- Open `Apps → Infrared → ACs → Mitsubishi (New)` and aim the Flipper IR LED at a compatible Mitsubishi AC unit.
+<p class="ul-pack-manual-src">Usage notes distilled from the <a href="https://github.com/Str4ch/flipperzero-mitsubishi-ac-remote-new-protocol" target="_blank" rel="noopener">upstream documentation</a>.</p>
+
+- Open `Apps → Infrared → ACs → Mitsubishi (New)` and aim the Flipper IR LED at a newer Mitsubishi AC unit (tested with `SRK20ZSP-S`, `SRK25ZSP-S`, `SRK35ZSP-S`, `SRK45ZSP-S`).
 - Use the D-pad and `OK` to adjust settings and transmit IR commands.
-- Settings are saved to `/ext/apps_data/mitsubishi_ac_remote_new_protocol/settings.txt`.
+- Settings are saved automatically to `/ext/apps_data/mitsubishi_ac_remote_new_protocol/settings.txt`.
 
 ## How to get it
 
-Preinstalled in the Unleashed e build. To add it to a default or c build, download the Extra pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the Unleashed <span class="ul-build-tag ul-build-e">e</span> build. To add it to a **default** or <span class="ul-build-tag ul-build-c">c</span> build, download the Extra pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

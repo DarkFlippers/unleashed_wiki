@@ -17,6 +17,8 @@ original: ["https://github.com/apfxtech/FlipperGolf.git", "https://github.com/xM
 
 Порт игры ArduGolf (на базе Arduboy) для Flipper Zero.
 
+![Скриншот ArduGolf на Flipper Zero](/pack/screens/ardugolf.png)
+
 | | |
 |---|---|
 | **Пак** | Extra-пак |
@@ -34,7 +36,11 @@ original: ["https://github.com/apfxtech/FlipperGolf.git", "https://github.com/xM
 
 ## Как установить
 
-Предустановлено в сборке Unleashed e. Чтобы добавить в стандартную сборку или сборку c, скачайте Extra-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в сборке Unleashed <span class="ul-build-tag ul-build-e">e</span>. Чтобы добавить в **стандартную** сборку или сборку <span class="ul-build-tag ul-build-c">c</span>, скачайте Extra-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

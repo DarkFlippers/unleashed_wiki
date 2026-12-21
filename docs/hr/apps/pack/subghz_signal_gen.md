@@ -17,6 +17,8 @@ original: ["https://github.com/RocketGod-Git/Flipper-Zero-SubGHz-Signal-Generato
 
 Sub-GHz generator signala za Flipper Zero.
 
+![Snimka zaslona aplikacije SubGHz Signal Generator na Flipper Zero](/pack/screens/subghz_signal_gen.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Extra |
@@ -28,12 +30,20 @@ Sub-GHz generator signala za Flipper Zero.
 
 ## Kako koristiti
 
-- Otvorite `Apps → Sub-GHz → SubGHz Signal Generator` za podešavanje parametara ispitnog RF signala na zaslonu.
-- Pokrenite ili zaustavite odašiljanje prema potrebi (`5V GPIO (pin 1)` je podržan za vanjske RF module).
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/RocketGod-Git/Flipper-Zero-SubGHz-Signal-Generator" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Ako koristite vanjski modul CC1101 (podržava `5V` na `pin 1`), spojite ga na GPIO konektor prije pokretanja aplikacije.
+- Otvorite `Apps → Sub-GHz → SubGHz Signal Generator` i odaberite frekvenciju unutar `300–348 MHz`, `387–464 MHz` ili `779–928 MHz`.
+- Pritisnite `Left`/`Right` za pomicanje između znamenki frekvencije i `Up`/`Down` za podešavanje odabrane znamenke (vrijednosti izvan pojasa automatski se ispravljaju).
+- Odaberite način modulacije/uzorka (kao što je neprekidni nositelj OOK 650 kHz) te pokrenite ili zaustavite odašiljanje na zaslonu.
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

@@ -17,6 +17,8 @@ original: ["https://github.com/Lechnio/IR-RAW-Edit", "https://github.com/xMaster
 
 Open an infrared .ir signal, see its waveform, pick start/end with the arrows and save just the trimmed part as a RAW signal.
 
+![IR RAW Edit screenshot on Flipper Zero](/pack/screens/ir_raw_edit.png)
+
 | | |
 |---|---|
 | **Pack** | Extra Pack |
@@ -28,9 +30,12 @@ Open an infrared .ir signal, see its waveform, pick start/end with the arrows an
 
 ## How to use
 
-- Open `Apps → Infrared → IR RAW Edit` and pick `Select .ir file` from `/ext/infrared` or `Merge .ir signals`.
-- Inspect the waveform, mark start and end points with the arrow keys to trim or cut, and decode or save as raw or parsed `.ir`.
-- Adjust `Normalize jitter`, `Merge gap`, and `Repeat` inside `Config`.
+<p class="ul-pack-manual-src">Usage notes distilled from the <a href="https://github.com/Lechnio/IR-RAW-Edit" target="_blank" rel="noopener">upstream documentation</a>.</p>
+
+- Open `Apps → Infrared → IR RAW Edit` and pick `Select .ir file` from `/ext/infrared` or `Merge .ir signals` (analysis/editing only — never transmits IR).
+- Auto-locates the longest clean frame with `A`/`B` markers, switching from envelope view (edge density) to real square-wave view when zoomed past ~`40 ms`, with a top overview strip.
+- Hold `OK` for the action menu to `Save` the A..B slice as a new `.ir`, `Decode` frames via firmware decoders, cut middle segments, or undo.
+- Configure `Normalize jitter`, `Merge gap`, and `Repeat` in `Config`, or merge buttons from multiple `.ir` files into one playable RAW signal.
 
 ## Pack notes
 
@@ -38,7 +43,11 @@ Trim, cut, undo and merge saved .ir signals, normalize jitter, decode the select
 
 ## How to get it
 
-Preinstalled in the Unleashed e build. To add it to a default or c build, download the Extra pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the Unleashed <span class="ul-build-tag ul-build-e">e</span> build. To add it to a **default** or <span class="ul-build-tag ul-build-c">c</span> build, download the Extra pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

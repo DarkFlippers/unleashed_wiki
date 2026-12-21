@@ -17,6 +17,8 @@ original: ["https://github.com/doofy-dev/flipper_blackjack/tree/main", "https://
 
 Играйте в Блэкджек (21) против дилера прямо на экране Flipper Zero.
 
+![Скриншот Blackjack на Flipper Zero](/pack/screens/blackjack.png)
+
 | | |
 |---|---|
 | **Пак** | Base-пак |
@@ -34,7 +36,11 @@ original: ["https://github.com/doofy-dev/flipper_blackjack/tree/main", "https://
 
 ## Как установить
 
-Предустановлено в стандартной сборке Unleashed и сборке e. Для отдельной установки скачайте Base-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в **стандартной** сборке Unleashed и сборке <span class="ul-build-tag ul-build-e">e</span>. Для отдельной установки скачайте Base-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

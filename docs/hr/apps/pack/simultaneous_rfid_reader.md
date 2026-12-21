@@ -17,6 +17,8 @@ original: ["https://github.com/haffnerriley/Simultaneous-UHF-RFID-FlipperZero", 
 
 Istodobni UHF RFID čitač koji podržava serije čitača M6E Nano, M7E Hecto i YRM1000. Čita do 150 UHF oznaka u sekundi [uz ThingMagic čitače]!
 
+![Snimka zaslona aplikacije Simultaneous UHF RFID Reader na Flipper Zero](/pack/screens/simultaneous_rfid_reader.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Extra |
@@ -29,13 +31,20 @@ Istodobni UHF RFID čitač koji podržava serije čitača M6E Nano, M7E Hecto i 
 
 ## Kako koristiti
 
-- Spojite UHF čitač ThingMagic M6E Nano, M7E Hecto ili YRM1000 na Flipper UART (`TX` 13 / `RX` 14) i 5V (pin 1).
-- Otvorite `Apps → GPIO → UHF → Simultaneous UHF RFID Reader`, prilagodite postavke u `Configure` i odaberite `Read` za popisivanje oznaka.
-- Koristite `Saved` za pregled `Tag Data`, `Write`, `Lock`, `Kill`, `Rename` ili `Delete` oznaka; spremljeni EPC-ovi čuvaju se u `/ext/apps_data/simultaneous_rfid_reader/`.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/haffnerriley/Simultaneous-UHF-RFID-FlipperZero" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Spojite UHF čitač M6E Nano, M7E Hecto ili YRM1000 na Flipper UART (`TX` pin 13 / `RX` pin 14) i `5V` (`pin 1`).
+- Otvorite `Apps → GPIO → UHF → Simultaneous UHF RFID Reader`, podesite `Configure` i pokrenite `Read` (M6E/M7E čitaju do 150 oznaka/s i kruže kroz više oznaka).
+- Pregledajte klizne podatke banaka EPC, TID, User i Reserved ili upravljajte oznakama u `Saved` (`Tag Data`, `Write`, `Lock`, `Kill`, `Rename`, `Delete`).
+- Spremljene oznake čuvaju se u `/ext/apps_data/simultaneous_rfid_reader/`; pisanje u TID ne uspijeva na zaključanim oznakama, a lock/kill ograničeni su na M6E/M7E.
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

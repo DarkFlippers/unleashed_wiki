@@ -17,6 +17,8 @@ original: ["https://github.com/apfxtech/FlipperMysticBalloon.git", "https://gith
 
 Jeu Mystic Balloon porté d'Arduboy.
 
+![Capture d'écran de Mystic Balloon sur Flipper Zero](/pack/screens/myblab.png)
+
 | | |
 |---|---|
 | **Pack** | Pack Extra |
@@ -28,13 +30,20 @@ Jeu Mystic Balloon porté d'Arduboy.
 
 ## Utilisation
 
-- Ouvrez `Apps → Games → Mystic Balloon`.
-- Utilisez le D-pad et `OK` pour parcourir les niveaux de ce jeu de plateforme Arduboy ; appuyez sur `Back` pour quitter.
-- La progression est sauvegardée dans `/ext/apps_data/myblab/eeprom.bin`.
+<p class="ul-pack-manual-src">Instructions résumées depuis la <a href="https://github.com/apfxtech/FlipperMysticBalloon.git" target="_blank" rel="noopener">documentation officielle du dépôt</a>.</p>
+
+- Ouvrez `Apps → Games → Mystic Balloon` pour parcourir 39 niveaux de plateforme, en démarrant chacun avec 3 ballons tout en collectant toutes les pièces et en profitant des courants ascendants des ventilateurs.
+- En jeu : `Left`/`Right` marchent ou dirigent en l'air, `Up` regarde en haut ou franchit les portes, `Down` regarde en bas et `OK` saute ou reste maintenu pour planer avec un ballon.
+- Maintenez `Back` pour aspirer pièces et ennemis proches, appuyez sur `Back` + `Down` pour mettre en pause et sur `Back` dans le menu principal pour quitter.
+- Les niveaux débloqués et les scores sont sauvegardés dans `/ext/apps_data/myblab/eeprom.bin`.
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed e. Pour l'ajouter à un build par défaut ou c, téléchargez le pack Extra depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed <span class="ul-build-tag ul-build-e">e</span>. Pour l'ajouter à un build **par défaut** ou <span class="ul-build-tag ul-build-c">c</span>, téléchargez le pack Extra depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

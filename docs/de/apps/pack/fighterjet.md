@@ -17,6 +17,8 @@ original: ["https://github.com/Erbonator3000/flipper-fighter-jet", "https://gith
 
 Arcade-Shoot-'em-up, in dem du einen Kampfjet steuerst, gegnerischem Feuer ausweichst und Feinde abschießt.
 
+![Fighter Jet-Screenshot auf dem Flipper Zero](/pack/screens/fighterjet.png)
+
 | | |
 |---|---|
 | **Pack** | Extra-Pack |
@@ -28,12 +30,18 @@ Arcade-Shoot-'em-up, in dem du einen Kampfjet steuerst, gegnerischem Feuer auswe
 
 ## Verwendung
 
-- Öffne `Apps → Games → Arcade → Fighter Jet`.
-- Steuere deinen Kampfjet mit dem Steuerkreuz, weiche feindlichem Feuer aus, schieße mit `OK` und beende mit `Back`.
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/Erbonator3000/flipper-fighter-jet" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Öffne `Apps → Games → Arcade → Fighter Jet`, um zu fliegen, Gegner abzuschießen und deine Lebensenergie zu schützen.
+- Steuerung: `Left`/`Right` wenden, `Down` bremst/verlangsamt, `OK` schießt und `Back` gedrückt halten beendet das Spiel.
 
 ## Bezug & Installation
 
-Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder <span class="ul-build-tag ul-build-c">c</span>-Build hinzuzufügen, das Extra-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

@@ -30,9 +30,12 @@ Reads the Mifare Classic authentication traces a Super Sniffer card collected fr
 
 ## How to use
 
-- Open `Apps → NFC → Sniffer Card`, pick `Set Sniffer UID`, and copy a target 4- or 7-byte UID (from tag, `.nfc` dump, or manual input) onto a matching Super Sniffer card.
-- Tap the sniffer card on the target reader at least twice per sector to capture MIFARE Classic authentication traces.
-- Select `Read Sniffer Card` to write nonces to `/ext/nfc/.mfkey32.log` for key recovery with the MFKey app.
+<p class="ul-pack-manual-src">Usage notes distilled from the <a href="https://github.com/DarkFlippers/super-sniffer-card" target="_blank" rel="noopener">upstream documentation</a>.</p>
+
+- Open `Apps → NFC → Sniffer Card` and pick `Set Sniffer UID` to load a target UID from a tag, saved `.nfc` dump, or manual entry.
+- Hold a matching 4-byte or 7-byte Super Sniffer card to the Flipper to write and verify the UID (each card only accepts its physical UID length).
+- Tap the sniffer card on the target MIFARE Classic reader at least twice per sector to capture authentication nonces.
+- Run `Read Sniffer Card` to inspect captured sectors, key types, and nonces, and save them to `/ext/nfc/.mfkey32.log` for MFKey.
 
 ## Pack notes
 
@@ -40,7 +43,11 @@ Read the MIFARE Classic authentications a Super Sniffer card captured from a rea
 
 ## How to get it
 
-Preinstalled in the default Unleashed build and the e build. To install separately, download the Base pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the **default** Unleashed build and the <span class="ul-build-tag ul-build-e">e</span> build. To install separately, download the Base pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

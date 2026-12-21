@@ -17,6 +17,8 @@ original: ["https://games.by.rac.so/flipper-zero", "https://github.com/xMasterX/
 
 Ultimate Tic-Tac-Toe: play on a big board, where each square is a Tic-Tac-Toe board itself!
 
+![Ultimate Tic-Tac-Toe screenshot on Flipper Zero](/pack/screens/racso_ultimate_tic_tac_toe.png)
+
 | | |
 |---|---|
 | **Pack** | Extra Pack |
@@ -35,7 +37,11 @@ Ultimate Tic-Tac-Toe: play on a big board, where each square is a Tic-Tac-Toe bo
 
 ## How to get it
 
-Preinstalled in the Unleashed e build. To add it to a default or c build, download the Extra pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the Unleashed <span class="ul-build-tag ul-build-e">e</span> build. To add it to a **default** or <span class="ul-build-tag ul-build-c">c</span> build, download the Extra pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

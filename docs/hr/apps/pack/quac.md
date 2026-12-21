@@ -30,9 +30,12 @@ Univerzalni daljinski za brze radnje: organizirajte i pokrećite Sub-GHz, infrac
 
 ## Kako koristiti
 
-- Otvorite `Apps → Tools → Quac!` kako biste organizirali i pokretali Sub-GHz, IR, NFC, RFID, iButton, Picopass i playlist radnje iz jednog izbornika.
-- Držite `Right` za upravljanje stavkama putem `* IMPORT ALL *`, `Import Here`, `Import Link Here`, `Create Group`, `Rename` ili `Delete`.
-- Kliknite bilo koju `.sub`, `.ir`, `.nfc`, `.rfid` ili `.ibtn` stavku za odašiljanje ili emulaciju, a raspored prilagodite u `Settings`.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/rdefeo/quac" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Najprije snimite signale u izvornim Flipper aplikacijama, zatim otvorite `Apps → Tools → Quac!` za pokretanje `.sub`, `.ir`, `.nfc`, `.rfid`, `.ibtn`, `.picopass` datoteka i popisa iz jednog izbornika.
+- Pritisnite `OK` za otvaranje mape ili slanje signala (plavi LED treperi tijekom odašiljanja), `Up`/`Down` za navigaciju i `Back` za povratak mapu iznad.
+- Držite `Right` na stavci za `* IMPORT ALL *`, `Import Here`, `Import Link Here`, `Create Group`, `Rename` ili `Delete`.
+- Zadana trajanja emulacije (`RFID` 2.5 s; `NFC`/`iButton`/`Picopass` 1 s) i opcije rasporeda podesive su u `Settings`; `.sub` datoteke s promjenjivim kodom automatski spremaju novo stanje brojača nakon reprodukcije.
 
 ## Napomene paketa
 
@@ -40,7 +43,11 @@ Razni ispravci autora @WillyJL, ispravci za Last SubGHz i Link datoteke autora @
 
 ## Kako preuzeti
 
-Predinstalirano u zadanoj Unleashed inačici i e inačici. Za zasebnu instalaciju preuzmite paket Base iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u **zadanoj** Unleashed inačici i <span class="ul-build-tag ul-build-e">e</span> inačici. Za zasebnu instalaciju preuzmite paket Base iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

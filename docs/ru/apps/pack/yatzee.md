@@ -31,13 +31,20 @@ original: ["https://github.com/emfleak/flipperzero-yatzee", "https://github.com/
 
 ## Как пользоваться
 
-- Откройте `Apps → Games → Board → Yatzee` и нажмите `Up` для броска (до 3 бросков за раунд).
-- Переключайтесь между костями кнопками `Left`/`Right` и нажимайте `OK`, чтобы зафиксировать нужные между бросками.
-- Перейдите с костей на таблицу очков для предпросмотра и нажмите `Down`, чтобы записать результат.
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/emfleak/flipperzero-yatzee" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
+- Откройте `Apps → Games → Board → Yatzee` и нажмите `Up` для броска кубиков (до 3 бросков за раунд, после чего нужно записать очки).
+- Переходите между кубиками кнопками `Left`/`Right` и нажимайте `OK`, чтобы зафиксировать кубики для следующего броска.
+- Прокрутите `Left`/`Right` за кубики в таблицу очков для предпросмотра и нажмите `Down`, чтобы записать очки в подчёркнутую категорию.
+- Категории: `1`–`6`, `3k`/`4k` (сумма кубиков), `Fh` (25), `Sm` (30), `Lg` (40), `Ch` (сумма) и `Yz` (50, плюс +100 за каждый дополнительный Yahtzee).
 
 ## Как установить
 
-Предустановлено в сборке Unleashed e. Чтобы добавить в стандартную сборку или сборку c, скачайте Extra-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в сборке Unleashed <span class="ul-build-tag ul-build-e">e</span>. Чтобы добавить в **стандартную** сборку или сборку <span class="ul-build-tag ul-build-c">c</span>, скачайте Extra-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

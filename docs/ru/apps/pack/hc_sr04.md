@@ -17,6 +17,8 @@ original: ["https://github.com/Sanqui/flipperzero-firmware/tree/hc_sr04", "https
 
 Чтение показаний ультразвукового датчика расстояния HC-SR(04).
 
+![Скриншот [HC-SR] Dist. Sensor на Flipper Zero](/pack/screens/hc_sr04.png)
+
 | | |
 |---|---|
 | **Пак** | Base-пак |
@@ -38,7 +40,11 @@ original: ["https://github.com/Sanqui/flipperzero-firmware/tree/hc_sr04", "https
 
 ## Как установить
 
-Предустановлено в стандартной сборке Unleashed и сборке e. Для отдельной установки скачайте Base-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в **стандартной** сборке Unleashed и сборке <span class="ul-build-tag ul-build-e">e</span>. Для отдельной установки скачайте Base-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

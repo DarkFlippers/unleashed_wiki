@@ -17,6 +17,8 @@ original: ["https://github.com/antitree/nfc_canary", "https://github.com/xMaster
 
 Passive NFC skim detector: alarms when a reader interrogates the device.
 
+![NFC Canary screenshot on Flipper Zero](/pack/screens/nfc_canary.png)
+
 | | |
 |---|---|
 | **Pack** | Extra Pack |
@@ -28,8 +30,12 @@ Passive NFC skim detector: alarms when a reader interrogates the device.
 
 ## How to use
 
-- Open `Apps → NFC → NFC Canary` and keep the Flipper Zero where you want to watch for active NFC readers.
-- Wait for an alarm whenever an external reader interrogates the device; events are logged to `/ext/apps_data/nfc_canary/events.csv`.
+<p class="ul-pack-manual-src">Usage notes distilled from the <a href="https://github.com/antitree/nfc_canary" target="_blank" rel="noopener">upstream documentation</a>.</p>
+
+- Open `Apps → NFC → NFC Canary` to passively monitor for active 13.56 MHz NFC readers (never transmits; passive cards/tags will not trigger it).
+- On launch, press `OK` → `OK` to audition the alert, then press `Back` to arm and keep the Flipper in your pocket or bag.
+- Test detection by holding an unlocked NFC-enabled phone against the back of the Flipper.
+- Detected reader events are logged automatically to `/ext/apps_data/nfc_canary/events.csv`.
 
 ## Pack notes
 
@@ -37,7 +43,11 @@ Passive NFC skim detector - alarms when a reader interrogates the device.
 
 ## How to get it
 
-Preinstalled in the Unleashed e build. To add it to a default or c build, download the Extra pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the Unleashed <span class="ul-build-tag ul-build-e">e</span> build. To add it to a **default** or <span class="ul-build-tag ul-build-c">c</span> build, download the Extra pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

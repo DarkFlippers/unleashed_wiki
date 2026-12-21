@@ -17,6 +17,8 @@ original: ["https://github.com/tarikbc/hotspot-arcade", "https://github.com/xMas
 
 Héberge un point d'accès de jeux multijoueurs hors ligne sur une carte Wi-Fi ESP32 (carte de développement S2 officielle, WROOM ou C5).
 
+![Capture d'écran de Hotspot Arcade sur Flipper Zero](/pack/screens/hotspot_arcade.png)
+
 | | |
 |---|---|
 | **Pack** | Pack Extra |
@@ -29,13 +31,19 @@ Héberge un point d'accès de jeux multijoueurs hors ligne sur une carte Wi-Fi E
 
 ## Utilisation
 
-- Connectez une carte ESP32 prise en charge (carte Dev officielle, WROOM ou C5) via UART (`TX` 13 / `RX` 14) et 5V (broche 1).
-- Ouvrez `Apps → GPIO → ESP32 → Hotspot Arcade`, choisissez votre modèle de carte et lancez le point d'accès multijoueur hors ligne.
-- Lancez des jeux de soirée tels que `Trivia`, `Would You Rather`, `Word Scramble`, `Spectrum`, `Kiss Marry Kill` et `Secrets`.
+<p class="ul-pack-manual-src">Instructions résumées depuis la <a href="https://github.com/tarikbc/hotspot-arcade" target="_blank" rel="noopener">documentation officielle du dépôt</a>.</p>
+
+- Connectez une carte ESP32 prise en charge (WiFi Dev Board officielle `ESP32-S2`, `ESP32 WROOM` ou `ESP32-C5`) sur l'UART (`TX` 13 / `RX` 14) et `5V` (broche 1).
+- Ouvrez `Apps → GPIO → ESP32 → Hotspot Arcade`, choisissez le modèle de carte et démarrez le point d'accès Wi-Fi ouvert ; les téléphones voisins rejoignent via portail captif dans leur navigateur sans Internet ni installation d'application.
+- Le Flipper gère le salon/tableau des scores tandis que l'ESP32 héberge 20 jeux joués sur téléphone (`Trivia` depuis des packs SD, `Would You Rather`, `Word Scramble`, `Spectrum`, `Kiss Marry Kill`, `Secrets`) avec avatars emoji et réactions.
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed e. Pour l'ajouter à un build par défaut ou c, téléchargez le pack Extra depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed <span class="ul-build-tag ul-build-e">e</span>. Pour l'ajouter à un build **par défaut** ou <span class="ul-build-tag ul-build-c">c</span>, téléchargez le pack Extra depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

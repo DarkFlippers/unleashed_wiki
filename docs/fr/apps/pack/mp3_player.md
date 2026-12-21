@@ -17,6 +17,8 @@ original: ["https://github.com/coolshrimp/flipperzero-mp3-player", "https://gith
 
 Lit n'importe quel MP3 sur le haut-parleur interne, un amplificateur I2S MAX98357A ou un PAM8403 filtré.
 
+![Capture d'écran de MP3 Player sur Flipper Zero](/pack/screens/mp3_player.png)
+
 | | |
 |---|---|
 | **Pack** | Pack Extra |
@@ -28,13 +30,20 @@ Lit n'importe quel MP3 sur le haut-parleur interne, un amplificateur I2S MAX9835
 
 ## Utilisation
 
-- Copiez des fichiers MP3 dans `/ext/music` sur la carte SD, puis ouvrez `Apps → Media → Players → MP3 Player`.
-- Écoutez vos pistes via le haut-parleur interne, un ampli I2S MAX98357A ou un PAM8403 filtré.
-- Branchez le matériel audio externe sur GPIO `A4`/`A6`/`A7`/`B3` et 5V (`pin 1`) ; les réglages sont sauvegardés dans `/ext/apps_data/mp3_player`.
+<p class="ul-pack-manual-src">Instructions résumées depuis la <a href="https://github.com/coolshrimp/flipperzero-mp3-player" target="_blank" rel="noopener">documentation officielle du dépôt</a>.</p>
+
+- Placez vos fichiers MP3 dans `/ext/music` (ou choisissez un autre dossier via le sélecteur intégré) et ouvrez `Apps → Media → Players → MP3 Player`.
+- Sélectionnez une seule sortie à la fois (`Internal`, `MAX98357A` ou `PAM8403`) avec volume, répétition et schéma de brochage intégré ; les réglages sont enregistrés dans `/ext/apps_data/mp3_player`.
+- Câblez le matériel externe sur GPIO `A4`/`A6`/`A7`/`B3` et `5V` (broche 1) ; `PAM8403` sort un flux PDM à 500 kHz sur `pin 3`/`PA6` et nécessite un filtre passe-bas RC externe.
+- La lecture sur le haut-parleur piézo interne est très faible et de basse fidélité en raison du matériel ; un ampli I2S externe `MAX98357A` est recommandé pour un son fort et clair.
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed e. Pour l'ajouter à un build par défaut ou c, téléchargez le pack Extra depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed <span class="ul-build-tag ul-build-e">e</span>. Pour l'ajouter à un build **par défaut** ou <span class="ul-build-tag ul-build-c">c</span>, téléchargez le pack Extra depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

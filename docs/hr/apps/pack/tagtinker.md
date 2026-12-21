@@ -17,6 +17,8 @@ original: ["https://github.com/i12bp8/TagTinker", "https://github.com/xMasterX/a
 
 Edukativni alat za proučavanje elektroničkih oznaka cijena (ESL) na vlastitom hardveru.
 
+![Snimka zaslona aplikacije TagTinker na Flipper Zero](/pack/screens/tagtinker.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Extra |
@@ -28,14 +30,21 @@ Edukativni alat za proučavanje elektroničkih oznaka cijena (ESL) na vlastitom 
 
 ## Kako koristiti
 
-- Otvorite `Apps → Infrared → TagTinker` za eksperimentiranje s IR naredbama na vlastitom ESL hardveru.
-- Odaberite `Change Page` ili `Diagnostic Page`, postavite `Page`, `Duration`/`Forever` i `Repeats`, zatim izaberite `>> Transmit <<`.
-- Konfigurirajte `Width`, `Height` i `Color` pomoću `>> Save <<`; datoteke aplikacije spremaju se u `/ext/apps_data/tagtinker`.
-- Po želji spojite prateći UART modul na `TX` (pin 13) / `RX` (pin 14).
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/i12bp8/TagTinker" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Otvorite `Apps → Infrared → TagTinker` za slanje IR naredbi (`Change Page`, `Diagnostic Page`) ili ditheringom obrađenih `.bmp` slika (putem web alata za pripremu slika) na vlastite IR elektroničke cijene (ESL).
+- Postavite `Page`, `Duration`/`Forever` i `Repeats`, zatim odaberite `>> Transmit <<`; konfigurirajte `Width`, `Height` i `Color` (`>> Save <<`, sprema se u `/ext/apps_data/tagtinker`).
+- Rade samo infracrvene ESL oznake koje odgovaraju znamenkama 13–16 u 17-znakovnom barkodu (2.4 GHz RF oznake poput VUSION/Hanshow nisu podržane; `+ Scan NFC` ne može razlikovati IR od RF).
+- Upozorenje: mnoge IR ESL oznake pohranjuju firmver i adresu u privremeni RAM — vađenje ili pražnjenje baterije može trajno obrisati oznaku.
+- Po želji spojite UART prateći modul na `TX` (`pin 13`) / `RX` (`pin 14`).
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

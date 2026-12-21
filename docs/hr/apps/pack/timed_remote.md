@@ -17,6 +17,8 @@ original: ["https://github.com/anders-dc/timed-remote", "https://github.com/xMas
 
 Šalje infracrvene naredbe nakon zadanog vremenskog odbrojavanja.
 
+![Snimka zaslona aplikacije Timed Remote na Flipper Zero](/pack/screens/timed_remote.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Extra |
@@ -28,13 +30,19 @@ original: ["https://github.com/anders-dc/timed-remote", "https://github.com/xMas
 
 ## Kako koristiti
 
-- Otvorite `Apps → Infrared → Timed Remote` i odaberite `.ir` datoteku i naredbu iz `/ext/infrared`.
-- Postavite `Mode`, trajanje tajmera i `Repeat`, zatim odaberite `>> Start Timer <<`.
-- Držite Flipper usmjeren prema ciljnom uređaju dok odbrojavanje ne pokrene odašiljanje.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/anders-dc/timed-remote" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Otvorite `Apps → Infrared → Timed Remote` i odaberite spremljenu `.ir` datoteku i signal iz `/ext/infrared/`.
+- Odaberite `Countdown` (`HH:MM:SS` odgoda) ili `Scheduled` (točno doba dana) i postavite `Repeat` (`Off`, `Unlimited` ili `1`–`99` u načinu odbrojavanja).
+- Odaberite `>> Start Timer <<` i držite IR LED usmjeren prema cilju; pritisnite `Back` u bilo kojem trenutku za otkazivanje.
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

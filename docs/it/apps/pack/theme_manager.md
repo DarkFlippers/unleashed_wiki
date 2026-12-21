@@ -17,6 +17,8 @@ original: ["https://github.com/Hoasker/flipper-theme-manager", "https://github.c
 
 Gestisce i temi delle animazioni del delfino dalla scheda SD.
 
+![Screenshot di Theme Manager su Flipper Zero](/pack/screens/theme_manager.png)
+
 | | |
 |---|---|
 | **Pacchetto** | Pacchetto Extra |
@@ -27,12 +29,20 @@ Gestisce i temi delle animazioni del delfino dalla scheda SD.
 
 ## Come usarla
 
-- Posiziona i temi di animazione del delfino in `/ext/animation_packs` o `/ext/my_anims`, poi apri `Apps → Tools → Theme Manager`.
-- Scegli un tema da installare in `/ext/dolphin`, oppure seleziona `>> Restore Previous <<` per ripristinare da `/ext/dolphin_backup`.
+<p class="ul-pack-manual-src">Note d'uso riassunte dalla <a href="https://github.com/Hoasker/flipper-theme-manager" target="_blank" rel="noopener">documentazione originale</a>.</p>
+
+- Copia le cartelle dei temi in `/ext/animation_packs/` (Pack `[P]` con `manifest.txt`, Anim Pack `[A]` con `Anims/` o Single `[S]` con `meta.txt` + `frame_*.bm`).
+- Apri `Apps → Tools → Theme Manager` per controllare anteprime animate, dimensioni e validazione (i pacchetti non validi mostrano `[!P]` e non sono applicabili).
+- Premi `Up` nella schermata Info di un tema per aggiungerlo/rimuoverlo dai preferiti (`*`), elimina pacchetti indesiderati oppure applica un tema in `/ext/dolphin/`.
+- L'applicazione esegue automaticamente il backup di `/ext/dolphin/` e avvia un conto alla rovescia di riavvio di 5 secondi (scegli `Later` per annullare); usa `Restore Previous` per ripristinare.
 
 ## Come ottenerla
 
-Preinstallata nella build e di Unleashed. Per aggiungerla a una build predefinita o c, scarica il pacchetto Extra dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build <span class="ul-build-tag ul-build-e">e</span> di Unleashed. Per aggiungerla a una build **predefinita** o <span class="ul-build-tag ul-build-c">c</span>, scarica il pacchetto Extra dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

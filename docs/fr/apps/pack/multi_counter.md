@@ -17,6 +17,8 @@ original: ["https://github.com/JadePossible/Flipper-Multi-Counter", "https://git
 
 Application de compteur avec 4 compteurs pour les jeux de société.
 
+![Capture d'écran de Multi Counter sur Flipper Zero](/pack/screens/multi_counter.png)
+
 | | |
 |---|---|
 | **Pack** | Pack Extra |
@@ -29,12 +31,19 @@ Application de compteur avec 4 compteurs pour les jeux de société.
 
 ## Utilisation
 
-- Ouvrez `Apps → Tools → Timers → Multi Counter` pour gérer jusqu'à 4 compteurs indépendants pour vos jeux de plateau.
-- Basculez entre les 4 emplacements et incrémentez ou décrémentez chaque total directement à l'écran.
+<p class="ul-pack-manual-src">Instructions résumées depuis la <a href="https://github.com/JadePossible/Flipper-Multi-Counter" target="_blank" rel="noopener">documentation officielle du dépôt</a>.</p>
+
+- Ouvrez `Apps → Tools → Timers → Multi Counter` pour suivre jusqu'à 4 scores de joueurs séparés à l'écran.
+- Appuyez sur `Left`/`Right` pour passer d'un des 4 joueurs à l'autre et sur `Up`/`Down` pour ajouter ou retirer 1 au compteur sélectionné.
+- Appuyez sur `OK` pour activer ou couper le retour sonore, et sur `Back` pour quitter.
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed e. Pour l'ajouter à un build par défaut ou c, téléchargez le pack Extra depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed <span class="ul-build-tag ul-build-e">e</span>. Pour l'ajouter à un build **par défaut** ou <span class="ul-build-tag ul-build-c">c</span>, téléchargez le pack Extra depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

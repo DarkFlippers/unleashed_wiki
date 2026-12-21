@@ -17,6 +17,8 @@ original: ["https://github.com/Endika/flipper-nfc-stock", "https://github.com/xM
 
 Upravljanje zalihama i inventarom putem NFC oznaka.
 
+![Snimka zaslona aplikacije NFC Stock Manager na Flipper Zero](/pack/screens/nfc_stock_manager.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Extra |
@@ -28,13 +30,20 @@ Upravljanje zalihama i inventarom putem NFC oznaka.
 
 ## Kako koristiti
 
-- Otvorite `Apps → NFC → NFC Stock Manager` i odaberite `Scan tag` za dodavanje ili ažuriranje stavki zalihe prislanjanjem njihovih NFC oznaka.
-- Pregledajte `Inventory` za `Edit` ili `Delete` zapisa, ili upravljajte `.bin` bazama u `/ext/apps_data/nfc_stock_manager` putem `New database` i `Switch existing`.
-- Koristite `Select warehouse` za organizaciju zaliha, `Export CSV` za izvoz izvještaja ili `Reset stock to 0` / `Clear all inventory` za početak ispočetka.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/Endika/flipper-nfc-stock" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Otvorite `Apps → NFC → NFC Stock Manager` i odaberite `Scan tag` za otvaranje postojeće stavke prema UID-u (uređivanje zalihe, minimalne zalihe i lokacije) ili stvaranje nove stavke.
+- Pregledajte `Inventory` za ispis, `Edit` ili `Delete` stavki, ili koristite `Reset stock to 0` / `Clear all inventory` kada počinjete ispočetka.
+- Pod `Settings → Select warehouse` pokrenite `New database`, `Switch existing` ili `Rename current` za `.bin` datoteke u `/ext/apps_data/nfc_stock_manager` (`default.bin`, `active_db.txt`).
+- Pokrenite `Settings → Export CSV` za izvoz aktivne baze skladišta u `.csv`.
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

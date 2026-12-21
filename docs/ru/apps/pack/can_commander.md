@@ -28,13 +28,20 @@ original: ["https://github.com/MatthewKuKanich/CAN_Commander", "https://github.c
 
 ## Как пользоваться
 
-- Подключите внешний модуль MCP2515/CAN к UART Flipper (`TX` 13 / `RX` 14) и 5V (контакт 1) при необходимости.
-- Откройте `Apps → GPIO → CAN Commander`, чтобы настроить параметры и фильтры `CAN0`/`CAN1`, отслеживать трафик или отправлять произвольные байты.
-- Управляйте профилями `.cfg`, конфигурациями DBC и наборами слотов в `/ext/apps_data/can_commander/`.
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/MatthewKuKanich/CAN_Commander" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
+- Подключите плату ESP32 CAN Commander (двухшинную Rabbit Labs или DIY ESP32-S3 + `SN65HVD230` для `CAN0` и опционально `MCP2517FD`/`MCP2518FD`/`MCP2515` для `CAN1`) по UART (`TX` 13 / `RX` 14) и `5V` (контакт 1).
+- Откройте `Apps → GPIO → CAN Commander`, чтобы настраивать шины `CAN0`/`CAN1` и фильтры, смотреть живые панели приборов, отправлять OBD-II запросы или воспроизводить/инжектировать CAN-кадры (одновременно активен один инструмент).
+- Храните настройки `.cfg`, профили декодирования DBC (`.dbcprof`) и профили Smart Injection (`.injprof`) в `/ext/apps_data/can_commander/`.
+- Прошивка ESP32 также предоставляет те же инструменты через USB-последовательный порт или опциональный Wi-Fi TCP CLI (выключен по умолчанию).
 
 ## Как установить
 
-Предустановлено в сборке Unleashed e. Чтобы добавить в стандартную сборку или сборку c, скачайте Extra-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в сборке Unleashed <span class="ul-build-tag ul-build-e">e</span>. Чтобы добавить в **стандартную** сборку или сборку <span class="ul-build-tag ul-build-c">c</span>, скачайте Extra-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

@@ -31,9 +31,11 @@ Contrôlez divers appareils via l'interface UART du Flipper Zero.
 
 ## Utilisation
 
-- Reliez votre périphérique série à l'UART du Flipper (`TX 13` / `RX 14` ou la paire UART alternative) et à `GND`.
-- Ouvrez `Apps → GPIO → UART → UART Terminal`, choisissez le débit en bauds et les broches UART, puis lisez les données en direct en mode texte ou hexadécimal.
-- Envoyez des commandes texte, commandes AT, commandes rapides ou paquets binaires hexadécimaux bruts directement depuis le terminal.
+<p class="ul-pack-manual-src">Instructions résumées depuis la <a href="https://github.com/cool4uma/UART_Terminal/tree/main" target="_blank" rel="noopener">documentation officielle du dépôt</a>.</p>
+
+- Câblez l'UART en croisé : Flipper `pin 13` (`TX`) → appareil `RX`, `pin 14` (`RX`) → appareil `TX`, et `pin 8`/`18` (`GND`) → `GND` (évitez le branchement à chaud sur `3V3` `pin 9`).
+- Ouvrez `Apps → GPIO → UART → UART Terminal`, configurez le débit en bauds et les broches UART, puis suivez les journaux entrants en mode texte ou hex.
+- Envoyez des commandes texte, AT, rapides ou hex brutes à l'aide du clavier de console intégré (maintenez les touches pour saisir des symboles supplémentaires).
 
 ## Notes du pack
 
@@ -41,7 +43,11 @@ Nouveau mode et autres améliorations par @rnadyrshin.
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed par défaut et le build e. Pour l'installer séparément, téléchargez le pack Base depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed **par défaut** et le build <span class="ul-build-tag ul-build-e">e</span>. Pour l'installer séparément, téléchargez le pack Base depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

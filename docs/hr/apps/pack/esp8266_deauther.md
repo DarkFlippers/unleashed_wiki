@@ -17,6 +17,8 @@ original: ["https://github.com/SequoiaSan/FlipperZero-Wifi-ESP8266-Deauther-Modu
 
 Sučelje za modul DSTIKE Deauther temeljeno na ESP8266.
 
+![Snimka zaslona aplikacije [ESP8266] Deauther na Flipper Zero](/pack/screens/esp8266_deauther.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Base |
@@ -29,8 +31,11 @@ Sučelje za modul DSTIKE Deauther temeljeno na ESP8266.
 
 ## Kako koristiti
 
-- Spojite DSTIKE ESP8266 Deauther ploču na Flipper UART (`TX 13` / `RX 14`) i `5V` GPIO (pin 1).
-- Otvorite `Apps → GPIO → ESP8266 → [ESP8266] Deauther` za upravljanje povezanim modulom te pokretanje skeniranja mreža ili deauth naredbi.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/SequoiaSan/FlipperZero-Wifi-ESP8266-Deauther-Module" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Spojite ploču DSTIKE Deauther ili Wemos D1 Mini (s učitanom pratećom ESP8266 `.bin` slikom) na Flipper UART (`TX` 13 / `RX` 14) i `5V` (pin 1).
+- Otvorite `Apps → GPIO → ESP8266 → [ESP8266] Deauther` za skeniranje Wi-Fi mreža i pokretanje deauth radnji.
+- Kontrole: `Up`/`Down` za kretanje popisima (držite za neprekidno pomicanje), `OK` za odabir, `Back` za povratak jednu razinu i dugo pritiskanje `Back` za izlaz iz aplikacije.
 
 ## Detaljan vodič
 
@@ -38,7 +43,11 @@ Sučelje za modul DSTIKE Deauther temeljeno na ESP8266.
 
 ## Kako preuzeti
 
-Predinstalirano u zadanoj Unleashed inačici i e inačici. Za zasebnu instalaciju preuzmite paket Base iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u **zadanoj** Unleashed inačici i <span class="ul-build-tag ul-build-e">e</span> inačici. Za zasebnu instalaciju preuzmite paket Base iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

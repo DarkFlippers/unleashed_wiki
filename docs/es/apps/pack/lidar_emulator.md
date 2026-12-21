@@ -17,6 +17,8 @@ original: ["https://github.com/regaly/flipperzero-lidar_emulator", "https://gith
 
 Emite patrones de pulsos infrarrojos que emulan señales de LIDAR / radares láser mediante el transmisor IR.
 
+![Captura de pantalla de LIDAR Emulator en Flipper Zero](/pack/screens/lidar_emulator.png)
+
 | | |
 |---|---|
 | **Paquete** | Paquete Extra |
@@ -28,13 +30,19 @@ Emite patrones de pulsos infrarrojos que emulan señales de LIDAR / radares lás
 
 ## Cómo usarla
 
-- Abre `Apps → Infrared → LIDAR Emulator` y elige un patrón en `Predefined GUNs`.
-- Abre `Settings` para seleccionar `IR Output` (LED IR integrado o GPIO externo `A7`, pin 2) y activar o desactivar `5V on GPIO`.
-- Apunta el transmisor IR hacia tu objetivo de prueba y pulsa `OK` para emitir pulsos.
+<p class="ul-pack-manual-src">Instrucciones resumidas de la <a href="https://github.com/regaly/flipperzero-lidar_emulator" target="_blank" rel="noopener">documentación original</a>.</p>
+
+- Abre `Apps → Infrared → LIDAR Emulator`, elige un patrón en `Predefined GUNs` o abre `Settings` para elegir `IR Output` (LED IR interno o GPIO externo `A7`, pin 2) y `5V on GPIO`.
+- Apunta a tu objetivo de prueba y mantén pulsado `OK` para transmitir de forma continua (el LED azul se ilumina mientras emite); pulsa `Back` para salir.
+- Diseñado para probar la respuesta de inhibidores LIDAR (no puede inhibir radares LIDAR policiales; el pulso IR mínimo interno es de ~`2 µs` frente a `10–30 ns` en pistolas LIDAR reales).
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación e de Unleashed. Para añadirla a una compilación estándar o c, descarga el paquete Extra desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación <span class="ul-build-tag ul-build-e">e</span> de Unleashed. Para añadirla a una compilación **estándar** o <span class="ul-build-tag ul-build-c">c</span>, descarga el paquete Extra desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

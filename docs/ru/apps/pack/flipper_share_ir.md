@@ -30,13 +30,19 @@ original: ["https://github.com/lomalkin/flipper-zero-apps/blob/-/flipper_share_i
 
 ## Как пользоваться
 
-- На принимающем Flipper откройте `Apps → Infrared → Flipper Share IR` и выберите `Receive via IR`.
-- На отправляющем Flipper выберите `Send via IR`, укажите файл и нажмите `OK`.
-- Держите верхние ИК-окошки обоих устройств направленными друг на друга до завершения проверки MD5; принятые файлы сохраняются в `/ext/inbox/`.
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/lomalkin/flipper-zero-apps/blob/-/flipper_share_ir" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
+- На принимающем Flipper откройте `Apps → Infrared → Flipper Share IR` и выберите `Receive via IR`; на отправляющем выберите `Send via IR`, укажите файл и нажмите `OK`.
+- Держите верхние ИК-окошки обоих устройств направленными друг на друга; полудуплексная передача идёт на скорости ~130 Б/с на расстоянии до ~30 м в прямой видимости без ИК-помех.
+- Используется возобновляемый протокол с таймингами, не вызывающими срабатывания ТВ и кондиционеров; проверенные по MD5 файлы сохраняются в `/ext/inbox/`.
 
 ## Как установить
 
-Предустановлено в стандартной сборке Unleashed и сборке e. Для отдельной установки скачайте Base-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в **стандартной** сборке Unleashed и сборке <span class="ul-build-tag ul-build-e">e</span>. Для отдельной установки скачайте Base-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

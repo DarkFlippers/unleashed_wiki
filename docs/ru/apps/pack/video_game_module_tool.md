@@ -17,6 +17,8 @@ original: ["https://github.com/flipperdevices/flipperzero-good-faps/pull/127/fil
 
 Автономное приложение для обновления и установки прошивки модуля Video Game Module.
 
+![Скриншот [VGM] Video Game Module Tool на Flipper Zero](/pack/screens/video_game_module_tool.png)
+
 | | |
 |---|---|
 | **Пак** | Base-пак |
@@ -41,7 +43,11 @@ original: ["https://github.com/flipperdevices/flipperzero-good-faps/pull/127/fil
 
 ## Как установить
 
-Предустановлено в стандартной сборке Unleashed и сборке e. Для отдельной установки скачайте Base-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в **стандартной** сборке Unleashed и сборке <span class="ul-build-tag ul-build-e">e</span>. Для отдельной установки скачайте Base-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

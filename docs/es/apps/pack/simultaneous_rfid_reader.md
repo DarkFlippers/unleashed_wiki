@@ -17,6 +17,8 @@ original: ["https://github.com/haffnerriley/Simultaneous-UHF-RFID-FlipperZero", 
 
 Lector UHF RFID simultáneo compatible con los lectores M6E Nano, M7E Hecto y serie YRM1000. ¡Lee hasta 150 etiquetas UHF por segundo usando lectores ThingMagic!
 
+![Captura de pantalla de Simultaneous UHF RFID Reader en Flipper Zero](/pack/screens/simultaneous_rfid_reader.png)
+
 | | |
 |---|---|
 | **Paquete** | Paquete Extra |
@@ -29,13 +31,20 @@ Lector UHF RFID simultáneo compatible con los lectores M6E Nano, M7E Hecto y se
 
 ## Cómo usarla
 
-- Conecta un lector UHF ThingMagic M6E Nano, M7E Hecto o YRM1000 al UART del Flipper (`TX` 13 / `RX` 14) y 5V (pin 1).
-- Abre `Apps → GPIO → UHF → Simultaneous UHF RFID Reader`, ajusta las opciones en `Configure` y selecciona `Read` para inventariar etiquetas.
-- Usa `Saved` para ver `Tag Data`, `Write`, `Lock`, `Kill`, `Rename` o `Delete` sobre etiquetas; los EPC guardados se almacenan en `/ext/apps_data/simultaneous_rfid_reader/`.
+<p class="ul-pack-manual-src">Instrucciones resumidas de la <a href="https://github.com/haffnerriley/Simultaneous-UHF-RFID-FlipperZero" target="_blank" rel="noopener">documentación original</a>.</p>
+
+- Conecta un lector UHF M6E Nano, M7E Hecto o YRM1000 al UART del Flipper (`TX` pin 13 / `RX` pin 14) y `5V` (`pin 1`).
+- Abre `Apps → GPIO → UHF → Simultaneous UHF RFID Reader`, ajusta `Configure` y ejecuta `Read` (M6E/M7E leen hasta 150 etiquetas/s y recorren varias etiquetas).
+- Inspecciona en desplazamiento los bancos EPC, TID, User y Reserved, o gestiona etiquetas en `Saved` (`Tag Data`, `Write`, `Lock`, `Kill`, `Rename`, `Delete`).
+- Las etiquetas guardadas se almacenan en `/ext/apps_data/simultaneous_rfid_reader/`; las escrituras en TID fallan en etiquetas bloqueadas, y lock/kill están limitados en M6E/M7E.
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación e de Unleashed. Para añadirla a una compilación estándar o c, descarga el paquete Extra desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación <span class="ul-build-tag ul-build-e">e</span> de Unleashed. Para añadirla a una compilación **estándar** o <span class="ul-build-tag ul-build-c">c</span>, descarga el paquete Extra desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

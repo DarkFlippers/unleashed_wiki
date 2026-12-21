@@ -17,6 +17,8 @@ original: ["https://github.com/mtoolstec/fz-uhf-expansion", "https://github.com/
 
 Считыватель инвентаризации UHF RFID через GPIO UART.
 
+![Скриншот UHF Expansion на Flipper Zero](/pack/screens/uhf_expansion.png)
+
 | | |
 |---|---|
 | **Пак** | Extra-пак |
@@ -29,9 +31,12 @@ original: ["https://github.com/mtoolstec/fz-uhf-expansion", "https://github.com/
 
 ## Как пользоваться
 
-- Подключите плату расширения MTools UHF к UART Flipper (`TX` 13 / `RX` 14) и управляющим контактам `A7` (контакт 2) и `C0` (контакт 16).
-- Откройте `Apps → GPIO → UHF → UHF Expansion` для инвентарного сканирования, фильтрации EPC, чтения/записи памяти меток и выбора региональных пресетов (FCC, ETSI, CHN, пользовательский).
-- Сохранённые библиотеки меток хранятся в `/ext/apps_data/uhf_expansion/`.
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/mtoolstec/fz-uhf-expansion" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
+- Подключите модуль MTools UHF по USART (115200 бод): `pin 13` (`TX`)→`RX`, `pin 14` (`RX`)→`TX`, `pin 16` (`C0`)→активный-низкий `RST`, `3.3V`→`VCC`, `pin 18` (`GND`)→`GND`.
+- Откройте `Apps → GPIO → UHF → UHF Expansion` для `Inventory Scan` (включая метки без EPC по TID), `TID Decoder`, `EPC Fuzzing` и `EPC ASCII` (редактор 12-символьного 96-битного EPC).
+- Используйте `EPC Filter` для поиска ASCII-совпадений без учёта регистра со звуком (`Back` правит фильтр, `Right` переключает режим списка) и выборочно читайте/записывайте банки EPC, TID и User.
+- Настройте пресеты регионов (`FCC`, `ETSI`, `CHN`, свой) и мощность RF `0`–`20 dBm`; сохранённые библиотеки меток хранятся в `/ext/apps_data/uhf_expansion/`.
 
 ## Заметки пака
 
@@ -39,7 +44,11 @@ original: ["https://github.com/mtoolstec/fz-uhf-expansion", "https://github.com/
 
 ## Как установить
 
-Предустановлено в сборке Unleashed e. Чтобы добавить в стандартную сборку или сборку c, скачайте Extra-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в сборке Unleashed <span class="ul-build-tag ul-build-e">e</span>. Чтобы добавить в **стандартную** сборку или сборку <span class="ul-build-tag ul-build-c">c</span>, скачайте Extra-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

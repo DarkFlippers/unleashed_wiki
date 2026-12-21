@@ -17,6 +17,8 @@ original: ["https://github.com/antitree/nfc_canary", "https://github.com/xMaster
 
 Пассивный детектор NFC-скимминга: подаёт сигнал тревоги, когда считыватель опрашивает устройство.
 
+![Скриншот NFC Canary на Flipper Zero](/pack/screens/nfc_canary.png)
+
 | | |
 |---|---|
 | **Пак** | Extra-пак |
@@ -28,8 +30,12 @@ original: ["https://github.com/antitree/nfc_canary", "https://github.com/xMaster
 
 ## Как пользоваться
 
-- Откройте `Apps → NFC → NFC Canary` и оставьте Flipper Zero там, где нужно отслеживать активные NFC-считыватели.
-- Приложение подаст сигнал тревоги при опросе устройства внешним считывателем; события записываются в `/ext/apps_data/nfc_canary/events.csv`.
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/antitree/nfc_canary" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
+- Откройте `Apps → NFC → NFC Canary` для пассивного обнаружения активных считывателей NFC 13.56 МГц (ничего не излучает; пассивные карты и метки не вызывают срабатывания).
+- После запуска нажмите `OK` → `OK`, чтобы проверить сигнал тревоги, затем нажмите `Back` для постановки на охрану и уберите Flipper в карман или сумку.
+- Проверьте работу, поднеся разблокированный телефон с включённым NFC к задней стороне Flipper.
+- Обнаруженные события считывателей автоматически записываются в `/ext/apps_data/nfc_canary/events.csv`.
 
 ## Заметки пака
 
@@ -37,7 +43,11 @@ original: ["https://github.com/antitree/nfc_canary", "https://github.com/xMaster
 
 ## Как установить
 
-Предустановлено в сборке Unleashed e. Чтобы добавить в стандартную сборку или сборку c, скачайте Extra-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в сборке Unleashed <span class="ul-build-tag ul-build-e">e</span>. Чтобы добавить в **стандартную** сборку или сборку <span class="ul-build-tag ul-build-c">c</span>, скачайте Extra-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

@@ -17,6 +17,8 @@ original: ["https://github.com/timstrasser", "https://github.com/xMasterX/all-th
 
 Beskrajna bočna trkaća igra nadahnuta igrom Jetpack Joyride: izbjegavajte prepreke i skupljajte novčiće.
 
+![Snimka zaslona aplikacije Jetpack Joyride na Flipper Zero](/pack/screens/jetpack_joyride.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Base |
@@ -33,7 +35,11 @@ Beskrajna bočna trkaća igra nadahnuta igrom Jetpack Joyride: izbjegavajte prep
 
 ## Kako preuzeti
 
-Predinstalirano u zadanoj Unleashed inačici i e inačici. Za zasebnu instalaciju preuzmite paket Base iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u **zadanoj** Unleashed inačici i <span class="ul-build-tag ul-build-e">e</span> inačici. Za zasebnu instalaciju preuzmite paket Base iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

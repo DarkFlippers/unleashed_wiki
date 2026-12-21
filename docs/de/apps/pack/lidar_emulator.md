@@ -17,6 +17,8 @@ original: ["https://github.com/regaly/flipperzero-lidar_emulator", "https://gith
 
 Sendet Infrarot-Pulsmuster über den IR-Sender, die Signale von LIDAR- bzw. Laser-Geschwindigkeitsmessgeräten emulieren.
 
+![LIDAR Emulator-Screenshot auf dem Flipper Zero](/pack/screens/lidar_emulator.png)
+
 | | |
 |---|---|
 | **Pack** | Extra-Pack |
@@ -28,13 +30,19 @@ Sendet Infrarot-Pulsmuster über den IR-Sender, die Signale von LIDAR- bzw. Lase
 
 ## Verwendung
 
-- Öffne `Apps → Infrared → LIDAR Emulator` und wähle ein Muster unter `Predefined GUNs`.
-- Öffne `Settings`, um `IR Output` (eingebaute IR-LED oder externer GPIO `A7`, Pin 2) auszuwählen und `5V on GPIO` umzuschalten.
-- Richte den IR-Sender auf dein Testziel und drücke `OK`, um Impulse auszugeben.
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/regaly/flipperzero-lidar_emulator" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Öffne `Apps → Infrared → LIDAR Emulator`, wähle ein Muster unter `Predefined GUNs` oder lege unter `Settings` `IR Output` (interne IR-LED oder externes GPIO `A7`, Pin 2) und `5V on GPIO` fest.
+- Ziele auf dein Testobjekt und halte `OK` gedrückt, um kontinuierlich zu senden (blaue LED leuchtet aktiv); drücke `Back` zum Beenden.
+- Gedacht zum Testen der Reaktionsfähigkeit von LIDAR-Störern (kann keine Polizei-LIDARs stören; der minimale interne IR-Puls beträgt ~`2 µs` gegenüber `10–30 ns` bei echten LIDAR-Pistolen).
 
 ## Bezug & Installation
 
-Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder <span class="ul-build-tag ul-build-c">c</span>-Build hinzuzufügen, das Extra-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

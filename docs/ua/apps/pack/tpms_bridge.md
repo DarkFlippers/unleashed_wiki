@@ -17,6 +17,8 @@ original: ["https://github.com/VishovVladimir/flipper-zero-tpms", "https://githu
 
 Зчитує датчики тиску в шинах автомобілів: 39 протоколів, тиск, температура, рівень сигналу.
 
+![Скриншот TPMS Bridge на Flipper Zero](/pack/screens/tpms_bridge.png)
+
 | | |
 |---|---|
 | **Пакет** | Extra Pack |
@@ -29,8 +31,12 @@ original: ["https://github.com/VishovVladimir/flipper-zero-tpms", "https://githu
 
 ## Як користуватися
 
-- Відкрийте `Apps → Sub-GHz → Sensors → TPMS Bridge`, щоб приймати сигнали автомобільних датчиків тиску в шинах за 39 підтримуваними протоколами.
-- Відстежуйте вхідні показники тиску, температури та рівня сигналу датчиків.
+<p class="ul-pack-manual-src">Коротку інструкцію складено за <a href="https://github.com/VishovVladimir/flipper-zero-tpms" target="_blank" rel="noopener">оригінальною документацією</a>.</p>
+
+- Відкрийте `Apps → Sub-GHz → Sensors → TPMS Bridge`, щоб одночасно сканувати 39 автомобільних протоколів TPMS через CC1101.
+- Переглядайте виявлені датчики з рівнями сигналу на екрані та відкривайте будь-який запис для перегляду тиску, температури й деталей.
+- Декодовані кадри також потоково надсилаються як JSON по рядках через USB CLI для побудови графіків на ПК та експорту в CSV.
+- Примітка: Jeep/Citroen і Schrader 3039/Subaru SMD3MA4 мають схожі формати кадрів, що може масштабувати відображуваний тиск.
 
 ## Примітки пакету
 
@@ -38,7 +44,11 @@ original: ["https://github.com/VishovVladimir/flipper-zero-tpms", "https://githu
 
 ## Як отримати
 
-Попередньо встановлено у збірці Unleashed e. Щоб додати до стандартної збірки або збірки c, завантажте пакет Extra із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у збірці Unleashed <span class="ul-build-tag ul-build-e">e</span>. Щоб додати до **стандартної** збірки або збірки <span class="ul-build-tag ul-build-c">c</span>, завантажте пакет Extra із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

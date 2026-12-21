@@ -17,6 +17,8 @@ original: ["https://github.com/Hoasker/flipper-theme-manager", "https://github.c
 
 Gère les thèmes d'animation du dauphin depuis la carte SD.
 
+![Capture d'écran de Theme Manager sur Flipper Zero](/pack/screens/theme_manager.png)
+
 | | |
 |---|---|
 | **Pack** | Pack Extra |
@@ -27,12 +29,20 @@ Gère les thèmes d'animation du dauphin depuis la carte SD.
 
 ## Utilisation
 
-- Placez des thèmes d'animation de dauphin dans `/ext/animation_packs` ou `/ext/my_anims`, puis ouvrez `Apps → Tools → Theme Manager`.
-- Choisissez un thème à installer dans `/ext/dolphin`, ou sélectionnez `>> Restore Previous <<` pour restaurer depuis `/ext/dolphin_backup`.
+<p class="ul-pack-manual-src">Instructions résumées depuis la <a href="https://github.com/Hoasker/flipper-theme-manager" target="_blank" rel="noopener">documentation officielle du dépôt</a>.</p>
+
+- Placez les dossiers de thèmes dans `/ext/animation_packs/` (Pack `[P]` avec `manifest.txt`, Anim Pack `[A]` avec `Anims/` ou Single `[S]` avec `meta.txt` + `frame_*.bm`).
+- Ouvrez `Apps → Tools → Theme Manager` pour voir les aperçus animés, la taille et la validation (les packs invalides affichent `[!P]` et ne peuvent pas être appliqués).
+- Appuyez sur `Up` sur l'écran Info d'un thème pour basculer les favoris (`*`), supprimer les packs indésirables ou appliquer un thème dans `/ext/dolphin/`.
+- L'application sauvegarde automatiquement `/ext/dolphin/` et lance un compte à rebours de redémarrage de 5 secondes (choisissez `Later` pour annuler) ; utilisez `Restore Previous` pour revenir en arrière.
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed e. Pour l'ajouter à un build par défaut ou c, téléchargez le pack Extra depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed <span class="ul-build-tag ul-build-e">e</span>. Pour l'ajouter à un build **par défaut** ou <span class="ul-build-tag ul-build-c">c</span>, téléchargez le pack Extra depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

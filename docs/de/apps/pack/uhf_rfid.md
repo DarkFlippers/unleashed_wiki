@@ -31,9 +31,11 @@ Nutzt das YRM100-Modul für UHF-RFID-Funktionen.
 
 ## Verwendung
 
-- Verbinde ein YRM100-UHF-RFID-Modul mit Flipper-UART (`TX` 13 / `RX` 14), 5V (Pin 1) und `A7` (Pin 2).
-- Öffne `Apps → GPIO → UHF → [YRM100] UHF RFID` und wähle `Read Tag` oder `Saved`, um EPC-, TID- und USER-Speicherbänke zu prüfen.
-- Nutze `Write` (`Write EPC`, `Write User` usw.) und passe `Baudrate`, `Power(DBM)` und `Region` in den Moduleinstellungen an.
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/frux-c/uhf_rfid" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Verbinde ein YRM100-UHF-Modul mit Flipper-UART (`TX` Pin 13 / `RX` Pin 14), `5V` (`pin 1`) und `A7` (`pin 2`).
+- Öffne `Apps → GPIO → UHF → [YRM100] UHF RFID` und starte Einzel- oder Multi-Tag-Lesungen (Listenansicht) zur Inspektion von EPC-, TID-, USER- und entsperrtem RFU-Speicher (Bank 00).
+- Prüfe `Saved`-Dumps, schreibe EPC-, USER- oder optionale RFU-Bänke (TID ist gesperrt nicht beschreibbar) und konfiguriere `Baudrate`, `Power(DBM)`, `Region` und Frequency Hopping.
 
 ## Pack-Hinweise
 
@@ -41,7 +43,11 @@ In Arbeit (WIP) -> (+Icon hinzugefügt von @xMasterX).
 
 ## Bezug & Installation
 
-Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder <span class="ul-build-tag ul-build-c">c</span>-Build hinzuzufügen, das Extra-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

@@ -17,6 +17,8 @@ original: ["https://github.com/jamisonderek/flipper-zero-tutorials/tree/main/sub
 
 Konvertiert Flipper-Musikdateien (.FMF und .TXT) in Sub-GHz-Dateien (.SUB).
 
+![Music to Sub-GHz Radio-Screenshot auf dem Flipper Zero](/pack/screens/fmf_to_sub.png)
+
 | | |
 |---|---|
 | **Pack** | Extra-Pack |
@@ -28,12 +30,19 @@ Konvertiert Flipper-Musikdateien (.FMF und .TXT) in Sub-GHz-Dateien (.SUB).
 
 ## Verwendung
 
-- Öffne `Apps → Sub-GHz → Music to Sub-GHz Radio` und wähle `Configure`, um deine `.fmf`- (oder `.txt`-)Musikquelle und Konvertierungseinstellungen festzulegen.
-- Starte `Convert`, um eine abspielbare `.sub`-Funkdatei unter `/ext/subghz/` zu exportieren.
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/jamisonderek/flipper-zero-tutorials/tree/main/subghz/fmf_to_sub" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Öffne `Apps → Sub-GHz → Music to Sub-GHz Radio`, wähle `Configure`, stelle `Frequency` und `Modulation` ein (`AM650` ist ein guter Standard) und drücke `Back`.
+- Wähle `Convert`, bestimme mit `Left`/`Right` die Nummer der `.sub`-Ausgabedatei, drücke `OK` und wähle einen `.fmf`- oder `.txt`-Song, um `Flip<N>.sub` nach `/ext/subghz/` zu exportieren.
+- Öffne zum Mithören auf einem anderen Flipper `Sub-GHz → Read RAW → Configure`, stelle dieselbe `Frequency` und `Modulation` ein, setze `Sound` auf `On`, drücke `Back` und dann `OK` (`Rec`).
 
 ## Bezug & Installation
 
-Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder <span class="ul-build-tag ul-build-c">c</span>-Build hinzuzufügen, das Extra-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

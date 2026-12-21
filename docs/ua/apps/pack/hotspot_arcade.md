@@ -17,6 +17,8 @@ original: ["https://github.com/tarikbc/hotspot-arcade", "https://github.com/xMas
 
 Створення офлайн-точки доступу для багатокористувацьких ігор на Wi-Fi платі ESP32 (офіційна плата розробки S2, WROOM або C5).
 
+![Скриншот Hotspot Arcade на Flipper Zero](/pack/screens/hotspot_arcade.png)
+
 | | |
 |---|---|
 | **Пакет** | Extra Pack |
@@ -29,13 +31,19 @@ original: ["https://github.com/tarikbc/hotspot-arcade", "https://github.com/xMas
 
 ## Як користуватися
 
-- Підключіть підтримувану плату ESP32 (Official Dev Board, WROOM або C5) через UART (`TX` 13 / `RX` 14) і 5V (пін 1).
-- Відкрийте `Apps → GPIO → ESP32 → Hotspot Arcade`, виберіть модель плати й запустіть офлайн-точку доступу для багатокористувацьких ігор.
-- Запускайте ігри для компанії, зокрема `Trivia`, `Would You Rather`, `Word Scramble`, `Spectrum`, `Kiss Marry Kill` і `Secrets`.
+<p class="ul-pack-manual-src">Коротку інструкцію складено за <a href="https://github.com/tarikbc/hotspot-arcade" target="_blank" rel="noopener">оригінальною документацією</a>.</p>
+
+- Підключіть підтримувану плату ESP32 (Official WiFi Dev Board `ESP32-S2`, `ESP32 WROOM` або `ESP32-C5`) до UART (`TX` 13 / `RX` 14) і `5V` (пін 1).
+- Відкрийте `Apps → GPIO → ESP32 → Hotspot Arcade`, виберіть модель плати та запустіть відкриту Wi-Fi-точку доступу; телефони поруч підключаються через captive portal у браузері без інтернету й встановлення додатків.
+- Flipper веде лобі й таблицю результатів, поки ESP32 хостить 20 браузерних ігор для телефонів (`Trivia` із пакетів на SD, `Would You Rather`, `Word Scramble`, `Spectrum`, `Kiss Marry Kill`, `Secrets`) з емодзі-аватарами та реакціями.
 
 ## Як отримати
 
-Попередньо встановлено у збірці Unleashed e. Щоб додати до стандартної збірки або збірки c, завантажте пакет Extra із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у збірці Unleashed <span class="ul-build-tag ul-build-e">e</span>. Щоб додати до **стандартної** збірки або збірки <span class="ul-build-tag ul-build-c">c</span>, завантажте пакет Extra із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

@@ -17,6 +17,8 @@ original: ["https://github.com/Gl1tchub/Flipperzero-SD-SPI", "https://github.com
 
 Upravljanje zaključavanjem SD kartica putem SPI sučelja.
 
+![Snimka zaslona aplikacije SD SPI na Flipper Zero](/pack/screens/sd_spi_app.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Extra |
@@ -27,13 +29,20 @@ Upravljanje zaključavanjem SD kartica putem SPI sučelja.
 
 ## Kako koristiti
 
-- Spojite vanjski SD čitač na Flipper SPI (`A7` MOSI, `A6` MISO, `B3` SCK, `A4` CS).
-- Otvorite `Apps → GPIO → SD SPI` i pokrenite `SD Init` ili `SD Status` za provjeru priključene kartice.
-- Postavite `Password` i pokrenite `SD Lock`, `SD Unlock` ili `SD Force Erase`; podaci aplikacije spremaju se u `/ext/apps_data/sdspi`.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/Gl1tchub/Flipperzero-SD-SPI" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Spojite vanjski SD modul na Flipper SPI: `9/3.3V`→`+3.3V`, `8/GND`→`GND`, `2/A7`→MOSI, `3/A6`→MISO, `4/A4`→CS, `5/B3`→SCK.
+- Otvorite `Apps → GPIO → SD SPI` i pokrenite `SD Init` pri svakom spajanju kartice; provjerite da `R1` prikazuje `NO ERROR` u `SD Status` prije pokretanja CMD42 naredbi.
+- Postavite `Password` i pokrenite `SD Lock` ili `SD Unlock`; `SD Force Erase` uklanja nepoznatu lozinku, ali trajno briše sve podatke na kartici.
+- Nakon prvog spremanja lozinka se pohranjuje u `/ext/apps_data/sdspi/pwd.txt`, gdje se može urediti izvana radi korištenja znakova nedostupnih na tipkovnici Flippera.
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

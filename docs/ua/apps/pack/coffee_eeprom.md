@@ -17,6 +17,8 @@ original: ["https://github.com/wh00hw/Coffee-EEPROM-FAP", "https://github.com/xM
 
 Читання та редагування мікросхем пам’яті EEPROM сумісних еспресо- та кавомашин через GPIO.
 
+![Скриншот Coffee EEPROM на Flipper Zero](/pack/screens/coffee_eeprom.png)
+
 | | |
 |---|---|
 | **Пакет** | Extra Pack |
@@ -28,13 +30,20 @@ original: ["https://github.com/wh00hw/Coffee-EEPROM-FAP", "https://github.com/xM
 
 ## Як користуватися
 
-- Підключіть мікросхему EEPROM кавомашини до I2C-пінів Flipper (`C0` SCL / `C1` SDA).
-- Відкрийте `Apps → GPIO → Programmers → Coffee EEPROM`, щоб зчитувати, редагувати та записувати вміст мікросхеми.
-- Дампи EEPROM у форматі `.bin` зберігаються у `/ext/apps_data/coffee_eeprom/Dump`.
+<p class="ul-pack-manual-src">Коротку інструкцію складено за <a href="https://github.com/wh00hw/Coffee-EEPROM-FAP" target="_blank" rel="noopener">оригінальною документацією</a>.</p>
+
+- Підключіть EEPROM кавомашини до GPIO Flipper: `SDA` → пін 15 (`C1`), `SCL` → пін 16 (`C0`), `VCC` (`3.3V`) → пін 9, `GND` → пін 18, із двома підтягувальними резисторами `4.7kΩ` (`SDA`→`VCC` і `SCL`→`VCC`).
+- Відкрийте `Apps → GPIO → Programmers → Coffee EEPROM`, щоб під час запуску зчитати поточний кредитний баланс.
+- Керування: натисніть `Left` для завантаження `.bin`-дампу зі сховища, `Right` для збереження дампу EEPROM `.bin` у `/ext/apps_data/coffee_eeprom/Dump` та утримуйте `OK` для входу в редактор балансу.
+- У режимі редагування балансу `Left`/`Right` переміщує курсор розряду, а `Up`/`Down` змінює значення (від `0.01` до `655.35`).
 
 ## Як отримати
 
-Попередньо встановлено у збірці Unleashed e. Щоб додати до стандартної збірки або збірки c, завантажте пакет Extra із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у збірці Unleashed <span class="ul-build-tag ul-build-e">e</span>. Щоб додати до **стандартної** збірки або збірки <span class="ul-build-tag ul-build-c">c</span>, завантажте пакет Extra із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

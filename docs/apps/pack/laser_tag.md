@@ -17,6 +17,8 @@ original: ["https://github.com/RocketGod-Git/Flipper-Zero-Laser-Tag", "https://g
 
 Laser Tag game for Flipper Zero.
 
+![Laser Tag screenshot on Flipper Zero](/pack/screens/laser_tag.png)
+
 | | |
 |---|---|
 | **Pack** | Extra Pack |
@@ -29,8 +31,12 @@ Laser Tag game for Flipper Zero.
 
 ## How to use
 
-- Open `Apps → Games → Arcade → Laser Tag` on participating Flipper Zeros (uses IR; supports optional external GPIO hardware on 5V pin 1 / `A7` pin 2).
-- Aim the IR transceiver at opponents and press `OK` to fire; press `Back` to exit.
+<p class="ul-pack-manual-src">Usage notes distilled from the <a href="https://github.com/RocketGod-Git/Flipper-Zero-Laser-Tag" target="_blank" rel="noopener">upstream documentation</a>.</p>
+
+- Open `Apps → Games → Arcade → Laser Tag` on participating Flippers and press `Left`/`Right` to pick Red or Blue team.
+- Aim the IR transceiver at opponents and press `OK` to fire, press `Down` to reload when out of ammo, and press `Back` to exit.
+- Hot-swap an external GPIO IR blaster (e.g., Rabbit Labs Masta-Blasta on `5V` pin 1 / `A7` pin 2) anytime mid-game to switch weapons.
+- Scan `T5577`/`EM4100` RFID ammo power-ups: `13 37 00 FD 0A` (universal), `13 37 A1 FD 0A` (Red), or `13 37 B2 FD 0A` (Blue) — change the last byte to adjust refill amount.
 
 ## Pack notes
 
@@ -38,7 +44,11 @@ Works via IR.
 
 ## How to get it
 
-Preinstalled in the Unleashed e build. To add it to a default or c build, download the Extra pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the Unleashed <span class="ul-build-tag ul-build-e">e</span> build. To add it to a **default** or <span class="ul-build-tag ul-build-c">c</span> build, download the Extra pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

@@ -17,6 +17,8 @@ original: ["https://github.com/vazgen3201/flipper-subghz-editor", "https://githu
 
 Sub-GHz Editor: Edit frequency presets, custom frequencies, and key codes in saved Sub-GHz files.
 
+![Sub-GHz Editor screenshot on Flipper Zero](/pack/screens/subghz_editor.png)
+
 | | |
 |---|---|
 | **Pack** | Extra Pack |
@@ -29,9 +31,12 @@ Sub-GHz Editor: Edit frequency presets, custom frequencies, and key codes in sav
 
 ## How to use
 
-- Open `Apps → Sub-GHz → Files → Sub-GHz Editor` and pick `Open .sub File` to load a saved capture from `/ext/subghz`.
-- Review `Proto:` and edit `Freq:` (preset or custom frequency) or the hex `Key:` code.
-- Choose `Save (Overwrite)` to modify the `.sub` file in place or `Save As Copy` to keep the original intact.
+<p class="ul-pack-manual-src">Usage notes distilled from the <a href="https://github.com/vazgen3201/flipper-subghz-editor" target="_blank" rel="noopener">upstream documentation</a>.</p>
+
+- Open `Apps → Sub-GHz → Files → Sub-GHz Editor` and choose `Open .sub File` from `/ext/subghz` (or open a `.sub` directly via File Manager).
+- Inspect `Proto:`, cycle standard frequency presets (`315`–`915 MHz`), or enter a custom Hz/MHz value validated for CC1101 bands (`300–348`, `387–464`, `779–928 MHz`).
+- Edit the hexadecimal `Key:` payload on-device with live hex validation.
+- Select `Save (Overwrite)` to update the file in place or `Save As Copy` to write a separate `_edit.sub` backup.
 
 ## Pack notes
 
@@ -39,7 +44,11 @@ Edit frequency preset, custom frequency and hex key code of saved .sub files, ov
 
 ## How to get it
 
-Preinstalled in the Unleashed e build. To add it to a default or c build, download the Extra pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the Unleashed <span class="ul-build-tag ul-build-e">e</span> build. To add it to a **default** or <span class="ul-build-tag ul-build-c">c</span> build, download the Extra pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

@@ -28,13 +28,20 @@ Boîte à outils de diagnostic et d'analyse de bus CAN pour modules externes MCP
 
 ## Utilisation
 
-- Connectez un module externe MCP2515/CAN à l'UART du Flipper (`TX` 13 / `RX` 14) et au 5V (broche 1) selon besoin.
-- Ouvrez `Apps → GPIO → CAN Commander` pour configurer les paramètres et filtres `CAN0`/`CAN1`, surveiller le trafic ou injecter des octets personnalisés.
-- Gérez les profils `.cfg`, configurations DBC et ensembles de slots dans `/ext/apps_data/can_commander/`.
+<p class="ul-pack-manual-src">Instructions résumées depuis la <a href="https://github.com/MatthewKuKanich/CAN_Commander" target="_blank" rel="noopener">documentation officielle du dépôt</a>.</p>
+
+- Connectez une carte ESP32 CAN Commander (Rabbit Labs double bus, ou montage DIY ESP32-S3 + `SN65HVD230` pour `CAN0` et `MCP2517FD`/`MCP2518FD`/`MCP2515` en option pour `CAN1`) via UART (`TX` 13 / `RX` 14) et `5V` (broche 1).
+- Ouvrez `Apps → GPIO → CAN Commander` pour configurer les bus `CAN0`/`CAN1` et les filtres, afficher les tableaux de bord en direct, envoyer des requêtes OBD-II ou rejouer/injecter des trames CAN (un seul outil actif à la fois).
+- Stockez les réglages `.cfg`, profils de décodage DBC (`.dbcprof`) et profils Smart Injection (`.injprof`) dans `/ext/apps_data/can_commander/`.
+- Le firmware ESP32 expose aussi les mêmes outils via le port série USB ou une CLI TCP Wi-Fi optionnelle (désactivée par défaut).
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed e. Pour l'ajouter à un build par défaut ou c, téléchargez le pack Extra depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed <span class="ul-build-tag ul-build-e">e</span>. Pour l'ajouter à un build **par défaut** ou <span class="ul-build-tag ul-build-c">c</span>, téléchargez le pack Extra depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

@@ -17,6 +17,8 @@ original: ["https://github.com/koloideal/FlipJump", "https://github.com/xMasterX
 
 Doodle Jump adaptation for Flipper Zero.
 
+![FlipJump screenshot on Flipper Zero](/pack/screens/flipjump.png)
+
 | | |
 |---|---|
 | **Pack** | Extra Pack |
@@ -29,9 +31,11 @@ Doodle Jump adaptation for Flipper Zero.
 
 ## How to use
 
-- Open `Apps → Games → Arcade → FlipJump`.
-- Use `Left`/`Right` to jump between platforms, dodge enemies, and unlock up to 10 skins; press `Back` to exit.
-- Progress and unlocked skins save to `/ext/apps_data/flipjump/save.txt`.
+<p class="ul-pack-manual-src">Usage notes distilled from the <a href="https://github.com/koloideal/FlipJump" target="_blank" rel="noopener">upstream documentation</a>.</p>
+
+- Open `Apps → Games → Arcade → FlipJump` and hold the Flipper vertically (rotated clockwise).
+- Use `Left`/`Right` to jump across static, moving, and breakable platforms, hit springs, dodge or shoot enemies mid-flight (armored enemies take two hits at high scores), and press `Back` to exit.
+- Collect coins to buy up to 10 skins in the shop; high score, coins, skins, and sound/vibro settings save to `/ext/apps_data/flipjump/save.txt`.
 
 ## Pack notes
 
@@ -39,7 +43,11 @@ Vertical Doodle Jump adaptation with scaling difficulty, enemies, 10 unlockable 
 
 ## How to get it
 
-Preinstalled in the Unleashed e build. To add it to a default or c build, download the Extra pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the Unleashed <span class="ul-build-tag ul-build-e">e</span> build. To add it to a **default** or <span class="ul-build-tag ul-build-c">c</span> build, download the Extra pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

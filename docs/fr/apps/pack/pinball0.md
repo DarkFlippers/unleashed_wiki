@@ -17,6 +17,8 @@ original: ["https://github.com/rdefeo/pinball0", "https://github.com/xMasterX/al
 
 Flipper de table jouable avec batteurs, bumpers et suivi des meilleurs scores.
 
+![Capture d'écran de Pinball0 sur Flipper Zero](/pack/screens/pinball0.png)
+
 | | |
 |---|---|
 | **Pack** | Pack Extra |
@@ -29,13 +31,20 @@ Flipper de table jouable avec batteurs, bumpers et suivi des meilleurs scores.
 
 ## Utilisation
 
-- Ouvrez `Apps → Games → Arcade → Pinball0` pour lancer le flipper de table.
-- Utilisez le D-pad et `OK` pour lancer la bille, actionner les batteurs et toucher les bumpers afin de marquer des points.
-- Battez votre meilleur score au fil des parties et appuyez sur `Back` pour quitter.
+<p class="ul-pack-manual-src">Instructions résumées depuis la <a href="https://github.com/rdefeo/pinball0" target="_blank" rel="noopener">documentation officielle du dépôt</a>.</p>
+
+- Ouvrez `Apps → Games → Arcade → Pinball0` et choisissez une table (les tables JSON par défaut et personnalisées se trouvent dans `/apps_assets/pinball0/tables`).
+- Commandes : `OK` lance la bille, `Left`/`Right` actionnent les batteurs, `Back` revient au menu ou quitte et `Up` secoue la table (1/s max ; une 3e secousse déclenche le tilt et perd la bille si `tilt_detect` est activé).
+- Sélectionnez `SETTINGS` (dernière entrée de la liste de tables) pour activer/désactiver Son, LED, Vibration et mode Debug (`Up`/`Down` naviguent, `OK` bascule ; enregistré dans `/data/.pinball0.conf`).
+- Le menu se ferme automatiquement après ~2 minutes d'inactivité pour économiser la batterie.
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed e. Pour l'ajouter à un build par défaut ou c, téléchargez le pack Extra depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed <span class="ul-build-tag ul-build-e">e</span>. Pour l'ajouter à un build **par défaut** ou <span class="ul-build-tag ul-build-c">c</span>, téléchargez le pack Extra depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

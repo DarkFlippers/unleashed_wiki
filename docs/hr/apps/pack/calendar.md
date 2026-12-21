@@ -17,6 +17,8 @@ original: ["https://github.com/bolknote/Flipper-Zero-Hangman-Game", "https://git
 
 Jednostavan mjesečni kalendar na Flipper Zero koji koristi ugrađeni sat stvarnog vremena (RTC).
 
+![Snimka zaslona aplikacije Calendar na Flipper Zero](/pack/screens/calendar.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Extra |
@@ -32,7 +34,11 @@ Jednostavan mjesečni kalendar na Flipper Zero koji koristi ugrađeni sat stvarn
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

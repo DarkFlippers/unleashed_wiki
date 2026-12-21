@@ -17,6 +17,8 @@ original: ["https://github.com/zacharyweiss/magspoof_flipper", "https://github.c
 
 Беспроводная эмуляция передачи данных магнитной полосы.
 
+![Скриншот MagSpoof на Flipper Zero](/pack/screens/magspoof.png)
+
 | | |
 |---|---|
 | **Пак** | Extra-пак |
@@ -27,9 +29,12 @@ original: ["https://github.com/zacharyweiss/magspoof_flipper", "https://github.c
 
 ## Как пользоваться
 
-- Подключите катушку/драйвер MagSpoof (или считыватель) к настраиваемым контактам GPIO Flipper и при необходимости к 5V (контакт 1).
-- Поместите файлы дорожек магнитных карт в `/ext/mag` или `/ext/magspoof`, затем откройте `Apps → GPIO → MagSpoof`.
-- Настройте `Input pin`, `Output pin`, `TX via`, `Clock`, `Track`, `Reverse`, `Repeat` и `Interpacket`, затем выберите `Emulate`.
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/zacharyweiss/magspoof_flipper" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
+- Подключите плату передатчика MagSpoof с H-мостом и катушкой (например, Multi Pass, flipspoof, Electronic Cats Magspoof; только эмуляция, без чтения) к контактам GPIO `A7`, `A6`, `A4` (переназначаются) и `5V` (контакт 1) при необходимости.
+- При первом запуске создаётся `/ext/apps_data/magspoof/` с примерами шаблонов `.mag` (также читает `/ext/mag` и `/ext/magspoof`); откройте `Apps → GPIO → MagSpoof`.
+- Настройте `Input pin`, `Output pin`, `TX via` (GPIO или экспериментальные встроенные RFID/NFC/RF/Piezo), `Clock`, `Track`, `Reverse`, `Repeat` и `Interpacket`, затем выберите `Emulate`.
+- Поднесите угол катушки непосредственно к считывающей головке ридера и подбирайте угол/глубину при работе с экранированными считывателями.
 
 ## Заметки пака
 
@@ -37,7 +42,11 @@ original: ["https://github.com/zacharyweiss/magspoof_flipper", "https://github.c
 
 ## Как установить
 
-Предустановлено в сборке Unleashed e. Чтобы добавить в стандартную сборку или сборку c, скачайте Extra-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в сборке Unleashed <span class="ul-build-tag ul-build-e">e</span>. Чтобы добавить в **стандартную** сборку или сборку <span class="ul-build-tag ul-build-c">c</span>, скачайте Extra-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

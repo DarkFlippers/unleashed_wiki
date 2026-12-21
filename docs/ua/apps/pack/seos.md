@@ -17,6 +17,8 @@ original: ["https://github.com/bettse/seos_compatible", "https://github.com/xMas
 
 Сумісний із Seos зчитувач/емулятор.
 
+![Скриншот Seos Compatible на Flipper Zero](/pack/screens/seos.png)
+
 | | |
 |---|---|
 | **Пакет** | Extra Pack |
@@ -29,13 +31,21 @@ original: ["https://github.com/bettse/seos_compatible", "https://github.com/xMas
 
 ## Як користуватися
 
+<p class="ul-pack-manual-src">Коротку інструкцію складено за <a href="https://github.com/bettse/seos_compatible" target="_blank" rel="noopener">оригінальною документацією</a>.</p>
+
 - Відкрийте `Apps → NFC → Access → Seos Compatible` і виберіть `Read NFC`, `Start BLE Reader`, `Saved` або `Saved (Seader)`.
-- Запускайте `NFC Emulate`, `BLE Emulate Central`, `BLE Emulate Peripheral`, `Write` або `Inspect` для завантажених облікових даних.
-- Для зовнішнього обладнання підключіть `UART (TX 13 / RX 14)` або `LPUART (C0 / C1)` із `5V GPIO (pin 1)`; `.txt`-файли Seader завантажуються з `/ext/apps_data/seader`.
+- Запускайте `NFC Emulate`, `BLE Emulate Central`, `BLE Emulate Peripheral`, `Write` або `Inspect` для завантаженого облікового запису.
+- Типово використовує нульові ключі (`00`) і ADF OID `030107090000000000`; покладіть `keys.txt` у `/ext/apps_data/seos/` для автозавантаження власних ключів.
+- Додавайте додаткові набори `*_keys.txt` у `/ext/apps_data/seos/` і вибирайте їх через Key Switcher; файли Seader `.txt` завантажуються з `/ext/apps_data/seader`.
+- Для зовнішнього обладнання підключіть `UART` (`TX` пін 13 / `RX` пін 14) або `LPUART` (`C0` / `C1`) із живленням `5V` GPIO (`pin 1`).
 
 ## Як отримати
 
-Попередньо встановлено у збірці Unleashed e. Щоб додати до стандартної збірки або збірки c, завантажте пакет Extra із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у збірці Unleashed <span class="ul-build-tag ul-build-e">e</span>. Щоб додати до **стандартної** збірки або збірки <span class="ul-build-tag ul-build-c">c</span>, завантажте пакет Extra із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

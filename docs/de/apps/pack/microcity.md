@@ -17,6 +17,8 @@ original: ["https://github.com/apfxtech/FlipperMicroCity.git", "https://github.c
 
 Städtebau-Simulation, portiert vom Arduboy.
 
+![MicroCity-Screenshot auf dem Flipper Zero](/pack/screens/microcity.png)
+
 | | |
 |---|---|
 | **Pack** | Extra-Pack |
@@ -29,13 +31,20 @@ Städtebau-Simulation, portiert vom Arduboy.
 
 ## Verwendung
 
-- Öffne `Apps → Games → Simulation → MicroCity`.
-- Platziere Zonen, baue Infrastruktur und verwalte deine Stadt mit Steuerkreuz und `OK`; drücke `Back` zum Beenden.
-- Der Stadtfortschritt wird in `/ext/apps_data/microcity/eeprom.bin` gespeichert.
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/apfxtech/FlipperMicroCity.git" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Öffne `Apps → Games → Simulation → MicroCity`, um auf einer scrollbaren 48×48-Kachelkarte mit 10.000 $ Startkapital zu bauen.
+- Weise mit Steuerkreuz und `OK` Wohn-, Gewerbe- und Industriegebiete aus, verlege Straßen und Stromleitungen und platziere Polizei, Feuerwehr, Parks, Stadien und Kraftwerke.
+- Balanciere Steuern, Budget, Stromversorgung, Umweltverschmutzung, Kriminalität und sich ausbreitende Brände für Bevölkerungswachstum; drücke `Back` zum Beenden.
+- Der Stadtfortschritt wird automatisch in `/ext/apps_data/microcity/eeprom.bin` gespeichert.
 
 ## Bezug & Installation
 
-Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder <span class="ul-build-tag ul-build-c">c</span>-Build hinzuzufügen, das Extra-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

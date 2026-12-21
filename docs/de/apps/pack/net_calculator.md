@@ -17,6 +17,8 @@ original: ["https://www.wolfror.com/products/netcalculator-for-flipper-zero", "h
 
 Offline-Subnetzrechner für IPv4-VLSM.
 
+![Net Calculator-Screenshot auf dem Flipper Zero](/pack/screens/net_calculator.png)
+
 | | |
 |---|---|
 | **Pack** | Extra-Pack |
@@ -28,8 +30,12 @@ Offline-Subnetzrechner für IPv4-VLSM.
 
 ## Verwendung
 
-- Öffne `Apps → Tools → Net Calculator` und lege mit `Add host request` die benötigte Host-Anzahl je Subnetz fest.
-- Wähle `Calculate`, um IPv4-VLSM-Subnetze zu berechnen, oder `Reset`, um alle Einträge zu löschen.
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/WolfRorDev/Net-Calculator-for-Flipper-Zero" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Öffne `Apps → Tools → Net Calculator` und lege die übergeordnete Netzwerk-`IP` (4 Dezimaloktette, automatisch auf Netzadresse normalisiert) und `Prefix` (`/8` bis `/30`) fest.
+- Wähle `Add host request`, um bis zu 16 Subnetz-Hostanzahlen hinzuzufügen (automatisch absteigend sortiert mit Überlauferkennung).
+- Öffne `Requests` (`Up`/`Down` zum Auswählen, `OK` zum Entfernen), um die Liste zu bearbeiten, oder lösche mit `Reset` alle Einträge.
+- Wähle `Calculate`, um offline IPv4-VLSM-Netz-, erste/letzte nutzbare Host- und Broadcast-Adressen zu berechnen.
 
 ## Pack-Hinweise
 
@@ -37,7 +43,11 @@ IP-Subnetz-/Netzwerkrechner.
 
 ## Bezug & Installation
 
-Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder <span class="ul-build-tag ul-build-c">c</span>-Build hinzuzufügen, das Extra-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

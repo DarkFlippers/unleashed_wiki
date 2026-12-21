@@ -17,6 +17,8 @@ original: ["https://github.com/Erbonator3000/flipper-fighter-jet", "https://gith
 
 Arkadna pucačina u kojoj upravljate borbenim zrakoplovom, izbjegavate neprijateljsku vatru i rušite protivnike.
 
+![Snimka zaslona aplikacije Fighter Jet na Flipper Zero](/pack/screens/fighterjet.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Extra |
@@ -28,12 +30,18 @@ Arkadna pucačina u kojoj upravljate borbenim zrakoplovom, izbjegavate neprijate
 
 ## Kako koristiti
 
-- Otvorite `Apps → Games → Arcade → Fighter Jet`.
-- Koristite D-pad za upravljanje borbenim zrakoplovom i izbjegavanje neprijateljske vatre, `OK` za pucanje i `Back` za izlaz.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/Erbonator3000/flipper-fighter-jet" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Otvorite `Apps → Games → Arcade → Fighter Jet` za letenje i gađanje neprijatelja uz čuvanje zdravlja.
+- Kontrole: `Left`/`Right` za skretanje, `Down` za kočenje/usporavanje, `OK` za pucanje i držanje `Back` za izlaz.
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

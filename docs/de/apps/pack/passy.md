@@ -17,6 +17,8 @@ original: ["https://github.com/bettse/passy", "https://github.com/xMasterX/all-t
 
 Liest elektronische Reisepässe und eMRTD-Reisedokumente über NFC mittels BAC-Authentifizierung aus.
 
+![Passport Reader-Screenshot auf dem Flipper Zero](/pack/screens/passy.png)
+
 | | |
 |---|---|
 | **Pack** | Extra-Pack |
@@ -28,12 +30,19 @@ Liest elektronische Reisepässe und eMRTD-Reisedokumente über NFC mittels BAC-A
 
 ## Verwendung
 
-- Öffne `Apps → NFC → Passport Reader` und gib die erforderlichen BAC-Authentifizierungsdaten deines Reisedokuments ein.
-- Halte die Rückseite des Flipper Zero flach auf den elektronischen Reisepass bzw. eMRTD-Chip, um ihn per NFC zu authentifizieren und auszulesen.
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/bettse/passy" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Öffne `Apps → NFC → Passport Reader` und gib die MRZ-BAC-Zugangsdaten des Reisepasses ein: Passnummer, Geburtsdatum und Ablaufdatum.
+- Halte die Rückseite des Flipper Zero flach auf den ePassport-/eMRTD-NFC-Chip, um zu authentifizieren und die Daten auszulesen.
+- Aktiviere den Flipper-`Debug`-Modus, um das versteckte `Advanced`-Menü zum Prüfen zusätzlicher Datengruppen (DGs) freizuschalten.
 
 ## Bezug & Installation
 
-Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder <span class="ul-build-tag ul-build-c">c</span>-Build hinzuzufügen, das Extra-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

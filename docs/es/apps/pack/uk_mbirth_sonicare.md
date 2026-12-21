@@ -17,6 +17,8 @@ original: ["https://git.mbirth.uk/flipper_zero/sonicare", "https://github.com/xM
 
 Lector NFC y reinicio de uso para cabezales de cepillo Philips Sonicare.
 
+![Captura de pantalla de Sonicare Head ID en Flipper Zero](/pack/screens/uk_mbirth_sonicare.png)
+
 | | |
 |---|---|
 | **Paquete** | Paquete Extra |
@@ -33,7 +35,11 @@ Lector NFC y reinicio de uso para cabezales de cepillo Philips Sonicare.
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación e de Unleashed. Para añadirla a una compilación estándar o c, descarga el paquete Extra desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación <span class="ul-build-tag ul-build-e">e</span> de Unleashed. Para añadirla a una compilación **estándar** o <span class="ul-build-tag ul-build-c">c</span>, descarga el paquete Extra desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

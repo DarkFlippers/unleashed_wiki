@@ -17,6 +17,8 @@ original: ["https://github.com/spandox2/droidbeacon", "https://github.com/xMaste
 
 Emuliert BLE-Standort-Beacons aus Galaxy's Edge für Droid-Depot-Droiden.
 
+![Droid Beacon-Screenshot auf dem Flipper Zero](/pack/screens/droidbeacon.png)
+
 | | |
 |---|---|
 | **Pack** | Extra-Pack |
@@ -28,12 +30,20 @@ Emuliert BLE-Standort-Beacons aus Galaxy's Edge für Droid-Depot-Droiden.
 
 ## Verwendung
 
-- Öffne `Apps → Bluetooth → Droid Beacon` und wähle einen Galaxy's-Edge-Standort-Beacon zur Emulation aus.
-- Halte deinen eingeschalteten Droid-Depot-Droiden in der Nähe, um standortspezifische BLE-Reaktionen auszulösen.
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/spandox2/droidbeacon" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Öffne `Apps → Bluetooth → Droid Beacon`, drücke `Next` im Startbildschirm und wähle einen Ort (`Market`, `Droid Depot`, `Resistance`, `Rides`, `Cantina`, `Dok Ondar / Savi's` oder `First Order`).
+- Halte den Flipper nahe an einen eingeschalteten BLE-Droid-Depot-Droiden (R- oder BB-Serie); er reagiert innerhalb weniger Sekunden.
+- Drücke `Stop` oder `Back`, wenn du fertig bist.
+- Nur für den Heimgebrauch – nicht in Disney-Parks verwenden, da Beacons die Droiden anderer Besucher stören können.
 
 ## Bezug & Installation
 
-Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder <span class="ul-build-tag ul-build-c">c</span>-Build hinzuzufügen, das Extra-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

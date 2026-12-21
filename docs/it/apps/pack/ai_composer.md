@@ -17,6 +17,8 @@ original: ["https://github.com/TheProductAgency/flipper-ai-composer", "https://g
 
 Una piccola rete neurale che compone nuove melodie direttamente su Flipper Zero.
 
+![Screenshot di AI Composer su Flipper Zero](/pack/screens/ai_composer.png)
+
 | | |
 |---|---|
 | **Pacchetto** | Pacchetto Extra |
@@ -28,9 +30,12 @@ Una piccola rete neurale che compone nuove melodie direttamente su Flipper Zero.
 
 ## Come usarla
 
-- Apri `Apps → Media → AI Composer` per generare nuove melodie sul dispositivo con la rete neurale.
-- Seleziona o mescola gli otto stili integrati e osserva le note suonare sul piano roll live.
-- Salva le melodie generate come file `.fmf` in `/ext/apps_data/ai_composer`.
+<p class="ul-pack-manual-src">Note d'uso riassunte dalla <a href="https://github.com/TheProductAgency/flipper-ai-composer" target="_blank" rel="noopener">documentazione originale</a>.</p>
+
+- Apri `Apps → Media → AI Composer` per generare melodie originali di 8 battute direttamente sul dispositivo usando speaker, LED e display di Flipper (nessun hardware esterno richiesto).
+- Scegli o miscela in percentuale due tra gli 8 stili (`Chiptune`, `Blues`, `Classical`, `Folk`, `Game`, `Phonk`, `Hip-Hop`, `Jazz`), oltre a 5 livelli di creatività, tonalità fissa/casuale e volume.
+- Osserva la composizione delle note sul piano roll da 128 pixel (1 px per sedicesimo), poi riproduci con la testina in movimento e il lampeggio del LED a ogni battuta.
+- Salva le melodie come file `.fmf` in `/ext/apps_data/ai_composer` per ascoltarle nel Music Player integrato.
 
 ## Note del pacchetto
 
@@ -38,7 +43,11 @@ Piccola rete neurale che compone nuove melodie sul dispositivo: otto stili combi
 
 ## Come ottenerla
 
-Preinstallata nella build e di Unleashed. Per aggiungerla a una build predefinita o c, scarica il pacchetto Extra dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build <span class="ul-build-tag ul-build-e">e</span> di Unleashed. Per aggiungerla a una build **predefinita** o <span class="ul-build-tag ul-build-c">c</span>, scarica il pacchetto Extra dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

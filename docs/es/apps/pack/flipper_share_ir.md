@@ -30,13 +30,19 @@ Transferencia directa de archivos entre Flippers por infrarrojos.
 
 ## Cómo usarla
 
-- En el Flipper receptor, abre `Apps → Infrared → Flipper Share IR` y elige `Receive via IR`.
-- En el Flipper emisor, elige `Send via IR`, selecciona un archivo y pulsa `OK`.
-- Mantén ambas ventanas IR superiores apuntándose entre sí hasta completar la verificación MD5; los archivos recibidos se guardan en `/ext/inbox/`.
+<p class="ul-pack-manual-src">Instrucciones resumidas de la <a href="https://github.com/lomalkin/flipper-zero-apps/blob/-/flipper_share_ir" target="_blank" rel="noopener">documentación original</a>.</p>
+
+- En el Flipper receptor, abre `Apps → Infrared → Flipper Share IR` y elige `Receive via IR`; en el emisor, elige `Send via IR`, selecciona un archivo y pulsa `OK`.
+- Mantén ambas ventanas IR superiores apuntándose entre sí; transfiere en semidúplex a ~130 B/s hasta ~30 m en línea de vista sin interferencias IR ambientales.
+- Usa un protocolo reanudable con temporizaciones pensadas para no activar televisores ni aires acondicionados; los archivos verificados con MD5 se guardan en `/ext/inbox/`.
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación estándar de Unleashed y en la compilación e. Para instalarla por separado, descarga el paquete Base desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación **estándar** de Unleashed y en la compilación <span class="ul-build-tag ul-build-e">e</span>. Para instalarla por separado, descarga el paquete Base desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

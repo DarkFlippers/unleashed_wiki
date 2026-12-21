@@ -17,6 +17,8 @@ original: ["https://github.com/mhasbini/ServoTesterApp/tree/master", "https://gi
 
 Nutzt Pin A7 für die Servo-PWM-Ausgabe.
 
+![Servo Tester 2-Screenshot auf dem Flipper Zero](/pack/screens/servotester2.png)
+
 | | |
 |---|---|
 | **Pack** | Extra-Pack |
@@ -29,12 +31,20 @@ Nutzt Pin A7 für die Servo-PWM-Ausgabe.
 
 ## Verwendung
 
-- Verbinde die Servo-PWM-Signalleitung mit Flipper-Pin `A7` (plus geeignete Servo-Stromversorgung und gemeinsame Masse GND).
-- Öffne `Apps → GPIO → Testers → Servo Tester 2` und nutze die Bildschirmsteuerung zum Bewegen und Testen des Servos.
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/mhasbini/ServoTesterApp/tree/master" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Verbinde den PWM-Signal-Pin des Servos mit Flipper `A7` und die Servo-Stromversorgung über gemeinsames `GND` mit dem Flipper.
+- Öffne `Apps → GPIO → Testers → Servo Tester 2` und wechsle mit `Up`/`Down` zwischen den Modi `Manual`, `Center` und `Sweep`.
+- Im `Manual`-Modus (0°–180°) erhöht `Left` den Winkel um 10° und `Right` verringert ihn um 10°.
+- `Center` fährt den Servo auf 90°; `Sweep` wechselt jede Sekunde zwischen 0° und 180°.
 
 ## Bezug & Installation
 
-Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder <span class="ul-build-tag ul-build-c">c</span>-Build hinzuzufügen, das Extra-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

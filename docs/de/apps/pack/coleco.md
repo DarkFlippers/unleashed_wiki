@@ -17,6 +17,8 @@ original: ["https://github.com/ezod/flipperzero-rc2014-coleco", "https://github.
 
 Schnittstelle zu einem RC2014-ColecoVision-Retrocomputer über den GPIO-Header des Flipper Zero.
 
+![RC2014 ColecoVision-Screenshot auf dem Flipper Zero](/pack/screens/coleco.png)
+
 | | |
 |---|---|
 | **Pack** | Extra-Pack |
@@ -27,12 +29,19 @@ Schnittstelle zu einem RC2014-ColecoVision-Retrocomputer über den GPIO-Header d
 
 ## Verwendung
 
-- Verbinde dein RC2014-ColecoVision-Interface mit der GPIO-Leiste des Flipper Zero (nutzt konfigurierbare GPIO-Pins und 5V an Pin 1).
-- Öffne `Apps → GPIO → RC2014 ColecoVision`, um mit dem angeschlossenen Retro-Computer-Setup zu kommunizieren.
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/ezod/flipperzero-rc2014-coleco" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Erfordert ein RC2014 mit `TMS9918A`-Grafikkarte, `SN76489`-Soundkarte, einem ColecoVision-Controller-Port-RC2014-Modul (8 Datenleitungen + Moduswahl) und einem Flipper-GPIO-Multiplexer-Board.
+- Verbinde das GPIO-Multiplexer-Interface mit der GPIO-Leiste des Flipper Zero (nutzt konfigurierbare GPIO-Pins und `5V` an Pin 1); Standard-ROM-Module mit Paging müssen auf ColecoVision-Portadressen angepasst werden.
+- Öffne `Apps → GPIO → RC2014 ColecoVision`, um den Flipper Zero als ColecoVision-Gamecontroller am RC2014 zu nutzen.
 
 ## Bezug & Installation
 
-Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder <span class="ul-build-tag ul-build-c">c</span>-Build hinzuzufügen, das Extra-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

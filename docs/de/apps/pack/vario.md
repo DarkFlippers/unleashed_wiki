@@ -17,6 +17,8 @@ original: ["https://github.com/xumbax/flipper-vario", "https://github.com/xMaste
 
 Variometer zum Gleitschirmfliegen und Wandern mit einem BME280-Drucksensor.
 
+![[BME280] Vario-Screenshot auf dem Flipper Zero](/pack/screens/vario.png)
+
 | | |
 |---|---|
 | **Pack** | Extra-Pack |
@@ -28,12 +30,20 @@ Variometer zum Gleitschirmfliegen und Wandern mit einem BME280-Drucksensor.
 
 ## Verwendung
 
-- Verbinde einen BME280-Drucksensor über I2C (`C0` SCL, `C1` SDA, `3.3V`, `GND`).
-- Öffne `Apps → GPIO → Sensors → [BME280] Vario`, um Steig-/Sinkrate und Höhe zu verfolgen; Sitzungslogs werden in `/ext/VarioLog.csv` gespeichert.
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/xumbax/flipper-vario" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Verbinde einen BME280 oder BMP280 über I2C (erkennt automatisch `0x76`/`0x77`): `pin 9` (`3.3V`)→`VCC`, `pin 11`→`GND`, `pin 16` (`C0`)→`SCL`, `pin 15` (`C1`)→`SDA`.
+- Öffne `Apps → GPIO → Sensors → [BME280] Vario`, um Höhe, Kalman-gefilterte Steig-/Sinkrate (`±5 m/s`-Balken & ~228-s-Graph), Temperatur und Luftdruck anzuzeigen.
+- Im Hauptbildschirm schaltet `Up` den Ton um (`M` = stumm), `Down` die Dauerbeleuchtung, `OK` öffnet das Menü und `Back` beendet.
+- Korrigiere die Höhe im Menü über `Correct Alt.` (`Up`/`Down` ±10 m, `OK` zum Übernehmen); `/ext/VarioLog.csv` loggt alle 30 s und wird bei jedem Start zurückgesetzt.
 
 ## Bezug & Installation
 
-Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder <span class="ul-build-tag ul-build-c">c</span>-Build hinzuzufügen, das Extra-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

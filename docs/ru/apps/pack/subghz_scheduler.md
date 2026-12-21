@@ -30,9 +30,12 @@ original: ["https://github.com/shalebridge/flipper-subghz-scheduler", "https://g
 
 ## Как пользоваться
 
-- Откройте `Apps → Sub-GHz → Sub-GHz Scheduler` и выберите `New Schedule` (или `Load Schedule` для файлов `.sch` в `/ext/subghz_scheduler`).
-- Выберите файл `.sub` или плейлист `.txt` и задайте интервал `H:M:S` (`Left`/`Right` — поле, `Up`/`Down` — значение, `OK` — сохранить).
-- Настройте тип тайминга (`Relative`/`Precise`), режим (`Normal`/`Immediate`/`One-Shot`), число передач (`x1`–`x6`) и задержку перед запуском.
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/shalebridge/flipper-subghz-scheduler" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
+- Откройте `Apps → Sub-GHz → Sub-GHz Scheduler` и выберите `New Schedule` или `Load Schedule` (файлы `.sch` в `/ext/subghz_scheduler`).
+- Выберите файл `.sub` или плейлист `.txt` и задайте `H:M:S` (`00:00:01`–`99:59:59`): `Left`/`Right` выбирают поле, `Up`/`Down` меняют значение, `OK` сохраняет, `Back` отменяет.
+- Настройте интервал (`Relative` от конца до старта или `Precise` от старта до старта), режим (`Normal`/`Immediate`/`One-Shot`), число передач (`x1`–`x6`), задержку (`0–1000 ms`, шаг `50 ms`) и радиомодуль.
+- Для плейлистов `.txt` задайте `Step` (`All` или `One`) и расписание `Uniform`, `Per Line` (`00:00:00` группирует строки) или ежедневное `Time` (`HH:MM:SS`).
 
 ## Заметки пака
 
@@ -40,7 +43,11 @@ original: ["https://github.com/shalebridge/flipper-subghz-scheduler", "https://g
 
 ## Как установить
 
-Предустановлено в стандартной сборке Unleashed и сборке e. Для отдельной установки скачайте Base-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в **стандартной** сборке Unleashed и сборке <span class="ul-build-tag ul-build-e">e</span>. Для отдельной установки скачайте Base-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

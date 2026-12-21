@@ -17,6 +17,8 @@ original: ["https://github.com/quen0n/unitemp-flipperzero", "https://github.com/
 
 Universelles Auslesetool für Temperatursensoren.
 
+![Temp sensors reader-Screenshot auf dem Flipper Zero](/pack/screens/unitemp.png)
+
 | | |
 |---|---|
 | **Pack** | Base-Pack |
@@ -29,9 +31,12 @@ Universelles Auslesetool für Temperatursensoren.
 
 ## Verwendung
 
-- Verbinde einen unterstützten digitalen Sensor (DHT11/22, DS18B20, BMP280, HTU21x usw.) über I2C, SPI, 1-Wire oder einen konfigurierbaren GPIO-Pin.
-- Öffne `Apps → GPIO → Sensors → Temp sensors reader`, wähle `Add a new sensor`, stelle `Model`, `Name` sowie Pin oder `I2C address` ein und drücke `Save`.
-- Ändere Temperatur- und Druckeinheiten unter `Settings`; Sensordefinitionen werden in `/ext/unitemp/sensors.cfg` gespeichert.
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/quen0n/unitemp-flipperzero" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Verbinde Sensoren mit `3V3` (`pin 9`) & `GND` (`8`/`11`/`18`): Single-/1-Wire-`Data` an GPIO (bevorzugt `pin 17` `1W`); SPI `MOSI` `A7`/`2`, `MISO` `A6`/`3`, `SCK` `B3`/`5`, `CS` GPIO; oder I2C.
+- Öffne `Apps → GPIO → Sensors → Temp sensors reader`, wähle `Add a new sensor`, konfiguriere `Model`, `Name` sowie Pin oder `I2C address` und drücke `Save`.
+- Lies Live-Temperatur, Luftfeuchtigkeit, Druck, CO2, Hitzeindex, Taupunkt und Umweltqualitäts-Indikatoren ab.
+- Wechsle Einheiten (`°C`/`°F`, `mmHg`/`inHg`/`kPa`/`hPa`) unter `Settings`; gespeicherte Sensoren liegen in `/ext/unitemp/sensors.cfg`.
 
 ## Pack-Hinweise
 
@@ -39,7 +44,11 @@ DHT11/22, DS18B20, BMP280, HTU21x und weitere.
 
 ## Bezug & Installation
 
-Im Standard-Build und im e-Build von Unleashed vorinstalliert. Zur separaten Installation das Base-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im **Standard**-Build und im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Zur separaten Installation das Base-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

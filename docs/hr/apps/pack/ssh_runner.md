@@ -29,9 +29,12 @@ Pokreće SSH naredbe i skripte sa SD kartice putem dodatne ploče ESP32-S3 + W55
 
 ## Kako koristiti
 
-- Spojite dodatnu ploču ESP32-S3 + W5500 (LAN/Wi-Fi) putem UART-a (`TX` 13 / `RX` 14).
-- Otvorite `Apps → GPIO → ESP32 → SSH Runner`, postavite `Transport`, `Protocol`, `Auth` i `Host Key` / `Trusted Keys`, zatim odaberite `Connect`.
-- Spremite `.conf` profile poslužitelja i skripte sa SD kartice u `/ext/apps_data/ssh_runner` ili pokrenite `Link Test 1 MiB` za testiranje propusnosti.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/SeanChangX/flipper-ssh-runner" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Spojite ESP32-S3 + W5500 dodatak (ili Waveshare ESP32-S3-ETH) s firmverom SSH Runner putem UART-a (`TX` pin 13 / `RX` pin 14).
+- Otvorite `Apps → GPIO → ESP32 → SSH Runner` i postavite Ethernet ili 2.4 GHz Wi-Fi (`Transport`, DHCP/statički), `Auth` i provjeru `Host Key` (`prompt`/`strict`/`off`).
+- Autentificirajte se lozinkom ili Ed25519/ECDSA/RSA ključevima (generiranim na uređaju ili sa SD kartice) te pokrećite jednokratne naredbe, spremljene naredbe ili skripte sa SD kartice.
+- Pohranite `.conf` profile domaćina i skripte u `/ext/apps_data/ssh_runner` (ili ih uredite putem USB pratećeg alata `sshrunner`); pokrenite `Link Test 1 MiB` za provjeru propusnosti.
 
 ## Napomene paketa
 
@@ -39,7 +42,11 @@ SSH klijent putem LAN-a ili 2,4 GHz Wi-Fi veze preko dodatne ploče ESP32-S3 + W
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

@@ -17,6 +17,8 @@ original: ["https://github.com/mentoster/Flipper-hero", "https://github.com/xMas
 
 Rhythm and reaction arcade game: press the matching directional arrows on beat as they scroll past.
 
+![Flipper Hero screenshot on Flipper Zero](/pack/screens/flipper_hero.png)
+
 | | |
 |---|---|
 | **Pack** | Extra Pack |
@@ -29,13 +31,19 @@ Rhythm and reaction arcade game: press the matching directional arrows on beat a
 
 ## How to use
 
-- Open `Apps → Games → Arcade → Flipper Hero` (custom `.fmf` tracks can be placed in `/ext/apps_data/flipper_hero`).
-- Press the matching D-pad arrows on beat as they scroll past; press `Back` to exit.
-- Scores and config save to `/ext/apps/Games/game_flipper_hero.save` and `game_flipper_hero_config.save`.
+<p class="ul-pack-manual-src">Usage notes distilled from the <a href="https://github.com/mentoster/Flipper-hero" target="_blank" rel="noopener">upstream documentation</a>.</p>
+
+- Open `Apps → Games → Arcade → Flipper Hero` to play a Stratagem Hero-style arrow-code typing game (custom `.fmf` tracks load from `/ext/apps_data/flipper_hero`).
+- Input the displayed D-pad arrow sequences rapidly to rack up points; press `Back` to open the pause and settings menu.
+- Toggle `New Strgms:` in settings to include warbond and mission-specific stratagems, and press `OK` to save; data stores in `/ext/apps/Games/game_flipper_hero.save` and `game_flipper_hero_config.save`.
 
 ## How to get it
 
-Preinstalled in the Unleashed e build. To add it to a default or c build, download the Extra pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the Unleashed <span class="ul-build-tag ul-build-e">e</span> build. To add it to a **default** or <span class="ul-build-tag ul-build-c">c</span> build, download the Extra pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

@@ -17,6 +17,8 @@ original: ["https://github.com/Play2BReal/NFC-Login", "https://github.com/xMaste
 
 Accesso desktop tramite NFC utilizzando USB HID o BLE HID.
 
+![Screenshot di NFC Login su Flipper Zero](/pack/screens/nfc_login.png)
+
 | | |
 |---|---|
 | **Pacchetto** | Pacchetto Extra |
@@ -28,13 +30,20 @@ Accesso desktop tramite NFC utilizzando USB HID o BLE HID.
 
 ## Come usarla
 
-- Collega Flipper Zero al computer via USB HID o BLE HID, poi apri `Apps → NFC → NFC Login`.
-- Usa `Add NFC Card` per registrare un tag, rivedi le voci in `List Cards` e scegli `Start Scan` per autenticarti al passaggio di un tag registrato.
-- Configura il comportamento in `Settings`; i layout tastiera `.kl` si caricano da `/ext/badusb/assets/layouts` e i dati dell'app risiedono in `/ext/apps_data/nfc_login`.
+<p class="ul-pack-manual-src">Note d'uso riassunte dalla <a href="https://github.com/Play2BReal/NFC-Login" target="_blank" rel="noopener">documentazione originale</a>.</p>
+
+- Collega Flipper al computer via USB HID o BLE HID e apri `Apps → NFC → NFC Login` (al primo avvio richiede un passcode opzionale AES-256-CBC legato al secure enclave di Flipper).
+- Scegli `Add NFC Card` (o importa da `.nfc`), assegnale un nome, avvicina il tag e imposta una password; gestisci le voci salvate in `List Cards` (archiviate in `/ext/apps_data/nfc_login`).
+- Seleziona `Start Scan` e avvicina un tag registrato per digitare automaticamente la sua password; premi `Back` per fermare la scansione.
+- In `Settings` cambia modalità USB/BLE, regola ritardi, invio di Enter, layout `.kl` (`/ext/badusb/assets/layouts`) o `Active Scan` (`ON` mantiene il campo attivo; `OFF` richiede di premere `OK` a ogni scansione).
 
 ## Come ottenerla
 
-Preinstallata nella build e di Unleashed. Per aggiungerla a una build predefinita o c, scarica il pacchetto Extra dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build <span class="ul-build-tag ul-build-e">e</span> di Unleashed. Per aggiungerla a una build **predefinita** o <span class="ul-build-tag ul-build-c">c</span>, scarica il pacchetto Extra dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

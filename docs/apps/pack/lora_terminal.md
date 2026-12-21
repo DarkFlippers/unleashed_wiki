@@ -17,6 +17,8 @@ original: ["https://github.com/aafksab/LORA-Term", "https://github.com/xMasterX/
 
 Send and receive messages over an external LoRa UART transceiver module directly from the Flipper Zero.
 
+![LoRA_Terminal screenshot on Flipper Zero](/pack/screens/lora_terminal.png)
+
 | | |
 |---|---|
 | **Pack** | Extra Pack |
@@ -28,12 +30,19 @@ Send and receive messages over an external LoRa UART transceiver module directly
 
 ## How to use
 
-- Connect an external LoRa UART transceiver module to Flipper UART (`TX` 13 / `RX` 14).
-- Open `Apps → GPIO → UART → LoRA_Terminal` to send and receive LoRa text messages on screen.
+<p class="ul-pack-manual-src">Usage notes distilled from the <a href="https://github.com/aafksab/LORA-Term" target="_blank" rel="noopener">upstream documentation</a>.</p>
+
+- Wire your LoRa UART breakout to Flipper GPIO: `TX` (pin 13) → module `RX`, `RX` (pin 14) → module `TX`, and `GND` (pin 8 or 18); avoid powering modules from `3.3V` (pin 9) as it does not support hot-plugging.
+- Open `Apps → GPIO → UART → LoRA_Terminal` to set baud rate, read UART log/command output, and send text or fast commands.
+- Use the custom console keyboard to enter commands; hold keys to access additional symbols.
 
 ## How to get it
 
-Preinstalled in the Unleashed e build. To add it to a default or c build, download the Extra pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the Unleashed <span class="ul-build-tag ul-build-e">e</span> build. To add it to a **default** or <span class="ul-build-tag ul-build-c">c</span> build, download the Extra pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

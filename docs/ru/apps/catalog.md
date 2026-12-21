@@ -1,137 +1,93 @@
 ---
-title: Приложения в комплекте Unleashed
+title: Варианты сборки и встроенные приложения
 order: 10
 original: [https://github.com/DarkFlippers/unleashed-firmware/blob/dev/ReadMe.md, https://github.com/DarkFlippers/unleashed-firmware/blob/dev/CHANGELOG.md, https://github.com/DarkFlippers/unleashed-firmware/tree/dev/applications/main, https://github.com/DarkFlippers/unleashed-firmware/tree/dev/applications/system]
 sources: [unleashed-readme, unleashed-src]
 ---
-# Приложения в комплекте Unleashed
+# Варианты сборки и встроенные приложения
 
-Приложения в установленной Unleashed складываются из трёх слоёв:
+Любая установка Unleashed состоит из **трёх слоёв** приложений:
 
-1. **Системные (встроенные) приложения.** Собираются из репозитория прошивки и ставятся при каждом обновлении
-   прошивки, какую бы сборку вы ни выбрали.
-2. **Пак Base Apps.** Набор приложений сообщества, предустановленный в сборке по умолчанию.
-3. **Пак Extra Apps.** Ещё множество приложений сообщества, предустановлен только в сборке `e`.
-
-Поверх этого можно установить что угодно самостоятельно, см. [Приложения на SD-карте](/ru/apps/sd-card-apps).
+1. **Системные (встроенные) приложения** — часть самой прошивки, ставятся в **каждой** сборке.
+2. **Пак Base (81 приложение)** — отобранные инструменты, датчики и игры сообщества, предустановлены в **стандартной** сборке и сборке <span class="ul-build-tag ul-build-e">e</span>.
+3. **Пак Extra (314 приложений)** — полная коллекция сообщества, предустановлена только в сборке <span class="ul-build-tag ul-build-e">e</span>.
 
 ## Варианты сборки {#build-variants}
 
-Файлы релизов называются `flipper-z-f7-update-(version)(e / c).tgz`:
+Файлы релизов называются `flipper-z-f7-update-(version)(e / c).tgz`. Буква в конце определяет, какие паки предустановлены:
 
-| Часть | Значение |
-|---|---|
-| `flipper-z` | для Flipper Zero |
-| `f7` | аппаратная платформа (hardware target), одинаковая для всех Flipper Zero |
-| `update` | пакет обновления: апдейтер, ассеты (приложения, ИК-библиотеки и т. д.) и сама прошивка |
-| `(version)` | версия прошивки |
-| суффикс | какие паки приложений включены (ниже) |
+| Сборка | Суффикс | Системные | Пак Base (81) | Пак Extra (314) | Кому подходит |
+|---|:---:|:---:|:---:|:---:|---|
+| **Стандартная** | *(нет)* | Да | Да | Нет | Повседневный вариант с основными приложениями |
+| <span class="ul-build-tag ul-build-e">e</span> **Extra** | `e` | Да | Да | Да | Всё предустановлено (все 395 приложений из паков) |
+| <span class="ul-build-tag ul-build-c">c</span> **Clean** | `c` | Да | Нет | Нет | Минимальная установка, если собираете свой набор `.fap` |
 
-| Суффикс | Base Apps | Extra Apps |
-|---|:---:|:---:|
-| нет (` `) | да | нет |
-| `c` | нет | нет |
-| `e` | да | да |
+Проще всего установить или сменить вариант через [Web Installer](/ru/mobile/web-tools) (см. [Установка Unleashed](/ru/start/install)).
 
-- **` ` (без буквы)** — вариант по умолчанию: прошивка, системные приложения и пак Base.
-- **`c`**: только прошивка и системные приложения, без паков. Выбирайте, если хотите собрать свой набор приложений.
-- **`e`**: прошивка, системные приложения, пак Base и пак Extra.
-
-Любой из вариантов рекомендуется ставить через [Web Installer](/ru/mobile/web-tools), см. также
-[Установка Unleashed](/ru/start/install).
-
-::: tip Unleashed
-Встроенные приложения **не входят** в паки Base и Extra. Обновление прошивки записывает их в папку `apps/` на
-SD-карте, поэтому установка пака никогда не перезапишет и не откатит системное приложение.
+::: tip Встроенные приложения защищены
+Системные приложения **не входят** в паки Base и Extra. Обновление Unleashed записывает их на SD-карту отдельно, поэтому установка пака никогда не перезапишет и не откатит встроенное приложение.
 :::
 
-## Системные приложения в главном меню
+## Паки Base и Extra {#base-and-extra-packs}
 
-| Приложение | Что делает | Автор / происхождение |
+Оба пака поддерживаются в [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/tree/dev) и доступны прямо здесь в вики со скриншотами, схемами подключения и инструкциями:
+
+- **[Каталог всех 395 приложений из паков](/ru/apps/pack/)** — фильтр по паку, категории и поиску
+- **[Пак Base (81 приложение)](/ru/apps/pack/?pack=base)** — входит в **стандартную** сборку и сборку <span class="ul-build-tag ul-build-e">e</span>
+- **[Пак Extra (314 приложений)](/ru/apps/pack/?pack=extra)** — входит в сборку <span class="ul-build-tag ul-build-e">e</span>
+
+### Ручная установка или обновление пака
+
+Чтобы добавить пак к **стандартной** сборке или сборке <span class="ul-build-tag ul-build-c">c</span> (или обновить приложения между релизами прошивки):
+
+1. Скачайте `.zip`-архив Base или Extra со [страницы релизов xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest).
+2. Распакуйте и скопируйте папки категорий в `/ext/apps/` на microSD-карте.
+3. Убедитесь, что версия API пака совпадает с версией прошивки (`Current API:` в начале changelog).
+
+## Встроенные системные приложения (во всех сборках)
+
+### Главное меню
+
+Sub-GHz, Archive, Settings и системные сервисы встроены прямо в прошивку. В главном меню также доступны:
+
+| Приложение | Что делает | Происхождение / авторы |
 |---|---|---|
-| GPIO | управление пинами GPIO, мост USB-UART и инструменты 1-Wire/iButton | OFW |
+| GPIO | управление пинами GPIO, мост USB-UART, инструменты 1-Wire/iButton | OFW |
 | iButton | чтение, сохранение и эмуляция ключей Dallas / Cyfral / Metakom | OFW |
 | Infrared | запись, сохранение и отправка ИК-сигналов, универсальные пульты | OFW |
 | NFC | чтение, сохранение, эмуляция и разбор NFC-карт | OFW |
 | 125 kHz RFID | чтение, сохранение, эмуляция и запись LF RFID-меток | OFW |
-| Bad USB | Ducky Script по USB и BadKB по Bluetooth | OFW + BadKB от Willy-JL, ClaraCrazy и контрибьюторов XFW |
-| U2F | токен безопасности FIDO U2F по USB, см. [U2F](/ru/apps/u2f) | OFW |
-| Clock | часы с регулировкой яркости экрана, будильником и простым таймером, см. [Clock](/ru/apps/clock) | @nymda, при участии @Willy-JL, @mishamyte и @xMasterX |
-| Sub-GHz Remote | привязка до 5 сохранённых `.sub`-файлов к кнопкам и их отправка, см. [Sub-GHz Remote](/ru/subghz/remote) | @gid9798 и @xMasterX |
+| Bad USB | DuckyScript по USB и BadKB по Bluetooth | OFW + BadKB (Willy-JL, ClaraCrazy, XFW) |
+| U2F | токен безопасности FIDO U2F по USB ([U2F](/ru/apps/u2f)) | OFW |
+| Clock | настольные часы с яркостью экрана, будильником и таймером ([Clock](/ru/apps/clock)) | @nymda, @Willy-JL, @mishamyte, @xMasterX |
+| Sub-GHz Remote | привязка до 5 сохранённых `.sub`-файлов к кнопкам ([Sub-GHz Remote](/ru/subghz/remote)) | @gid9798, @xMasterX |
 
-Sub-GHz, Archive, Settings и системные сервисы вкомпилированы прямо в бинарник прошивки.
+### Внутри `Main Menu → Apps`
 
-## Системные приложения в папке Apps
-
-Это файлы `.fap` в `Main Menu → Apps`, разложенные по папкам-категориям.
-
-| Приложение | Папка | Что делает | Автор / происхождение |
+| Приложение | Папка | Что делает | Происхождение / авторы |
 |---|---|---|---|
-| MFKey | NFC | восстановление ключей MIFARE Classic из nonce, собранных через Detect Reader, см. [Приложение MFKey](/ru/nfc/mfkey-app) | @noproto |
-| T5577 | RFID | чтение, редактирование и запись блоков T5577, очистка и сброс пароля, перехват пароля, см. [Приложение T5577](/ru/rfid/t5577-app) | @mishamyte |
-| Nice O-Code | Sub-GHz | восстановление установочного кода пульта Nice O-Code и сохранение его в `.sub`, см. [Nice O-Code](/ru/subghz/nice-o-code) | @xMasterX |
-| Security+ PIN | Sub-GHz | поиск PIN-кода клавиатуры в записанном сигнале Security+ 2.0, см. [Security+ PIN](/ru/subghz/secplus-pin) | @xMasterX |
-| Seed Capturer | Sub-GHz | сбор пар Fix + Hop с пультов FAAC SLH, Genius, Erreka и BFT Mitto для офлайн-восстановления Seed, см. [Seed Capturer](/ru/subghz/seed-capturer) | @xMasterX |
-| Remote Analyzer | Sub-GHz | декодирование одного пульта за раз на встроенном CC1101, со встроенным анализатором частот, см. [Remote Analyzer](/ru/subghz/remote-analyzer) | @xMasterX |
-| Sub-GHz RAW Edit | Sub-GHz | открыть RAW-запись `.sub`, найти сигнал, обрезать, склеить и декодировать, см. [RAW-редактор](/ru/subghz/raw-editor) | Lechnio |
-| SIM800 | GPIO | управление GSM-модулем SIM800C/SIM800L: звонки, SMS, телефонная книга, USSD, DTMF, AT-терминал, см. [SIM800](/ru/gpio/sim800) | @xMasterX |
-| FindMy Flipper | Bluetooth | BLE-маячок местоположения для Apple Find My / Google Find My Device и других, см. [FindMy Flipper](/ru/apps/find-my-flipper) | @MatthewKuKanich |
-| USB Keyboard & Mouse | USB | HID-пульт по USB, см. [HID-пульт](/ru/apps/hid-remote) | OFW |
-| Bluetooth Remote | Bluetooth | HID-пульт по Bluetooth, см. [HID-пульт](/ru/apps/hid-remote) | OFW |
-| Snake Game | Games | змейка, см. [Snake](/ru/apps/snake) | OFW |
+| MFKey | NFC | подбор ключей MIFARE Classic по nonce из Detect Reader ([MFKey](/ru/nfc/mfkey-app)) | @noproto |
+| T5577 | RFID | чтение, правка, запись, сброс и перехват паролей T5577 ([T5577](/ru/rfid/t5577-app)) | @mishamyte |
+| Nice O-Code | Sub-GHz | восстановление установочного кода пультов Nice O-Code ([Nice O-Code](/ru/subghz/nice-o-code)) | @xMasterX |
+| Security+ PIN | Sub-GHz | поиск PIN-кода клавиатуры в сигнале Security+ 2.0 ([Security+ PIN](/ru/subghz/secplus-pin)) | @xMasterX |
+| Seed Capturer | Sub-GHz | сбор пар Fix + Hop для офлайн-восстановления Seed ([Seed Capturer](/ru/subghz/seed-capturer)) | @xMasterX |
+| Remote Analyzer | Sub-GHz | декодирование пультов на встроенном CC1101 с анализатором частот ([Remote Analyzer](/ru/subghz/remote-analyzer)) | @xMasterX |
+| Sub-GHz RAW Edit | Sub-GHz | обрезка, склейка и декодирование RAW-записей `.sub` ([RAW-редактор](/ru/subghz/raw-editor)) | Lechnio |
+| SIM800 | GPIO | управление GSM-модулем SIM800C/SIM800L: звонки, SMS, USSD, AT ([SIM800](/ru/gpio/sim800)) | @xMasterX |
+| FindMy Flipper | Bluetooth | BLE-маячок для Apple Find My / Google Find My Device ([FindMy Flipper](/ru/apps/find-my-flipper)) | @MatthewKuKanich |
+| USB Keyboard & Mouse | USB | HID-пульт клавиатуры и мыши по USB ([HID-пульт](/ru/apps/hid-remote)) | OFW |
+| Bluetooth Remote | Bluetooth | HID-пульт клавиатуры и мыши по Bluetooth ([HID-пульт](/ru/apps/hid-remote)) | OFW |
+| Snake Game | Games | классическая Змейка ([Snake](/ru/apps/snake)) | OFW |
 
-Также в прошивке есть **стили главного меню** — небольшие плагины, которые переключаются в
-`Settings → Main Menu → Style` (см. [Настройки главного меню](/ru/start/main-menu-settings) и
-[Стили главного меню](/ru/apps/menu-styles)), и JavaScript-раннер для скриптов `.js` (см. [JavaScript](/ru/dev/js-about)).
+В прошивке также есть **стили главного меню** (`Settings → Main Menu → Style`, см. [Стили главного меню](/ru/apps/menu-styles)) и **JavaScript-раннер** для скриптов `.js` (см. [JavaScript](/ru/dev/js-about)).
 
-::: info Последние изменения
-Начиная со сборки от 20 ноября 2026, Sub-GHz RAW Edit поставляется вместе с прошивкой и больше не входит в пак Extra,
-а SIM800 — новое встроенное приложение (`Apps → GPIO → SIM800`).
-:::
+## Официальный каталог приложений Flipper
 
-## Паки Base и Extra
-
-Приложения сообщества собирает @xMasterX в репозитории
-[xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/tree/dev): там полный список и исходники, а на
-странице [Releases](https://github.com/xMasterX/all-the-plugins/releases/latest) паки Base и Extra лежат отдельными
-загрузками — на случай, если вы хотите добавить пак к сборке `c` или обновить приложения между релизами прошивки.
-
-Чтобы поставить пак вручную: скачайте `.zip` со [страницы релизов](https://github.com/xMasterX/all-the-plugins/releases/latest), распакуйте и скопируйте папки приложений в
-папку `apps` на SD-карте (`/ext/apps/`). Версия API пака должна совпадать с версией прошивки (`Current API:` в
-начале каждого changelog).
-
-Приложения, на которые ссылается ReadMe Unleashed (каждое входит в один из паков):
-
-| Приложение | Где почитать подробнее |
-|---|---|
-| TOTP (Authenticator) | [описание файла конфигурации](https://github.com/akopachov/flipper-zero_authenticator/blob/master/docs/conf-file_description.md) |
-| Barcode Generator | [Barcode Generator](/ru/apps/barcode) |
-| Multi Converter | [Multi Converter](/ru/apps/multi-converter) |
-| WAV Player | [примеры файлов и как конвертировать](https://github.com/UberGuidoZ/Flipper/tree/main/Wav_Player#readme) |
-| Sub-GHz Playlist | [скрипт-генератор](https://github.com/darmiel/flipper-scripts/blob/main/playlist/playlist_creator_by_chunk.py) |
-| Sub-GHz Bruteforcer | [Брутфорс Sub-GHz](/ru/subghz/bruteforce) |
-| LF RFID / iButton Fuzzer | [RFID fuzzer](/ru/rfid/fuzzer), [iButton fuzzer](/ru/ibutton/fuzzer) |
-| Unitemp (датчики температуры) | [как пользоваться и поддерживаемые датчики](https://github.com/quen0n/unitemp-flipperzero#readme) |
-| [NMEA] GPS | [как пользоваться](https://github.com/xMasterX/all-the-plugins/blob/dev/base_pack/gps_nmea_uart/README.md) |
-| i2c Tools | [как пользоваться](https://github.com/xMasterX/all-the-plugins/blob/dev/base_pack/flipper_i2ctools/README.md) |
-| Приложения NRF24 | [NRF24](/ru/gpio/nrf24) |
-| [WiFi] Scanner, [ESP8266] Deauther, [ESP32] WiFi Marauder, [ESP32-CAM] Camera Suite | [ESP32 и Wi-Fi-модули](/ru/gpio/esp32) |
-| ESP flasher | [FAP "ESP flasher"](https://github.com/0xchocolate/flipperzero-esp-flasher) |
-| Sentry Safe | [Sentry Safe](/ru/apps/sentry-safe) |
-
-::: warning
-Состав паков меняется от релиза к релизу. Тег сборки текущих паков указан в начале каждого changelog Unleashed
-(например `Apps: Build tag (20nov2026)`) вместе со ссылкой на последние коммиты приложений.
-:::
-
-## Официальный каталог
-
-Официальный каталог приложений Flipper Zero доступен во [Flipper Lab](https://lab.flipper.net/apps) и в
-[мобильном приложении Flipper](/ru/mobile/mobile-app). Установка из него описана в разделе
-[Приложения на SD-карте](/ru/apps/sd-card-apps).
+Unleashed сохраняет совместимость с официальным API, поэтому приложения также можно ставить напрямую из [Flipper Lab](https://lab.flipper.net/apps) или вкладки **Apps** в [мобильном приложении Flipper](/ru/mobile/mobile-app). Подробнее см. [Приложения на SD-карте](/ru/apps/sd-card-apps).
 
 ## Связанные страницы
 
+- [Каталог пакетов приложений (395 приложений)](/ru/apps/pack/)
 - [Приложения на SD-карте (.fap)](/ru/apps/sd-card-apps)
 - [Проблемы с приложениями](/ru/apps/troubleshoot)
 - [Установка Unleashed](/ru/start/install)

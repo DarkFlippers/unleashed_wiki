@@ -17,6 +17,8 @@ original: ["https://github.com/aaronjamt/saflip", "https://github.com/xMasterX/a
 
 Alat SaFlip za hotelske sustave zaključavanja na Flipper Zero.
 
+![Snimka zaslona aplikacije SaFlip na Flipper Zero](/pack/screens/saflip.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Extra |
@@ -29,13 +31,19 @@ Alat SaFlip za hotelske sustave zaključavanja na Flipper Zero.
 
 ## Kako koristiti
 
-- Otvorite `Apps → NFC → Access → SaFlip` i odaberite `Read Card` za skeniranje kartice ključa, `Create` za izradu nove ili `Saved` za otvaranje `.nfc` datoteke.
-- Koristite `Edit`, `Change UID` ili `Info` za pregled i izmjenu polja, zatim odaberite `Emulate` ili `Write`.
-- Spremite rezultate u `/ext/nfc` pomoću `Save` ili `Save as NFC`.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/aaronjamt/saflip" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Otvorite `Apps → NFC → Access → SaFlip` za rad s MIFARE Classic (MFC) Saflok vjerodajnicama i bravama (`Read Card`, `Create` ili `Saved` `.nfc` datoteke).
+- Pregledajte ili izmijenite Basic Access podatke, promjenjive ključeve, UID (`Edit`, `Change UID`, `Info`) ili čitajte zapise brave/kartice u stvarnom vremenu.
+- Koristite `Emulate`, `Write`, `Save` ili `Save as NFC` (u `/ext/nfc`); napomena: `Write` automatski formatira za prislonjenu karticu (zanemarujući tip kartice iz `Edit`/`Create`), a `Optional Function` za Variable Key nije testiran.
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

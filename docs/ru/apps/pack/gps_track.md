@@ -17,6 +17,8 @@ original: ["https://github.com/xumbax/GPS-Track", "https://github.com/xMasterX/a
 
 GPS NMEA-трекер с отображением пройденного маршрута (breadcrumb navigation).
 
+![Скриншот GPS Track на Flipper Zero](/pack/screens/gps_track.png)
+
 | | |
 |---|---|
 | **Пак** | Extra-пак |
@@ -29,12 +31,20 @@ GPS NMEA-трекер с отображением пройденного мар�
 
 ## Как пользоваться
 
-- Подключите внешний NMEA GPS-приёмник к UART Flipper (`TX` 13 / `RX` 14) и 5V (контакт 1).
-- Откройте `Apps → GPIO → GPS → GPS Track` для просмотра текущих координат GPS и навигации по треку; данные сохраняются в `/ext/apps_data`.
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/xumbax/GPS-Track" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
+- Подключите GPS-модуль NMEA 0183 к GPIO Flipper: `VCC` → контакт `9` (`3.3V`), `GND` → контакт `11`, GPS `TX` → контакт `14` (`RX`) и опционально GPS `RX` → контакт `13` (`TX`).
+- Откройте `Apps → GPIO → GPS → GPS Track` для просмотра координат, скорости, курса, высоты, спутников и местного времени; светодиод мигает красным (нет сигнала), синим (сигнал без фиксации) или зелёным (фиксация).
+- Используйте `Breadcrumbs (CRUMBS)` для автозаписи точек (через 1 мин после фиксации, затем каждые 10 мин / ≥50 м) и возврата назад по стрелке и светодиоду (зелёный <15°, жёлтый/голубой 15–45°, пурпурный/синий 45–90°, красный >90°).
+- Поддерживает измерение площади (до 30 адаптивных вершин в v2.0) или дамп NMEA для диагностики (v1.0); данные сохраняются в `/ext/apps_data`.
 
 ## Как установить
 
-Предустановлено в сборке Unleashed e. Чтобы добавить в стандартную сборку или сборку c, скачайте Extra-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в сборке Unleashed <span class="ul-build-tag ul-build-e">e</span>. Чтобы добавить в **стандартную** сборку или сборку <span class="ul-build-tag ul-build-c">c</span>, скачайте Extra-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

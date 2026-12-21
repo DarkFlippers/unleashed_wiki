@@ -17,6 +17,8 @@ original: ["https://github.com/sukvojte/wch_swio_flasher", "https://github.com/x
 
 Strumento debugger/flasher per microcontrollori WCH CH32V003.
 
+![Screenshot di WHC SWIO Flasher su Flipper Zero](/pack/screens/wch_swio_flasher.png)
+
 | | |
 |---|---|
 | **Pacchetto** | Pacchetto Extra |
@@ -34,7 +36,11 @@ Strumento debugger/flasher per microcontrollori WCH CH32V003.
 
 ## Come ottenerla
 
-Preinstallata nella build e di Unleashed. Per aggiungerla a una build predefinita o c, scarica il pacchetto Extra dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build <span class="ul-build-tag ul-build-e">e</span> di Unleashed. Per aggiungerla a una build **predefinita** o <span class="ul-build-tag ul-build-c">c</span>, scarica il pacchetto Extra dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

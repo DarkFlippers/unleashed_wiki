@@ -17,6 +17,8 @@ original: ["https://github.com/GMMan/flipperzero-tamagotch-p1", "https://github.
 
 Nécessite cette ROM placée dans le dossier `tama_p1` de la carte SD et renommée `rom.bin` pour fonctionner. Modifié pour sauvegarder l'état de la partie par DroomOne ; mode muet et paramètres par Round-Pi.
 
+![Capture d'écran de TAMA P1 sur Flipper Zero](/pack/screens/tama_p1.png)
+
 | | |
 |---|---|
 | **Pack** | Pack Extra |
@@ -28,13 +30,19 @@ Nécessite cette ROM placée dans le dossier `tama_p1` de la carte SD et renomm�
 
 ## Utilisation
 
-- Copiez une ROM P1 compatible dans `/ext/tama_p1/rom.bin` sur la carte SD avant le lancement.
-- Ouvrez `Apps → Games → Simulation → TAMA P1` et utilisez le D-pad et `OK` pour vous occuper de votre animal.
-- Réglez le mode muet et les paramètres dans l'application ; l'état est sauvegardé dans `/ext/tama_p1/save.bin`.
+<p class="ul-pack-manual-src">Instructions résumées depuis la <a href="https://github.com/GMMan/flipperzero-tamagotch-p1" target="_blank" rel="noopener">documentation officielle du dépôt</a>.</p>
+
+- Placez une ROM Tamagotchi P1 compatible dans `/ext/tama_p1/rom.bin` sur la carte SD avant le lancement.
+- Ouvrez `Apps → Games → Simulation → TAMA P1` et contrôlez l'animal avec `Left` (A), `OK` (B) et `Right` (C).
+- Maintenez `Back` pour quitter ; réglez le mode muet et les paramètres dans l'application (l'état est sauvegardé dans `/ext/tama_p1/save.bin`).
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed e. Pour l'ajouter à un build par défaut ou c, téléchargez le pack Extra depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed <span class="ul-build-tag ul-build-e">e</span>. Pour l'ajouter à un build **par défaut** ou <span class="ul-build-tag ul-build-c">c</span>, téléchargez le pack Extra depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

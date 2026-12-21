@@ -17,6 +17,8 @@ original: ["https://github.com/i12bp8/TagTinker", "https://github.com/xMasterX/a
 
 Учебный инструмент для исследования электронных ценников (ESL) на собственном оборудовании.
 
+![Скриншот TagTinker на Flipper Zero](/pack/screens/tagtinker.png)
+
 | | |
 |---|---|
 | **Пак** | Extra-пак |
@@ -28,14 +30,21 @@ original: ["https://github.com/i12bp8/TagTinker", "https://github.com/xMasterX/a
 
 ## Как пользоваться
 
-- Откройте `Apps → Infrared → TagTinker` для экспериментов с ИК-командами на собственных электронных ценниках (ESL).
-- Выберите `Change Page` или `Diagnostic Page`, задайте `Page`, `Duration`/`Forever` и `Repeats`, затем выберите `>> Transmit <<`.
-- Настройте `Width`, `Height` и `Color` и нажмите `>> Save <<`; файлы приложения хранятся в `/ext/apps_data/tagtinker`.
-- При желании подключите UART-модуль на `TX` (контакт 13) / `RX` (контакт 14).
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/i12bp8/TagTinker" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
+- Откройте `Apps → Infrared → TagTinker` для отправки ИК-команд (`Change Page`, `Diagnostic Page`) или изображений `.bmp` с дизерингом (подготовленных через веб-инструмент) на ваши ИК-ценники ESL.
+- Задайте `Page`, `Duration`/`Forever` и `Repeats`, затем выберите `>> Transmit <<`; настройте `Width`, `Height` и `Color` (`>> Save <<`, хранится в `/ext/apps_data/tagtinker`).
+- Работают только инфракрасные ESL, соответствующие цифрам 13–16 в 17-значном штрихкоде (радиометки 2.4 ГГц вроде VUSION/Hanshow не поддерживаются; `+ Scan NFC` не отличает ИК от RF).
+- Внимание: многие ИК-ценники хранят прошивку и адрес в энергозависимой ОЗУ — извлечение или разряд батарейки может навсегда стереть ценник.
+- При желании подключите UART-компаньон к `TX` (`pin 13`) / `RX` (`pin 14`).
 
 ## Как установить
 
-Предустановлено в сборке Unleashed e. Чтобы добавить в стандартную сборку или сборку c, скачайте Extra-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в сборке Unleashed <span class="ul-build-tag ul-build-e">e</span>. Чтобы добавить в **стандартную** сборку или сборку <span class="ul-build-tag ul-build-c">c</span>, скачайте Extra-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

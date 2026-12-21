@@ -31,13 +31,20 @@ Gioco Snake avanzato (remake dello Snake originale).
 
 ## Come usarla
 
-- Apri `Apps → Games → Arcade → Snake 2.0` e guida il serpente verso le mele con il D-pad.
-- Tieni premuta una freccia direzionale per accelerare, metti in pausa quando serve e controlla la barra di completamento.
-- I salvataggi sono memorizzati in `/ext/apps_data/snake20/snake2.save`.
+<p class="ul-pack-manual-src">Note d'uso riassunte dalla <a href="https://github.com/Willzvul/Snake_2.0" target="_blank" rel="noopener">documentazione originale</a>.</p>
+
+- Apri `Apps → Games → Arcade → Snake 2.0` e guida il serpente con il D-pad per raccogliere le mele monitorando timer e barra di avanzamento `%`.
+- Tieni premuta la direzione di marcia per accelerare, tieni la freccia opposta per frenare oppure metti in pausa durante la partita.
+- Attiva la modalità Endless per continuare a giocare anche dopo aver urtato la coda o il bordo.
+- I progressi si salvano automaticamente all'uscita e riprendono all'avvio tramite `/ext/apps_data/snake20/snake2.save`.
 
 ## Come ottenerla
 
-Preinstallata nella build e di Unleashed. Per aggiungerla a una build predefinita o c, scarica il pacchetto Extra dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build <span class="ul-build-tag ul-build-e">e</span> di Unleashed. Per aggiungerla a una build **predefinita** o <span class="ul-build-tag ul-build-c">c</span>, scarica il pacchetto Extra dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

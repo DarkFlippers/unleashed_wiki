@@ -17,6 +17,8 @@ original: ["https://github.com/apfxtech/FlipperATM", "https://github.com/xMaster
 
 Музичний плеєр ATM із гри Arduventure.
 
+![Скриншот ATM player на Flipper Zero](/pack/screens/atm.png)
+
 | | |
 |---|---|
 | **Пакет** | Extra Pack |
@@ -29,12 +31,20 @@ original: ["https://github.com/apfxtech/FlipperATM", "https://github.com/xMaster
 
 ## Як користуватися
 
-- Відкрийте `Apps → Media → Players → ATM player`, щоб відтворювати чиптюн-музику ATM з Arduventure.
-- Керуйте відтворенням за допомогою хрестовини й `OK`, а для виходу натисніть `Back`.
+<p class="ul-pack-manual-src">Коротку інструкцію складено за <a href="https://github.com/apfxtech/FlipperATM" target="_blank" rel="noopener">оригінальною документацією</a>.</p>
+
+- Відкрийте `Apps → Media → Players → ATM player`, щоб відтворювати 4-канальні чиптюн-треки ATMsynth.
+- Розмістіть текстові файли треків `.atm` (DSL) у `/ext/apps_assets/ATM/`; плеєр компілює їх у байткод ATM під час завантаження.
+- Синтаксис треку використовує `ATM1`, необов'язковий `NAME`, `ENTRY a b c d`, `TRACK ... ENDTRACK` і `END` (із коментарями `#`, `NOTE 0..63`, `DELAY`, циклами, темпом/гучністю/вібрато та сирими байтами `DB`).
+- Керуйте відтворенням за допомогою хрестовини й `OK` та натисніть `Back` для виходу.
 
 ## Як отримати
 
-Попередньо встановлено у збірці Unleashed e. Щоб додати до стандартної збірки або збірки c, завантажте пакет Extra із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у збірці Unleashed <span class="ul-build-tag ul-build-e">e</span>. Щоб додати до **стандартної** збірки або збірки <span class="ul-build-tag ul-build-c">c</span>, завантажте пакет Extra із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

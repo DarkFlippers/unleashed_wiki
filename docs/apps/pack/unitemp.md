@@ -17,6 +17,8 @@ original: ["https://github.com/quen0n/unitemp-flipperzero", "https://github.com/
 
 Universal temperature sensors reader.
 
+![Temp sensors reader screenshot on Flipper Zero](/pack/screens/unitemp.png)
+
 | | |
 |---|---|
 | **Pack** | Base Pack |
@@ -29,9 +31,12 @@ Universal temperature sensors reader.
 
 ## How to use
 
-- Connect a supported digital sensor (DHT11/22, DS18B20, BMP280, HTU21x, etc.) via I2C, SPI, 1-Wire, or a configurable GPIO pin.
-- Open `Apps → GPIO → Sensors → Temp sensors reader`, pick `Add a new sensor`, set `Model`, `Name`, and pin or `I2C address`, then `Save`.
-- Change temperature and pressure units in `Settings`; sensor definitions are saved to `/ext/unitemp/sensors.cfg`.
+<p class="ul-pack-manual-src">Usage notes distilled from the <a href="https://github.com/quen0n/unitemp-flipperzero" target="_blank" rel="noopener">upstream documentation</a>.</p>
+
+- Wire sensors to `3V3` (`pin 9`) & `GND` (`8`/`11`/`18`): Single/1-Wire `Data` to GPIO (`pin 17` `1W` preferred); SPI `MOSI` `A7`/`2`, `MISO` `A6`/`3`, `SCK` `B3`/`5`, `CS` GPIO; or I2C.
+- Open `Apps → GPIO → Sensors → Temp sensors reader`, choose `Add a new sensor`, configure `Model`, `Name`, and pin or `I2C address`, then `Save`.
+- Read live temperature, humidity, pressure, CO2, heat index, dew point, and environmental quality indicators.
+- Switch units (`°C`/`°F`, `mmHg`/`inHg`/`kPa`/`hPa`) in `Settings`; saved sensors are stored in `/ext/unitemp/sensors.cfg`.
 
 ## Pack notes
 
@@ -39,7 +44,11 @@ DHT11/22, DS18B20, BMP280, HTU21x and more.
 
 ## How to get it
 
-Preinstalled in the default Unleashed build and the e build. To install separately, download the Base pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the **default** Unleashed build and the <span class="ul-build-tag ul-build-e">e</span> build. To install separately, download the Base pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

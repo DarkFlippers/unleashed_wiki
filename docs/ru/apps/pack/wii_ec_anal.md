@@ -17,6 +17,8 @@ original: ["https://github.com/csBlueChip/FlipperZero_WiiEC", "https://github.co
 
 Приложение для тестирования контроллеров расширения Wii (Wii Extension Controllers).
 
+![Скриншот Wii EC Analyser на Flipper Zero](/pack/screens/wii_ec_anal.png)
+
 | | |
 |---|---|
 | **Пак** | Extra-пак |
@@ -29,12 +31,20 @@ original: ["https://github.com/csBlueChip/FlipperZero_WiiEC", "https://github.co
 
 ## Как пользоваться
 
-- Подключите адаптер контроллера Wii Extension Controller к разъёму GPIO Flipper Zero.
-- Откройте `Apps → GPIO → Testers → Wii EC Analyser`, чтобы просматривать показания кнопок, джойстика и датчиков в реальном времени.
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/csBlueChip/FlipperZero_WiiEC" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
+- Подключите контроллер расширения Wii (через переходник WiiChuck/Nunchucky) к I2C Flipper: `+3V3`→`pin 9`, `SCL`→`C0` (`pin 16`), `SDA`→`C1` (`pin 15`), `GND`→`pin 18`.
+- Внимание: у адаптеров WiiChuck/Nunchucky нет ключа от переполюсовки — дважды проверьте ориентацию контактов перед подключением.
+- Откройте `Apps → GPIO → Testers → Wii EC Analyser` (заставка убирается любой кнопкой или через 3.5 с) для тестирования и калибровки оригинальных Nunchuck и Classic Controller.
+- Работают только контроллеры с поддержкой инициализации без шифрования; на экране ожидания `Left` показывает заставку, `Back` выходит.
 
 ## Как установить
 
-Предустановлено в сборке Unleashed e. Чтобы добавить в стандартную сборку или сборку c, скачайте Extra-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в сборке Unleashed <span class="ul-build-tag ul-build-e">e</span>. Чтобы добавить в **стандартную** сборку или сборку <span class="ul-build-tag ul-build-c">c</span>, скачайте Extra-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

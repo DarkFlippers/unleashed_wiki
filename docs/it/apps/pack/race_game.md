@@ -17,6 +17,8 @@ original: ["https://github.com/mrc19056/flipper-race-game", "https://github.com/
 
 Gioco di corse a 3 corsie con potenziamenti, combo e modalità notturna.
 
+![Screenshot di Race Game su Flipper Zero](/pack/screens/race_game.png)
+
 | | |
 |---|---|
 | **Pacchetto** | Pacchetto Extra |
@@ -28,13 +30,20 @@ Gioco di corse a 3 corsie con potenziamenti, combo e modalità notturna.
 
 ## Come usarla
 
-- Apri `Apps → Games → Arcade → Race Game` per avviare una corsa a 3 corsie.
-- Usa il D-pad e `OK` per cambiare corsia, raccogliere potenziamenti, accumulare combo e affrontare la modalità notturna.
-- I record vengono salvati automaticamente in `/ext/apps_data/race_game/highscore.dat`.
+<p class="ul-pack-manual-src">Note d'uso riassunte dalla <a href="https://github.com/mrc19056/flipper-race-game" target="_blank" rel="noopener">documentazione originale</a>.</p>
+
+- Apri `Apps → Games → Arcade → Race Game` e usa `Up`/`Down` e `OK` nel menu per impostare `SOUND`, `NIGHT` (colori invertiti) e `EASY`/`NORMAL`/`HARD`, poi scegli `START`.
+- Premi `Left`/`Right` per cambiare tra le 3 corsie, schivando moto, berline e camion boss larghi 2 corsie con 3 vite (`Back` mette in pausa in gioco o esce dal menu).
+- Raccogli monete per moltiplicatori combo oltre a scudo (invincibilità), magnete (raccolta automatica monete) e carburante (+1 vita).
+- I punteggi record vengono salvati automaticamente in `/ext/apps_data/race_game/highscore.dat`.
 
 ## Come ottenerla
 
-Preinstallata nella build e di Unleashed. Per aggiungerla a una build predefinita o c, scarica il pacchetto Extra dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build <span class="ul-build-tag ul-build-e">e</span> di Unleashed. Per aggiungerla a una build **predefinita** o <span class="ul-build-tag ul-build-c">c</span>, scarica il pacchetto Extra dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

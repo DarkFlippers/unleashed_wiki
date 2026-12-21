@@ -30,9 +30,12 @@ Ermöglicht die Anzeige verschiedener Barcodes auf dem Display des Flipper Zero.
 
 ## Verwendung
 
-- Öffne `Apps → Tools → Barcode App` und wähle `Create Barcode`, um UPC-A, EAN-8/13, Code 39/128/128C, Codabar oder QR-Codes zu erzeugen.
-- Nutze `Load Barcode` oder `Edit Barcode`, um gespeicherte `.txt`-Barcodedateien in `/ext/apps_data/barcodes` zu öffnen und zu bearbeiten.
-- Schau in `Error Codes Info`, falls ein Barcode die Eingabeprüfung nicht besteht.
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/Kingal1337/flipper-barcode-generator" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Öffne `Apps → Tools → Barcode App` und wähle `Create Barcode` (`Left`/`Right` wählt das Format), `Load Barcode` oder `Edit Barcode` (zum Löschen bis ans Ende des Bearbeitungsformulars scrollen).
+- Unterstützt `UPC-A` (11/12 Ziffern), `EAN-8` (7/8), `EAN-13` (12/13), `Code 39`, `Codabar`, `Code 128` (Set B), `Code 128C` und Version-1-`QR Code` (bis zu 41 Ziffern, 25 alphanumerische oder 17 ASCII-Zeichen).
+- Die Eingabetastaturen beschränken sich auf gültige Formatzeichen; UPC/EAN berechnen Prüfziffern bei kürzerer Länge automatisch, Code 128C ergänzt ungerade Längen und Leerzeichen/Bindestriche werden ignoriert.
+- Gespeicherte `.txt`-Einträge liegen in `/ext/apps_data/barcodes`; schau bei Validierungsfehlern in `Error Codes Info`.
 
 ## Ausführliche Anleitung
 
@@ -40,7 +43,11 @@ Ermöglicht die Anzeige verschiedener Barcodes auf dem Display des Flipper Zero.
 
 ## Bezug & Installation
 
-Im Standard-Build und im e-Build von Unleashed vorinstalliert. Zur separaten Installation das Base-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im **Standard**-Build und im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Zur separaten Installation das Base-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

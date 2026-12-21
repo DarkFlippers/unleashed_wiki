@@ -17,6 +17,8 @@ original: ["https://games.by.rac.so/flipper-zero", "https://github.com/xMasterX/
 
 Ultimate Tic-Tac-Toe: грайте на великому полі, де кожна клітинка сама є полем для хрестиків-нуликів!
 
+![Скриншот Ultimate Tic-Tac-Toe на Flipper Zero](/pack/screens/racso_ultimate_tic_tac_toe.png)
+
 | | |
 |---|---|
 | **Пакет** | Extra Pack |
@@ -35,7 +37,11 @@ Ultimate Tic-Tac-Toe: грайте на великому полі, де кожн
 
 ## Як отримати
 
-Попередньо встановлено у збірці Unleashed e. Щоб додати до стандартної збірки або збірки c, завантажте пакет Extra із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у збірці Unleashed <span class="ul-build-tag ul-build-e">e</span>. Щоб додати до **стандартної** збірки або збірки <span class="ul-build-tag ul-build-c">c</span>, завантажте пакет Extra із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

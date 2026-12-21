@@ -17,6 +17,8 @@ original: ["https://github.com/antitree/nfc_canary", "https://github.com/xMaster
 
 Pasivni detektor NFC očitavanja (skimminga): oglašava alarm kada čitač pokuša očitati uređaj.
 
+![Snimka zaslona aplikacije NFC Canary na Flipper Zero](/pack/screens/nfc_canary.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Extra |
@@ -28,8 +30,12 @@ Pasivni detektor NFC očitavanja (skimminga): oglašava alarm kada čitač poku�
 
 ## Kako koristiti
 
-- Otvorite `Apps → NFC → NFC Canary` i ostavite Flipper Zero na mjestu gdje želite pratiti aktivne NFC čitače.
-- Pričekajte alarm čim vanjski čitač pokuša očitati uređaj; događaji se zapisuju u `/ext/apps_data/nfc_canary/events.csv`.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/antitree/nfc_canary" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Otvorite `Apps → NFC → NFC Canary` za pasivno praćenje aktivnih 13.56 MHz NFC čitača (nikada ne odašilje; pasivne kartice/oznake neće ga aktivirati).
+- Pri pokretanju pritisnite `OK` → `OK` za probu upozorenja, zatim pritisnite `Back` za aktivaciju i držite Flipper u džepu ili torbi.
+- Testirajte detekciju tako da otključan telefon s uključenim NFC-om prislonite na stražnju stranu Flippera.
+- Otkriveni događaji čitača automatski se zapisuju u `/ext/apps_data/nfc_canary/events.csv`.
 
 ## Napomene paketa
 
@@ -37,7 +43,11 @@ Pasivni detektor NFC očitavanja — oglašava alarm kada čitač pokuša očita
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

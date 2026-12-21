@@ -17,6 +17,8 @@ original: ["https://github.com/jamisonderek/flipper-zero-tutorials/tree/main/sub
 
 Prijamnik promjenjivih kodova (verzija 1.5), namijenjen učenju o ranjivostima rolling code sustava.
 
+![Snimka zaslona aplikacije Subghz Rolling Flaws na Flipper Zero](/pack/screens/rolling_flaws.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Base |
@@ -27,13 +29,19 @@ Prijamnik promjenjivih kodova (verzija 1.5), namijenjen učenju o ranjivostima r
 
 ## Kako koristiti
 
-- Otvorite `Apps → Sub-GHz → Subghz Rolling Flaws` i u `Config` postavite `Frequency`, `Protocol`, `Replay attack` i `Window [next]`/`Window [future]`.
-- Odaberite `Sync Remote` za uparivanje testnog daljinskog upravljača, zatim otvorite `Receive Signals` i promatrajte kako simulirani prijemnik reagira na svaki napad.
-- Koristite `Transmit Signal` ili `Reset count to 0` između pojedinih scenarija učenja.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/jamisonderek/flipper-zero-tutorials/tree/main/subghz/apps/rolling-flaws" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Otvorite `Apps → Sub-GHz → Subghz Rolling Flaws` (edukativni simulator promjenjivih kodova) i otvorite `Config` za podešavanje opcija `Frequency`, `Protocol`, `Replay attack`, `Window [next]` i `Window [future]`.
+- Odaberite `Sync Remote` za uparivanje testnog daljinskog upravljača, zatim koristite `Receive Signals` za ispitivanje ranjivosti Replay, Cloning, Window-Next, Future (2 susjedna koda), Rollback, KGB i ENC00 KeeLoq.
+- Koristite `Transmit Signal` ili `Reset count to 0` između scenarija učenja.
 
 ## Kako preuzeti
 
-Predinstalirano u zadanoj Unleashed inačici i e inačici. Za zasebnu instalaciju preuzmite paket Base iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u **zadanoj** Unleashed inačici i <span class="ul-build-tag ul-build-e">e</span> inačici. Za zasebnu instalaciju preuzmite paket Base iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

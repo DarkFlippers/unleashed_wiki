@@ -17,6 +17,8 @@ original: ["https://github.com/Gl1tchub/Flipperzero-SD-SPI", "https://github.com
 
 SD SPI Lock Management.
 
+![SD SPI screenshot on Flipper Zero](/pack/screens/sd_spi_app.png)
+
 | | |
 |---|---|
 | **Pack** | Extra Pack |
@@ -27,13 +29,20 @@ SD SPI Lock Management.
 
 ## How to use
 
-- Connect an external SD card breakout to Flipper SPI (`A7` MOSI, `A6` MISO, `B3` SCK, `A4` CS).
-- Open `Apps → GPIO → SD SPI` and run `SD Init` or `SD Status` to check the attached card.
-- Configure `Password` and run `SD Lock`, `SD Unlock`, or `SD Force Erase`; app data saves in `/ext/apps_data/sdspi`.
+<p class="ul-pack-manual-src">Usage notes distilled from the <a href="https://github.com/Gl1tchub/Flipperzero-SD-SPI" target="_blank" rel="noopener">upstream documentation</a>.</p>
+
+- Wire an external SD breakout to Flipper SPI: `9/3.3V`→`+3.3V`, `8/GND`→`GND`, `2/A7`→MOSI, `3/A6`→MISO, `4/A4`→CS, `5/B3`→SCK.
+- Open `Apps → GPIO → SD SPI` and run `SD Init` whenever connecting a card; verify `R1` shows `NO ERROR` in `SD Status` before running CMD42 commands.
+- Set `Password` and run `SD Lock` or `SD Unlock`; `SD Force Erase` clears an unknown password but permanently erases all card data.
+- After first save, the password is stored in `/ext/apps_data/sdspi/pwd.txt`, which can be edited externally to use characters unavailable on the Flipper keyboard.
 
 ## How to get it
 
-Preinstalled in the Unleashed e build. To add it to a default or c build, download the Extra pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the Unleashed <span class="ul-build-tag ul-build-e">e</span> build. To add it to a **default** or <span class="ul-build-tag ul-build-c">c</span> build, download the Extra pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

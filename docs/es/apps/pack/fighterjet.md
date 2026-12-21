@@ -17,6 +17,8 @@ original: ["https://github.com/Erbonator3000/flipper-fighter-jet", "https://gith
 
 Matamarcianos arcade en el que pilotas un caza, esquivas el fuego enemigo y derribas adversarios.
 
+![Captura de pantalla de Fighter Jet en Flipper Zero](/pack/screens/fighterjet.png)
+
 | | |
 |---|---|
 | **Paquete** | Paquete Extra |
@@ -28,12 +30,18 @@ Matamarcianos arcade en el que pilotas un caza, esquivas el fuego enemigo y derr
 
 ## Cómo usarla
 
-- Abre `Apps → Games → Arcade → Fighter Jet`.
-- Usa la cruceta para pilotar tu caza y esquivar fuego enemigo, `OK` para disparar y `Back` para salir.
+<p class="ul-pack-manual-src">Instrucciones resumidas de la <a href="https://github.com/Erbonator3000/flipper-fighter-jet" target="_blank" rel="noopener">documentación original</a>.</p>
+
+- Abre `Apps → Games → Arcade → Fighter Jet` para volar y disparar a enemigos mientras proteges tu salud.
+- Controles: `Left`/`Right` giran, `Down` frena/reduce velocidad, `OK` dispara y mantén `Back` para salir.
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación e de Unleashed. Para añadirla a una compilación estándar o c, descarga el paquete Extra desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación <span class="ul-build-tag ul-build-e">e</span> de Unleashed. Para añadirla a una compilación **estándar** o <span class="ul-build-tag ul-build-c">c</span>, descarga el paquete Extra desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

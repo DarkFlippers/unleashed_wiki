@@ -17,6 +17,8 @@ original: ["https://github.com/bettse/seos_compatible", "https://github.com/xMas
 
 Čitač i emulator kompatibilan sa sustavom Seos.
 
+![Snimka zaslona aplikacije Seos Compatible na Flipper Zero](/pack/screens/seos.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Extra |
@@ -29,13 +31,21 @@ original: ["https://github.com/bettse/seos_compatible", "https://github.com/xMas
 
 ## Kako koristiti
 
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/bettse/seos_compatible" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
 - Otvorite `Apps → NFC → Access → Seos Compatible` i odaberite `Read NFC`, `Start BLE Reader`, `Saved` ili `Saved (Seader)`.
 - Pokrenite `NFC Emulate`, `BLE Emulate Central`, `BLE Emulate Peripheral`, `Write` ili `Inspect` na učitanoj vjerodajnici.
-- Za vanjski hardver spojite `UART (TX 13 / RX 14)` ili `LPUART (C0 / C1)` s `5V GPIO (pin 1)`; Seader `.txt` datoteke učitavaju se iz `/ext/apps_data/seader`.
+- Zadano koristi nulte ključeve (`00`) i ADF OID `030107090000000000`; postavite `keys.txt` u `/ext/apps_data/seos/` za automatsko učitavanje prilagođenih ključeva.
+- Dodajte dodatne skupove `*_keys.txt` u `/ext/apps_data/seos/` i birajte ih pomoću Key Switchera; Seader `.txt` datoteke učitavaju se iz `/ext/apps_data/seader`.
+- Za vanjski hardver spojite `UART` (`TX` pin 13 / `RX` pin 14) ili `LPUART` (`C0` / `C1`) uz `5V` GPIO (`pin 1`).
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

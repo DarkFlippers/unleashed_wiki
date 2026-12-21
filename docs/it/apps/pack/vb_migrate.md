@@ -17,6 +17,8 @@ original: ["https://github.com/GMMan/flipperzero-vb-migrate", "https://github.co
 
 Semplifica il trasferimento dei personaggi con VB Lab.
 
+![Screenshot di VB Migration Assistant su Flipper Zero](/pack/screens/vb_migrate.png)
+
 | | |
 |---|---|
 | **Pacchetto** | Pacchetto Extra |
@@ -28,12 +30,19 @@ Semplifica il trasferimento dei personaggi con VB Lab.
 
 ## Come usarla
 
-- Apri `Apps → NFC → Gaming → VB Migration Assistant` e scegli `Register Vital Bracelet` per salvare il tuo dispositivo via NFC.
-- Seleziona un profilo `.nfc` salvato tramite `Select Vital Bracelet` e segui le istruzioni per semplificare il trasferimento dei personaggi con VB Lab.
+<p class="ul-pack-manual-src">Note d'uso riassunte dalla <a href="https://github.com/GMMan/flipperzero-vb-migrate" target="_blank" rel="noopener">documentazione originale</a>.</p>
+
+- Prima di registrare, trasferisci qualsiasi personaggio attivo dal tuo Vital Bracelet a VB Lab/Arena affinché lo slot attivo del braccialetto sia vuoto.
+- Apri `Apps → NFC → Gaming → VB Migration Assistant`, scegli `Register Vital Bracelet`, premi `Right` e segui le istruzioni di scansione NFC per salvare un modello.
+- Usa `Select Vital Bracelet` per scegliere un profilo `.nfc` salvato e conservare o trasferire personaggi su Flipper senza ricaricare continuamente le schede Dim/VBM.
 
 ## Come ottenerla
 
-Preinstallata nella build e di Unleashed. Per aggiungerla a una build predefinita o c, scarica il pacchetto Extra dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build <span class="ul-build-tag ul-build-e">e</span> di Unleashed. Per aggiungerla a una build **predefinita** o <span class="ul-build-tag ul-build-c">c</span>, scarica il pacchetto Extra dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

@@ -27,12 +27,20 @@ Implementacija sigurnosnog ključa FIDO2 / WebAuthn za prijavu bez lozinke i dvo
 
 ## Kako koristiti
 
-- Spojite Flipper Zero na računalo putem USB-a, zatim otvorite `Apps → Tools → ZeroFIDO`.
-- Registrirajte se ili prijavite na FIDO2 / WebAuthn stranici i potvrdite prisutnost korisnika na Flipperu Zero kada se to zatraži.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/MinorGlitch/zerofido" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Spojite Flipper Zero putem USB-a (ili prislonite putem NFC-a gdje je podržano) i otvorite `Apps → Tools → ZeroFIDO`.
+- Registrirajte se ili prijavite na FIDO2/WebAuthn ili starijim U2F stranicama i potvrdite upite o prisutnosti korisnika izravno na zaslonu Flippera.
+- Upravljajte opcijom `ClientPIN`, spremljenim vidljivim pristupnim ključevima (pregled detalja ili brisanje), postavkama i resetiranjem uređaja unutar aplikacije.
+- Upozorenje: ZeroFIDO je eksperimentalan — uvijek zadržite rezervne načine prijave za svoje račune.
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

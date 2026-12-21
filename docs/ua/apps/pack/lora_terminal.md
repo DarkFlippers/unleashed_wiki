@@ -17,6 +17,8 @@ original: ["https://github.com/aafksab/LORA-Term", "https://github.com/xMasterX/
 
 Надсилання та отримання повідомлень через зовнішній UART-трансивер LoRa безпосередньо з Flipper Zero.
 
+![Скриншот LoRA_Terminal на Flipper Zero](/pack/screens/lora_terminal.png)
+
 | | |
 |---|---|
 | **Пакет** | Extra Pack |
@@ -28,12 +30,19 @@ original: ["https://github.com/aafksab/LORA-Term", "https://github.com/xMasterX/
 
 ## Як користуватися
 
-- Підключіть зовнішній UART-трансивер LoRa до UART Flipper (`TX` 13 / `RX` 14).
-- Відкрийте `Apps → GPIO → UART → LoRA_Terminal`, щоб надсилати й приймати текстові повідомлення LoRa на екрані.
+<p class="ul-pack-manual-src">Коротку інструкцію складено за <a href="https://github.com/aafksab/LORA-Term" target="_blank" rel="noopener">оригінальною документацією</a>.</p>
+
+- Підключіть UART-модуль LoRa до GPIO Flipper: `TX` (пін 13) → `RX` модуля, `RX` (пін 14) → `TX` модуля і `GND` (пін 8 або 18); уникайте живлення модулів від `3.3V` (пін 9), оскільки він не підтримує гаряче підключення.
+- Відкрийте `Apps → GPIO → UART → LoRA_Terminal`, щоб задати швидкість обміну, читати UART-логи/відповіді команд і надсилати текстові або швидкі команди.
+- Використовуйте спеціальну консольну клавіатуру для введення команд; утримуйте клавіші для доступу до додаткових символів.
 
 ## Як отримати
 
-Попередньо встановлено у збірці Unleashed e. Щоб додати до стандартної збірки або збірки c, завантажте пакет Extra із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у збірці Unleashed <span class="ul-build-tag ul-build-e">e</span>. Щоб додати до **стандартної** збірки або збірки <span class="ul-build-tag ul-build-c">c</span>, завантажте пакет Extra із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

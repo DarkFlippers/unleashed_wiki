@@ -31,13 +31,19 @@ Zen-slagalica za Flipper Zero nastala na GlobalGameJam23 (tema: Korijeni).
 
 ## Kako koristiti
 
-- Otvorite `Apps → Games → Simulation → Roots of Life` za početak opuštajuće slagalice rasta korijenja.
-- Koristite D-pad i `OK` za interakciju s pločicama i rješavanje svake razine vlastitim tempom.
-- Pritisnite `Back` za izlaz.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/Xorboo/root-of-life" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Otvorite `Apps → Games → Simulation → Roots of Life` i pritisnite `OK` za pokretanje opuštajuće slagalice rasta korijenja.
+- Pomičite dijelove korijenja 3×3 pomoću D-pada (`✔️` ili `❌` gore desno pokazuje valjan spoj) i skupljajte rotirajuće kapljice vode za dodatne bodove.
+- Pritisnite `OK` za postavljanje valjanog dijela ili zamjenu dijela koji se ne može postaviti (broj zamjena je ograničen i njihov istek završava igru); pritisnite `Back` za izlaz.
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

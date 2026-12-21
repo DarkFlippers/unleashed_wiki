@@ -17,6 +17,8 @@ original: ["https://github.com/derskythe/flipperzero-shapshup", "https://github.
 
 Pregled RAW datoteka (+ ispravljen izlazak iz aplikacije).
 
+![Snimka zaslona aplikacije ShapShup na Flipper Zero](/pack/screens/shapshup.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Extra |
@@ -28,12 +30,19 @@ Pregled RAW datoteka (+ ispravljen izlazak iz aplikacije).
 
 ## Kako koristiti
 
-- Otvorite `Apps → Sub-GHz → Files → ShapShup` i odaberite RAW `.sub` snimku iz `/ext/subghz`.
-- Pregledajte snimljeni valni oblik signala na zaslonu radi analize impulsa prije odašiljanja ili uređivanja.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/derskythe/flipperzero-shapshup" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Otvorite `Apps → Sub-GHz → Files → ShapShup` i odaberite RAW `.sub` datoteku iz `/ext/subghz` za prikaz razina signala.
+- Koristite `Left`/`Right` za pomicanje unatrag i unaprijed kroz snimljeni valni oblik.
+- Pritisnite `Down` za uvećanje, `Up` za umanjenje, `OK` za odabir druge datoteke i držite `Back` za izlaz.
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

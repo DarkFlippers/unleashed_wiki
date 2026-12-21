@@ -17,6 +17,8 @@ original: ["https://github.com/koloideal/FlipJump", "https://github.com/xMasterX
 
 Адаптация Doodle Jump для Flipper Zero.
 
+![Скриншот FlipJump на Flipper Zero](/pack/screens/flipjump.png)
+
 | | |
 |---|---|
 | **Пак** | Extra-пак |
@@ -29,9 +31,11 @@ original: ["https://github.com/koloideal/FlipJump", "https://github.com/xMasterX
 
 ## Как пользоваться
 
-- Откройте `Apps → Games → Arcade → FlipJump`.
-- Прыгайте по платформам кнопками `Left`/`Right`, избегайте врагов и открывайте до 10 скинов; нажмите `Back` для выхода.
-- Прогресс и открытые скины сохраняются в `/ext/apps_data/flipjump/save.txt`.
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/koloideal/FlipJump" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
+- Откройте `Apps → Games → Arcade → FlipJump` и поверните Flipper вертикально (по часовой стрелке).
+- Управляйте `Left`/`Right`, чтобы прыгать по статичным, движущимся и ломающимся платформам, отталкиваться от пружин, уклоняться от врагов или сбивать их в полёте (бронированные враги на высоких очках требуют двух попаданий); `Back` — выход.
+- Собирайте монеты для покупки до 10 скинов в магазине; рекорд, монеты, скины и настройки звука/вибрации сохраняются в `/ext/apps_data/flipjump/save.txt`.
 
 ## Заметки пака
 
@@ -39,7 +43,11 @@ original: ["https://github.com/koloideal/FlipJump", "https://github.com/xMasterX
 
 ## Как установить
 
-Предустановлено в сборке Unleashed e. Чтобы добавить в стандартную сборку или сборку c, скачайте Extra-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в сборке Unleashed <span class="ul-build-tag ul-build-e">e</span>. Чтобы добавить в **стандартную** сборку или сборку <span class="ul-build-tag ul-build-c">c</span>, скачайте Extra-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

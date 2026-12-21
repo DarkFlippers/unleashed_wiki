@@ -28,9 +28,12 @@ Carte son USB Audio Class 1 : stéréo 16 bits jusqu'à 96 kHz / 24 bits jusqu'�
 
 ## Utilisation
 
-- Ouvrez `Apps → USB → USB I2S Audio` et consultez `Wiring` pour connecter un DAC I2S externe (et une horloge MCLK en option) au connecteur GPIO.
-- Configurez `Clock` et `Settings`, puis branchez le Flipper en USB à un hôte pour diffuser de l'audio en 16 bits/96 kHz ou 24 bits/48 kHz.
-- Surveillez la fréquence active, le volume hôte et l'état muet depuis la vue `Status`.
+<p class="ul-pack-manual-src">Instructions résumées depuis la <a href="https://github.com/xMasterX/flipper_i2s" target="_blank" rel="noopener">documentation officielle du dépôt</a>.</p>
+
+- Câblez un DAC I2S Philips 3,3 V : `pin 5` (`PB3`)→`BCK`, `pin 4` (`PA4`)→`LRCK`/`WS`, `pin 7` (`PC3`)→`DIN`, `pin 9` (`3V3`)→`VCC`, `pin 8`→`GND`.
+- Pour l'horloge `Internal` par défaut (sans MCLK) : câblez `PCM5102A` (`SCK`/`FMT`/`FLT`/`DEMP`→`GND`, `XSMT`→`3V3`) ou `MAX98357A` (`SD`→`VIN`) ; `TDA1541A` nécessite le mode 16 bits et une alimentation externe.
+- Ouvrez `Apps → USB → USB I2S Audio`, configurez `Clock` (`Internal`, sortie MCLK ou oscillateur externe) et `Settings`, puis connectez en USB (UAC1 sans pilote).
+- Diffuse en stéréo 16 bits (`32–96 kHz`) ou 24 bits (`32–48 kHz`) ; vérifiez dans `Status` la fréquence d'échantillonnage, le remplissage tampon, les coupures, le volume/muet hôte et les vu-mètres G/D.
 
 ## Notes du pack
 
@@ -38,7 +41,11 @@ Carte son USB Audio Class 1 vers un DAC I2S sur le connecteur GPIO : stéréo 16
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed par défaut et le build e. Pour l'installer séparément, téléchargez le pack Base depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed **par défaut** et le build <span class="ul-build-tag ul-build-e">e</span>. Pour l'installer séparément, téléchargez le pack Base depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

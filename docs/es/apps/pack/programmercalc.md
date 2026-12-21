@@ -17,6 +17,8 @@ original: ["https://github.com/armixz/Flipper-Zero-Programmer-Calculator", "http
 
 ¡Calculadora para programadores!
 
+![Captura de pantalla de Programmer Calculator en Flipper Zero](/pack/screens/programmercalc.png)
+
 | | |
 |---|---|
 | **Paquete** | Paquete Extra |
@@ -29,12 +31,19 @@ original: ["https://github.com/armixz/Flipper-Zero-Programmer-Calculator", "http
 
 ## Cómo usarla
 
-- Abre `Apps → Tools → Calculators → Programmer Calculator` para realizar cálculos de programación en el Flipper Zero.
-- Introduce operandos y elige operadores en pantalla para evaluar e inspeccionar resultados.
+<p class="ul-pack-manual-src">Instrucciones resumidas de la <a href="https://github.com/armixz/Flipper-Zero-Programmer-Calculator" target="_blank" rel="noopener">documentación original</a>.</p>
+
+- Abre `Apps → Tools → Calculators → Programmer Calculator` para realizar conversiones de base en el dispositivo.
+- Usa el teclado en pantalla para introducir valores y pulsa `MODE` para cambiar entre conversiones `Decimal`, `Binary`, `Hexadecimal` y `Character`.
+- Consulta los resultados convertidos directamente en pantalla y pulsa `Back` para salir.
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación e de Unleashed. Para añadirla a una compilación estándar o c, descarga el paquete Extra desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación <span class="ul-build-tag ul-build-e">e</span> de Unleashed. Para añadirla a una compilación **estándar** o <span class="ul-build-tag ul-build-c">c</span>, descarga el paquete Extra desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

@@ -17,6 +17,8 @@ original: ["https://github.com/Next-Flip/Momentum-Apps/tree/dev/nfc_maker", "htt
 
 Створення NFC-файлів для Bluetooth MAC-адрес, контактів, посилань, e-mail, телефонів, тексту та Wi-Fi.
 
+![Скриншот NFC Maker на Flipper Zero](/pack/screens/nfc_maker.png)
+
 | | |
 |---|---|
 | **Пакет** | Base Pack |
@@ -28,9 +30,12 @@ original: ["https://github.com/Next-Flip/Momentum-Apps/tree/dev/nfc_maker", "htt
 
 ## Як користуватися
 
-- Відкрийте `Apps → NFC → NFC Maker` і виберіть шаблон (`HTTPS Link`, `Plain URL`, `WiFi Login`, `Contact Vcard`, `Bluetooth MAC`, `Text Note` тощо).
-- Заповніть поля (вибравши `Open`, `WPA 2 Personal` або `WPA 2 Enterprise` для Wi-Fi) і збережіть `.nfc`-файл у `/ext/nfc`.
-- Емулюйте або запишіть створений `.nfc`-файл за допомогою стандартного застосунку NFC у Flipper.
+<p class="ul-pack-manual-src">Коротку інструкцію складено за <a href="https://github.com/Next-Flip/Momentum-Apps/tree/dev/nfc_maker" target="_blank" rel="noopener">оригінальною документацією</a>.</p>
+
+- Відкрийте `Apps → NFC → NFC Maker` і виберіть шаблон NDEF (`HTTPS Link`, `Plain URL`, `WiFi Login`, `Contact Vcard`, `Bluetooth MAC`, `Mail Address`, `Text Note` або `Empty`).
+- Виберіть цільовий тип мітки: `NTAG 203/213/215/216`, `NTAG I2C 1K/2K`, `MIFARE Classic 0.3K/1K/4K` або `SLIX`/`SLIX-S`/`SLIX-L`/`SLIX2`.
+- Заповніть поля (`Open`, `WPA 2 Personal` або `WPA 2 Enterprise` для Wi-Fi) і збережіть згенерований файл `.nfc` у `/ext/nfc`.
+- Емулюйте або записуйте збережений файл із `NFC → Saved`; зверніть увагу, що iOS/iPhone не підтримують деякі типи NDEF, як-от `Contact Vcard` і `WiFi Login`.
 
 ## Примітки пакету
 
@@ -38,7 +43,11 @@ original: ["https://github.com/Next-Flip/Momentum-Apps/tree/dev/nfc_maker", "htt
 
 ## Як отримати
 
-Попередньо встановлено у стандартній збірці Unleashed та збірці e. Для окремого встановлення завантажте пакет Base із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у **стандартній** збірці Unleashed та збірці <span class="ul-build-tag ul-build-e">e</span>. Для окремого встановлення завантажте пакет Base із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

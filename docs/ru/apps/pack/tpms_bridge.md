@@ -17,6 +17,8 @@ original: ["https://github.com/VishovVladimir/flipper-zero-tpms", "https://githu
 
 Чтение автомобильных датчиков давления в шинах (TPMS): 39 протоколов, давление, температура и уровень сигнала.
 
+![Скриншот TPMS Bridge на Flipper Zero](/pack/screens/tpms_bridge.png)
+
 | | |
 |---|---|
 | **Пак** | Extra-пак |
@@ -29,8 +31,12 @@ original: ["https://github.com/VishovVladimir/flipper-zero-tpms", "https://githu
 
 ## Как пользоваться
 
-- Откройте `Apps → Sub-GHz → Sensors → TPMS Bridge` для приёма сигналов автомобильных датчиков давления в шинах по 39 поддерживаемым протоколам.
-- Отслеживайте входящие показания давления, температуры и уровня сигнала датчиков.
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/VishovVladimir/flipper-zero-tpms" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
+- Откройте `Apps → Sub-GHz → Sensors → TPMS Bridge`, чтобы одновременно сканировать 39 автомобильных протоколов TPMS через CC1101.
+- Просматривайте обнаруженные датчики с уровнем сигнала на экране и открывайте любую запись для просмотра давления, температуры и подробностей.
+- Декодированные кадры также передаются построчным JSON через USB CLI для построения графиков на ПК и экспорта в CSV.
+- Примечание: у Jeep/Citroen и Schrader 3039/Subaru SMD3MA4 форматы кадров пересекаются, что может искажать масштаб отображаемого давления.
 
 ## Заметки пака
 
@@ -38,7 +44,11 @@ original: ["https://github.com/VishovVladimir/flipper-zero-tpms", "https://githu
 
 ## Как установить
 
-Предустановлено в сборке Unleashed e. Чтобы добавить в стандартную сборку или сборку c, скачайте Extra-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в сборке Unleashed <span class="ul-build-tag ul-build-e">e</span>. Чтобы добавить в **стандартную** сборку или сборку <span class="ul-build-tag ul-build-c">c</span>, скачайте Extra-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

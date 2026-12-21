@@ -17,6 +17,8 @@ original: ["https://github.com/acegoal07/FlipperZero_NFC_Playlist/tree/main", "h
 
 Strumento per scorrere ed emulare in sequenza una lista di carte NFC.
 
+![Screenshot di NFC Playlist su Flipper Zero](/pack/screens/nfc_playlist.png)
+
 | | |
 |---|---|
 | **Pacchetto** | Pacchetto Extra |
@@ -28,13 +30,20 @@ Strumento per scorrere ed emulare in sequenza una lista di carte NFC.
 
 ## Come usarla
 
-- Apri `Apps → NFC → NFC Playlist`, scegli `Create Playlist` o `Edit playlist` e aggiungi dump `.nfc` da `/ext/nfc/` in una lista `.txt`.
-- Usa `Move Item` e `Remove Line` per gestire le voci, poi seleziona `Select playlist` per scorrere automaticamente ogni tessera.
-- Regola `Emulate time`, `Delay time` e `LED Indicator` in `Settings`; le playlist si salvano in `/ext/apps_data/nfc_playlist/playlists`.
+<p class="ul-pack-manual-src">Note d'uso riassunte dalla <a href="https://github.com/acegoal07/FlipperZero_NFC_Playlist/tree/main" target="_blank" rel="noopener">documentazione originale</a>.</p>
+
+- Apri `Apps → NFC → NFC Playlist` e usa `Create Playlist`, `Edit playlist`, `Rename` o `Delete` (`Add`/`Remove`/`Move` sugli elementi) per gestire gli elenchi.
+- I file playlist `.txt` contengono un percorso `.nfc` per riga (es. `/ext/nfc/link.nfc`) in `/ext/apps_data/nfc_playlist/playlists` (o in un'altra cartella SD).
+- Scegli `Select playlist` per scorrere ed emulare automaticamente ogni carta `.nfc`.
+- Configura `Emulate time`, `Delay time`, `LED indicator`, `Skip errors`, `Loop`, `Time controls` e `User controls` (salto/riavvolgimento manuale) in `Settings`, poi esegui `Save settings`.
 
 ## Come ottenerla
 
-Preinstallata nella build e di Unleashed. Per aggiungerla a una build predefinita o c, scarica il pacchetto Extra dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build <span class="ul-build-tag ul-build-e">e</span> di Unleashed. Per aggiungerla a una build **predefinita** o <span class="ul-build-tag ul-build-c">c</span>, scarica il pacchetto Extra dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

@@ -17,6 +17,8 @@ original: ["https://github.com/haffnerriley/Simultaneous-UHF-RFID-FlipperZero", 
 
 Simultaneous UHF RFID Reader that supports the M6E Nano, M7E Hecto, and YRM1000 series Readers. Read up to 150 UHF tags per second [Using ThingMagic Readers]!
 
+![Simultaneous UHF RFID Reader screenshot on Flipper Zero](/pack/screens/simultaneous_rfid_reader.png)
+
 | | |
 |---|---|
 | **Pack** | Extra Pack |
@@ -29,13 +31,20 @@ Simultaneous UHF RFID Reader that supports the M6E Nano, M7E Hecto, and YRM1000 
 
 ## How to use
 
-- Connect a ThingMagic M6E Nano, M7E Hecto, or YRM1000 UHF reader to Flipper UART (`TX` 13 / `RX` 14) and 5V (pin 1).
-- Open `Apps → GPIO → UHF → Simultaneous UHF RFID Reader`, adjust settings in `Configure`, and select `Read` to inventory tags.
-- Use `Saved` to inspect `Tag Data`, `Write`, `Lock`, `Kill`, `Rename`, or `Delete` tags; saved EPCs are stored in `/ext/apps_data/simultaneous_rfid_reader/`.
+<p class="ul-pack-manual-src">Usage notes distilled from the <a href="https://github.com/haffnerriley/Simultaneous-UHF-RFID-FlipperZero" target="_blank" rel="noopener">upstream documentation</a>.</p>
+
+- Connect an M6E Nano, M7E Hecto, or YRM1000 UHF reader to Flipper UART (`TX` pin 13 / `RX` pin 14) and `5V` (`pin 1`).
+- Open `Apps → GPIO → UHF → Simultaneous UHF RFID Reader`, adjust `Configure`, and run `Read` (M6E/M7E read up to 150 tags/s and cycle multiple tags).
+- Inspect scrolling EPC, TID, User, and Reserved bank data, or manage tags in `Saved` (`Tag Data`, `Write`, `Lock`, `Kill`, `Rename`, `Delete`).
+- Saved tags store in `/ext/apps_data/simultaneous_rfid_reader/`; TID writes fail on locked tags, and lock/kill are limited on M6E/M7E.
 
 ## How to get it
 
-Preinstalled in the Unleashed e build. To add it to a default or c build, download the Extra pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the Unleashed <span class="ul-build-tag ul-build-e">e</span> build. To add it to a **default** or <span class="ul-build-tag ul-build-c">c</span> build, download the Extra pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

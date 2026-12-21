@@ -17,6 +17,8 @@ original: ["https://github.com/jlaughter/flipper_oregon_trail", "https://github.
 
 Textadventure-Portierung des klassischen Pionier-Überlebensspiels Oregon Trail.
 
+![Oregon Trail-Screenshot auf dem Flipper Zero](/pack/screens/oregon_trail.png)
+
 | | |
 |---|---|
 | **Pack** | Extra-Pack |
@@ -28,12 +30,20 @@ Textadventure-Portierung des klassischen Pionier-Überlebensspiels Oregon Trail.
 
 ## Verwendung
 
-- Öffne `Apps → Games → Simulation → Oregon Trail`.
-- Triff Entscheidungen, verwalte Vorräte und überlebe die Pionierreise mit Steuerkreuz und `OK`; drücke `Back` zum Beenden.
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/jlaughter/flipper_oregon_trail" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Öffne `Apps → Games → Simulation → Oregon Trail`, um eine zweiköpfige Gruppe 2.000 Meilen nach Westen zu führen.
+- Steuerung unterwegs: `OK` rückt 1 Tag vor, `OK` halten spult vor (1 Tag/800 ms), `Right` geht jagen (Schuss beim Vorbeilaufen timen), `Left` rastet (+0,5 HP, verbraucht Nahrung), `Back` beendet.
+- Drücke `Down` für den 3-seitigen Karten-/Fortschritts-/Einstellungsbildschirm mit Wegpunkten, Tempo (`Steady`/`Strenuous`/`Grueling`) und Rationen (`Filling`/`Meager`/`Bare Bones`).
+- Achte auf die Erschöpfung der Ochsen: 5 aufeinanderfolgende Tage im Tempo `Grueling` erzwingen 2 Ruhetage.
 
 ## Bezug & Installation
 
-Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder <span class="ul-build-tag ul-build-c">c</span>-Build hinzuzufügen, das Extra-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

@@ -17,6 +17,8 @@ original: ["https://github.com/ezod/flipperzero-rc2014-coleco", "https://github.
 
 Povezivanje s retro računalnim sustavom RC2014 ColecoVision putem GPIO konektora Flipper Zero.
 
+![Snimka zaslona aplikacije RC2014 ColecoVision na Flipper Zero](/pack/screens/coleco.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Extra |
@@ -27,12 +29,19 @@ Povezivanje s retro računalnim sustavom RC2014 ColecoVision putem GPIO konektor
 
 ## Kako koristiti
 
-- Spojite svoje sučelje RC2014 ColecoVision na GPIO konektor Flippera Zero (koristi podesive GPIO pinove i 5V na pinu 1).
-- Otvorite `Apps → GPIO → RC2014 ColecoVision` za povezivanje s priključenim retro računalom.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/ezod/flipperzero-rc2014-coleco" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Zahtijeva RC2014 opremljen video karticom `TMS9918A`, zvučnom karticom `SN76489`, RC2014 modulom za priključak kontrolera ColecoVision (8 podatkovnih linija + odabir načina) i Flipper GPIO multiplekserskom pločicom.
+- Spojite GPIO multipleksersko sučelje na Flipper Zero GPIO konektor (koristi podesive GPIO pinove i `5V` na pinu 1); standardni stranicirani ROM moduli moraju se prilagoditi za adrese priključaka ColecoVision.
+- Otvorite `Apps → GPIO → RC2014 ColecoVision` kako biste koristili Flipper Zero kao ColecoVision igraći kontroler za RC2014.
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

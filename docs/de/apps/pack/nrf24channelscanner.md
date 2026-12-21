@@ -17,6 +17,8 @@ original: ["https://github.com/htotoo/NRF24ChannelScanner", "https://github.com/
 
 Scannt das 2,4-GHz-Band zur Auswertung der Kanalbelegung.
 
+![Channel Scanner-Screenshot auf dem Flipper Zero](/pack/screens/nrf24channelscanner.png)
+
 | | |
 |---|---|
 | **Pack** | Extra-Pack |
@@ -28,12 +30,20 @@ Scannt das 2,4-GHz-Band zur Auswertung der Kanalbelegung.
 
 ## Verwendung
 
-- Verbinde ein nRF24L01+-Modul mit Flipper-SPI (`A7` MOSI, `A6` MISO, `B3` SCK, `A4` CS), `B2` (Pin 6) und bei Bedarf 5V (Pin 1).
-- Öffne `Apps → GPIO → NRF24 → Channel Scanner`, um die aktuelle 2,4-GHz-Kanalbelegung im Spektrum anzuzeigen.
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/htotoo/NRF24ChannelScanner" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Verbinde ein nRF24L01+-Modul: `2/A7`→MOSI, `3/A6`→MISO, `4/A4`→CSN, `5/B3`→SCK, `6/B2`→CE, `8/GND`→GND, `9/3V3`→VCC (IRQ frei lassen; bei Instabilität 3,3–10-µF-Kondensator zwischen VCC/GND setzen).
+- Öffne `Apps → GPIO → NRF24 → Channel Scanner`, drücke kurz `OK` für Start/Stopp eines Durchlaufs oder lang `OK` für einen Endlos-Scan bis zum Stoppen.
+- Prüfe im gestoppten Zustand Kanalfrequenzen mit `Left`/`Right` (kurz 1 Schritt, lang 10 Schritte) und ändere mit `Up`/`Down` die Verweilzeit pro Kanal (empfohlen `150 us`).
+- Halte `Back` gedrückt zum Beenden.
 
 ## Bezug & Installation
 
-Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder <span class="ul-build-tag ul-build-c">c</span>-Build hinzuzufügen, das Extra-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

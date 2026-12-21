@@ -17,6 +17,8 @@ original: ["https://github.com/bolknote/Flipper-Zero-Hangman-Game", "https://git
 
 Liest Zweiachsen-Neigungs- und Beschleunigungswerte von einem über GPIO angeschlossenen thermischen Beschleunigungssensor Memsic Mx2125 aus.
 
+![[Mx2125] Accelerometer-Screenshot auf dem Flipper Zero](/pack/screens/memsic_2125.png)
+
 | | |
 |---|---|
 | **Pack** | Extra-Pack |
@@ -33,7 +35,11 @@ Liest Zweiachsen-Neigungs- und Beschleunigungswerte von einem über GPIO angesch
 
 ## Bezug & Installation
 
-Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder <span class="ul-build-tag ul-build-c">c</span>-Build hinzuzufügen, das Extra-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

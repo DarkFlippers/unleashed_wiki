@@ -17,6 +17,8 @@ original: ["https://github.com/kamylwnb/24cxxprog", "https://github.com/xMasterX
 
 Programmateur EEPROM 24Cxx via I2C avec fonctions de lecture, écriture, effacement et sauvegarde/restauration.
 
+![Capture d'écran de 24Cxx Programmer sur Flipper Zero](/pack/screens/24cxxprog.png)
+
 | | |
 |---|---|
 | **Pack** | Pack Extra |
@@ -29,12 +31,20 @@ Programmateur EEPROM 24Cxx via I2C avec fonctions de lecture, écriture, effacem
 
 ## Utilisation
 
-- Branchez une puce EEPROM I2C 24Cxx sur les broches `C0` (`SCL`), `C1` (`SDA`), `3.3V` et `GND` du Flipper.
-- Ouvrez `Apps → GPIO → Programmers → 24Cxx Programmer` pour lire, écrire, effacer, sauvegarder ou restaurer des fichiers `.bin` et `.rom` dans `/ext/24cxxprog`.
+<p class="ul-pack-manual-src">Instructions résumées depuis la <a href="https://github.com/kamylwnb/24cxxprog" target="_blank" rel="noopener">documentation officielle du dépôt</a>.</p>
+
+- Câblez une puce EEPROM I2C 24Cxx sur les broches du Flipper `C0` (`SCL`), `C1` (`SDA`), `3.3V` et `GND`.
+- Ouvrez `Apps → GPIO → Programmers → 24Cxx Programmer` pour lire (visionneuse hexadécimale défilable), écrire à des adresses précises ou effacer par octet, par page ou toute la puce.
+- Extrayez ou restaurez des sauvegardes `.bin` et `.rom` dans `/ext/24cxxprog` avec suivi de progression en direct.
+- Configurez l'adresse I2C (`0x50`–`0x57`), la taille mémoire auto/manuelle (`1KB`–`64KB`+) et la taille de page (`8`–`256` octets) ; les réglages sont conservés d'un lancement à l'autre.
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed e. Pour l'ajouter à un build par défaut ou c, téléchargez le pack Extra depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed <span class="ul-build-tag ul-build-e">e</span>. Pour l'ajouter à un build **par défaut** ou <span class="ul-build-tag ul-build-c">c</span>, téléchargez le pack Extra depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

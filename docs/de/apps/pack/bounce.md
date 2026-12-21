@@ -17,6 +17,8 @@ original: ["https://github.com/tomxposed/flipper-bounce", "https://github.com/xM
 
 Bounce im Nokia-Stil: rolle, springe, sammle alle Ringe und erreiche den Ausgang.
 
+![Bounce-Screenshot auf dem Flipper Zero](/pack/screens/bounce.png)
+
 | | |
 |---|---|
 | **Pack** | Extra-Pack |
@@ -29,9 +31,12 @@ Bounce im Nokia-Stil: rolle, springe, sammle alle Ringe und erreiche den Ausgang
 
 ## Verwendung
 
-- Öffne `Apps → Games → Arcade → Bounce`.
-- Rolle und springe mit Steuerkreuz und `OK` durch die Level, sammle alle Ringe vor dem Ausgang und drücke `Back` zum Beenden.
-- Der Fortschritt wird in `/ext/apps_data/bounce/bounce.save` gespeichert.
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/tomxposed/flipper-bounce" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Öffne `Apps → Games → Arcade → Bounce`; wähle im Titelbildschirm mit `Left`/`Right` ein freigeschaltetes Level, wechsle mit `Up`/`Down` zwischen Level und Ton und drücke `Back` zum Beenden.
+- Im Spiel: `Left`/`Right` rollen, `Up` oder `OK` springen (halten für Dauerspringen), `Down` taucht im Wasser ab und `Back` pausiert (`Resume`, `Restart level`, `Title screen`).
+- Rolle oder springe durch alle Ringe, um das Ausgangstor zu öffnen, meide Stacheln/Gegner, aktiviere Checkpoint-Flaggen, nutze Federn für 5-Kachel-Sprünge und sammle Herzen für Extra-Bälle (Start mit 3).
+- Freigeschaltete Level, Highscore und Toneinstellung werden in `/ext/apps_data/bounce/bounce.save` gespeichert.
 
 ## Pack-Hinweise
 
@@ -39,7 +44,11 @@ Bounce im Nokia-Stil – rolle, springe, sammle alle Ringe und erreiche den Ausg
 
 ## Bezug & Installation
 
-Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder <span class="ul-build-tag ul-build-c">c</span>-Build hinzuzufügen, das Extra-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

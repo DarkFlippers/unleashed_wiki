@@ -17,6 +17,8 @@ original: ["https://github.com/Tobirg/z5flip", "https://github.com/xMasterX/all-
 
 Z5Flip: редактор бази ключів контролера IronLogic Z-5R.
 
+![Скриншот Z5Flip на Flipper Zero](/pack/screens/z5flip.png)
+
 | | |
 |---|---|
 | **Пакет** | Extra Pack |
@@ -29,9 +31,12 @@ Z5Flip: редактор бази ключів контролера IronLogic Z-
 
 ## Як користуватися
 
-- Підключіть I2C EEPROM контролера IronLogic Z-5R (24C64/24C32) до пінів Flipper `C0` (пін 16, SCL) і `C1` (пін 15, SDA).
-- Відкрийте `Apps → GPIO → Programmers → Z5Flip`, щоб зчитувати, редагувати, позначати, видаляти та записувати ключі бази.
-- Імпортуйте/експортуйте `.bin`-файли BaseZ5R у `/ext/apps_data/z5flip` або експортуйте ключі як `.ibtn` (`/ext/ibutton`) і `.rfid` (`/ext/lfrfid`).
+<p class="ul-pack-manual-src">Коротку інструкцію складено за <a href="https://github.com/Tobirg/z5flip" target="_blank" rel="noopener">оригінальною документацією</a>.</p>
+
+- Від'єднайте живлення 12V від Z-5R і підключіть його 2x4-піновий роз'єм перемичок: `2` (`SDA`)→`C1` (`pin 15`), `6` (`SCL`)→`C0` (`pin 16`), `5` (живлення EEPROM)→`5V` (`pin 1`), `7`/`8`→`GND` (`pin 18`); контакт `1` залиште вільним.
+- Відкрийте `Apps → GPIO → Programmers → Z5Flip` (`Info / connection` показує схему) і запустіть `Read: controller / file` (автозберігає `controller_last.bin` або завантажує 4/8 КБ `.bin` із `/ext/apps_data/z5flip/`).
+- У `Base` використовуйте `Add key` (Normal/Master/Blocking/Inactive через DS1990 iButton, EM4100/H10301 RFID, `.ibtn`/`.rfid` або 12 hex-цифр) та `Set open time`.
+- У `Edit keys list` фільтруйте, змінюйте типи, видаляйте або експортуйте ключі в `/ext/ibutton/` і `/ext/lfrfid/`, а потім виберіть `Save to: controller / file / both` (із перевіркою та пропозицією резервної копії) або `Erase controller`.
 
 ## Примітки пакету
 
@@ -39,7 +44,11 @@ Z5Flip: редактор бази ключів контролера IronLogic Z-
 
 ## Як отримати
 
-Попередньо встановлено у збірці Unleashed e. Щоб додати до стандартної збірки або збірки c, завантажте пакет Extra із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у збірці Unleashed <span class="ul-build-tag ul-build-e">e</span>. Щоб додати до **стандартної** збірки або збірки <span class="ul-build-tag ul-build-c">c</span>, завантажте пакет Extra із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

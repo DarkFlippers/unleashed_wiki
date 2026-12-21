@@ -17,6 +17,8 @@ original: ["https://github.com/Matt-London/pause_timer", "https://github.com/xMa
 
 Ставит воспроизведение на паузу по окончании рекламной паузы.
 
+![Скриншот Pause Timer на Flipper Zero](/pack/screens/pause_timer.png)
+
 | | |
 |---|---|
 | **Пак** | Extra-пак |
@@ -28,13 +30,19 @@ original: ["https://github.com/Matt-London/pause_timer", "https://github.com/xMa
 
 ## Как пользоваться
 
-- Откройте `Apps → Infrared → Pause Timer` и задайте длительность обратного отсчёта на время рекламной паузы.
-- Направьте ИК-диод Flipper на телевизор или медиаплеер, чтобы он отправил паузу по истечении таймера.
-- Поддерживается питание 5V GPIO (`pin 1`) при подключении внешнего ИК-передатчика.
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/Matt-London/pause_timer" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
+- Откройте `Apps → Infrared → Pause Timer` и нажмите `LEARN`, чтобы записать ИК-команду (например, паузу или выключение) с вашего пульта (не сохраняется между запусками).
+- Задайте время обратного отсчёта и нажмите `START`; держите ИК-светодиод Flipper направленным на ТВ или медиаплеер для отправки команды по истечении таймера.
+- Поддерживается питание `5V` на GPIO (контакт 1) для внешнего ИК-передатчика.
 
 ## Как установить
 
-Предустановлено в сборке Unleashed e. Чтобы добавить в стандартную сборку или сборку c, скачайте Extra-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в сборке Unleashed <span class="ul-build-tag ul-build-e">e</span>. Чтобы добавить в **стандартную** сборку или сборку <span class="ul-build-tag ul-build-c">c</span>, скачайте Extra-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

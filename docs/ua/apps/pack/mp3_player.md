@@ -17,6 +17,8 @@ original: ["https://github.com/coolshrimp/flipperzero-mp3-player", "https://gith
 
 Відтворюйте будь-які MP3-файли через вбудований динамік, підсилювач MAX98357A I2S або фільтрований PAM8403.
 
+![Скриншот MP3 Player на Flipper Zero](/pack/screens/mp3_player.png)
+
 | | |
 |---|---|
 | **Пакет** | Extra Pack |
@@ -28,13 +30,20 @@ original: ["https://github.com/coolshrimp/flipperzero-mp3-player", "https://gith
 
 ## Як користуватися
 
-- Скопіюйте MP3-файли до `/ext/music` на SD-карті, а потім відкрийте `Apps → Media → Players → MP3 Player`.
-- Відтворюйте треки через вбудований динамік, I2S-підсилювач MAX98357A або фільтрований PAM8403.
-- Підключайте зовнішнє аудіообладнання до GPIO `A4`/`A6`/`A7`/`B3` і 5V (`pin 1`); налаштування зберігаються в `/ext/apps_data/mp3_player`.
+<p class="ul-pack-manual-src">Коротку інструкцію складено за <a href="https://github.com/coolshrimp/flipperzero-mp3-player" target="_blank" rel="noopener">оригінальною документацією</a>.</p>
+
+- Розмістіть MP3-файли у `/ext/music` (або виберіть інший каталог у вбудованому виборі папок) і відкрийте `Apps → Media → Players → MP3 Player`.
+- Вибирайте один вихід одночасно (`Internal`, `MAX98357A` або `PAM8403`) із регулюванням гучності, повтором і довідкою розпіновки в застосунку; налаштування зберігаються у `/ext/apps_data/mp3_player`.
+- Підключайте зовнішнє обладнання до GPIO `A4`/`A6`/`A7`/`B3` і `5V` (пін 1); `PAM8403` видає потік PDM 500 кГц на `pin 3`/`PA6` і потребує зовнішнього RC-фільтра нижніх частот.
+- Відтворення через внутрішній п'єзодинамік дуже тихе й низької якості через апаратні обмеження; для гучного чистого звуку рекомендовано зовнішній I2S-підсилювач `MAX98357A`.
 
 ## Як отримати
 
-Попередньо встановлено у збірці Unleashed e. Щоб додати до стандартної збірки або збірки c, завантажте пакет Extra із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у збірці Unleashed <span class="ul-build-tag ul-build-e">e</span>. Щоб додати до **стандартної** збірки або збірки <span class="ul-build-tag ul-build-c">c</span>, завантажте пакет Extra із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

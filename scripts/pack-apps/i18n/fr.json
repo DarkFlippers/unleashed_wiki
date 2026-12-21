@@ -32,8 +32,8 @@
     "guideHeading": "Guide détaillé",
     "guideLinkText": "Lire le guide complet du wiki pour cette application",
     "installHeading": "Comment l'obtenir",
-    "installBase": "Préinstallée dans le build Unleashed par défaut et le build e. Pour l'installer séparément, téléchargez le pack Base depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.",
-    "installExtra": "Préinstallée dans le build Unleashed e. Pour l'ajouter à un build par défaut ou c, téléchargez le pack Extra depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.",
+    "installBase": "Préinstallée dans le build Unleashed **par défaut** et le build {e}. Pour l'installer séparément, téléchargez le pack Base depuis les releases de {releases} et copiez l'application sur votre carte SD.",
+    "installExtra": "Préinstallée dans le build Unleashed {e}. Pour l'ajouter à un build **par défaut** ou {c}, téléchargez le pack Extra depuis les releases de {releases} et copiez l'application sur votre carte SD.",
     "linksHeading": "Liens",
     "linkUpstream": "Dépôt d'origine",
     "linkPackSource": "Source du pack (all-the-plugins)",
@@ -52,7 +52,8 @@
       "Tools": "Outils",
       "Media": "Médias",
       "Games": "Jeux"
-    }
+    },
+    "manualSourceNote": "Instructions résumées depuis la [documentation officielle du dépôt]({url})."
   },
   "apps": {
     "ble_spam": {

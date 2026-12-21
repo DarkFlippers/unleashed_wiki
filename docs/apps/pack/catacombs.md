@@ -17,6 +17,8 @@ original: ["https://github.com/apfxtech/FlipperCatacombs", "https://github.com/x
 
 First-person 3D dungeon crawler ported from Arduboy: explore catacombs and fight monsters.
 
+![Catacombs Of The Damned! screenshot on Flipper Zero](/pack/screens/catacombs.png)
+
 | | |
 |---|---|
 | **Pack** | Extra Pack |
@@ -29,12 +31,20 @@ First-person 3D dungeon crawler ported from Arduboy: explore catacombs and fight
 
 ## How to use
 
-- Open `Apps → Games → Arcade → Catacombs Of The Damned!`.
-- Use the D-pad to explore the 3D dungeon, `OK` to battle monsters, and `Back` to exit; progress saves to `/ext/apps_data/catacombs/eeprom.bin`.
+<p class="ul-pack-manual-src">Usage notes distilled from the <a href="https://github.com/apfxtech/FlipperCatacombs" target="_blank" rel="noopener">upstream documentation</a>.</p>
+
+- Open `Apps → Games → Arcade → Catacombs Of The Damned!` and use the native menu for title screen, high score, and sound/backlight toggles.
+- Descend 10 procedurally generated 3D dungeon floors (up to 24 monsters and 8 treasures—potions, gold, chests, crowns, scrolls—per floor) to reach the 10th-floor exit.
+- Manage `100` health and `100` mana: fireballs cost `20` mana (`10` damage) and mana regenerates slowly and refills on descent, while health carries across floors.
+- Use the D-pad to move, `OK` to cast fireballs/interact, and `Back` for menu/exit; progress saves to `/ext/apps_data/catacombs/eeprom.bin`.
 
 ## How to get it
 
-Preinstalled in the Unleashed e build. To add it to a default or c build, download the Extra pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the Unleashed <span class="ul-build-tag ul-build-e">e</span> build. To add it to a **default** or <span class="ul-build-tag ul-build-c">c</span> build, download the Extra pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

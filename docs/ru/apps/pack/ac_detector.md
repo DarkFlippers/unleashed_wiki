@@ -17,6 +17,8 @@ original: ["https://github.com/xMasterX/flipper_ac", "https://github.com/xMaster
 
 Определяет, какой ИК-протокол использует пульт кондиционера.
 
+![Скриншот AC Detector на Flipper Zero](/pack/screens/ac_detector.png)
+
 | | |
 |---|---|
 | **Пак** | Extra-пак |
@@ -29,9 +31,12 @@ original: ["https://github.com/xMasterX/flipper_ac", "https://github.com/xMaster
 
 ## Как пользоваться
 
-- Откройте `Apps → Infrared → ACs → AC Detector`, чтобы начать приём ИК-сигналов кондиционеров.
-- Направьте пульт кондиционера на ИК-приёмник Flipper и нажмите кнопку для определения протокола.
-- Используйте определённый протокол, чтобы выбрать подходящий пульт в `Apps → Infrared → ACs`.
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/xMasterX/flipper_ac" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
+- Откройте `Apps → Infrared → ACs → AC Detector`, чтобы определить, какое приложение пульта подходит к вашему кондиционеру.
+- Направьте оригинальный пульт кондиционера на ИК-окошко Flipper и нажмите `Power`, чтобы перехватить и декодировать кадр.
+- Детектор определит реальный ИК-протокол, популярные бренды, использующие его, и подходящий пульт в разделе `Apps → Infrared → ACs`.
+- Всегда проверяйте детектором вместо выбора по логотипу — OEM-модели разных марок часто используют один протокол (например, Mitsubishi Electric и Heavy Industries, или пульты Sharp/Gree на протоколе Kelvinator).
 
 ## Заметки пака
 
@@ -39,7 +44,11 @@ original: ["https://github.com/xMasterX/flipper_ac", "https://github.com/xMaster
 
 ## Как установить
 
-Предустановлено в сборке Unleashed e. Чтобы добавить в стандартную сборку или сборку c, скачайте Extra-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в сборке Unleashed <span class="ul-build-tag ul-build-e">e</span>. Чтобы добавить в **стандартную** сборку или сборку <span class="ul-build-tag ul-build-c">c</span>, скачайте Extra-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

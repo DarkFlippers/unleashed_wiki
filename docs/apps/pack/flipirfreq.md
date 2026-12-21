@@ -17,6 +17,8 @@ original: ["https://github.com/jsammarco/FlipIRFreq", "https://github.com/xMaste
 
 Transmit IR in carrier or low-frequency pulse modes with burst or continuous output.
 
+![FlipIRFreq screenshot on Flipper Zero](/pack/screens/flipirfreq.png)
+
 | | |
 |---|---|
 | **Pack** | Extra Pack |
@@ -28,9 +30,12 @@ Transmit IR in carrier or low-frequency pulse modes with burst or continuous out
 
 ## How to use
 
-- Open `Apps → Infrared → FlipIRFreq` and pick carrier or low-frequency pulse mode.
-- Set frequency, duty cycle, and burst or continuous output, then transmit via internal IR or GPIO `A7` (pin 2).
-- Settings are saved to `/ext/apps_data/flipirfreq/flipirfreq.settings`.
+<p class="ul-pack-manual-src">Usage notes distilled from the <a href="https://github.com/jsammarco/FlipIRFreq" target="_blank" rel="noopener">upstream documentation</a>.</p>
+
+- Open `Apps → Infrared → FlipIRFreq` and set `Signal Type` to `CARR` (`10 kHz`–`1 MHz`) or `PULSE` (`10.0 Hz`–`500.0 Hz`).
+- Tune `Frequency` via `Left`/`Right` (`CARR`: tap ±`100 Hz`, hold ±`1 kHz`; `PULSE`: tap ±`0.1 Hz`, hold ±`1.0 Hz`), `Duty Cycle` (`1%`–`99%`), and `Burst Time` (`1 ms`–`5000 ms` in `BURST` vs `CONT`).
+- Select `IR Output` (`AUTO`, `INT`, or `EXT` on GPIO `PA7` pin 2) and activate `Transmit` (changes to `STOP` while broadcasting).
+- Settings persist across launches in `/ext/apps_data/flipirfreq/flipirfreq.settings`.
 
 ## Pack notes
 
@@ -38,7 +43,11 @@ Send IR in carrier or low-frequency pulse modes with adjustable frequency, duty 
 
 ## How to get it
 
-Preinstalled in the Unleashed e build. To add it to a default or c build, download the Extra pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the Unleashed <span class="ul-build-tag ul-build-e">e</span> build. To add it to a **default** or <span class="ul-build-tag ul-build-c">c</span> build, download the Extra pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

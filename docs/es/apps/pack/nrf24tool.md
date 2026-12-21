@@ -17,6 +17,8 @@ original: ["https://github.com/OuinOuin74/nrf24tool", "https://github.com/xMaste
 
 Aplicación de utilidades para NRF24L01.
 
+![Captura de pantalla de NRF24 Tool en Flipper Zero](/pack/screens/nrf24tool.png)
+
 | | |
 |---|---|
 | **Paquete** | Paquete Extra |
@@ -29,13 +31,20 @@ Aplicación de utilidades para NRF24L01.
 
 ## Cómo usarla
 
-- Conecta un módulo nRF24L01+ al SPI del Flipper (`A7` MOSI, `A6` MISO, `B3` SCK, `A4` CS) y `B2` (pin 6).
-- Abre `Apps → GPIO → NRF24 → NRF24 Tool` y elige `Reception`, `Emission`, `Sniffer` o `Bad Mouse`.
-- Las listas de direcciones, ajustes y registros RX/TX están en `/ext/apps_data/nrf24tool/`; `Bad Mouse` usa scripts `.txt` y distribuciones `.kl` de `/ext/badusb`.
+<p class="ul-pack-manual-src">Instrucciones resumidas de la <a href="https://github.com/OuinOuin74/nrf24tool" target="_blank" rel="noopener">documentación original</a>.</p>
+
+- Conecta un módulo nRF24L01+ al SPI del Flipper (`A7` MOSI, `A6` MISO, `B3` SCK, `A4` CS) y `B2` (pin 6), y abre `Apps → GPIO → NRF24 → NRF24 Tool`.
+- Usa `Emission` (TX) para enviar paquetes personalizados en hex, ASCII o por lotes desde un archivo de texto con registro, y `Reception` (RX) para capturar paquetes (`OK` alterna vista hex/ASCII).
+- Usa `Sniffer` para detectar y guardar pasivamente direcciones de receptores Unifying y luego ejecuta `Bad Mouse` para inyectar scripts de teclado.
+- Las listas de direcciones, ajustes y registros RX/TX se guardan en `/ext/apps_data/nrf24tool/`; `Bad Mouse` usa scripts `.txt` y distribuciones `.kl` de `/ext/badusb`.
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación e de Unleashed. Para añadirla a una compilación estándar o c, descarga el paquete Extra desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación <span class="ul-build-tag ul-build-e">e</span> de Unleashed. Para añadirla a una compilación **estándar** o <span class="ul-build-tag ul-build-c">c</span>, descarga el paquete Extra desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

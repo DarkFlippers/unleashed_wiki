@@ -30,12 +30,19 @@ DTMF (Dual-Tone Multi-Frequency) birač, Bluebox i Redbox.
 
 ## Kako koristiti
 
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/litui/dtmf_dolphin" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
 - Otvorite `Apps → Tools → DTMF Dolphin` i odaberite `Dialer`, `Bluebox`, `Redbox (US)`/`(UK)`/`(CA)` ili `Misc`.
-- Koristite D-pad i `OK` za reprodukciju odabranih tonskih nizova preko zvučnika Flippera ili GPIO pina `A6` (pin 3).
+- Koristite D-pad i `OK` za reprodukciju tonskih nizova putem zvučnika Flippera ili GPIO `A6` (pin 3).
+- Hardverska napomena: ton od `2600 Hz` izlazi za ~`33 Hz` više zbog ograničenja stope uzorkovanja, a PWM zujalica Flippera narušava čistoću sinusoide pa strogi DTMF dekoderi možda neće prepoznati zvuk sa zvučnika.
 
 ## Kako preuzeti
 
-Predinstalirano u zadanoj Unleashed inačici i e inačici. Za zasebnu instalaciju preuzmite paket Base iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u **zadanoj** Unleashed inačici i <span class="ul-build-tag ul-build-e">e</span> inačici. Za zasebnu instalaciju preuzmite paket Base iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

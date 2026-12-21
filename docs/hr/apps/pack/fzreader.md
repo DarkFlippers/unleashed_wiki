@@ -17,6 +17,8 @@ original: ["https://github.com/Leptopt1los/fzreader", "https://github.com/xMaste
 
 Čitač e-knjiga za EPUB datoteke.
 
+![Snimka zaslona aplikacije FZReader na Flipper Zero](/pack/screens/fzreader.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Extra |
@@ -28,8 +30,12 @@ original: ["https://github.com/Leptopt1los/fzreader", "https://github.com/xMaste
 
 ## Kako koristiti
 
-- Spremite `.epub` knjige na SD karticu, zatim otvorite `Apps → Tools → FZReader` i odaberite knjigu (podržava latinicu i ćirilicu).
-- Prilagodite veličinu fonta ili skačite po poglavljima/stranicama tijekom čitanja; vaš položaj sprema se automatski u `/ext/apps_data/fzreader/state.txt`.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/Leptopt1los/fzreader" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Postavite nešifrirane `.epub` knjige na SD karticu, zatim otvorite `Apps → Tools → FZReader` i izaberite knjigu (podržava latinicu i ćirilicu; bez ZIP64, slika ili tabličnog prijeloma).
+- Kontrole čitanja: `Left`/`Right` okreće stranice, držanje `Up`/`Down` mijenja veličinu fonta, `OK` otvara informacije o knjizi i skok na stranicu, `Back` bira drugu knjigu, a držanje `Back` sprema poziciju i izlazi.
+- Na zaslonu informacija/skoka kratko pritisnite `Left`/`Right` za pomak od 1 stranice ili držite za ubrzanje (`1`→`2`→`4`→...→`64` stranice), pritisnite `OK` za skok, `Back` za odustajanje ili držite `Back` za spremanje i izlaz.
+- Pozicija čitanja i veličina fonta spremaju se u `/ext/apps_data/fzreader/state.txt` te se zadnja knjiga automatski ponovno otvara ako joj putanja i veličina datoteke i dalje odgovaraju.
 
 ## Napomene paketa
 
@@ -37,7 +43,11 @@ original: ["https://github.com/Leptopt1los/fzreader", "https://github.com/xMaste
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

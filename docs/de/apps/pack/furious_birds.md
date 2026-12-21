@@ -17,6 +17,8 @@ original: ["https://github.com/bmstr-ru/furious-birds", "https://github.com/xMas
 
 Physik-Schleuder-Arcade-Spiel inspiriert von Angry Birds: ziele und schieße Vögel ab, um Bauwerke zum Einsturz zu bringen.
 
+![Furious Birds-Screenshot auf dem Flipper Zero](/pack/screens/furious_birds.png)
+
 | | |
 |---|---|
 | **Pack** | Extra-Pack |
@@ -34,7 +36,11 @@ Physik-Schleuder-Arcade-Spiel inspiriert von Angry Birds: ziele und schieße Vö
 
 ## Bezug & Installation
 
-Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder <span class="ul-build-tag ul-build-c">c</span>-Build hinzuzufügen, das Extra-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

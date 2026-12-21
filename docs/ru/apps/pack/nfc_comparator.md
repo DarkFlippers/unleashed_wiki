@@ -17,6 +17,8 @@ original: ["https://github.com/acegoal07/FlipperZero_NFC_Comparator", "https://g
 
 Инструмент для проверки совпадения физической NFC-карты с сохранённым цифровым дампом.
 
+![Скриншот NFC Comparator на Flipper Zero](/pack/screens/nfc_comparator.png)
+
 | | |
 |---|---|
 | **Пак** | Extra-пак |
@@ -28,13 +30,20 @@ original: ["https://github.com/acegoal07/FlipperZero_NFC_Comparator", "https://g
 
 ## Как пользоваться
 
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/acegoal07/FlipperZero_NFC_Comparator" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
 - Откройте `Apps → NFC → NFC Comparator` и выберите `Compare Tools` или `Finder Tools`.
-- Через `Select NFC Card` укажите сохранённый `.nfc`-файл из `/ext/nfc`, затем запустите `Start Physical` или `Start Digital` для поиска совпадений.
-- Включите `Recursive Search` и настройте параметры в `Settings` при сканировании подпапок в `/ext/nfc`.
+- Через `Select NFC Card` укажите файл `.nfc` из `/ext/nfc`, затем запустите `Start Physical` (сверяет UID, длину UID и протокол) или `Start Digital` (также сравнивает содержимое NFC).
+- В `Finder Tools` можно найти подходящие сохранённые файлы `.nfc` для приложенной физической карты или цифровые дубликаты (включая частичные совпадения по UID и >80% данных).
+- В `Settings` можно переключить `Recursive Search` (включён по умолчанию) для поиска в подпапках `/ext/nfc`.
 
 ## Как установить
 
-Предустановлено в сборке Unleashed e. Чтобы добавить в стандартную сборку или сборку c, скачайте Extra-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в сборке Unleashed <span class="ul-build-tag ul-build-e">e</span>. Чтобы добавить в **стандартную** сборку или сборку <span class="ul-build-tag ul-build-c">c</span>, скачайте Extra-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

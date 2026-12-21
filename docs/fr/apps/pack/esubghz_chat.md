@@ -30,13 +30,20 @@ Envoie des messages texte par radio Sub-GHz vers d'autres Flipper.
 
 ## Utilisation
 
-- Ouvrez `Apps → Sub-GHz → Enhanced Sub-Ghz Chat`, choisissez un mode de clé (`No encryption`, `Password`, `Hex Key`, `Generate Key` ou `Read Key from NFC`) et saisissez la fréquence en Hz.
-- Saisissez un message (ou laissez vide pour ouvrir directement la vue de discussion) ; appuyez sur `Back` pour écrire à nouveau et sur `Right` pour afficher la clé hexadécimale d'appairage avec un autre Flipper.
-- Dans la discussion, maintenez `OK` pour verrouiller le clavier et appuyez rapidement trois fois sur `Back` pour déverrouiller (`5V GPIO (pin 1)` est pris en charge pour les cartes RF externes).
+<p class="ul-pack-manual-src">Instructions résumées depuis la <a href="https://github.com/twisted-pear/esubghz_chat" target="_blank" rel="noopener">documentation officielle du dépôt</a>.</p>
+
+- Ouvrez `Apps → Sub-GHz → Enhanced Sub-Ghz Chat`, choisissez un mode de clé (`No encryption`, `Password`, `Hex Key`, `Generate Key` ou `Read Key from NFC`) et saisissez la fréquence en `Hz`.
+- Saisissez un message (ou laissez vide pour ouvrir directement la vue chat) ; appuyez sur `Back` pour écrire à nouveau et sur `Right` pour afficher la clé hex ou la partager par NFC afin d'appairer un autre Flipper.
+- Dans la vue chat, maintenez `OK` pour verrouiller le clavier et appuyez rapidement trois fois sur `Back` pour déverrouiller (`5V GPIO` broche 1 pris en charge pour les modules RF externes).
+- En mode `No encryption`, l'application interopère avec le chat Sub-GHz CLI intégré du Flipper (les séquences d'échappement CLI brutes apparaissent dans le chat).
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed e. Pour l'ajouter à un build par défaut ou c, téléchargez le pack Extra depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed <span class="ul-build-tag ul-build-e">e</span>. Pour l'ajouter à un build **par défaut** ou <span class="ul-build-tag ul-build-c">c</span>, téléchargez le pack Extra depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

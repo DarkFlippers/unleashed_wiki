@@ -17,6 +17,8 @@ original: ["https://github.com/htotoo/NRF24ChannelScanner", "https://github.com/
 
 Сканує діапазон 2,4 ГГц для аналізу завантаженості каналів.
 
+![Скриншот Channel Scanner на Flipper Zero](/pack/screens/nrf24channelscanner.png)
+
 | | |
 |---|---|
 | **Пакет** | Extra Pack |
@@ -28,12 +30,20 @@ original: ["https://github.com/htotoo/NRF24ChannelScanner", "https://github.com/
 
 ## Як користуватися
 
-- Підключіть модуль nRF24L01+ до SPI Flipper (`A7` MOSI, `A6` MISO, `B3` SCK, `A4` CS), `B2` (пін 6) і за потреби 5V (пін 1).
-- Відкрийте `Apps → GPIO → NRF24 → Channel Scanner`, щоб бачити поточну завантаженість каналів у спектрі 2.4 GHz.
+<p class="ul-pack-manual-src">Коротку інструкцію складено за <a href="https://github.com/htotoo/NRF24ChannelScanner" target="_blank" rel="noopener">оригінальною документацією</a>.</p>
+
+- Підключіть модуль nRF24L01+: `2/A7`→MOSI, `3/A6`→MISO, `4/A4`→CSN, `5/B3`→SCK, `6/B2`→CE, `8/GND`→GND, `9/3V3`→VCC (IRQ не підключається; додайте конденсатор 3.3–10 мкФ між VCC/GND при збоях).
+- Відкрийте `Apps → GPIO → NRF24 → Channel Scanner`, коротко натисніть `OK` для запуску/зупинки проходу або утримуйте `OK` для безперервного сканування до зупинки.
+- Після зупинки натискайте `Left`/`Right` для перегляду частот каналів (коротке натискання — крок 1, довге — крок 10); кнопками `Up`/`Down` змінюйте час перебування на каналі (рекомендовано `150 us`).
+- Утримуйте `Back` для виходу.
 
 ## Як отримати
 
-Попередньо встановлено у збірці Unleashed e. Щоб додати до стандартної збірки або збірки c, завантажте пакет Extra із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у збірці Unleashed <span class="ul-build-tag ul-build-e">e</span>. Щоб додати до **стандартної** збірки або збірки <span class="ul-build-tag ul-build-c">c</span>, завантажте пакет Extra із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

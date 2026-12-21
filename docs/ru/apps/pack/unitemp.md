@@ -17,6 +17,8 @@ original: ["https://github.com/quen0n/unitemp-flipperzero", "https://github.com/
 
 Универсальное приложение для чтения датчиков температуры.
 
+![Скриншот Temp sensors reader на Flipper Zero](/pack/screens/unitemp.png)
+
 | | |
 |---|---|
 | **Пак** | Base-пак |
@@ -29,9 +31,12 @@ original: ["https://github.com/quen0n/unitemp-flipperzero", "https://github.com/
 
 ## Как пользоваться
 
-- Подключите поддерживаемый цифровой датчик (DHT11/22, DS18B20, BMP280, HTU21x и др.) по I2C, SPI, 1-Wire или к настраиваемому контакту GPIO.
-- Откройте `Apps → GPIO → Sensors → Temp sensors reader`, выберите `Add a new sensor`, задайте `Model`, `Name` и контакт или `I2C address`, затем нажмите `Save`.
-- Единицы измерения температуры и давления меняются в `Settings`; конфигурации датчиков сохраняются в `/ext/unitemp/sensors.cfg`.
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/quen0n/unitemp-flipperzero" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
+- Подключите датчики к `3V3` (`pin 9`) и `GND` (`8`/`11`/`18`): Single/1-Wire `Data` к GPIO (предпочтительно `pin 17` `1W`); SPI `MOSI` `A7`/`2`, `MISO` `A6`/`3`, `SCK` `B3`/`5`, `CS` GPIO; или I2C.
+- Откройте `Apps → GPIO → Sensors → Temp sensors reader`, выберите `Add a new sensor`, задайте `Model`, `Name` и контакт или `I2C address`, затем `Save`.
+- Считывайте температуру, влажность, давление, CO2, индекс жары, точку росы и индикаторы качества среды в реальном времени.
+- Переключайте единицы (`°C`/`°F`, `mmHg`/`inHg`/`kPa`/`hPa`) в `Settings`; конфигурации датчиков хранятся в `/ext/unitemp/sensors.cfg`.
 
 ## Заметки пака
 
@@ -39,7 +44,11 @@ DHT11/22, DS18B20, BMP280, HTU21x и другие.
 
 ## Как установить
 
-Предустановлено в стандартной сборке Unleashed и сборке e. Для отдельной установки скачайте Base-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в **стандартной** сборке Unleashed и сборке <span class="ul-build-tag ul-build-e">e</span>. Для отдельной установки скачайте Base-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

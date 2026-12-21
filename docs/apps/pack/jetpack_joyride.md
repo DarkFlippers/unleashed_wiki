@@ -17,6 +17,8 @@ original: ["https://github.com/timstrasser", "https://github.com/xMasterX/all-th
 
 Side-scrolling endless runner inspired by Jetpack Joyride: dodge obstacles and collect coins.
 
+![Jetpack Joyride screenshot on Flipper Zero](/pack/screens/jetpack_joyride.png)
+
 | | |
 |---|---|
 | **Pack** | Base Pack |
@@ -33,7 +35,11 @@ Side-scrolling endless runner inspired by Jetpack Joyride: dodge obstacles and c
 
 ## How to get it
 
-Preinstalled in the default Unleashed build and the e build. To install separately, download the Base pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the **default** Unleashed build and the <span class="ul-build-tag ul-build-e">e</span> build. To install separately, download the Base pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

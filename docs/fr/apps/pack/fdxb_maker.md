@@ -17,6 +17,8 @@ original: ["https://github.com/snowsign/fdxb-maker", "https://github.com/xMaster
 
 Créateur de fichiers au format FDX-B pour puces d'identification animale.
 
+![Capture d'écran de FDX-B Maker sur Flipper Zero](/pack/screens/fdxb_maker.png)
+
 | | |
 |---|---|
 | **Pack** | Pack Extra |
@@ -28,12 +30,20 @@ Créateur de fichiers au format FDX-B pour puces d'identification animale.
 
 ## Utilisation
 
-- Ouvrez `Apps → RFID → FDX-B Maker` et choisissez `New` pour créer un fichier de puce animale ou `Edit` pour charger un fichier `.rfid` existant.
-- Configurez `Animal bit`, `Retagging`, `RUDI bit`, `Data block`, `Visual start digit` et `Set user info`, puis suivez `Next` pour enregistrer dans `/ext/lfrfid`.
+<p class="ul-pack-manual-src">Instructions résumées depuis la <a href="https://github.com/snowsign/fdxb-maker" target="_blank" rel="noopener">documentation officielle du dépôt</a>.</p>
+
+- Ouvrez `Apps → RFID → FDX-B Maker` et choisissez `New` ou `Edit` pour créer ou modifier des fichiers `.rfid` FDX-B conformes ISO dans `/ext/lfrfid` (prêts à écrire sur puces `T5577` ou `EM4305`).
+- Définissez `Country Code` (`0`–`999` ISO 3166 ; `900`–`998` fabricant, `999` test ; `1000`–`1023` non standard) et le `National Identification Code` à 12 chiffres (`0`–`274877906943`).
+- Configurez `Animal bit`, `Retagging` (`0`–`7`), `User info` (`0`–`31`), `Visual start digit` (`0`–`7`) et `RUDI bit` (laissez `No` pour du FDX-B standard).
+- Utilisez le `Data block` de 3 octets pour des octets personnalisés, `Off`, ou le mode `Temp` pour encoder des températures de `74°F` à `125°F`.
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed e. Pour l'ajouter à un build par défaut ou c, téléchargez le pack Extra depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed <span class="ul-build-tag ul-build-e">e</span>. Pour l'ajouter à un build **par défaut** ou <span class="ul-build-tag ul-build-c">c</span>, téléchargez le pack Extra depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

@@ -17,6 +17,8 @@ original: ["https://github.com/antitree/nfc_canary", "https://github.com/xMaster
 
 Rilevatore passivo di skimming NFC: attiva un allarme quando un lettore interroga il dispositivo.
 
+![Screenshot di NFC Canary su Flipper Zero](/pack/screens/nfc_canary.png)
+
 | | |
 |---|---|
 | **Pacchetto** | Pacchetto Extra |
@@ -28,8 +30,12 @@ Rilevatore passivo di skimming NFC: attiva un allarme quando un lettore interrog
 
 ## Come usarla
 
-- Apri `Apps → NFC → NFC Canary` e posiziona Flipper Zero dove vuoi monitorare la presenza di lettori NFC attivi.
-- Attendi un avviso ogni volta che un lettore esterno interroga il dispositivo; gli eventi vengono registrati in `/ext/apps_data/nfc_canary/events.csv`.
+<p class="ul-pack-manual-src">Note d'uso riassunte dalla <a href="https://github.com/antitree/nfc_canary" target="_blank" rel="noopener">documentazione originale</a>.</p>
+
+- Apri `Apps → NFC → NFC Canary` per rilevare passivamente lettori NFC attivi a 13.56 MHz (non trasmette mai; carte e tag passivi non lo attivano).
+- All'avvio premi `OK` → `OK` per provare l'avviso sonoro, poi premi `Back` per armarlo e tieni Flipper in tasca o nello zaino.
+- Verifica il rilevamento appoggiando uno smartphone sbloccato con NFC attivo al retro di Flipper.
+- Gli eventi rilevati vengono registrati automaticamente in `/ext/apps_data/nfc_canary/events.csv`.
 
 ## Note del pacchetto
 
@@ -37,7 +43,11 @@ Rilevatore passivo di skimming NFC: attiva un allarme quando un lettore interrog
 
 ## Come ottenerla
 
-Preinstallata nella build e di Unleashed. Per aggiungerla a una build predefinita o c, scarica il pacchetto Extra dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build <span class="ul-build-tag ul-build-e">e</span> di Unleashed. Per aggiungerla a una build **predefinita** o <span class="ul-build-tag ul-build-c">c</span>, scarica il pacchetto Extra dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

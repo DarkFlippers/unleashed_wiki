@@ -17,6 +17,8 @@ original: ["https://github.com/apfxtech/FlipperTowerDefense.git", "https://githu
 
 Tower-Defense-Spiel, portiert vom Arduboy.
 
+![Tower Defense-Screenshot auf dem Flipper Zero](/pack/screens/microtd.png)
+
 | | |
 |---|---|
 | **Pack** | Extra-Pack |
@@ -29,13 +31,20 @@ Tower-Defense-Spiel, portiert vom Arduboy.
 
 ## Verwendung
 
-- Öffne `Apps → Games → Arcade → Tower Defense`, um das vom Arduboy portierte Defense-Spiel zu starten.
-- Platziere und verwalte Türme mit Steuerkreuz und `OK` gegen angreifende Wellen.
-- Spielstände werden auf der SD-Karte unter `/ext/apps_data/microtd` gespeichert.
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/apfxtech/FlipperTowerDefense.git" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Öffne `Apps → Games → Arcade → Tower Defense` und wähle eine von 5 Endloskarten (einzelne, doppelte oder verzweigte Pfade; 10–30 Leben; 8–22 $ Startgeld).
+- Platziere und verbessere zwischen den Wellen mit Steuerkreuz und `OK` Türme: `Guard`, `Cannon` (Flächenschaden, trifft keine Fledermäuse), `Ice` (friert ein), `Electro` (Schaden/Schock) und `Sniper`.
+- Überstehe immer stärkere Wellen (bis zu 50 Gegner mit wiederkehrenden Wellen-Anführern), bis keine Leben mehr übrig sind; die höchste Runde ist dein Punktestand.
+- Rekorde und Spielstände werden unter `/ext/apps_data/microtd` gespeichert.
 
 ## Bezug & Installation
 
-Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder <span class="ul-build-tag ul-build-c">c</span>-Build hinzuzufügen, das Extra-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

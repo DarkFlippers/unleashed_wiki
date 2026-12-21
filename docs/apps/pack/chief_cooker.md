@@ -27,12 +27,20 @@ Sub-GHz utility for interacting with compatible wireless sous-vide / kitchen RF 
 
 ## How to use
 
-- Open `Apps → Sub-GHz → Chief Cooker` to interact with compatible wireless sous-vide and kitchen RF remote devices.
-- Station data and settings are stored in `/ext/apps_data/chief_cooker/stations` and `config.fff`; `5V GPIO (pin 1)` is supported for external RF modules.
+<p class="ul-pack-manual-src">Usage notes distilled from the <a href="https://github.com/denr01/FZ-ChiefCooker" target="_blank" rel="noopener">upstream documentation</a>.</p>
+
+- Open `Apps → Sub-GHz → Chief Cooker` to receive, decode, edit, and transmit restaurant pager signals (e.g., Retekess T111, iBells ZJ-68).
+- Captured signals decode station number, pager number, and action (`Ring`/`Mute`/etc.); switch encodings in real time if auto-detection misses.
+- Edit the pager number or action to resend to a single pager or ring all pagers at once, and save named stations into food-court categories.
+- Stations and settings live in `/ext/apps_data/chief_cooker/stations` and `config.fff`; supports an external `CC1101` module (`5V GPIO` pin 1) for extended range.
 
 ## How to get it
 
-Preinstalled in the Unleashed e build. To add it to a default or c build, download the Extra pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the Unleashed <span class="ul-build-tag ul-build-e">e</span> build. To add it to a **default** or <span class="ul-build-tag ul-build-c">c</span> build, download the Extra pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

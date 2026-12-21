@@ -31,12 +31,19 @@ This is a simple plugin for the Flipper Zero. It gives you access to a counter w
 
 ## How to use
 
-- Open `Apps → Tools → Timers → Counter` to start counting on screen.
-- Press `Up` to increment the tally and `Down` to decrement it.
+<p class="ul-pack-manual-src">Usage notes distilled from the <a href="https://github.com/Krulknul/dolphin-counter" target="_blank" rel="noopener">upstream documentation</a>.</p>
+
+- Open `Apps → Tools → Timers → Counter` to start tallying on screen.
+- Press `Up` to increment and `Down` to decrement the counter.
+- Long-press `OK` to toggle vibration feedback when adding, and long-press `Back` to clear the counter.
 
 ## How to get it
 
-Preinstalled in the Unleashed e build. To add it to a default or c build, download the Extra pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the Unleashed <span class="ul-build-tag ul-build-e">e</span> build. To add it to a **default** or <span class="ul-build-tag ul-build-c">c</span> build, download the Extra pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

@@ -17,6 +17,8 @@ original: ["https://github.com/xMasterX/flipper_ac", "https://github.com/xMaster
 
 Identify the IR protocol an air conditioner remote speaks.
 
+![AC Detector screenshot on Flipper Zero](/pack/screens/ac_detector.png)
+
 | | |
 |---|---|
 | **Pack** | Extra Pack |
@@ -29,9 +31,12 @@ Identify the IR protocol an air conditioner remote speaks.
 
 ## How to use
 
-- Open `Apps → Infrared → ACs → AC Detector` to listen for air conditioner IR signals.
-- Point an AC remote at the Flipper IR receiver and press a button to detect its protocol.
-- Use the reported protocol to choose the matching remote in `Apps → Infrared → ACs`.
+<p class="ul-pack-manual-src">Usage notes distilled from the <a href="https://github.com/xMasterX/flipper_ac" target="_blank" rel="noopener">upstream documentation</a>.</p>
+
+- Open `Apps → Infrared → ACs → AC Detector` to identify which AC remote app matches your air conditioner.
+- Point your original AC remote at the Flipper IR window and press `Power` to capture and decode its frame.
+- The detector reports the actual IR protocol, common brands using it, and the matching remote to open under `Apps → Infrared → ACs`.
+- Always detect rather than guessing by badge—OEM units often share protocols across brands (e.g., Mitsubishi Electric vs Heavy Industries, or Sharp/Gree remotes using Kelvinator).
 
 ## Pack notes
 
@@ -39,7 +44,11 @@ Identifies which AC protocol a remote speaks.
 
 ## How to get it
 
-Preinstalled in the Unleashed e build. To add it to a default or c build, download the Extra pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the Unleashed <span class="ul-build-tag ul-build-e">e</span> build. To add it to a **default** or <span class="ul-build-tag ul-build-c">c</span> build, download the Extra pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

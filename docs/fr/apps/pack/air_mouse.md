@@ -17,6 +17,8 @@ original: ["https://github.com/ginkage/FlippAirMouse/", "https://github.com/xMas
 
 Contrôlez le curseur de la souris d'un ordinateur en inclinant le Flipper Zero avec un capteur IMU externe BMI160 ou LSM6DS3 sur GPIO.
 
+![Capture d'écran de [BMI/LSM] Air Mouse sur Flipper Zero](/pack/screens/air_mouse.png)
+
 | | |
 |---|---|
 | **Pack** | Pack Extra |
@@ -29,13 +31,20 @@ Contrôlez le curseur de la souris d'un ordinateur en inclinant le Flipper Zero 
 
 ## Utilisation
 
-- Branchez un capteur IMU externe BMI160 ou LSM6DS3 en I2C (`C0` SCL, `C1` SDA, `3.3V`, `GND`), puis ouvrez `Apps → GPIO → VGM → [BMI/LSM] Air Mouse`.
-- Lancez d'abord `Calibration` (enregistrée dans `/ext/apps_data/air_mouse/calibration.data`), puis sélectionnez `Bluetooth` ou `USB` pour guider le curseur par inclinaison.
-- Utilisez `Clear Bluetooth Pairings` lors de l'appairage avec un nouvel hôte.
+<p class="ul-pack-manual-src">Instructions résumées depuis la <a href="https://github.com/ginkage/FlippAirMouse" target="_blank" rel="noopener">documentation officielle du dépôt</a>.</p>
+
+- Câblez une centrale inertielle I2C prise en charge (`BMI160` en `0x69`, `LSM6DS3` en `0x6A` ou `LSM6DSO` en `0x6B`) sur `C0` (`SCL`), `C1` (`SDA`), `3.3V` et `GND`, puis ouvrez `Apps → GPIO → VGM → [BMI/LSM] Air Mouse`.
+- Posez le Flipper à plat et immobile, lancez `Calibration` (2 secondes, enregistré dans `/ext/apps_data/air_mouse/calibration.data`), puis choisissez `USB` ou `Bluetooth` (`Clear Bluetooth Pairings` pour réappairer).
+- Tenez le Flipper boutons vers l'écran et agitez-le pour déplacer le curseur.
+- Commandes : `Up` clic gauche, `Down` clic droit, `OK` clic central, et `Left`/`Right` pour défiler.
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed e. Pour l'ajouter à un build par défaut ou c, téléchargez le pack Extra depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed <span class="ul-build-tag ul-build-e">e</span>. Pour l'ajouter à un build **par défaut** ou <span class="ul-build-tag ul-build-c">c</span>, téléchargez le pack Extra depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

@@ -17,6 +17,8 @@ original: ["https://github.com/serjantlk/MQ-3-Alcometer", "https://github.com/xM
 
 Алкотестер на основі датчика MQ-3 із динамічним калібруванням нуля та шкалою рівня сп’яніння.
 
+![Скриншот MQ-3 Alcometer на Flipper Zero](/pack/screens/alcohol_sensor.png)
+
 | | |
 |---|---|
 | **Пакет** | Extra Pack |
@@ -29,9 +31,13 @@ original: ["https://github.com/serjantlk/MQ-3-Alcometer", "https://github.com/xM
 
 ## Як користуватися
 
-- Підключіть зовнішній модуль датчика алкоголю MQ-3 до 5V Flipper (пін 1), GND і GPIO (`A7` пін 2 / `C3` пін 7).
-- Відкрийте `Apps → GPIO → Sensors → MQ-3 Alcometer`, дочекайтеся завершення динамічного калібрування нуля й перевірте показники видиху за шкалою.
-- Результати вимірювань записуються в `/ext/apps_data/alcohol_sensor/measuring.log`.
+<p class="ul-pack-manual-src">Коротку інструкцію складено за <a href="https://github.com/serjantlk/MQ-3-Alcometer" target="_blank" rel="noopener">оригінальною документацією</a>.</p>
+
+- Підключіть модуль MQ-3: `VCC` → пін 1 (`5V`), `GND` → пін 8 (`GND`), `HEATER` → `A7` (пін 2), `AOUT` → `C3` (пін 7, АЦП; використайте дільник напруги, щоб `AOUT` ніколи не перевищував `2.048V`).
+- Відкрийте `Apps → GPIO → Sensors → MQ-3 Alcometer`, натисніть `OK` для 30-секундного прогріву з автокалібруванням нуля, а потім натисніть `OK` ще раз і дуйте протягом 10-секундного вимірювання.
+- Результати показують пікову концентрацію, 5-рівневу шкалу сп'яніння (від `Sober` до `Critical`) та орієнтовний час протверезіння; нагрівач автоматично вимикається через 60 с простою.
+- Керування: `OK` запускає новий тест, `Back` повертає/виходить, `Left` відкриває журнал вимірювань (`Up`/`Down` — прокрутка, `OK` — очищення з підтвердженням).
+- Вимірювання дописуються до `/ext/apps_data/alcohol_sensor/measuring.log` у форматі `DD.MM.YY HH:MM - X.XXX mg/l`.
 
 ## Примітки пакету
 
@@ -39,7 +45,11 @@ original: ["https://github.com/serjantlk/MQ-3-Alcometer", "https://github.com/xM
 
 ## Як отримати
 
-Попередньо встановлено у збірці Unleashed e. Щоб додати до стандартної збірки або збірки c, завантажте пакет Extra із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у збірці Unleashed <span class="ul-build-tag ul-build-e">e</span>. Щоб додати до **стандартної** збірки або збірки <span class="ul-build-tag ul-build-c">c</span>, завантажте пакет Extra із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

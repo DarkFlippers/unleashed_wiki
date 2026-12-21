@@ -17,6 +17,8 @@ original: ["https://github.com/apfxtech/FlipperMicroCity.git", "https://github.c
 
 Simulador de construcción de ciudades portado desde Arduboy.
 
+![Captura de pantalla de MicroCity en Flipper Zero](/pack/screens/microcity.png)
+
 | | |
 |---|---|
 | **Paquete** | Paquete Extra |
@@ -29,13 +31,20 @@ Simulador de construcción de ciudades portado desde Arduboy.
 
 ## Cómo usarla
 
-- Abre `Apps → Games → Simulation → MicroCity`.
-- Usa la cruceta y `OK` para colocar zonas, construir infraestructuras y gestionar tu ciudad; pulsa `Back` para salir.
-- El progreso de la ciudad se guarda en `/ext/apps_data/microcity/eeprom.bin`.
+<p class="ul-pack-manual-src">Instrucciones resumidas de la <a href="https://github.com/apfxtech/FlipperMicroCity.git" target="_blank" rel="noopener">documentación original</a>.</p>
+
+- Abre `Apps → Games → Simulation → MicroCity` para construir en un mapa desplazable de 48×48 casillas empezando con $10,000.
+- Usa la cruceta y `OK` para zonificar áreas residenciales, comerciales e industriales, tender carreteras y líneas eléctricas, y construir policía, bomberos, parques, estadios y centrales eléctricas.
+- Equilibra impuestos, presupuesto, cobertura eléctrica, contaminación, delincuencia e incendios para hacer crecer la población; pulsa `Back` para salir.
+- El progreso de la ciudad se guarda automáticamente en `/ext/apps_data/microcity/eeprom.bin`.
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación e de Unleashed. Para añadirla a una compilación estándar o c, descarga el paquete Extra desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación <span class="ul-build-tag ul-build-e">e</span> de Unleashed. Para añadirla a una compilación **estándar** o <span class="ul-build-tag ul-build-c">c</span>, descarga el paquete Extra desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

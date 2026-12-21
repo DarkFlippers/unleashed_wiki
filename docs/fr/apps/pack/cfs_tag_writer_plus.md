@@ -17,6 +17,8 @@ original: ["https://github.com/BaniMun/cfs-tag-writer", "https://github.com/xMas
 
 Lit, écrit et clone les tags NFC de bobines de filament CFS.
 
+![Capture d'écran de CFS Tag Writer+ sur Flipper Zero](/pack/screens/cfs_tag_writer_plus.png)
+
 | | |
 |---|---|
 | **Pack** | Pack Extra |
@@ -28,9 +30,12 @@ Lit, écrit et clone les tags NFC de bobines de filament CFS.
 
 ## Utilisation
 
-- Ouvrez `Apps → NFC → CFS Tag Writer+` et placez un tag NFC de bobine de filament CFS au dos du Flipper.
-- Utilisez `Reading tags`, `Writing tags` (marque/matériau/couleur/poids), `Clone & Edit`, `Dual tag (x2)` ou `Erasing`.
-- Gérez les tags `.nfc` enregistrés et modèles de bobines via `Saved Tags` et `Template` dans `/ext/apps_data/cfs_tag_writer_plus`.
+<p class="ul-pack-manual-src">Instructions résumées depuis la <a href="https://github.com/BaniMun/cfs-tag-writer" target="_blank" rel="noopener">documentation officielle du dépôt</a>.</p>
+
+- Ouvrez `Apps → NFC → CFS Tag Writer+` et approchez un tag de bobine Creality CFS — ou tout tag `MIFARE Classic 1K` générique inscriptible — du dos du Flipper.
+- Utilisez `Reading tags` pour inspecter marque, matériau, couleur, poids, longueur, numéro de série, UID et la charge utile `Raw / Details` de 48 octets en ASCII+hex.
+- Utilisez `Writing tags` (`brand → material → color → weight`, avec 240 teintes nommées), `Clone & Edit`, `Dual tag (x2)` (avec invite de changement pour les deux tags de bobine) ou `Erasing`.
+- Gérez les tags `.nfc` standard enregistrés et les modèles sous `Saved Tags` et `Template` dans `/ext/apps_data/cfs_tag_writer_plus`.
 
 ## Notes du pack
 
@@ -38,7 +43,11 @@ Lit, écrit, clone et efface les tags NFC de bobines de filament CFS : sélecteu
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed e. Pour l'ajouter à un build par défaut ou c, téléchargez le pack Extra depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed <span class="ul-build-tag ul-build-e">e</span>. Pour l'ajouter à un build **par défaut** ou <span class="ul-build-tag ul-build-c">c</span>, téléchargez le pack Extra depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

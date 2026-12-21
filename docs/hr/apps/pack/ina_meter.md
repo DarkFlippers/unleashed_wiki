@@ -17,6 +17,8 @@ original: ["https://github.com/cepetr/flipper-tina", "https://github.com/xMaster
 
 Aplikacija za očitavanje senzora TI INAxxx.
 
+![Snimka zaslona aplikacije [INA2xx] INA Meter na Flipper Zero](/pack/screens/ina_meter.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Extra |
@@ -29,13 +31,20 @@ Aplikacija za očitavanje senzora TI INAxxx.
 
 ## Kako koristiti
 
-- Otvorite `Apps → GPIO → Sensors → [INA2xx] INA Meter` i provjerite `Wiring info` za spajanje TI INA2xx senzora putem I2C-a (`C0` SCL / `C1` SDA).
-- Konfigurirajte `Sensor Type`, `I2C Address`, `Shunt Resistor`, `V Precision`, `I Precision` i `Averaging` (spremljeno u `/ext/apps_data/ina_meter/config.ini`).
-- Pratite mjerenja napona, struje i snage uživo na zaslonu.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/cepetr/flipper-tina" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Spojite TI I2C senzor `INA219`, `INA226` ili `INA228` na `C0` (`SCL`, pin 16) i `C1` (`SDA`, pin 15) (provjerite `Wiring info` u aplikaciji).
+- Otvorite `Apps → GPIO → Sensors → [INA2xx] INA Meter`; pritisnite `Left` za postavke (`Sensor Type`, `I2C Address`, `Shunt`, `V/I Precision`, `Averaging` u `/ext/apps_data/ina_meter/config.ini`) i `Back` za mjerač.
+- Dugo pritisnite `Down` na zaslonu mjerača za brzo prebacivanje između dvije vrijednosti shunt otpornika bez ponovnog ulaska u postavke.
+- Odaberite predloške preciznosti `Low`/`Medium`/`High`/`Max` (`Averaging` `256`/`1024` na INA226/INA228) i snimajte vremenski označene CSV zapise u `/ext/apps_data/ina_meter/logs/`.
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

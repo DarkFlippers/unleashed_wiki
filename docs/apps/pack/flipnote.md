@@ -30,9 +30,12 @@ A real text editor for Flipper Zero. Open, edit and save files directly on devic
 
 ## How to use
 
-- Open `Apps → Tools → Editors → FlipNote` and use `Open`, `Save`, or `Save As` to work with text files on your SD card.
-- Edit text with the extended-symbol keyboard, scroll horizontally with `Left`/`Right`, and adjust zoom (`0.25×`–`2.00×`) or row numbers.
-- Use `Find`, `Find & Replace`, `Copy`/`Paste line`, `Delete row`, and `Goto Row` to navigate and edit large files smoothly.
+<p class="ul-pack-manual-src">Usage notes distilled from the <a href="https://github.com/morty517/flipnote" target="_blank" rel="noopener">upstream documentation</a>.</p>
+
+- Open `Apps → Tools → Editors → FlipNote`; streams large SD card files via a ~80-line virtual buffer with toggleable row numbers and 8 zoom levels (`0.25×`–`2.00×`).
+- Editor: `Up`/`Down` moves lines, `Left`/`Right` scrolls horizontally, short `OK` adds a blank line, long `OK` edits (`: " / \ | ? *` symbols), short `Back` opens menu, long `Back` exits.
+- Menu: `Left`/`Right` switches `F` (File), `E` (Edit), and `V` (View) tabs, `Up`/`Down` selects, `OK` runs, and `Back` closes.
+- Use `Save As` with a full path (e.g. `/ext/notes/todo.txt`) or filename, and `E` for `Find` (`Up`/`Down` jumps matches, `Back` exits), `Find+Replace`, `Copy Line`, `Paste Line`, `Delete row`, and `Goto Row`.
 
 ## Pack notes
 
@@ -40,7 +43,11 @@ A real text editor for Flipper Zero. Open, edit and save files directly on devic
 
 ## How to get it
 
-Preinstalled in the default Unleashed build and the e build. To install separately, download the Base pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the **default** Unleashed build and the <span class="ul-build-tag ul-build-e">e</span> build. To install separately, download the Base pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

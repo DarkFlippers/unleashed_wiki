@@ -17,6 +17,8 @@ original: ["https://github.com/jlaughter/flipper_oregon_trail", "https://github.
 
 Текстовый квест-порт классической игры о выживании первопроходцев Oregon Trail.
 
+![Скриншот Oregon Trail на Flipper Zero](/pack/screens/oregon_trail.png)
+
 | | |
 |---|---|
 | **Пак** | Extra-пак |
@@ -28,12 +30,20 @@ original: ["https://github.com/jlaughter/flipper_oregon_trail", "https://github.
 
 ## Как пользоваться
 
-- Откройте `Apps → Games → Simulation → Oregon Trail`.
-- Используйте крестовину и `OK`, чтобы принимать решения, распределять припасы и выжить в походе первопроходцев; нажмите `Back` для выхода.
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/jlaughter/flipper_oregon_trail" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
+- Откройте `Apps → Games → Simulation → Oregon Trail`, чтобы провести отряд из двух человек 2000 миль на запад.
+- Управление в пути: `OK` — +1 день, удержание `OK` — ускорение (1 день/800 мс), `Right` — охота (стреляйте при появлении дичи), `Left` — отдых (+0.5 HP, расходует еду), `Back` — выход.
+- Нажмите `Down` для 3-страничного экрана карты/прогресса/настроек, чтобы проверять ориентиры и менять темп (`Steady`/`Strenuous`/`Grueling`) и рацион (`Filling`/`Meager`/`Bare Bones`).
+- Следите за усталостью волов: 5 дней подряд в темпе `Grueling` вызовут обязательный 2-дневный отдых.
 
 ## Как установить
 
-Предустановлено в сборке Unleashed e. Чтобы добавить в стандартную сборку или сборку c, скачайте Extra-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в сборке Unleashed <span class="ul-build-tag ul-build-e">e</span>. Чтобы добавить в **стандартную** сборку или сборку <span class="ul-build-tag ul-build-c">c</span>, скачайте Extra-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

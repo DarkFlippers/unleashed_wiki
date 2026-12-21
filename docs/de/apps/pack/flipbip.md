@@ -17,6 +17,8 @@ original: ["https://github.com/xtruan/FlipBIP", "https://github.com/xMasterX/all
 
 Krypto-Wallet für den Flipper.
 
+![FlipBIP Crypto Wallet-Screenshot auf dem Flipper Zero](/pack/screens/flipbip.png)
+
 | | |
 |---|---|
 | **Pack** | Extra-Pack |
@@ -28,12 +30,21 @@ Krypto-Wallet für den Flipper.
 
 ## Verwendung
 
-- Öffne `Apps → Tools → Crypto → FlipBIP Crypto Wallet`, um direkt auf dem Gerät eine BIP-Krypto-Wallet zu erstellen oder zu importieren.
-- Verwalte Wallet-Einträge über das Menü; Wallet-Dateien werden unter `/ext/apps_data/flipbip` gespeichert.
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/xtruan/FlipBIP" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Öffne `Apps → Tools → Crypto → FlipBIP Crypto Wallet`, um `12`-, `18`- oder `24`-Wort-BIP39-Mnemonics (in den Einstellungen konfigurierbar) über den Hardware-RNG des Flippers zu generieren.
+- Leitet Offline-HD-Wallets für BTC (`m/44'/0'/0'/0` und SegWit BIP84 `m/84'/0'/0'/0` `bc1q...`), ETH (`m/44'/60'/0'/0`), DOGE (`m/44'/3'/0'/0`) und transparentes ZEC (`m/44'/133'/0'/0`) ab.
+- Leitet zudem Ledger-kompatibles XMR (`m/44'/128'/0'/0`) samt 25-Wort-Seed, Hauptadresse, Unteradressen 1–5 sowie privaten Spend-/View-Keys ab.
+- Verwalte gespeicherte Wallet-Einträge unter `/ext/apps_data/flipbip`.
+- Läuft nahe am RAM-Limit des Flippers: Schlägt der Start mit `furi_check failed` fehl, starte die App einfach erneut.
 
 ## Bezug & Installation
 
-Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder <span class="ul-build-tag ul-build-c">c</span>-Build hinzuzufügen, das Extra-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

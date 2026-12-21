@@ -28,9 +28,12 @@ Scheda audio USB Audio Class 1: stereo 16 bit fino a 96 kHz / 24 bit fino a 48 k
 
 ## Come usarla
 
-- Apri `Apps → USB → USB I2S Audio` e controlla `Wiring` per collegare un DAC I2S esterno (e MCLK opzionale) al connettore GPIO.
-- Configura `Clock` e `Settings`, poi collega Flipper a un host via USB per lo streaming audio a 16 bit/96 kHz o 24 bit/48 kHz.
-- Monitora frequenza di campionamento attiva, volume dell'host e stato mute dalla vista `Status`.
+<p class="ul-pack-manual-src">Note d'uso riassunte dalla <a href="https://github.com/xMasterX/flipper_i2s" target="_blank" rel="noopener">documentazione originale</a>.</p>
+
+- Collega un DAC I2S Philips a 3.3V: `pin 5` (`PB3`)→`BCK`, `pin 4` (`PA4`)→`LRCK`/`WS`, `pin 7` (`PC3`)→`DIN`, `pin 9` (`3V3`)→`VCC`, `pin 8`→`GND`.
+- Per il clock predefinito `Internal` (senza MCLK): collega `PCM5102A` (`SCK`/`FMT`/`FLT`/`DEMP`→`GND`, `XSMT`→`3V3`) o `MAX98357A` (`SD`→`VIN`); `TDA1541A` richiede modalità 16 bit e alimentazione esterna.
+- Apri `Apps → USB → USB I2S Audio`, configura `Clock` (`Internal`, uscita MCLK o oscillatore esterno) e `Settings`, poi collega via USB (UAC1 senza driver).
+- Trasmette audio stereo a 16 bit (`32–96 kHz`) o 24 bit (`32–48 kHz`); controlla `Status` per frequenza di campionamento, riempimento buffer, dropout, volume/muto host e indicatori L/R.
 
 ## Note del pacchetto
 
@@ -38,7 +41,11 @@ Scheda audio USB Audio Class 1 verso un DAC I2S sull'header GPIO: stereo 16 bit 
 
 ## Come ottenerla
 
-Preinstallata nella build predefinita di Unleashed e nella build e. Per installarla separatamente, scarica il pacchetto Base dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build **predefinita** di Unleashed e nella build <span class="ul-build-tag ul-build-e">e</span>. Per installarla separatamente, scarica il pacchetto Base dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

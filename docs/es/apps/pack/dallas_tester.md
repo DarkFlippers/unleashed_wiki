@@ -30,9 +30,12 @@ Comprobador de solo lectura para llaves y blancos Dallas iButton: mide el tiempo
 
 ## Cómo usarla
 
-- Abre `Apps → iButton → Dallas Tester` y elige `Test` (medidor de banco de solo lectura; nunca escribe en las llaves).
-- Apoya una llave o etiqueta virgen Dallas iButton (DS1990A, RW1990, TM1990) contra los contactos iButton del Flipper.
-- Verifica `FAM` (`01` para DS1990), `CRC ok` y la mediana `tPDL` (~100–160 µs indica una etiqueta virgen fiable para porteros estrictos).
+<p class="ul-pack-manual-src">Instrucciones resumidas de la <a href="https://github.com/DarkFlippers/flipper-dallas-tester" target="_blank" rel="noopener">documentación original</a>.</p>
+
+- Abre `Apps → iButton → Dallas Tester`, elige `Test` (medidor de banco de solo lectura; nunca escribe) y apoya una llave o virgen DS1990A/RW1990/TM1990 en los contactos iButton del Flipper.
+- Verifica `FAM` (`01` para DS1990), `CRC ok`, mediana `tPDL` (`~100–160 µs` es saludable; clones en `80–90 µs` fallan en porteros estrictos como Vizit), rango `lo`-`hi` y jitter `sdN` (`sd0`–`sd2` es estable).
+- También muestra la mediana de retardo `tPDH` y `n=N` pulsos válidos de 24 reinicios por lote.
+- Un solo parpadeo verde del LED confirma detección de llave; `Bus low / Check contacts` indica bus 1-Wire en corto o bloqueado.
 
 ## Notas del paquete
 
@@ -40,7 +43,11 @@ Medidor de banco de solo lectura de tPDL y código de familia para llaves y blan
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación estándar de Unleashed y en la compilación e. Para instalarla por separado, descarga el paquete Base desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación **estándar** de Unleashed y en la compilación <span class="ul-build-tag ul-build-e">e</span>. Para instalarla por separado, descarga el paquete Base desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

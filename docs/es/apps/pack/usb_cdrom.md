@@ -28,12 +28,20 @@ Emula una unidad USB CD/DVD-ROM a partir de imágenes .iso guardadas en la tarje
 
 ## Cómo usarla
 
-- Coloca imágenes de disco `.iso` en tu tarjeta SD, conecta el Flipper Zero por USB y abre `Apps → USB → USB CD-ROM`.
-- Selecciona `Disc type` según necesites y elige `Insert disc` para montar una imagen `.iso` como unidad USB CD/DVD-ROM.
+<p class="ul-pack-manual-src">Instrucciones resumidas de la <a href="https://github.com/piersroberts/flippercd" target="_blank" rel="noopener">documentación original</a>.</p>
+
+- Coloca imágenes `.iso` simples de sectores de 2048 bytes menores de 4 GB en la tarjeta SD (`.bin`/`.cue`, `.nrg`, `.mdf` y CDs de audio no son compatibles).
+- Abre `Apps → USB → USB CD-ROM`, opcionalmente cambia `Disc type` (imágenes >912 MB usan DVD-ROM por defecto), elige `Insert disc` y conecta por USB.
+- Pulsa `OK` para expulsar (o mantén `OK` para forzar la expulsión si BIOS/DOS muestra `Locked`), vuelve a pulsar `OK` para cambiar archivos `.iso` en caliente y pulsa `Back` para desconectar.
+- Para arrancar un PC, elige primero el `.iso`, conecta directamente a un puerto USB trasero (sin hubs) y selecciona `USB CDROM` o `USB CD/DVD` en el menú de arranque.
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación e de Unleashed. Para añadirla a una compilación estándar o c, descarga el paquete Extra desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación <span class="ul-build-tag ul-build-e">e</span> de Unleashed. Para añadirla a una compilación **estándar** o <span class="ul-build-tag ul-build-c">c</span>, descarga el paquete Extra desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

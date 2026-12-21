@@ -17,6 +17,8 @@ original: ["https://github.com/zacharyweiss/magspoof_flipper", "https://github.c
 
 Permite la transmisión inalámbrica de datos de banda magnética.
 
+![Captura de pantalla de MagSpoof en Flipper Zero](/pack/screens/magspoof.png)
+
 | | |
 |---|---|
 | **Paquete** | Paquete Extra |
@@ -27,9 +29,12 @@ Permite la transmisión inalámbrica de datos de banda magnética.
 
 ## Cómo usarla
 
-- Conecta tu bobina/controlador transmisor MagSpoof (o lector) a pines GPIO configurables del Flipper y 5V (pin 1) si es necesario.
-- Coloca los archivos de pistas de banda magnética en `/ext/mag` o `/ext/magspoof` y abre `Apps → GPIO → MagSpoof`.
-- Configura `Input pin`, `Output pin`, `TX via`, `Clock`, `Track`, `Reverse`, `Repeat` e `Interpacket` y luego elige `Emulate`.
+<p class="ul-pack-manual-src">Instrucciones resumidas de la <a href="https://github.com/zacharyweiss/magspoof_flipper" target="_blank" rel="noopener">documentación original</a>.</p>
+
+- Conecta una placa transmisora MagSpoof de puente H y bobina (p. ej., Multi Pass, flipspoof, Electronic Cats Magspoof; solo emula, no lee) a los GPIO por defecto `A7`, `A6`, `A4` (reasignables) y `5V` (pin 1) si hace falta.
+- El primer inicio crea `/ext/apps_data/magspoof/` con plantillas `.mag` de ejemplo (también lee `/ext/mag` o `/ext/magspoof`); abre `Apps → GPIO → MagSpoof`.
+- Configura `Input pin`, `Output pin`, `TX via` (GPIO o RFID/NFC/RF/Piezo interno experimental), `Clock`, `Track`, `Reverse`, `Repeat` e `Interpacket`, y elige `Emulate`.
+- Coloca la esquina de la bobina directamente sobre el cabezal lector y prueba ligeros cambios de ángulo y profundidad en lectores apantallados.
 
 ## Notas del paquete
 
@@ -37,7 +42,11 @@ Modo lectura por hummusec - + correcciones de GPIO y alimentación.
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación e de Unleashed. Para añadirla a una compilación estándar o c, descarga el paquete Extra desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación <span class="ul-build-tag ul-build-e">e</span> de Unleashed. Para añadirla a una compilación **estándar** o <span class="ul-build-tag ul-build-c">c</span>, descarga el paquete Extra desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

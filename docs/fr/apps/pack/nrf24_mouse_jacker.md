@@ -17,6 +17,8 @@ original: ["https://github.com/mothball187/flipperzero-nrf24/tree/main/mousejack
 
 Fonctionne avec l'application NRF24 Sniffer pour réaliser des attaques MouseJack.
 
+![Capture d'écran de [NRF24] Mouse Jacker sur Flipper Zero](/pack/screens/nrf24_mouse_jacker.png)
+
 | | |
 |---|---|
 | **Pack** | Pack Base |
@@ -35,7 +37,11 @@ Fonctionne avec l'application NRF24 Sniffer pour réaliser des attaques MouseJac
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed par défaut et le build e. Pour l'installer séparément, téléchargez le pack Base depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed **par défaut** et le build <span class="ul-build-tag ul-build-e">e</span>. Pour l'installer séparément, téléchargez le pack Base depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

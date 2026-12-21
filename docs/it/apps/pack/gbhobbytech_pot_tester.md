@@ -17,6 +17,8 @@ original: ["https://github.com/gbhobbytech/flipper-pot-tester", "https://github.
 
 Testa potenziometri passivi e ne analizza la risposta elettrica.
 
+![Screenshot di Pot Tester su Flipper Zero](/pack/screens/gbhobbytech_pot_tester.png)
+
 | | |
 |---|---|
 | **Pacchetto** | Pacchetto Extra |
@@ -28,9 +30,12 @@ Testa potenziometri passivi e ne analizza la risposta elettrica.
 
 ## Come usarla
 
-- Collega un potenziometro passivo ai pin `B2` (pin 6, pull-up), `C3` (pin 7, ADC) e GND di Flipper.
-- Apri `Apps → GPIO → Testers → Pot Tester` per vedere il quadrante di posizione in tempo reale, eseguire l'analisi a 3 passaggi e identificare resistenza e curva.
-- Calibra con una resistenza di riferimento; i dati di calibrazione vengono salvati in `/ext/apps_data/gbhobbytech_pot_tester/calibration.bin`.
+<p class="ul-pack-manual-src">Note d'uso riassunte dalla <a href="https://github.com/gbhobbytech/flipper-pot-tester" target="_blank" rel="noopener">documentazione originale</a>.</p>
+
+- Collega un potenziometro isolato e non alimentato al pin `6` (`PB2`, estremo/VCC), pin `7` (`PC3`, cursore) e pin `8` (`GND`, estremo/GND): non applicare mai tensioni esterne né collegare moduli alimentati o digitali.
+- Apri `Apps → GPIO → Testers → Pot Tester` e premi due volte `OK` nel menu principale per la guida al cablaggio (`Left`/`Right` scorrono l'aiuto).
+- Scegli `Live Test` (acquisisce i finecorsa, posizione/ADC live; tieni `OK` per ricalibrare), `Sweep Analysis` (3 rotazioni regolari da 3–5 s per individuare zone difettose) o `Identify Pot` (finecorsa + punto medio per resistenza/curva).
+- Per `Calibration`, scollega il potenziometro, collega una resistenza da `4.7`, `10`, `22` o `47 kΩ` tra i pin `6`+`7` (uniti) e il pin `8` e acquisisci; salva in `/ext/apps_data/gbhobbytech_pot_tester/calibration.bin`.
 
 ## Note del pacchetto
 
@@ -38,7 +43,11 @@ Tester per potenziometri passivi (pull-up PB2 + ADC PC3): quadrante di posizione
 
 ## Come ottenerla
 
-Preinstallata nella build e di Unleashed. Per aggiungerla a una build predefinita o c, scarica il pacchetto Extra dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build <span class="ul-build-tag ul-build-e">e</span> di Unleashed. Per aggiungerla a una build **predefinita** o <span class="ul-build-tag ul-build-c">c</span>, scarica il pacchetto Extra dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

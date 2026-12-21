@@ -163,6 +163,18 @@
 .ul-pack-empty { text-align: center; padding: 40px 20px; border-radius: 12px;
   background: #101013; border: 1px dashed var(--vp-c-border); color: var(--vp-c-text-2); }
 
+/* build variant badges (e / c) & install box */
+.ul-pack-install-box { padding: 14px 16px; border-radius: 10px; background: #111115;
+  border: 1px solid var(--vp-c-divider); border-left: 3px solid var(--ul-red); line-height: 1.65; }
+.ul-pack-install-box p { margin: 0 !important; }
+.ul-build-tag { display: inline-flex; align-items: center; justify-content: center;
+  min-width: 1.45em; padding: 0 6px; margin: 0 2px; border-radius: 5px;
+  font-family: var(--vp-font-family-mono); font-size: 0.88em; font-weight: 700; line-height: 1.45;
+  vertical-align: baseline; }
+.ul-build-e { background: rgba(224, 21, 27, 0.22); color: #ff5a5e; border: 1px solid rgba(255, 59, 63, 0.5); }
+.ul-build-c { background: rgba(56, 189, 248, 0.16); color: #56ccf2; border: 1px solid rgba(56, 189, 248, 0.45); }
+.ul-pack-manual-src { margin: -4px 0 12px !important; font-size: 13px; color: var(--vp-c-text-3); }
+
 /* machine-translation notice */
 .ul-mt { display: flex; gap: 14px; margin: 0 0 28px; padding: 14px 18px; border-radius: 10px;
   border: 1px solid var(--ul-red-3); background: linear-gradient(100deg, rgba(224,21,27,.16), rgba(10,10,11,0) 70%), #101012; }

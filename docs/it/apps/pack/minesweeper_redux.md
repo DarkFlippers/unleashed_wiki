@@ -17,6 +17,8 @@ original: ["https://github.com/squee72564/F0_Minesweeper_Fap", "https://github.c
 
 Implementazione di Campo Minato per Flipper Zero.
 
+![Screenshot di Mine Sweeper su Flipper Zero](/pack/screens/minesweeper_redux.png)
+
 | | |
 |---|---|
 | **Pacchetto** | Pacchetto Base |
@@ -29,9 +31,12 @@ Implementazione di Campo Minato per Flipper Zero.
 
 ## Come usarla
 
-- Apri `Apps → Games → Puzzle → Mine Sweeper` per iniziare una partita o aprire le impostazioni.
-- Configura `Difficulty`, `Board Width`, `Board Height`, `Ensure Solvable`, `Wrap`, `Feedback` e `Right For Info`.
-- Muoviti tra le celle con il D-pad, usa `OK` per scoprire o contrassegnare le mine e premi `Back` per aprire il menu o uscire.
+<p class="ul-pack-manual-src">Note d'uso riassunte dalla <a href="https://github.com/squee72564/F0_Minesweeper_Fap" target="_blank" rel="noopener">documentazione originale</a>.</p>
+
+- Apri `Apps → Games → Puzzle → Mine Sweeper` per giocare: gli angoli sono partenze sicure e con `Ensure Solvable` attivo la casella `(0,0)` è garantita risolvibile senza tirare a indovinare.
+- Usa il D-pad (tieni premuto per muoverti in continuo) per spostarti, premi `OK` per scoprire una casella e tieni premuto `OK` su un numero scoperto con bandiere corrispondenti per aprire le caselle adiacenti.
+- Tieni premuto `Back` su una casella coperta per mettere/togliere una bandiera, oppure tieni premuto `Back` su una casella scoperta per saltare verso le caselle coperte vicine.
+- Premi `Back` per aprire le impostazioni e regolare `Difficulty`, `Board Width`, `Board Height`, `Ensure Solvable`, `Wrap`, `Feedback` e `Right For Info`.
 
 ## Note del pacchetto
 
@@ -39,7 +44,11 @@ La vecchia versione di @panki27 è pubblicata nel catalogo ufficiale e sarà sos
 
 ## Come ottenerla
 
-Preinstallata nella build predefinita di Unleashed e nella build e. Per installarla separatamente, scarica il pacchetto Base dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build **predefinita** di Unleashed e nella build <span class="ul-build-tag ul-build-e">e</span>. Per installarla separatamente, scarica il pacchetto Base dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

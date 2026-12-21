@@ -17,6 +17,8 @@ original: ["https://github.com/rdefeo/pinball0", "https://github.com/xMasterX/al
 
 Spielbarer Tisch-Flipper mit Flipperfingern, Bumpern und Highscore-Anzeige.
 
+![Pinball0-Screenshot auf dem Flipper Zero](/pack/screens/pinball0.png)
+
 | | |
 |---|---|
 | **Pack** | Extra-Pack |
@@ -29,13 +31,20 @@ Spielbarer Tisch-Flipper mit Flipperfingern, Bumpern und Highscore-Anzeige.
 
 ## Verwendung
 
-- Öffne `Apps → Games → Arcade → Pinball0`, um den Flipperautomaten zu starten.
-- Schieße die Kugel ab, betätige die Flipperfinger mit Steuerkreuz und `OK` und triff Bumper für Punkte.
-- Überbiete deinen Highscore über mehrere Runden und drücke `Back` zum Beenden.
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/rdefeo/pinball0" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Öffne `Apps → Games → Arcade → Pinball0` und wähle einen Tisch (Standard- und eigene JSON-Tische liegen in `/apps_assets/pinball0/tables`).
+- Steuerung: `OK` schießt die Kugel ab, `Left`/`Right` betätigen die Flipperfinger, `Back` geht ins Menü oder beendet, und `Up` stößt den Tisch an (max. 1×/Sek.; der 3. Stoß löst bei aktivem `tilt_detect` Tilt und Kugelverlust aus).
+- Wähle `SETTINGS` (letzter Eintrag in der Tischliste), um Sound, LED, Vibration und Debug-Modus umzuschalten (`Up`/`Down` navigieren, `OK` umschalten; gespeichert in `/data/.pinball0.conf`).
+- Das Menü beendet sich nach ca. 2 Minuten Inaktivität automatisch zum Stromsparen.
 
 ## Bezug & Installation
 
-Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder <span class="ul-build-tag ul-build-c">c</span>-Build hinzuzufügen, das Extra-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

@@ -17,6 +17,8 @@ original: ["https://github.com/xtruan/FlipBIP", "https://github.com/xMasterX/all
 
 Kripto novčanik za Flipper Zero.
 
+![Snimka zaslona aplikacije FlipBIP Crypto Wallet na Flipper Zero](/pack/screens/flipbip.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Extra |
@@ -28,12 +30,21 @@ Kripto novčanik za Flipper Zero.
 
 ## Kako koristiti
 
-- Otvorite `Apps → Tools → Crypto → FlipBIP Crypto Wallet` za izradu ili uvoz BIP kripto novčanika na uređaju.
-- Upravljajte stavkama novčanika putem izbornika; datoteke novčanika spremaju se u `/ext/apps_data/flipbip`.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/xtruan/FlipBIP" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Otvorite `Apps → Tools → Crypto → FlipBIP Crypto Wallet` za generiranje BIP39 mnemonika od `12`, `18` ili `24` riječi (podesivo u postavkama) pomoću hardverskog RNG-a Flippera.
+- Izvodi izvanmrežne HD novčanike za BTC (`m/44'/0'/0'/0` i SegWit BIP84 `m/84'/0'/0'/0` `bc1q...`), ETH (`m/44'/60'/0'/0`), DOGE (`m/44'/3'/0'/0`) i transparentni ZEC (`m/44'/133'/0'/0`).
+- Izvodi i XMR kompatibilan s Ledgerom (`m/44'/128'/0'/0`), prikazujući 25-riječni seed, primarnu adresu, podadrese 1–5 te privatne spend/view ključeve.
+- Upravljajte spremljenim novčanicima u `/ext/apps_data/flipbip`.
+- Radi blizu granice RAM-a Flippera: ako pokretanje ne uspije uz grešku `furi_check failed`, jednostavno ponovno pokrenite aplikaciju.
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

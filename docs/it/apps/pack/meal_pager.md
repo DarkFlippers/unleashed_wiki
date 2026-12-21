@@ -17,6 +17,8 @@ original: ["https://github.com/leedave/flipper-zero-meal-pager", "https://github
 
 Attiva i cerca-persone da ristorante in modalità brute-force, utile per verificare se i dispositivi sono ancora funzionanti.
 
+![Screenshot di Restaurant Pager Trigger su Flipper Zero](/pack/screens/meal_pager.png)
+
 | | |
 |---|---|
 | **Pacchetto** | Pacchetto Extra |
@@ -28,13 +30,19 @@ Attiva i cerca-persone da ristorante in modalità brute-force, utile per verific
 
 ## Come usarla
 
-- Apri `Apps → Sub-GHz → Restaurant Pager Trigger` e configura `Pager Type:`, `Signal Repeat`, `Set First/Last Station` e `Set First/Last Pager` in `Settings`.
-- Scegli `Send Data` per trasmettere trigger di test nell'intervallo scelto (`5V GPIO (pin 1)` è supportato per schede RF esterne).
-- I dati dell'app e i file `.sub` vengono salvati in `/ext/apps_data/meal_pager` e `/ext/subghz`.
+<p class="ul-pack-manual-src">Note d'uso riassunte dalla <a href="https://github.com/leedave/flipper-zero-meal-pager" target="_blank" rel="noopener">documentazione originale</a>.</p>
+
+- Apri `Apps → Sub-GHz → Restaurant Pager Trigger`; in `Settings` imposta `Pager Type:`, `Signal Repeat` (`1`–`10`; `0` non invia nulla), `First/Last Station` (consigliato ≤10) e `First/Last Pager` (tipicamente `0`–`31`).
+- Scegli `Send Data` per trasmettere gli impulsi nell'intervallo scelto (`5V` GPIO pin 1 supportato per moduli RF esterni); LED giallo lampeggiante = generazione codici, LED viola lampeggiante = trasmissione.
+- Mantieni ristretti gli intervalli stazione/cercapersone per non esaurire la RAM con i segnali generati; dati app e file `.sub` vengono salvati in `/ext/apps_data/meal_pager` e `/ext/subghz`.
 
 ## Come ottenerla
 
-Preinstallata nella build e di Unleashed. Per aggiungerla a una build predefinita o c, scarica il pacchetto Extra dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build <span class="ul-build-tag ul-build-e">e</span> di Unleashed. Per aggiungerla a una build **predefinita** o <span class="ul-build-tag ul-build-c">c</span>, scarica il pacchetto Extra dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

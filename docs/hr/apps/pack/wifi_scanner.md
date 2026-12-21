@@ -17,6 +17,8 @@ original: ["https://github.com/SequoiaSan/FlipperZero-WiFi-Scanner_Module", "htt
 
 Sučelje za Wi-Fi skener modul temeljeno na ESP8266.
 
+![Snimka zaslona aplikacije [WiFi] Scanner na Flipper Zero](/pack/screens/wifi_scanner.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Base |
@@ -29,8 +31,12 @@ Sučelje za Wi-Fi skener modul temeljeno na ESP8266.
 
 ## Kako koristiti
 
-- Spojite kompatibilan ESP8266 WiFi skener modul putem UART-a (`TX 13` / `RX 14`) i `5V` GPIO (pin 1).
-- Otvorite `Apps → GPIO → ESP32 → [WiFi] Scanner` za skeniranje i prikaz obližnjih bežičnih mreža.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/SequoiaSan/FlipperZero-WiFi-Scanner_Module" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Spojite ESP8266 (npr. Wemos D1 Mini, preporučeno) ili ESP32 s firmverom WiFi Scanner putem UART-a (`TX` pin 13 / `RX` pin 14) i `5V` (`pin 1`).
+- Otvorite `Apps → GPIO → ESP32 → [WiFi] Scanner` i koristite `Up`/`Down` na popisu skeniranja za pregled obližnjih pristupnih točaka.
+- Kratko pritisnite `OK` za ulaz u način praćenja radi lociranja određene pristupne točke, držite `OK` za ponovno skeniranje ili pritisnite `Back` za izlaz.
+- U načinu praćenja držite `OK` za ponovno skeniranje, kratko pritisnite `Back` za povratak na popis skeniranja ili držite `Back` za izlaz.
 
 ## Detaljan vodič
 
@@ -38,7 +44,11 @@ Sučelje za Wi-Fi skener modul temeljeno na ESP8266.
 
 ## Kako preuzeti
 
-Predinstalirano u zadanoj Unleashed inačici i e inačici. Za zasebnu instalaciju preuzmite paket Base iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u **zadanoj** Unleashed inačici i <span class="ul-build-tag ul-build-e">e</span> inačici. Za zasebnu instalaciju preuzmite paket Base iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

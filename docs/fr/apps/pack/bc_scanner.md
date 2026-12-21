@@ -27,12 +27,20 @@ original: ["https://github.com/polarikus/flipper-zero_bc_scanner_emulator", "htt
 
 ## Utilisation
 
-- Connectez le Flipper Zero à une caisse ou un hôte via USB (ou `UART (TX 13 / RX 14)`), puis ouvrez `Apps → USB → BarCode ScannerE`.
-- Sélectionnez ou saisissez des valeurs de code-barres à l'écran pour transmettre des lectures simulées de douchette lors de tests de terminal de point de vente.
+<p class="ul-pack-manual-src">Instructions résumées depuis la <a href="https://github.com/polarikus/flipper-zero_bc_scanner_emulator" target="_blank" rel="noopener">documentation officielle du dépôt</a>.</p>
+
+- Connectez le Flipper en USB (émule un port COM à `19200` bauds) ou via `UART (TX 13 / RX 14)`, puis ouvrez `Apps → USB → BarCode ScannerE`.
+- En mode fichier, enregistrez des codes-barres en texte brut (y compris les caractères de contrôle GS1/GS) avec l'extension `.bc` dans `/ext/bcscanner`.
+- Sélectionnez un fichier `.bc` et appuyez sur `Run` pour transmettre jusqu'à ce que l'affichage atteigne `100%` ; rappuyez sur `Run` pour renvoyer ou `Back` pour quitter.
+- Prend aussi en charge une application compagnon Android (`flipper-zero_bc_scanner_emulator-Android-app`) qui scanne codes-barres/QR via la caméra du téléphone et les relaie en BLE RPC sans fichiers `.bc`.
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed e. Pour l'ajouter à un build par défaut ou c, téléchargez le pack Extra depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed <span class="ul-build-tag ul-build-e">e</span>. Pour l'ajouter à un build **par défaut** ou <span class="ul-build-tag ul-build-c">c</span>, téléchargez le pack Extra depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

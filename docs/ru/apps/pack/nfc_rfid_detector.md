@@ -17,6 +17,8 @@ original: ["https://github.com/xMasterX/all-the-plugins/tree/dev/base_pack/nfc_r
 
 Определение типа считывателя: NFC (13,56 МГц) и/или RFID (125 кГц).
 
+![Скриншот RFID detector на Flipper Zero](/pack/screens/nfc_rfid_detector.png)
+
 | | |
 |---|---|
 | **Пак** | Base-пак |
@@ -33,7 +35,11 @@ original: ["https://github.com/xMasterX/all-the-plugins/tree/dev/base_pack/nfc_r
 
 ## Как установить
 
-Предустановлено в стандартной сборке Unleashed и сборке e. Для отдельной установки скачайте Base-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в **стандартной** сборке Unleashed и сборке <span class="ul-build-tag ul-build-e">e</span>. Для отдельной установки скачайте Base-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

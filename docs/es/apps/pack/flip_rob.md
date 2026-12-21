@@ -17,6 +17,8 @@ original: ["https://github.com/riney/flip_rob", "https://github.com/xMasterX/all
 
 Aplicación de Flipper para controlar un Nintendo R.O.B. / Family Computer Robot.
 
+![Captura de pantalla de R.O.B. Control en Flipper Zero](/pack/screens/flip_rob.png)
+
 | | |
 |---|---|
 | **Paquete** | Paquete Extra |
@@ -33,7 +35,11 @@ Aplicación de Flipper para controlar un Nintendo R.O.B. / Family Computer Robot
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación e de Unleashed. Para añadirla a una compilación estándar o c, descarga el paquete Extra desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación <span class="ul-build-tag ul-build-e">e</span> de Unleashed. Para añadirla a una compilación **estándar** o <span class="ul-build-tag ul-build-c">c</span>, descarga el paquete Extra desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

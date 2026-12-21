@@ -17,6 +17,8 @@ original: ["https://github.com/polarikus/flipper-zero_fn_tester", "https://githu
 
 Tester für Fiskalspeicher (FN/FN-M) russischer Registrierkassen.
 
+![FN Tester-Screenshot auf dem Flipper Zero](/pack/screens/fn_test.png)
+
 | | |
 |---|---|
 | **Pack** | Extra-Pack |
@@ -28,8 +30,12 @@ Tester für Fiskalspeicher (FN/FN-M) russischer Registrierkassen.
 
 ## Verwendung
 
-- Öffne `Apps → GPIO → Testers → FN Tester` und folge dem Anschlussplan auf dem Display, um ein FN-/FN-M-Fiskalmodul über UART (`TX` 13 / `RX` 14) oder LPUART (`C0`/`C1`) anzuschließen.
-- Prüfe Gerätekennung, Fiskalstatus und Lebensdauerzähler auf dem Display; Einstellungen werden in `/ext/apps_data/fn_test/settings.txt` gespeichert.
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/polarikus/flipper-zero_fn_tester" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Verbinde ein FN/FN-M-Fiskallaufwerk mit Flipper-UART: `TX` (Pin 13), `RX` (Pin 14), `GND` und `+3.3V` (oder LPUART `C0`/`C1`); die Expansion-Erkennung ist während des Betriebs deaktiviert, während USB-Logging aktiv bleibt.
+- Öffne `Apps → GPIO → Testers → FN Tester` (wähle beim ersten Start oder über `Language / Язык` EN/RU; gespeichert in `/ext/apps_data/fn_test/settings.txt`) und sieh dir bei Bedarf das integrierte Pinout-Diagramm an.
+- Lies FN-Seriennummer, Lebenszyklusphase, Schicht-/Belegnummern, OFD-Status, FFD-Versionen, MGM- vs. Produktionstyp, verbleibenden 5-Jahres-/30-Tage-Speicher und Warnflags aus.
+- Navigiere Ergebnisse mit `Up`/`Down` (Zeilen), `Left`/`Right` (Seiten oder Bestätigungstasten), `OK` (öffnen/bestätigen) und `Back` (zurück); das Löschen von MGM-Testlaufwerken (`60 16`) erfordert Bestätigung und kann nicht abgebrochen werden (~30 s).
 
 ## Pack-Hinweise
 
@@ -37,7 +43,11 @@ Werkbank-Tester für Fiskalspeicher (FN/FN-M) russischer Registrierkassen über 
 
 ## Bezug & Installation
 
-Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder <span class="ul-build-tag ul-build-c">c</span>-Build hinzuzufügen, das Extra-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

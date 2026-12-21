@@ -17,6 +17,8 @@ original: ["https://github.com/khmm12/flipper-xiaomi-filter-reset", "https://git
 
 Poništite ili provjerite brojač vijeka trajanja na NFC filtrima Xiaomi pročišćivača zraka.
 
+![Snimka zaslona aplikacije Xiaomi Filter Reset na Flipper Zero](/pack/screens/xiaomi_filter_reset.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Extra |
@@ -28,12 +30,19 @@ Poništite ili provjerite brojač vijeka trajanja na NFC filtrima Xiaomi proči�
 
 ## Kako koristiti
 
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/khmm12/flipper-xiaomi-filter-reset" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
 - Otvorite `Apps → NFC → Xiaomi Filter Reset` i odaberite `Check filter life` ili `Reset filter life`.
-- Prislonite stražnju stranu Flippera Zero na NFC oznaku filtra Xiaomi pročišćivača zraka dok postupak ne završi.
+- Držite NTAG213 naljepnicu/disk filtra (obično na kartonskom rubu) ravno uz stražnju stranu Flippera dok se ne prikaže `Done! Filter life restored to 100%`.
+- Aplikacija automatski izvodi lozinku iz UID-a oznake i poništava samo brojač potrošnje — po potrebi očistite ili zamijenite sam uložak filtra.
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

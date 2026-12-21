@@ -17,6 +17,8 @@ original: ["https://github.com/SimplyMinimal/FlipperZero-Etch-A-Sketch", "https:
 
 Trasforma Flipper Zero in una lavagna magica Etch A Sketch.
 
+![Screenshot di Etch A Sketch su Flipper Zero](/pack/screens/etch.png)
+
 | | |
 |---|---|
 | **Pacchetto** | Pacchetto Extra |
@@ -29,12 +31,19 @@ Trasforma Flipper Zero in una lavagna magica Etch A Sketch.
 
 ## Come usarla
 
-- Apri `Apps → Games → Arcade → Etch A Sketch`.
-- Usa il D-pad per tracciare linee continue sullo schermo, `OK` per le azioni e `Back` per uscire.
+<p class="ul-pack-manual-src">Note d'uso riassunte dalla <a href="https://github.com/SimplyMinimal/FlipperZero-Etch-A-Sketch" target="_blank" rel="noopener">documentazione originale</a>.</p>
+
+- Apri `Apps → Games → Arcade → Etch A Sketch` per disegnare schizzi a linea continua con pennello fine.
+- Tieni premuto il D-pad per disegnare in continuo, usa `OK` per le azioni e premi `Back` per uscire.
+- Il LED di Flipper diventa rosso quando la modalità disegno è attiva, con feedback audio e vibrazione.
 
 ## Come ottenerla
 
-Preinstallata nella build e di Unleashed. Per aggiungerla a una build predefinita o c, scarica il pacchetto Extra dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build <span class="ul-build-tag ul-build-e">e</span> di Unleashed. Per aggiungerla a una build **predefinita** o <span class="ul-build-tag ul-build-c">c</span>, scarica il pacchetto Extra dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

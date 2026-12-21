@@ -27,12 +27,20 @@ Emula un lector de códigos de barras para probar cajas registradoras. ¿Para qu
 
 ## Cómo usarla
 
-- Conecta el Flipper Zero a una caja registradora o equipo por USB (o `UART (TX 13 / RX 14)`) y abre `Apps → USB → BarCode ScannerE`.
-- Selecciona o introduce códigos de barras en pantalla para enviar lecturas emuladas de escáner en pruebas TPV.
+<p class="ul-pack-manual-src">Instrucciones resumidas de la <a href="https://github.com/polarikus/flipper-zero_bc_scanner_emulator" target="_blank" rel="noopener">documentación original</a>.</p>
+
+- Conecta el Flipper por USB (emula un puerto COM a `19200` baudios) o `UART (TX 13 / RX 14)`, y luego abre `Apps → USB → BarCode ScannerE`.
+- Para el modo archivo, guarda códigos de barras en texto plano (incluidos caracteres de control GS1/GS) con extensión `.bc` en `/ext/bcscanner`.
+- Selecciona un archivo `.bc` y pulsa `Run` para transmitir hasta que la pantalla llegue al `100%`; pulsa `Run` de nuevo para reenviar o `Back` para salir.
+- También admite una app complementaria de Android (`flipper-zero_bc_scanner_emulator-Android-app`) que escanea códigos de barras/QR con la cámara del móvil y los reenvía por BLE RPC sin archivos `.bc`.
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación e de Unleashed. Para añadirla a una compilación estándar o c, descarga el paquete Extra desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación <span class="ul-build-tag ul-build-e">e</span> de Unleashed. Para añadirla a una compilación **estándar** o <span class="ul-build-tag ul-build-c">c</span>, descarga el paquete Extra desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

@@ -17,6 +17,8 @@ original: ["https://github.com/kbembedded/Flipper-Zero-Game-Boy-Pokemon-Trading"
 
 Intercambio de Pokémon entre Flipper Zero y Game Boy; compatible con juegos no japoneses de Generación I y II.
 
+![Captura de pantalla de Pokemon Trade Tool en Flipper Zero](/pack/screens/pokemon.png)
+
 | | |
 |---|---|
 | **Paquete** | Paquete Extra |
@@ -28,9 +30,12 @@ Intercambio de Pokémon entre Flipper Zero y Game Boy; compatible con juegos no 
 
 ## Cómo usarla
 
-- Conecta un cable link de Game Boy a pines GPIO configurables del Flipper y asigna `SI`/`SO` en `Select EXT Pinout`.
-- Abre `Apps → GPIO → Pokemon Trade Tool`, elige `Gen I (R/B/Y non-JPN)` o `Gen II (G/S/C non-JPN)` y configura `Select Types`, `Select Moves` y el género.
-- Elige `Trade PKMN` para intercambiar con la Game Boy, o `Reset Connection` si el enlace necesita reiniciarse.
+<p class="ul-pack-manual-src">Instrucciones resumidas de la <a href="https://github.com/kbembedded/Flipper-Zero-Game-Boy-Pokemon-Trading" target="_blank" rel="noopener">documentación original</a>.</p>
+
+- Conecta un cable link de Game Boy Color (o módulo GB Link) al GPIO del Flipper y asigna `SI`/`SO` en `Select EXT Pinout`.
+- Abre `Apps → GPIO → Pokemon Trade Tool` y elige `Gen I (R/B/Y non-JPN)` o `Gen II (G/S/C non-JPN)`; NO intercambies con cartuchos japoneses, ya que puede corromper o borrar la partida.
+- Personaliza Pokémon, apodo, nivel, movimientos, EV/IV, nombre/ID de EO, tipos de Gen I u objeto equipado, variocolor, género, Pokérus y forma de Unown en Gen II.
+- Ejecuta `Trade PKMN` (los Pokémon intercambiados permanecen en memoria del Flipper para salir, editarlos y devolverlos) o usa `Reset Connection` para reiniciar el enlace.
 
 ## Notas del paquete
 
@@ -38,7 +43,11 @@ Actualizaciones por R4g3D.
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación e de Unleashed. Para añadirla a una compilación estándar o c, descarga el paquete Extra desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación <span class="ul-build-tag ul-build-e">e</span> de Unleashed. Para añadirla a una compilación **estándar** o <span class="ul-build-tag ul-build-c">c</span>, descarga el paquete Extra desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

@@ -17,6 +17,8 @@ original: ["https://github.com/Endika/flipper-nfc-stock", "https://github.com/xM
 
 Облік та інвентаризація товарів за допомогою NFC-міток.
 
+![Скриншот NFC Stock Manager на Flipper Zero](/pack/screens/nfc_stock_manager.png)
+
 | | |
 |---|---|
 | **Пакет** | Extra Pack |
@@ -28,13 +30,20 @@ original: ["https://github.com/Endika/flipper-nfc-stock", "https://github.com/xM
 
 ## Як користуватися
 
-- Відкрийте `Apps → NFC → NFC Stock Manager` і виберіть `Scan tag`, щоб додавати або оновлювати позиції інвентарю прикладанням їхніх NFC-міток.
-- Переглядайте `Inventory`, щоб виконати `Edit` або `Delete` для записів, або керуйте `.bin`-базами в `/ext/apps_data/nfc_stock_manager` через `New database` і `Switch existing`.
-- Використовуйте `Select warehouse` для сортування запасів, `Export CSV` для збереження звітів або `Reset stock to 0` / `Clear all inventory`, щоб почати з чистого аркуша.
+<p class="ul-pack-manual-src">Коротку інструкцію складено за <a href="https://github.com/Endika/flipper-nfc-stock" target="_blank" rel="noopener">оригінальною документацією</a>.</p>
+
+- Відкрийте `Apps → NFC → NFC Stock Manager` і виберіть `Scan tag`, щоб відкрити наявну позицію за UID (редагування залишку, мінімального запасу й розташування) або створити нову.
+- Переглядайте `Inventory`, щоб відкривати список, `Edit` або `Delete` позиції, або скористайтеся `Reset stock to 0` / `Clear all inventory`, щоб почати з чистого аркуша.
+- У `Settings → Select warehouse` запускайте `New database`, `Switch existing` або `Rename current` для файлів `.bin` у `/ext/apps_data/nfc_stock_manager` (`default.bin`, `active_db.txt`).
+- Виконайте `Settings → Export CSV`, щоб експортувати активну базу складу у `.csv`.
 
 ## Як отримати
 
-Попередньо встановлено у збірці Unleashed e. Щоб додати до стандартної збірки або збірки c, завантажте пакет Extra із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у збірці Unleashed <span class="ul-build-tag ul-build-e">e</span>. Щоб додати до **стандартної** збірки або збірки <span class="ul-build-tag ul-build-c">c</span>, завантажте пакет Extra із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

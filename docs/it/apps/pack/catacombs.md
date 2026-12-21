@@ -17,6 +17,8 @@ original: ["https://github.com/apfxtech/FlipperCatacombs", "https://github.com/x
 
 Dungeon crawler 3D in prima persona portato da Arduboy: esplora le catacombe e combatti i mostri.
 
+![Screenshot di Catacombs Of The Damned! su Flipper Zero](/pack/screens/catacombs.png)
+
 | | |
 |---|---|
 | **Pacchetto** | Pacchetto Extra |
@@ -29,12 +31,20 @@ Dungeon crawler 3D in prima persona portato da Arduboy: esplora le catacombe e c
 
 ## Come usarla
 
-- Apri `Apps → Games → Arcade → Catacombs Of The Damned!`.
-- Usa il D-pad per esplorare il dungeon 3D, `OK` per combattere i mostri e `Back` per uscire; i progressi si salvano in `/ext/apps_data/catacombs/eeprom.bin`.
+<p class="ul-pack-manual-src">Note d'uso riassunte dalla <a href="https://github.com/apfxtech/FlipperCatacombs" target="_blank" rel="noopener">documentazione originale</a>.</p>
+
+- Apri `Apps → Games → Arcade → Catacombs Of The Damned!` e usa il menu nativo per schermata iniziale, record e interruttori audio/retroilluminazione.
+- Scendi 10 livelli di dungeon 3D generati proceduralmente (fino a 24 mostri e 8 tesori — pozioni, oro, forzieri, corone, pergamene — per piano) per raggiungere l'uscita al 10° piano.
+- Gestisci `100` di salute e `100` di mana: le palle di fuoco costano `20` mana (`10` danni), il mana si rigenera lentamente e si ricarica scendendo di piano, mentre la salute resta invariata tra i piani.
+- Usa il D-pad per muoverti, `OK` per lanciare palle di fuoco o interagire e `Back` per menu/uscita; i progressi vengono salvati in `/ext/apps_data/catacombs/eeprom.bin`.
 
 ## Come ottenerla
 
-Preinstallata nella build e di Unleashed. Per aggiungerla a una build predefinita o c, scarica il pacchetto Extra dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build <span class="ul-build-tag ul-build-e">e</span> di Unleashed. Per aggiungerla a una build **predefinita** o <span class="ul-build-tag ul-build-c">c</span>, scarica il pacchetto Extra dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

@@ -17,6 +17,8 @@ original: ["https://github.com/barismert98/flipper-morse-trainer", "https://gith
 
 Aprende código Morse desde cero a través de niveles progresivos.
 
+![Captura de pantalla de Morse Trainer en Flipper Zero](/pack/screens/morse_trainer.png)
+
 | | |
 |---|---|
 | **Paquete** | Paquete Extra |
@@ -29,12 +31,20 @@ Aprende código Morse desde cero a través de niveles progresivos.
 
 ## Cómo usarla
 
-- Abre `Apps → Games → Puzzle → Morse Trainer` y selecciona `Encoding`, `Decoding`, `Mixed` o `Practice` para entrenar en niveles progresivos.
-- Consulta `Progress` o abre `Settings` para alternar `Sound`, `Vibration`, `Letter gaps`, `Visuals` y `LED`; los datos se guardan en `/ext/apps_data/morse_trainer`.
+<p class="ul-pack-manual-src">Instrucciones resumidas de la <a href="https://github.com/barismert98/flipper-morse-trainer" target="_blank" rel="noopener">documentación original</a>.</p>
+
+- Abre `Apps → Games → Puzzle → Morse Trainer` y elige `Encoding`, `Decoding`, `Mixed` o `Practice` (cada modo guarda su propio progreso de nivel).
+- En `Encoding`, pulsa brevemente `OK` para un punto y mantén `OK` para una raya (observa la barra de llenado), haz pausa para confirmar, pulsa `Left` para borrar o `Up` para una pista de nivel.
+- En `Decoding`, elige con `Left`/`Right`, confirma con `OK`, repite con `Up` o pulsa `Down` para descartar dos opciones erróneas (2 pistas por nivel); pulsa `Back` dos veces para salir del nivel.
+- Las letras falladas aparecen con más frecuencia; abre `Progress` para estrellas/rachas o `Settings` para alternar `Sound`, `Vibration`, `Letter gaps` (Farnsworth), `Visuals` y `LED` (guardado en `/ext/apps_data/morse_trainer`).
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación e de Unleashed. Para añadirla a una compilación estándar o c, descarga el paquete Extra desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación <span class="ul-build-tag ul-build-e">e</span> de Unleashed. Para añadirla a una compilación **estándar** o <span class="ul-build-tag ul-build-c">c</span>, descarga el paquete Extra desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

@@ -28,9 +28,12 @@ original: ["https://github.com/xMasterX/flipper_i2s", "https://github.com/xMaste
 
 ## Как пользоваться
 
-- Откройте `Apps → USB → USB I2S Audio` и проверьте `Wiring` для подключения внешнего I2S ЦАП (и опционально MCLK) к разъёму GPIO.
-- Настройте `Clock` и `Settings`, затем подключите Flipper к хосту по USB для передачи звука 16-бит/96 кГц или 24-бит/48 кГц.
-- Отслеживайте активную частоту дискретизации, громкость хоста и состояние отключения звука на экране `Status`.
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/xMasterX/flipper_i2s" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
+- Подключите 3.3V Philips I2S ЦАП: `pin 5` (`PB3`)→`BCK`, `pin 4` (`PA4`)→`LRCK`/`WS`, `pin 7` (`PC3`)→`DIN`, `pin 9` (`3V3`)→`VCC`, `pin 8`→`GND`.
+- Для встроенного тактирования `Internal` (без MCLK): подключите `PCM5102A` (`SCK`/`FMT`/`FLT`/`DEMP`→`GND`, `XSMT`→`3V3`) или `MAX98357A` (`SD`→`VIN`); `TDA1541A` требует 16-битный режим и внешнее питание.
+- Откройте `Apps → USB → USB I2S Audio`, настройте `Clock` (`Internal`, выход MCLK или внешний генератор) и `Settings`, затем подключите по USB (UAC1 без драйверов).
+- Передаёт стерео 16 бит (`32–96 kHz`) или 24 бита (`32–48 kHz`); в `Status` отображаются частота дискретизации, заполнение буфера, пропуски, громкость/mute хоста и индикаторы L/R.
 
 ## Заметки пака
 
@@ -38,7 +41,11 @@ original: ["https://github.com/xMasterX/flipper_i2s", "https://github.com/xMaste
 
 ## Как установить
 
-Предустановлено в стандартной сборке Unleashed и сборке e. Для отдельной установки скачайте Base-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в **стандартной** сборке Unleashed и сборке <span class="ul-build-tag ul-build-e">e</span>. Для отдельной установки скачайте Base-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

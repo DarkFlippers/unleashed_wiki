@@ -17,6 +17,8 @@ original: ["https://github.com/Wet-wr-Labs/claupper", "https://github.com/xMaste
 
 Télécommande Bluetooth utilisable à une main pour agents de programmation IA (Claude Code). Contrôle D-pad à 5 boutons, macros, manuel hors ligne et quiz.
 
+![Capture d'écran de Agentic Remote sur Flipper Zero](/pack/screens/claude_remote_ble.png)
+
 | | |
 |---|---|
 | **Pack** | Pack Extra |
@@ -28,13 +30,20 @@ Télécommande Bluetooth utilisable à une main pour agents de programmation IA 
 
 ## Utilisation
 
-- Ouvrez `Apps → Bluetooth → Agentic Remote` et appairez le Flipper en Bluetooth avec l'hôte exécutant Claude Code.
-- Utilisez le D-pad à 5 boutons pour piloter votre agent de codage IA d'une main, ou consultez le manuel hors ligne et le quiz intégrés.
-- Personnalisez vos macros en modifiant `/ext/apps_data/claude_remote_ble/macros.txt`.
+<p class="ul-pack-manual-src">Instructions résumées depuis la <a href="https://github.com/Wet-wr-Labs/claupper" target="_blank" rel="noopener">documentation officielle du dépôt</a>.</p>
+
+- Ouvrez `Apps → Bluetooth → Agentic Remote`, appairez en Bluetooth avec votre ordinateur ou téléphone, et sélectionnez `Mac`, `Windows` ou `Linux` dans `Settings` pour adapter les raccourcis clavier à votre OS.
+- Contrôlez Claude Code d'une main : les options `1`/`2`/`3` approuvent/refusent/proposent des alternatives, `OK` confirme, `Down` lance la dictée vocale, double-clic `Up`/`Down` fait défiler, double-clic `OK` change de fenêtre terminal.
+- Maintenez `Left`+`Down` pour ouvrir les macros personnalisées éditées dans `/ext/apps_data/claude_remote_ble/macros.txt`, ou consultez le manuel hors ligne et le quiz intégrés.
+- Exécutez en option `npx github:Wet-wr-Labs/claupper` sur votre hôte pour installer la compétence de prompt à 3 options `/claupper` et 7 préréglages de macros éditables à copier sur la carte SD.
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed e. Pour l'ajouter à un build par défaut ou c, téléchargez le pack Extra depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed <span class="ul-build-tag ul-build-e">e</span>. Pour l'ajouter à un build **par défaut** ou <span class="ul-build-tag ul-build-c">c</span>, téléchargez le pack Extra depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

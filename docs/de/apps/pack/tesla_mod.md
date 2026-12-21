@@ -17,6 +17,8 @@ original: ["https://github.com/hypery11/flipper-tesla-fsd", "https://github.com/
 
 Tesla-CAN-Bus-Toolkit — FSD-Regionssperre umgehen, Nag-Killer, BMS-Dashboard und mehr. Erfordert CAN-Add-on.
 
+![Tesla Mod-Screenshot auf dem Flipper Zero](/pack/screens/tesla_mod.png)
+
 | | |
 |---|---|
 | **Pack** | Extra-Pack |
@@ -28,13 +30,20 @@ Tesla-CAN-Bus-Toolkit — FSD-Regionssperre umgehen, Nag-Killer, BMS-Dashboard u
 
 ## Verwendung
 
-- Stecke ein CAN-Add-on-Board auf die Flipper-GPIO-Pins (`A4`, `A6`, `A7`, `B3`) und verbinde es mit dem Fahrzeug-CAN-Bus.
-- Öffne `Apps → GPIO → Tesla Mod`, wähle `HW3` oder `HW4 (FSD V14)` und nutze das BMS-Dashboard oder Fahrzeugschalter (`Hazard Lights`, `Auto Wipers Off` usw.).
-- Mitschnitte (`.bin`, `.json`) werden in `/ext/apps_data/tesla_mod/captures` gespeichert.
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/hypery11/flipper-tesla-fsd" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Stecke ein CAN-Add-on-Board auf Flipper-GPIO (`A4`, `A6`, `A7`, `B3`) und verbinde es mit dem Tesla-Fahrzeug-CAN-Bus (Model 3/Y/S/X).
+- Öffne `Apps → GPIO → Tesla Mod` und wähle `HW3`, `HW4 (FSD V14)` oder Legacy (`HW1`/`HW2`) oder lass `0x398` die Hardware automatisch erkennen.
+- Nutze das Live-BMS-Dashboard, Diagnosen, Nag-Killer, Fahrzeugschalter (`Hazard Lights`, `Auto Wipers Off`) oder `TLSSC Restore` (`0x331`).
+- Hinweis: FSD-Funktionen erfordern eine aktive Tesla-FSD-Berechtigung (Nicht-FSD-Tools nicht), und CAN-Modifikationen bergen VIN-Sperrrisiken; Mitschnitte landen in `/ext/apps_data/tesla_mod/captures`.
 
 ## Bezug & Installation
 
-Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder <span class="ul-build-tag ul-build-c">c</span>-Build hinzuzufügen, das Extra-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

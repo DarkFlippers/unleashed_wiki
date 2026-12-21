@@ -30,8 +30,11 @@ original: ["https://github.com/DarkFlippers/Multi_Fuzzer", "https://github.com/x
 
 ## Як користуватися
 
-- Відкрийте `Apps → RFID → RFID Fuzzer` і виберіть протокол 125 kHz та вбудований список UID або власний `.txt`-словник із `/ext/rfidfuzzer`.
-- Прикладіть Flipper до RFID-зчитувача, щоб перевірити стандартні/поширені UID і проаналізувати реакцію зчитувача.
+<p class="ul-pack-manual-src">Коротку інструкцію складено за <a href="https://github.com/DarkFlippers/Multi_Fuzzer" target="_blank" rel="noopener">оригінальною документацією</a>.</p>
+
+- Відкрийте `Apps → RFID → RFID Fuzzer`; виберіть протокол `125 kHz` (EM4100, HIDProx, PAC/Stanley, H10301, IoProxXSF, Paradox, Indala26, Viking, Pyramid, Keri, Jablotron, Electra, Idteck, Gallagher, Nexwatch).
+- Виберіть `Default Values`, `Load UIDs from file` (`.txt` у `/ext/rfidfuzzer`), `Load file` (перебір байтів ключа FlipperFormat) або `BFCustomer ID` (однобайтовий перебір).
+- Налаштуйте Time Delay (`TD`) та Emulation Time (`EmT`) в межах `0.00`–`8.00s` (коротке натискання `±0.01s`, довге `±0.10s`); керує RFID-апаратурою напряму, тому занадто малі таймінги можуть заважати зчитувачам виявляти поле.
 
 ## Примітки пакету
 
@@ -43,7 +46,11 @@ original: ["https://github.com/DarkFlippers/Multi_Fuzzer", "https://github.com/x
 
 ## Як отримати
 
-Попередньо встановлено у стандартній збірці Unleashed та збірці e. Для окремого встановлення завантажте пакет Base із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у **стандартній** збірці Unleashed та збірці <span class="ul-build-tag ul-build-e">e</span>. Для окремого встановлення завантажте пакет Base із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

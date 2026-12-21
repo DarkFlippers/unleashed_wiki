@@ -17,6 +17,8 @@ original: ["https://github.com/DavidB445/fz_fordradiocodes", "https://github.com
 
 Generator für Ford-Autoradio-Entsperrcodes der Serien „M“ und „V“!
 
+![Ford Radio Codes-Screenshot auf dem Flipper Zero](/pack/screens/fordradiocode.png)
+
 | | |
 |---|---|
 | **Pack** | Extra-Pack |
@@ -29,8 +31,11 @@ Generator für Ford-Autoradio-Entsperrcodes der Serien „M“ und „V“!
 
 ## Verwendung
 
-- Kopiere `radiocodes.bin` aus dem Original-Repository nach `apps_data/fordradiocodes/radiocodes.bin` (oder bei Bedarf nach `/ext/apps_data/fordradiocode`).
-- Öffne `Apps → Tools → Calculators → Ford Radio Codes` und gib die `M`- oder `V`-Seriennummer deines Ford-Radios ein, um den Entsperrcode zu berechnen.
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/DavidB445/fz_fordradiocodes" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Starte `Apps → Tools → Calculators → Ford Radio Codes` einmalig, um `/ext/apps_data/fordradiocode/` anzulegen, und kopiere anschließend `radiocodes.bin` aus dem Repo in diesen Ordner.
+- Gib mit `Up` und `Down` die Seriennummer der `M`- oder `V`-Serie deines Ford-Radios ein.
+- Lies den berechneten 4-stelligen Entsperrcode direkt auf dem Display ab.
 
 ## Pack-Hinweise
 
@@ -38,7 +43,11 @@ Benötigt apps_data/fordradiocodes/radiocodes.bin (im Original-Repository enthal
 
 ## Bezug & Installation
 
-Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder <span class="ul-build-tag ul-build-c">c</span>-Build hinzuzufügen, das Extra-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

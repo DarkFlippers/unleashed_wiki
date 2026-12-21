@@ -30,9 +30,12 @@ original: ["https://github.com/DarkFlippers/super-sniffer-card", "https://github
 
 ## Kako koristiti
 
-- Otvorite `Apps → NFC → Sniffer Card`, odaberite `Set Sniffer UID` i kopirajte ciljni 4- ili 7-bajtni UID (s oznake, iz `.nfc` dumpa ili ručnim unosom) na odgovarajuću Super Sniffer karticu.
-- Prislonite sniffer karticu na ciljni čitač najmanje dvaput po sektoru za snimanje tragova MIFARE Classic autentifikacije.
-- Odaberite `Read Sniffer Card` kako biste zapisali nonce vrijednosti u `/ext/nfc/.mfkey32.log` za oporavak ključeva aplikacijom MFKey.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/DarkFlippers/super-sniffer-card" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Otvorite `Apps → NFC → Sniffer Card` i odaberite `Set Sniffer UID` za učitavanje ciljnog UID-a s oznake, spremljenog `.nfc` dumpa ili ručnim unosom.
+- Prislonite odgovarajuću 4-bajtnu ili 7-bajtnu Super Sniffer karticu na Flipper za upis i provjeru UID-a (svaka kartica prihvaća samo svoju fizičku duljinu UID-a).
+- Prislonite sniffer karticu na ciljni MIFARE Classic čitač najmanje dvaput po sektoru kako biste uhvatili autentifikacijske nonce vrijednosti.
+- Pokrenite `Read Sniffer Card` za pregled uhvaćenih sektora, vrsta ključeva i nonceova te ih spremite u `/ext/nfc/.mfkey32.log` za MFKey.
 
 ## Napomene paketa
 
@@ -40,7 +43,11 @@ original: ["https://github.com/DarkFlippers/super-sniffer-card", "https://github
 
 ## Kako preuzeti
 
-Predinstalirano u zadanoj Unleashed inačici i e inačici. Za zasebnu instalaciju preuzmite paket Base iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u **zadanoj** Unleashed inačici i <span class="ul-build-tag ul-build-e">e</span> inačici. Za zasebnu instalaciju preuzmite paket Base iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

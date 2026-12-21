@@ -17,6 +17,8 @@ original: ["https://github.com/vazgen3201/flipper-subghz-editor", "https://githu
 
 Editor Sub-GHz: modifica preajustes de frecuencia, frecuencias personalizadas y códigos de llave en archivos Sub-GHz guardados.
 
+![Captura de pantalla de Sub-GHz Editor en Flipper Zero](/pack/screens/subghz_editor.png)
+
 | | |
 |---|---|
 | **Paquete** | Paquete Extra |
@@ -29,9 +31,12 @@ Editor Sub-GHz: modifica preajustes de frecuencia, frecuencias personalizadas y 
 
 ## Cómo usarla
 
-- Abre `Apps → Sub-GHz → Files → Sub-GHz Editor` y elige `Open .sub File` para cargar una captura guardada desde `/ext/subghz`.
-- Revisa `Proto:` y edita `Freq:` (preajuste o frecuencia personalizada) o el código hexadecimal `Key:`.
-- Elige `Save (Overwrite)` para modificar el archivo `.sub` en su sitio o `Save As Copy` para mantener intacto el original.
+<p class="ul-pack-manual-src">Instrucciones resumidas de la <a href="https://github.com/vazgen3201/flipper-subghz-editor" target="_blank" rel="noopener">documentación original</a>.</p>
+
+- Abre `Apps → Sub-GHz → Files → Sub-GHz Editor` y elige `Open .sub File` desde `/ext/subghz` (o abre un `.sub` directamente desde el gestor de archivos).
+- Inspecciona `Proto:`, rota preajustes estándar de frecuencia (`315`–`915 MHz`) o introduce un valor personalizado en Hz/MHz validado para las bandas del CC1101 (`300–348`, `387–464`, `779–928 MHz`).
+- Edita el payload hexadecimal `Key:` en el dispositivo con validación hexadecimal en vivo.
+- Selecciona `Save (Overwrite)` para actualizar el archivo original o `Save As Copy` para escribir una copia `_edit.sub` aparte.
 
 ## Notas del paquete
 
@@ -39,7 +44,11 @@ Edita el preajuste de frecuencia, la frecuencia personalizada y el código hexad
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación e de Unleashed. Para añadirla a una compilación estándar o c, descarga el paquete Extra desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación <span class="ul-build-tag ul-build-e">e</span> de Unleashed. Para añadirla a una compilación **estándar** o <span class="ul-build-tag ul-build-c">c</span>, descarga el paquete Extra desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

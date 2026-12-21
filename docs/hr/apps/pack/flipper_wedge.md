@@ -28,9 +28,12 @@ original: ["https://github.com/DangerousThings/flipper-wedge", "https://github.c
 
 ## Kako koristiti
 
-- Otvorite `Apps → Tools → Flipper Wedge`, uđite u `Settings` i odaberite `Output:` (USB ili Bluetooth putem `Pair Bluetooth...`) te `KB Layout:`.
-- Odaberite jedan od 5 načina skeniranja (`Start Mode:`) i prislonite NFC ili RFID oznaku kako biste upisali njezin UID ili NDEF tekst kao HID unos tipkovnice.
-- Prilagodite `Byte Delimiter:`, `Append Enter:`, `NDEF Max Len:` i `Log to SD:` (zapisi se spremaju u `/ext/apps_data/flipper_wedge/scan_log.txt`; rasporedi u `layouts/`).
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/DangerousThings/flipper-wedge" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Otvorite `Apps → Tools → Flipper Wedge`, uđite u `Settings` i odaberite `Output:` (USB HID, Bluetooth putem `Pair Bluetooth...` ili istovremeni dvostruki izlaz) te međunarodni `KB Layout:` (iz `layouts/`).
+- Odaberite jednu od 5 opcija za `Start Mode:` (`NFC Only`, `RFID Only`, `NDEF Mode`, `NFC + RFID` ili `RFID + NFC`) i prislonite oznaku kako bi se utipkao njezin UID ili NDEF tekstualni zapis.
+- Podržava `125 kHz` RFID (EM4100, HID Prox, Indala) i `13.56 MHz` NFC (ISO14443A/B, MIFARE Classic/Ultralight, NTAG, NDEF Type 2/4/5).
+- Konfigurirajte `Byte Delimiter:` (razmak, dvotočka, crtica, bez), `Append Enter:`, `NDEF Max Len:` (`250`/`500`/`1000`), razinu vibracije i `Log to SD:` (`/ext/apps_data/flipper_wedge/scan_log.txt`).
 
 ## Napomene paketa
 
@@ -38,7 +41,11 @@ original: ["https://github.com/DangerousThings/flipper-wedge", "https://github.c
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

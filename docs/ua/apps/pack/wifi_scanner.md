@@ -17,6 +17,8 @@ original: ["https://github.com/SequoiaSan/FlipperZero-WiFi-Scanner_Module", "htt
 
 Інтерфейс для модуля Wi-Fi сканера на базі ESP8266.
 
+![Скриншот [WiFi] Scanner на Flipper Zero](/pack/screens/wifi_scanner.png)
+
 | | |
 |---|---|
 | **Пакет** | Base Pack |
@@ -29,8 +31,12 @@ original: ["https://github.com/SequoiaSan/FlipperZero-WiFi-Scanner_Module", "htt
 
 ## Як користуватися
 
-- Підключіть сумісний Wi-Fi сканер ESP8266 через UART (`TX 13` / `RX 14`) і `5V` GPIO (пін 1).
-- Відкрийте `Apps → GPIO → ESP32 → [WiFi] Scanner`, щоб сканувати та переглядати найближчі бездротові мережі.
+<p class="ul-pack-manual-src">Коротку інструкцію складено за <a href="https://github.com/SequoiaSan/FlipperZero-WiFi-Scanner_Module" target="_blank" rel="noopener">оригінальною документацією</a>.</p>
+
+- Підключіть ESP8266 (бажано Wemos D1 Mini) або ESP32 із прошивкою WiFi Scanner через UART (`TX` пін 13 / `RX` пін 14) і `5V` (`pin 1`).
+- Відкрийте `Apps → GPIO → ESP32 → [WiFi] Scanner` і кнопками `Up`/`Down` у списку сканування переглядайте найближчі точки доступу.
+- Коротко натисніть `OK`, щоб перейти в режим моніторингу для пошуку конкретної точки доступу, утримуйте `OK` для повторного сканування або натисніть `Back` для виходу.
+- У режимі моніторингу утримуйте `OK` для повторного сканування, коротко натисніть `Back` для повернення до списку або утримуйте `Back` для виходу.
 
 ## Детальний посібник
 
@@ -38,7 +44,11 @@ original: ["https://github.com/SequoiaSan/FlipperZero-WiFi-Scanner_Module", "htt
 
 ## Як отримати
 
-Попередньо встановлено у стандартній збірці Unleashed та збірці e. Для окремого встановлення завантажте пакет Base із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у **стандартній** збірці Unleashed та збірці <span class="ul-build-tag ul-build-e">e</span>. Для окремого встановлення завантажте пакет Base із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

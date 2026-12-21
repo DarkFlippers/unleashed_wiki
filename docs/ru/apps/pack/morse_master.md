@@ -17,6 +17,8 @@ original: ["https://github.com/w84death/morse-master", "https://github.com/xMast
 
 Набор инструментов для изучения азбуки Морзе.
 
+![Скриншот Morse Master на Flipper Zero](/pack/screens/morse_master.png)
+
 | | |
 |---|---|
 | **Пак** | Extra-пак |
@@ -28,13 +30,20 @@ original: ["https://github.com/w84death/morse-master", "https://github.com/xMast
 
 ## Как пользоваться
 
-- Откройте `Apps → Media → Morse Master`, чтобы запустить набор инструментов для изучения азбуки Морзе.
-- Выбирайте режимы и тренируйте последовательности Морзе с помощью крестовины и `OK`.
-- Нажмите `Back` для возврата в меню или выхода.
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/w84death/morse-master" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
+- Откройте `Apps → Media → Morse Master` и выберите `Learning Mode` или `Practice Mode` (`Up`/`Down` — навигация, `OK` — выбор, `Back` — возврат).
+- В `Learning Mode` нажимайте `Left` для букв (`A-Z`), `Right` для цифр (`0-9`), `Up`/`Down` для просмотра символов и `OK` для воспроизведения звука Морзе.
+- В `Practice Mode` короткое нажатие `OK` вводит точку (красный светодиод), длинное `OK` — тире (синий светодиод) с декодированием на лету.
+- В `Practice Mode` нажмите `Left` для пробела, `Right` для очистки ввода и `Up`/`Down` для регулировки громкости.
 
 ## Как установить
 
-Предустановлено в сборке Unleashed e. Чтобы добавить в стандартную сборку или сборку c, скачайте Extra-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в сборке Unleashed <span class="ul-build-tag ul-build-e">e</span>. Чтобы добавить в **стандартную** сборку или сборку <span class="ul-build-tag ul-build-c">c</span>, скачайте Extra-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

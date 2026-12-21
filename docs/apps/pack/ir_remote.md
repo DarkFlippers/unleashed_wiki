@@ -17,6 +17,8 @@ original: ["https://github.com/Hong5489/ir_remote", "https://github.com/xMasterX
 
 Bind any IR remote button to each button on flipper d-pad, provides another way to use flipper as IR remote.
 
+![IR Remote screenshot on Flipper Zero](/pack/screens/ir_remote.png)
+
 | | |
 |---|---|
 | **Pack** | Extra Pack |
@@ -28,9 +30,11 @@ Bind any IR remote button to each button on flipper d-pad, provides another way 
 
 ## How to use
 
-- Place `.txt` button-mapping files in `/ext/infrared/remote` on the SD card.
-- Open `Apps → Infrared → IR Remote`, pick a mapping, and press or hold D-pad buttons to send bound IR/RAW signals.
-- Supports 5V GPIO (`pin 1`) power when using an external IR emitter.
+<p class="ul-pack-manual-src">Usage notes distilled from the <a href="https://github.com/Hong5489/ir_remote" target="_blank" rel="noopener">upstream documentation</a>.</p>
+
+- Place `.txt` mappings in `/ext/infrared/remote` (or `/ext/ir_remote`): `REMOTE: /ext/infrared/<file>.ir` with short (`UP`/`DOWN`/`LEFT`/`RIGHT`/`OK`/`BACK`) and hold (`UPHOLD`..`OKHOLD`) signal names.
+- Add `REPEATSIGNAL: false` to disable repeating on hold, separate up to 11 remotes in one file with blank lines, and optionally select internal or external IR (`5V` pin 1 supported).
+- Open `Apps → Infrared → IR Remote`, pick a `.txt` config, press/hold buttons to transmit, and hold `Back` to exit.
 
 ## Pack notes
 
@@ -38,7 +42,11 @@ improvements by friebel - Hold Option, RAW support by d4ve10.
 
 ## How to get it
 
-Preinstalled in the Unleashed e build. To add it to a default or c build, download the Extra pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the Unleashed <span class="ul-build-tag ul-build-e">e</span> build. To add it to a **default** or <span class="ul-build-tag ul-build-c">c</span> build, download the Extra pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

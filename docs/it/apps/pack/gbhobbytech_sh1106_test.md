@@ -17,6 +17,8 @@ original: ["https://github.com/gbhobbytech/ssd1306_test", "https://github.com/xM
 
 Strumento diagnostico per display OLED I2C SH1106 128x64.
 
+![Screenshot di SH1106 Test su Flipper Zero](/pack/screens/gbhobbytech_sh1106_test.png)
+
 | | |
 |---|---|
 | **Pacchetto** | Pacchetto Extra |
@@ -29,9 +31,11 @@ Strumento diagnostico per display OLED I2C SH1106 128x64.
 
 ## Come usarla
 
-- Collega un display OLED I2C SH1106 128x64 ai pin I2C di Flipper (`C0` SCL / `C1` SDA).
-- Apri `Apps → GPIO → Displays → SH1106 Test` per eseguire lo scanner I2C, i pattern di test, il benchmark FPS, la schermata orologio/stato e le demo di scorrimento.
-- Lo stato salvato viene memorizzato in `/ext/apps_data/gbhobbytech_sh1106_test`.
+<p class="ul-pack-manual-src">Note d'uso riassunte dalla <a href="https://github.com/gbhobbytech/ssd1306_test" target="_blank" rel="noopener">documentazione originale</a>.</p>
+
+- Collega un OLED I2C SH1106 128×64 a `GND` (pin 18), `3.3V` (pin 9), `SCL` `C0` (pin 16) e `SDA` `C1` (pin 15); mantieni le linee dati I2C a logica `3.3V` (evita `5V` salvo necessità solo per VCC).
+- Apri `Apps → GPIO → Displays → SH1106 Test` per eseguire scanner/auto-rilevamento I2C, benchmark FPS, Clock + Status Board (batteria/data/nome dispositivo, compatibile barra gialla) e pattern di test pixel morti/griglia/zone colore.
+- Regola contrasto (`0`–`255`), inversione, ribaltamento H/V, accensione forzata, alimentazione, modalità mono/barra gialla o scorrimento hardware orizzontale/diagonale a 8 velocità; salva in `/ext/apps_data/gbhobbytech_sh1106_test`.
 
 ## Note del pacchetto
 
@@ -39,7 +43,11 @@ Diagnostica OLED I2C SH1106 128x64: pannello clock/stato, pattern di test, scann
 
 ## Come ottenerla
 
-Preinstallata nella build e di Unleashed. Per aggiungerla a una build predefinita o c, scarica il pacchetto Extra dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build <span class="ul-build-tag ul-build-e">e</span> di Unleashed. Per aggiungerla a una build **predefinita** o <span class="ul-build-tag ul-build-c">c</span>, scarica il pacchetto Extra dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

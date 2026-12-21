@@ -17,6 +17,8 @@ original: ["https://github.com/nostrumuva/secret_toggle.git", "https://github.co
 
 Juego en el que alternas casillas encendidas y apagadas.
 
+![Captura de pantalla de Secret Toggle en Flipper Zero](/pack/screens/secret_toggle.png)
+
 | | |
 |---|---|
 | **Paquete** | Paquete Extra |
@@ -27,13 +29,19 @@ Juego en el que alternas casillas encendidas y apagadas.
 
 ## Cómo usarla
 
-- Abre `Apps → Games → Secret Toggle` para iniciar el puzle de alternar casillas.
-- Muévete por la cuadrícula con la cruceta y pulsa `OK` para alternar cuadros.
-- Pulsa `Back` para salir.
+<p class="ul-pack-manual-src">Instrucciones resumidas de la <a href="https://github.com/nostrumuva/secret_toggle.git" target="_blank" rel="noopener">documentación original</a>.</p>
+
+- Abre `Apps → Games → Secret Toggle` para iniciar el rompecabezas de 10 niveles de alternancia de casillas.
+- Desplázate por la cuadrícula con la cruceta y pulsa `OK` para alternar una casilla (algunas casillas están enlazadas).
+- Vuelve claras todas las casillas para superar cada nivel y completa el nivel 10 para ganar; pulsa `Back` para salir.
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación e de Unleashed. Para añadirla a una compilación estándar o c, descarga el paquete Extra desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación <span class="ul-build-tag ul-build-e">e</span> de Unleashed. Para añadirla a una compilación **estándar** o <span class="ul-build-tag ul-build-c">c</span>, descarga el paquete Extra desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

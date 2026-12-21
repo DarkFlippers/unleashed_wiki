@@ -28,13 +28,20 @@ CAN-Bus-Diagnose- und Analyse-Toolkit für externe MCP2515-/CAN-Module: Frames m
 
 ## Verwendung
 
-- Verbinde ein externes MCP2515-/CAN-Modul über UART (`TX` 13 / `RX` 14) und bei Bedarf 5V (Pin 1) mit dem Flipper.
-- Öffne `Apps → GPIO → CAN Commander`, um `CAN0`/`CAN1`-Einstellungen und Filter festzulegen, Bus-Daten mitzulesen oder eigene Bytes zu senden.
-- Verwalte `.cfg`-Profile, DBC-Konfigurationen und Slot-Sets unter `/ext/apps_data/can_commander/`.
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/MatthewKuKanich/CAN_Commander" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Verbinde ein ESP32-CAN-Commander-Board (Rabbit Labs Dual-Bus oder DIY ESP32-S3 + `SN65HVD230` für `CAN0` und optional `MCP2517FD`/`MCP2518FD`/`MCP2515` für `CAN1`) über UART (`TX` 13 / `RX` 14) und `5V` (Pin 1).
+- Öffne `Apps → GPIO → CAN Commander`, um `CAN0`/`CAN1`-Busse und Filter zu konfigurieren, Live-Dashboards anzuzeigen, OBD-II-Anfragen zu senden oder CAN-Frames wiederzugeben/einzuschleusen (ein aktives Tool gleichzeitig).
+- Speichere `.cfg`-Einstellungen, DBC-Dekodierprofile (`.dbcprof`) und Smart-Injection-Profile (`.injprof`) unter `/ext/apps_data/can_commander/`.
+- Die ESP32-Firmware stellt dieselben Tools auch über USB-Serial oder ein optionales WLAN-TCP-CLI (standardmäßig aus) bereit.
 
 ## Bezug & Installation
 
-Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder <span class="ul-build-tag ul-build-c">c</span>-Build hinzuzufügen, das Extra-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

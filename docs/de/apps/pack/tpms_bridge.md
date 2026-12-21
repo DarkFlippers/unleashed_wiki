@@ -17,6 +17,8 @@ original: ["https://github.com/VishovVladimir/flipper-zero-tpms", "https://githu
 
 Liest Reifendrucksensoren (RDKS/TPMS) von Fahrzeugen: 39 Protokolle, Druck, Temperatur, Signal.
 
+![TPMS Bridge-Screenshot auf dem Flipper Zero](/pack/screens/tpms_bridge.png)
+
 | | |
 |---|---|
 | **Pack** | Extra-Pack |
@@ -29,8 +31,12 @@ Liest Reifendrucksensoren (RDKS/TPMS) von Fahrzeugen: 39 Protokolle, Druck, Temp
 
 ## Verwendung
 
-- Öffne `Apps → Sub-GHz → Sensors → TPMS Bridge`, um Reifendruck-Funksignale aus 39 unterstützten Fahrzeugprotokollen zu empfangen.
-- Verfolge eingehende Sensordaten für Reifendruck, Temperatur und Signalstärke.
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/VishovVladimir/flipper-zero-tpms" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Öffne `Apps → Sub-GHz → Sensors → TPMS Bridge`, um 39 Kfz-TPMS-Protokolle gleichzeitig über den CC1101 zu scannen.
+- Betrachte erkannte Sensoren samt Signalstärke auf dem Display und öffne jeden Eintrag für Druck, Temperatur und Detailwerte.
+- Dekodierte Frames werden zusätzlich als zeilengetrenntes JSON über das USB-CLI für optionale Desktop-Diagramme und CSV-Export gestreamt.
+- Hinweis: Jeep/Citroën sowie Schrader 3039/Subaru SMD3MA4 nutzen überlappende Frame-Formate, was den angezeigten Druck skalieren kann.
 
 ## Pack-Hinweise
 
@@ -38,7 +44,11 @@ Liest TPMS-Reifendrucksensoren aus.
 
 ## Bezug & Installation
 
-Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder <span class="ul-build-tag ul-build-c">c</span>-Build hinzuzufügen, das Extra-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

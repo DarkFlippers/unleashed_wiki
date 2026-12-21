@@ -30,13 +30,19 @@ original: ["https://github.com/lomalkin/flipper-zero-apps/blob/-/flipper_share_n
 
 ## Как пользоваться
 
-- На принимающем Flipper откройте `Apps → NFC → Flipper Share NFC` и выберите `Receive via NFC`.
-- На отправляющем Flipper выберите `Send via NFC`, укажите файл и нажмите `OK`.
-- Приложите NFC-антенны обоих Flipper (верх/задняя часть) друг к другу до завершения проверки MD5; файлы сохраняются в `/ext/inbox/`.
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/lomalkin/flipper-zero-apps/blob/-/flipper_share_nfc" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
+- На принимающем Flipper откройте `Apps → NFC → Flipper Share NFC` и выберите `Receive via NFC`; на отправляющем выберите `Send via NFC`, укажите файл и нажмите `OK`.
+- Приложите NFC-антенны (верхнюю/заднюю грань) обоих Flipper вплотную; передача идёт на скорости ~7 КБ/с по ISO14443-3A (самый быстрый транспорт Flipper Share).
+- Прерванная передача автоматически возобновляется при повторном контакте антенн; проверенные по MD5 файлы сохраняются в `/ext/inbox/`.
 
 ## Как установить
 
-Предустановлено в стандартной сборке Unleashed и сборке e. Для отдельной установки скачайте Base-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в **стандартной** сборке Unleashed и сборке <span class="ul-build-tag ul-build-e">e</span>. Для отдельной установки скачайте Base-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

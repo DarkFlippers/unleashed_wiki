@@ -27,12 +27,20 @@ Sub-GHz alat za komunikaciju s kompatibilnim bežičnim sous-vide i kuhinjskim R
 
 ## Kako koristiti
 
-- Otvorite `Apps → Sub-GHz → Chief Cooker` za komunikaciju s kompatibilnim bežičnim sous-vide i kuhinjskim RF uređajima.
-- Podaci postaja i postavke spremaju se u `/ext/apps_data/chief_cooker/stations` i `config.fff`; podržan je `5V GPIO (pin 1)` za vanjske RF module.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/denr01/FZ-ChiefCooker" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Otvorite `Apps → Sub-GHz → Chief Cooker` za prijam, dekodiranje, uređivanje i odašiljanje signala restoranskih dojavljivača (npr. Retekess T111, iBells ZJ-68).
+- Uhvaćeni signali dekodiraju broj postaje, broj dojavljivača i radnju (`Ring`/`Mute` itd.); promijenite kodiranje u stvarnom vremenu ako automatsko prepoznavanje pogriješi.
+- Uredite broj dojavljivača ili radnju za ponovno slanje jednom uređaju ili pozivanje svih dojavljivača odjednom te spremite imenovane postaje u kategorije.
+- Postaje i postavke spremaju se u `/ext/apps_data/chief_cooker/stations` i `config.fff`; podržan je vanjski modul `CC1101` (`5V GPIO` pin 1) za veći domet.
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

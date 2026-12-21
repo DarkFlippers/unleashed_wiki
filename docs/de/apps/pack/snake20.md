@@ -31,13 +31,20 @@ Erweitertes Snake-Spiel (Remake des originalen Snake).
 
 ## Verwendung
 
-- Öffne `Apps → Games → Arcade → Snake 2.0` und steuere die Schlange mit dem Steuerkreuz zu den Äpfeln.
-- Halte eine Pfeiltaste zum Beschleunigen, pausiere bei Bedarf mitten im Lauf und verfolge den Fortschrittsbalken.
-- Spielstände werden in `/ext/apps_data/snake20/snake2.save` gespeichert.
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/Willzvul/Snake_2.0" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Öffne `Apps → Games → Arcade → Snake 2.0` und steuere die Schlange mit dem Steuerkreuz zu den Äpfeln, während du Timer und `%`-Fortschrittsbalken im Blick behältst.
+- Halte deine Bewegungsrichtung zum Beschleunigen, halte die entgegengesetzte Pfeiltaste zum Bremsen oder pausiere zwischendurch.
+- Schalte den Endlos-Modus um, um selbst nach Kollisionen mit Schwanz oder Rand weiterzuspielen.
+- Der Fortschritt wird beim Beenden automatisch in `/ext/apps_data/snake20/snake2.save` gespeichert und beim Start fortgesetzt.
 
 ## Bezug & Installation
 
-Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder <span class="ul-build-tag ul-build-c">c</span>-Build hinzuzufügen, das Extra-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

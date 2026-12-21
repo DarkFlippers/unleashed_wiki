@@ -17,6 +17,8 @@ original: ["https://github.com/ginkage/FlippAirMouse/", "https://github.com/xMas
 
 Керуйте курсором миші ПК нахилом Flipper Zero за допомогою зовнішнього IMU-датчика BMI160 або LSM6DS3 через GPIO.
 
+![Скриншот [BMI/LSM] Air Mouse на Flipper Zero](/pack/screens/air_mouse.png)
+
 | | |
 |---|---|
 | **Пакет** | Extra Pack |
@@ -29,13 +31,20 @@ original: ["https://github.com/ginkage/FlippAirMouse/", "https://github.com/xMas
 
 ## Як користуватися
 
-- Підключіть зовнішній IMU-датчик BMI160 або LSM6DS3 через I2C (`C0` SCL, `C1` SDA, `3.3V`, `GND`), а потім відкрийте `Apps → GPIO → VGM → [BMI/LSM] Air Mouse`.
-- Спочатку виконайте `Calibration` (зберігається в `/ext/apps_data/air_mouse/calibration.data`), потім виберіть `Bluetooth` або `USB` для керування курсором нахилами.
-- Скористайтеся `Clear Bluetooth Pairings` під час сполучення з новим хостом.
+<p class="ul-pack-manual-src">Коротку інструкцію складено за <a href="https://github.com/ginkage/FlippAirMouse" target="_blank" rel="noopener">оригінальною документацією</a>.</p>
+
+- Підключіть підтримуваний I2C IMU (`BMI160` за адресою `0x69`, `LSM6DS3` за `0x6A` або `LSM6DSO` за `0x6B`) до `C0` (`SCL`), `C1` (`SDA`), `3.3V` і `GND`, а потім відкрийте `Apps → GPIO → VGM → [BMI/LSM] Air Mouse`.
+- Покладіть Flipper рівно й нерухомо, виконайте `Calibration` (2 секунди, зберігається в `/ext/apps_data/air_mouse/calibration.data`), потім виберіть `USB` або `Bluetooth` (`Clear Bluetooth Pairings` для повторного сполучення).
+- Тримайте Flipper кнопками до екрана та рухайте ним у повітрі для переміщення курсора.
+- Керування: `Up` — лівий клік, `Down` — правий клік, `OK` — середній клік, а `Left`/`Right` — прокручування.
 
 ## Як отримати
 
-Попередньо встановлено у збірці Unleashed e. Щоб додати до стандартної збірки або збірки c, завантажте пакет Extra із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у збірці Unleashed <span class="ul-build-tag ul-build-e">e</span>. Щоб додати до **стандартної** збірки або збірки <span class="ul-build-tag ul-build-c">c</span>, завантажте пакет Extra із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

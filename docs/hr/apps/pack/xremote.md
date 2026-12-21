@@ -17,6 +17,8 @@ original: ["https://github.com/leedave/flipper-zero-cross-remote", "https://gith
 
 Jednim pritiskom šalje više naredbi.
 
+![Snimka zaslona aplikacije Cross Remote na Flipper Zero](/pack/screens/xremote.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Extra |
@@ -28,10 +30,12 @@ Jednim pritiskom šalje više naredbi.
 
 ## Kako koristiti
 
-- Otvorite `Apps → Infrared → Cross Remote` i odaberite `New Command Chain` za izradu višestupanjske makronaredbe.
-- Dodajte korake `Infrared` (`.ir` iz `/ext/infrared`), `SubGhz` (`.sub`) i `Pause`, podesite `Set Timing` i kliknite `Save`.
-- Koristite `Run Saved Command` ili `Edit / Delete Command` za pokretanje ili upravljanje makronaredbama u `/ext/apps_data/xremote`.
-- Podržava 5V GPIO (`pin 1`) napajanje pri odašiljanju putem vanjskih IR ili Sub-GHz modula.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/leedave/flipper-zero-cross-remote" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Otvorite `Apps → Infrared → Cross Remote`, odaberite `New Command Chain` i povežite korake `Infrared` (`.ir` iz `/ext/infrared`), `SubGhz` (`.sub`) i `Pause`.
+- Pokrećite ili upravljajte spremljenim lancima u `/ext/apps_data/xremote` putem `Run Saved Command` ili `Edit / Delete Command`.
+- Konfigurirajte `IR time ms`, `SubG. time ms` (samo kodirani signali; RAW se reproducira u cijelosti), `Loop transmit`, `LED FX` i `External IR & 5V on GPIO` (`pin 1`) u postavkama.
+- Upozorenje: premještanje, preimenovanje ili brisanje referenciranih `.sub` datoteka prekida Sub-GHz korake u postojećim lancima naredbi.
 
 ## Napomene paketa
 
@@ -39,7 +43,11 @@ Makro daljinski s jednim klikom: šalje više IR/Sub-GHz naredbi.
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

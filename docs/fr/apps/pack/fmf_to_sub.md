@@ -17,6 +17,8 @@ original: ["https://github.com/jamisonderek/flipper-zero-tutorials/tree/main/sub
 
 Convertit les fichiers musicaux Flipper (.FMF et .TXT) en fichiers Sub-GHz (.SUB).
 
+![Capture d'écran de Music to Sub-GHz Radio sur Flipper Zero](/pack/screens/fmf_to_sub.png)
+
 | | |
 |---|---|
 | **Pack** | Pack Extra |
@@ -28,12 +30,19 @@ Convertit les fichiers musicaux Flipper (.FMF et .TXT) en fichiers Sub-GHz (.SUB
 
 ## Utilisation
 
-- Ouvrez `Apps → Sub-GHz → Music to Sub-GHz Radio` et sélectionnez `Configure` pour choisir votre source musicale `.fmf` (ou `.txt`) ainsi que les options de conversion.
-- Lancez `Convert` pour exporter un fichier radio `.sub` lisible dans `/ext/subghz/`.
+<p class="ul-pack-manual-src">Instructions résumées depuis la <a href="https://github.com/jamisonderek/flipper-zero-tutorials/tree/main/subghz/fmf_to_sub" target="_blank" rel="noopener">documentation officielle du dépôt</a>.</p>
+
+- Ouvrez `Apps → Sub-GHz → Music to Sub-GHz Radio`, choisissez `Configure`, définissez `Frequency` et `Modulation` (`AM650` convient bien par défaut), puis appuyez sur `Back`.
+- Sélectionnez `Convert`, utilisez `Left`/`Right` pour choisir le numéro de fichier `.sub` de sortie, appuyez sur `OK` et choisissez un morceau `.fmf` ou `.txt` pour exporter `Flip<N>.sub` dans `/ext/subghz/`.
+- Pour écouter sur un autre Flipper, ouvrez `Sub-GHz → Read RAW → Configure`, réglez les mêmes `Frequency` et `Modulation`, mettez `Sound` sur `On`, appuyez sur `Back` puis sur `OK` (`Rec`).
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed e. Pour l'ajouter à un build par défaut ou c, téléchargez le pack Extra depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed <span class="ul-build-tag ul-build-e">e</span>. Pour l'ajouter à un build **par défaut** ou <span class="ul-build-tag ul-build-c">c</span>, téléchargez le pack Extra depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

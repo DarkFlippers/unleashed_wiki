@@ -17,6 +17,8 @@ original: ["https://github.com/SimplyMinimal/FlipperZero-Etch-A-Sketch", "https:
 
 Convierte tu Flipper Zero en un Telesketch (Etch A Sketch).
 
+![Captura de pantalla de Etch A Sketch en Flipper Zero](/pack/screens/etch.png)
+
 | | |
 |---|---|
 | **Paquete** | Paquete Extra |
@@ -29,12 +31,19 @@ Convierte tu Flipper Zero en un Telesketch (Etch A Sketch).
 
 ## Cómo usarla
 
-- Abre `Apps → Games → Arcade → Etch A Sketch`.
-- Usa la cruceta para dibujar líneas continuas en pantalla, `OK` para acciones y `Back` para salir.
+<p class="ul-pack-manual-src">Instrucciones resumidas de la <a href="https://github.com/SimplyMinimal/FlipperZero-Etch-A-Sketch" target="_blank" rel="noopener">documentación original</a>.</p>
+
+- Abre `Apps → Games → Arcade → Etch A Sketch` para dibujar bocetos de trazo continuo con un pincel fino.
+- Mantén pulsada la cruceta para dibujar de forma continua, usa `OK` para acciones y pulsa `Back` para salir.
+- El LED del Flipper se pone rojo cuando el modo dibujo está activo, acompañado de vibración y audio.
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación e de Unleashed. Para añadirla a una compilación estándar o c, descarga el paquete Extra desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación <span class="ul-build-tag ul-build-e">e</span> de Unleashed. Para añadirla a una compilación **estándar** o <span class="ul-build-tag ul-build-c">c</span>, descarga el paquete Extra desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

@@ -28,12 +28,19 @@ Emulira USB disketni pogon (UFI) iz slike diskete od 720K ili 1,44M.
 
 ## Kako koristiti
 
-- Spremite `.img` slike disketa od 720K ili 1.44M na SD karticu, spojite putem USB-a i otvorite `Apps → USB → USB Floppy`.
-- Postavite `Transport` i `Write protect`, zatim odaberite `Select disk image` za montiranje `.img` datoteke kao USB UFI disketnog pogona.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/piersroberts/flipperfloppy" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Postavite `.img` slike disketa točne veličine (`1,474,560` bajtova za 1.44M ili `737,280` bajtova za 720K) na SD karticu.
+- Otvorite `Apps → USB → USB Floppy`, postavite `Transport` (najprije `CBI`, ili `Bulk-Only` ako ga BIOS ne prepozna) i `Write protect` (samo za čitanje), zatim odaberite `Select disk image`.
+- Za pokretanje starijeg računala najprije učitajte sliku, spojite izravno na stražnji USB priključak (bez čvorišta), uključite USB legacy podršku i pokrenite s `USB-FDD` ili `USB Floppy`.
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

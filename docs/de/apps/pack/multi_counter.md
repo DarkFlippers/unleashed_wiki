@@ -17,6 +17,8 @@ original: ["https://github.com/JadePossible/Flipper-Multi-Counter", "https://git
 
 Zähler-App mit 4 Zählern für Tabletop-Spiele.
 
+![Multi Counter-Screenshot auf dem Flipper Zero](/pack/screens/multi_counter.png)
+
 | | |
 |---|---|
 | **Pack** | Extra-Pack |
@@ -29,12 +31,19 @@ Zähler-App mit 4 Zählern für Tabletop-Spiele.
 
 ## Verwendung
 
-- Öffne `Apps → Tools → Timers → Multi Counter`, um bis zu 4 separate Zähler für Brett- und Tabletop-Spiele zu verwalten.
-- Wechsle zwischen den 4 Plätzen und erhöhe oder verringere jeden Zähler direkt auf dem Display.
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/JadePossible/Flipper-Multi-Counter" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Öffne `Apps → Tools → Timers → Multi Counter`, um bis zu 4 separate Spielerpunktestände auf dem Display zu verfolgen.
+- Wechsle mit `Left`/`Right` zwischen den 4 Spielerplätzen und addiere oder subtrahiere mit `Up`/`Down` jeweils 1 beim gewählten Zähler.
+- Schalte mit `OK` das Tonfeedback ein oder aus und drücke `Back` zum Beenden.
 
 ## Bezug & Installation
 
-Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder <span class="ul-build-tag ul-build-c">c</span>-Build hinzuzufügen, das Extra-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

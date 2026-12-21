@@ -17,6 +17,8 @@ original: ["https://github.com/jamisonderek/flipper-zero-tutorials/tree/main/vgm
 
 Juego de laberinto v0.1 compatible con el sensor de movimiento del Video Game Module.
 
+![Captura de pantalla de Air Labyrinth en Flipper Zero](/pack/screens/air_labyrinth.png)
+
 | | |
 |---|---|
 | **Paquete** | Paquete Extra |
@@ -29,12 +31,19 @@ Juego de laberinto v0.1 compatible con el sensor de movimiento del Video Game Mo
 
 ## Cómo usarla
 
-- Conecta el Video Game Module para activar el control por inclinación del sensor de movimiento.
-- Abre `Apps → Games → Arcade → Air Labyrinth` e inclina el Flipper para guiarte por el laberinto; pulsa `Back` para salir.
+<p class="ul-pack-manual-src">Instrucciones resumidas de la <a href="https://github.com/jamisonderek/flipper-zero-tutorials/tree/main/vgm/apps/air_labyrinth" target="_blank" rel="noopener">documentación original</a>.</p>
+
+- Abre `Apps → Games → Arcade → Air Labyrinth` para guiar una bola a través del laberinto.
+- Conecta el Video Game Module para dirigir inclinando el Flipper Zero, o juega directamente con la cruceta.
+- Pulsa `Back` para salir.
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación e de Unleashed. Para añadirla a una compilación estándar o c, descarga el paquete Extra desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación <span class="ul-build-tag ul-build-e">e</span> de Unleashed. Para añadirla a una compilación **estándar** o <span class="ul-build-tag ul-build-c">c</span>, descarga el paquete Extra desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

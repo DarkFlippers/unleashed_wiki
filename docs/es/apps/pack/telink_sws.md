@@ -17,6 +17,8 @@ original: ["https://github.com/ngxson/flipper-telink", "https://github.com/xMast
 
 Maestro Telink SWire (SWS): sondea, lee RAM/registros y vuelca memoria flash SPI.
 
+![Captura de pantalla de Telink SWS en Flipper Zero](/pack/screens/telink_sws.png)
+
 | | |
 |---|---|
 | **Paquete** | Paquete Extra |
@@ -29,8 +31,12 @@ Maestro Telink SWire (SWS): sondea, lee RAM/registros y vuelca memoria flash SPI
 
 ## Cómo usarla
 
-- Conecta las líneas SWS de Telink TLSR a los pines GPIO del Flipper `C0` (pin 16), `C1` (pin 15) y `C3` (pin 7) más GND.
-- Abre `Apps → GPIO → Programmers → Telink SWS` y usa el comando CLI `sws` para sondear chips, leer RAM/registros y volcar la flash SPI.
+<p class="ul-pack-manual-src">Instrucciones resumidas de la <a href="https://github.com/ngxson/flipper-telink" target="_blank" rel="noopener">documentación original</a>.</p>
+
+- Conecta `SWS` del objetivo a `C0` (`pin 16`), `C1` (`pin 15`) o `C3` (`pin 7`) del Flipper, `VCC` del objetivo a `3V3` (`pin 9`) y `GND` a `GND`.
+- Abre `Apps → GPIO → Programmers → Telink SWS` y ejecuta `sws help` en la CLI del Flipper para ver comandos y estado de pines/temporización.
+- Inicializa un chip TLSR con `sws power on`, `sws pin c0` y `sws act`, y luego identifícalo con `sws id` y `sws jedec`.
+- Vuelca flash SPI verificada a la tarjeta SD con comandos como `sws dump 0 0x80000 /ext/fw.bin`.
 
 ## Notas del paquete
 
@@ -38,7 +44,11 @@ Maestro SWire (SWS) para chips Telink TLSR: sondea, lee RAM/registros y vuelca f
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación e de Unleashed. Para añadirla a una compilación estándar o c, descarga el paquete Extra desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación <span class="ul-build-tag ul-build-e">e</span> de Unleashed. Para añadirla a una compilación **estándar** o <span class="ul-build-tag ul-build-c">c</span>, descarga el paquete Extra desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

@@ -31,13 +31,19 @@ original: ["https://github.com/g3gg0/flipper-swd_probe", "https://github.com/xMa
 
 ## Як користуватися
 
-- З'єднайте `GND` Flipper із цільовою платою та підключіть два щупи до будь-яких двох пінів роз'єму GPIO Flipper.
-- Відкрийте `Apps → GPIO → Programmers → SWD Probe` і торкайтеся контактних майданчиків на платі, доки Flipper не подасть сигнал про коректну відповідь SWD.
-- Зчитайте визначену розпіновку SWD і регістр ідентифікатора чипа прямо з екрана.
+<p class="ul-pack-manual-src">Коротку інструкцію складено за <a href="https://github.com/g3gg0/flipper-swd_probe" target="_blank" rel="noopener">оригінальною документацією</a>.</p>
+
+- З'єднайте `GND` Flipper із цільовою платою та підключіть два тестові щупи до будь-яких двох пінів роз'єму GPIO Flipper.
+- Відкрийте `Apps → GPIO → Programmers → SWD Probe` і торкайтеся контактних майданчиків на платі, доки Flipper не подасть звуковий сигнал і не покаже визначену розпіновку SWD та регістр ID чипа.
+- Для автоматизації розмістіть скрипти `.swd` у `/sd/swd/` з командами на кшталт `apscan`, `apselect`, `mem_dump`, `mem_write`, `swd_clock_delay` і `block_size` (`4`–`4096`).
 
 ## Як отримати
 
-Попередньо встановлено у стандартній збірці Unleashed та збірці e. Для окремого встановлення завантажте пакет Base із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у **стандартній** збірці Unleashed та збірці <span class="ul-build-tag ul-build-e">e</span>. Для окремого встановлення завантажте пакет Base із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

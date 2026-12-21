@@ -17,6 +17,8 @@ original: ["https://github.com/RocketGod-Git/Flipper-Zero-Laser-Tag", "https://g
 
 Laser-Tag-Spiel für den Flipper Zero.
 
+![Laser Tag-Screenshot auf dem Flipper Zero](/pack/screens/laser_tag.png)
+
 | | |
 |---|---|
 | **Pack** | Extra-Pack |
@@ -29,8 +31,12 @@ Laser-Tag-Spiel für den Flipper Zero.
 
 ## Verwendung
 
-- Öffne `Apps → Games → Arcade → Laser Tag` auf den teilnehmenden Flipper Zeros (nutzt IR; unterstützt optional externe GPIO-Hardware an 5V Pin 1 / `A7` Pin 2).
-- Richte den IR-Transceiver auf Gegner und drücke `OK` zum Schießen; drücke `Back` zum Beenden.
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/RocketGod-Git/Flipper-Zero-Laser-Tag" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Öffne `Apps → Games → Arcade → Laser Tag` auf allen teilnehmenden Flippern und wähle mit `Left`/`Right` Team Rot oder Blau.
+- Ziele mit dem IR-Transceiver auf Gegner, schieße mit `OK`, lade bei leerem Magazin mit `Down` nach und beende mit `Back`.
+- Stecke jederzeit mitten im Spiel einen externen GPIO-IR-Blaster (z. B. Rabbit Labs Masta-Blasta an `5V` Pin 1 / `A7` Pin 2) auf oder ab, um die Waffe zu wechseln.
+- Scanne `T5577`/`EM4100`-RFID-Munitions-Power-ups: `13 37 00 FD 0A` (universal), `13 37 A1 FD 0A` (Rot) oder `13 37 B2 FD 0A` (Blau) – das letzte Byte bestimmt die Nachfüllmenge.
 
 ## Pack-Hinweise
 
@@ -38,7 +44,11 @@ Funktioniert über Infrarot.
 
 ## Bezug & Installation
 
-Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder <span class="ul-build-tag ul-build-c">c</span>-Build hinzuzufügen, das Extra-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

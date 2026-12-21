@@ -28,8 +28,12 @@ Ratón USB remoto con motor de movimiento real: aceleración suave, diagonales r
 
 ## Cómo usarla
 
-- Conecta el Flipper Zero por USB, abre `Apps → USB → Better Mouse` y consulta `Controls` para ver la asignación de botones.
-- Abre `Mouse` para aceleración suave, diagonales y modo desplazamiento; ajusta la inercia en `Settings` (guardado en `/ext/apps_data/bettermouse/bettermouse.settings`).
+<p class="ul-pack-manual-src">Instrucciones resumidas de la <a href="https://github.com/Timon-sys/Bettermouse" target="_blank" rel="noopener">documentación original</a>.</p>
+
+- Conecta el Flipper por USB y abre `Apps → USB → Better Mouse`; arranca directamente en la pantalla de ratón de movimiento suave a tasa fija.
+- Controles: la cruceta mueve (diagonales escaladas vectorialmente), `OK` clic izquierdo, mantener `OK` alterna bloqueo de arrastre (`OK` de nuevo suelta), toque en `Back` clic derecho, mantener `Back` + `OK` alterna desplazamiento, mantener `Back` `0.8s` abre el menú.
+- Ajusta velocidades, rampa de aceleración, velocidad de scroll, tasa de reporte (por defecto `50 Hz`; súbela para superar el límite HID int8 de ~`6350 px/s`), modo hielo/deslizamiento, invertir Y/scroll y vibración de clic en `Settings`.
+- Los ajustes se guardan en `/ext/apps_data/bettermouse/bettermouse.settings`; pulsa `Back` desde el menú para salir.
 
 ## Notas del paquete
 
@@ -37,7 +41,11 @@ Ratón USB remoto con aceleración, diagonales, desplazamiento e inercia.
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación e de Unleashed. Para añadirla a una compilación estándar o c, descarga el paquete Extra desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación <span class="ul-build-tag ul-build-e">e</span> de Unleashed. Para añadirla a una compilación **estándar** o <span class="ul-build-tag ul-build-c">c</span>, descarga el paquete Extra desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

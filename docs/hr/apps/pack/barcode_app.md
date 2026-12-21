@@ -30,9 +30,12 @@ Omogućuje prikaz različitih crtičnih kodova na zaslonu Flippera.
 
 ## Kako koristiti
 
-- Otvorite `Apps → Tools → Barcode App` i odaberite `Create Barcode` za generiranje UPC-A, EAN-8/13, Code 39/128/128C, Codabar ili QR kodova.
-- Koristite `Load Barcode` ili `Edit Barcode` za otvaranje i uređivanje spremljenih `.txt` datoteka barkodova u `/ext/apps_data/barcodes`.
-- Provjerite `Error Codes Info` ako barkod ne prođe provjeru unosa.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/Kingal1337/flipper-barcode-generator" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Otvorite `Apps → Tools → Barcode App` i odaberite `Create Barcode` (`Left`/`Right` bira format), `Load Barcode` ili `Edit Barcode` (pomaknite se na dno obrasca za uređivanje radi brisanja).
+- Podržava `UPC-A` (11/12 znamenki), `EAN-8` (7/8), `EAN-13` (12/13), `Code 39`, `Codabar`, `Code 128` (Set B), `Code 128C` i `QR Code` verzije 1 (do 41 znamenke, 25 alfanumeričkih ili 17 ASCII znakova).
+- Tipkovnice za unos ograničavaju tipke na valjane znakove formata; UPC/EAN automatski izračunavaju kontrolne znamenke pri kraćem unosu, Code 128C automatski nadopunjuje neparan broj znamenki, a razmaci i crtice se zanemaruju.
+- Spremljeni `.txt` unosi nalaze se u `/ext/apps_data/barcodes`; provjerite `Error Codes Info` ako provjera valjanosti ne uspije.
 
 ## Detaljan vodič
 
@@ -40,7 +43,11 @@ Omogućuje prikaz različitih crtičnih kodova na zaslonu Flippera.
 
 ## Kako preuzeti
 
-Predinstalirano u zadanoj Unleashed inačici i e inačici. Za zasebnu instalaciju preuzmite paket Base iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u **zadanoj** Unleashed inačici i <span class="ul-build-tag ul-build-e">e</span> inačici. Za zasebnu instalaciju preuzmite paket Base iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

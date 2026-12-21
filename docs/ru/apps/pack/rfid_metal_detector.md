@@ -17,6 +17,8 @@ original: ["https://github.com/hnsvrdmn/flipper-rfid-metal-detector", "https://g
 
 Использование катушки RFID-антенны 125 кГц Flipper Zero в качестве металлодетектора ближнего действия.
 
+![Скриншот RFID Metal Detector на Flipper Zero](/pack/screens/rfid_metal_detector.png)
+
 | | |
 |---|---|
 | **Пак** | Extra-пак |
@@ -27,12 +29,19 @@ original: ["https://github.com/hnsvrdmn/flipper-rfid-metal-detector", "https://g
 
 ## Как пользоваться
 
-- Откройте `Apps → RFID → RFID Metal Detector`, чтобы включить ближнее обнаружение металла с помощью встроенной RFID-катушки 125 кГц.
-- Медленно проводите задней стороной Flipper Zero близко к поверхностям и следите за реакцией экрана при попадании металла в поле катушки.
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/hnsvrdmn/flipper-rfid-metal-detector" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
+- Откройте `Apps → RFID → RFID Metal Detector`, чтобы использовать встроенную антенну RFID 125 кГц как индукционный металлоискатель ближнего радиуса.
+- Медленно водите задней стороной Flipper в нескольких сантиметрах от поверхности и следите за шкалой, тоном, вибрацией и светодиодом (экспериментальная дальность — всего несколько сантиметров).
+- Регулируйте чувствительность кнопками `Left`/`Right`, переключайте оповещения кнопкой `OK` (`Sound+Vibro`, `Sound only`, `Vibro only`, `None`), открывайте справку через `Up`/`Down` и выходите через `Back`.
 
 ## Как установить
 
-Предустановлено в сборке Unleashed e. Чтобы добавить в стандартную сборку или сборку c, скачайте Extra-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в сборке Unleashed <span class="ul-build-tag ul-build-e">e</span>. Чтобы добавить в **стандартную** сборку или сборку <span class="ul-build-tag ul-build-c">c</span>, скачайте Extra-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

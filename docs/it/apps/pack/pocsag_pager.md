@@ -30,9 +30,12 @@ Riceve e trasmette messaggi POCSAG 512/1200/2400 sulle frequenze supportate da C
 
 ## Come usarla
 
-- Apri `Apps → Sub-GHz → POCSAG Pager` per ricevere traffico POCSAG (predefinito `439.9875 MHz`) o regola `Frequency` e `Hopping`.
-- Per trasmettere, imposta `Freq (OK:edit)`, `RIC`, `Speed (baud)` (`512`/`1200`/`2400`), `Type`, `Polarity` e `Text`, poi seleziona `>> Send Message <<`.
-- Salva o richiama preset `.txt` in `/ext/apps_data/pocsag_pager/presets` tramite `Presets (SD)` e `[+] Save Current` (CC1101 interno o esterno).
+<p class="ul-pack-manual-src">Note d'uso riassunte dalla <a href="https://github.com/xMasterX/flipper-pager" target="_blank" rel="noopener">documentazione originale</a>.</p>
+
+- Apri `Apps → Sub-GHz → POCSAG Pager` per decodificare POCSAG `512`/`1200`/`2400` baud (2FSK, deviazione 9.5 kHz; predefinito DAPNET `439.9875 MHz`) o regolare `Frequency` e `Hopping` (CC1101 interno o esterno).
+- Per trasmettere imposta `Freq (OK:edit)`, `RIC`, `Speed (baud)`, `Type`, `Polarity` e `Text`, poi seleziona `>> Send Message <<`.
+- Salva o richiama preset `.txt` in `/ext/apps_data/pocsag_pager/presets` tramite `Presets (SD)` e `[+] Save Current`.
+- Aggiungi frequenze RX personalizzate creando `/ext/pocsag/settings.txt` con righe non commentate a 9 cifre come `Frequency: 433000000` (aggiunte in coda al selettore frequenze).
 
 ## Note del pacchetto
 
@@ -40,7 +43,11 @@ Decoder migliorato di htotoo.
 
 ## Come ottenerla
 
-Preinstallata nella build predefinita di Unleashed e nella build e. Per installarla separatamente, scarica il pacchetto Base dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build **predefinita** di Unleashed e nella build <span class="ul-build-tag ul-build-e">e</span>. Per installarla separatamente, scarica il pacchetto Base dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

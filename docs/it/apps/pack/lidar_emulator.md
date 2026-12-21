@@ -17,6 +17,8 @@ original: ["https://github.com/regaly/flipperzero-lidar_emulator", "https://gith
 
 Emette sequenze di impulsi infrarossi che emulano i segnali LIDAR / pistole laser autovelox tramite il trasmettitore IR.
 
+![Screenshot di LIDAR Emulator su Flipper Zero](/pack/screens/lidar_emulator.png)
+
 | | |
 |---|---|
 | **Pacchetto** | Pacchetto Extra |
@@ -28,13 +30,19 @@ Emette sequenze di impulsi infrarossi che emulano i segnali LIDAR / pistole lase
 
 ## Come usarla
 
-- Apri `Apps → Infrared → LIDAR Emulator` e scegli un pattern in `Predefined GUNs`.
-- Apri `Settings` per selezionare `IR Output` (LED IR integrato o GPIO esterno `A7`, pin 2) e attivare/disattivare `5V on GPIO`.
-- Punta il trasmettitore IR verso il bersaglio di test e premi `OK` per emettere gli impulsi.
+<p class="ul-pack-manual-src">Note d'uso riassunte dalla <a href="https://github.com/regaly/flipperzero-lidar_emulator" target="_blank" rel="noopener">documentazione originale</a>.</p>
+
+- Apri `Apps → Infrared → LIDAR Emulator`, scegli un pattern in `Predefined GUNs` oppure apri `Settings` per selezionare `IR Output` (LED IR interno o GPIO esterno `A7`, pin 2) e `5V on GPIO`.
+- Punta verso il bersaglio di test e tieni premuto `OK` per trasmettere in continuo (il LED blu si accende durante l'emissione); premi `Back` per uscire.
+- Progettato per testare la reattività dei jammer LIDAR (non può disturbare i LIDAR della polizia: l'impulso IR interno minimo è ~`2 µs` contro i `10–30 ns` dei LIDAR reali).
 
 ## Come ottenerla
 
-Preinstallata nella build e di Unleashed. Per aggiungerla a una build predefinita o c, scarica il pacchetto Extra dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build <span class="ul-build-tag ul-build-e">e</span> di Unleashed. Per aggiungerla a una build **predefinita** o <span class="ul-build-tag ul-build-c">c</span>, scarica il pacchetto Extra dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

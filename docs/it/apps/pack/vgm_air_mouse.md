@@ -17,6 +17,8 @@ original: ["https://github.com/xMasterX/all-the-plugins/tree/dev/base_pack/air_m
 
 Usa Flipper Zero con l'IMU del Video Game Module come air mouse wireless USB o Bluetooth.
 
+![Screenshot di [VGM] Air Mouse su Flipper Zero](/pack/screens/vgm_air_mouse.png)
+
 | | |
 |---|---|
 | **Pacchetto** | Pacchetto Base |
@@ -34,7 +36,11 @@ Usa Flipper Zero con l'IMU del Video Game Module come air mouse wireless USB o B
 
 ## Come ottenerla
 
-Preinstallata nella build predefinita di Unleashed e nella build e. Per installarla separatamente, scarica il pacchetto Base dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build **predefinita** di Unleashed e nella build <span class="ul-build-tag ul-build-e">e</span>. Per installarla separatamente, scarica il pacchetto Base dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

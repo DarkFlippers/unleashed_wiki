@@ -17,6 +17,8 @@ original: ["https://github.com/noproto", "https://github.com/xMasterX/all-the-pl
 
 Crack counterfeit ULC cards.
 
+![ULCFKey (Next) screenshot on Flipper Zero](/pack/screens/ulcfkey_next.png)
+
 | | |
 |---|---|
 | **Pack** | Extra Pack |
@@ -33,7 +35,11 @@ Crack counterfeit ULC cards.
 
 ## How to get it
 
-Preinstalled in the Unleashed e build. To add it to a default or c build, download the Extra pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the Unleashed <span class="ul-build-tag ul-build-e">e</span> build. To add it to a **default** or <span class="ul-build-tag ul-build-c">c</span> build, download the Extra pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

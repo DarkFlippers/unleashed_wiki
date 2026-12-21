@@ -17,6 +17,8 @@ original: ["https://github.com/Str4ch/flipperzero-mitsubishi-ac-remote-new-proto
 
 Telecomando IR per condizionatori Mitsubishi (nuovo protocollo).
 
+![Screenshot di Mitsubishi (New) su Flipper Zero](/pack/screens/mitsubishi_ac_remote_new_protocol.png)
+
 | | |
 |---|---|
 | **Pacchetto** | Pacchetto Extra |
@@ -29,13 +31,19 @@ Telecomando IR per condizionatori Mitsubishi (nuovo protocollo).
 
 ## Come usarla
 
-- Apri `Apps → Infrared → ACs → Mitsubishi (New)` e punta il LED IR di Flipper verso un climatizzatore Mitsubishi compatibile.
+<p class="ul-pack-manual-src">Note d'uso riassunte dalla <a href="https://github.com/Str4ch/flipperzero-mitsubishi-ac-remote-new-protocol" target="_blank" rel="noopener">documentazione originale</a>.</p>
+
+- Apri `Apps → Infrared → ACs → Mitsubishi (New)` e punta il LED IR di Flipper verso un condizionatore Mitsubishi recente (testato con `SRK20ZSP-S`, `SRK25ZSP-S`, `SRK35ZSP-S`, `SRK45ZSP-S`).
 - Usa il D-pad e `OK` per regolare le impostazioni e trasmettere i comandi IR.
-- Le impostazioni vengono salvate in `/ext/apps_data/mitsubishi_ac_remote_new_protocol/settings.txt`.
+- Le impostazioni vengono salvate automaticamente in `/ext/apps_data/mitsubishi_ac_remote_new_protocol/settings.txt`.
 
 ## Come ottenerla
 
-Preinstallata nella build e di Unleashed. Per aggiungerla a una build predefinita o c, scarica il pacchetto Extra dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build <span class="ul-build-tag ul-build-e">e</span> di Unleashed. Per aggiungerla a una build **predefinita** o <span class="ul-build-tag ul-build-c">c</span>, scarica il pacchetto Extra dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

@@ -17,6 +17,8 @@ original: ["https://github.com/OrionW06/Flame-RNG", "https://github.com/xMasterX
 
 Generator nasumičnih brojeva (RNG) namijenjen radu s plamenom i drugim infracrvenim izvorima.
 
+![Snimka zaslona aplikacije Flame RNG na Flipper Zero](/pack/screens/flame_rng.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Extra |
@@ -28,13 +30,19 @@ Generator nasumičnih brojeva (RNG) namijenjen radu s plamenom i drugim infracrv
 
 ## Kako koristiti
 
-- Otvorite `Apps → Infrared → Flame RNG` i usmjerite IR prijemnik Flippera prema plamenu ili promjenjivom IR izvoru.
-- Uzorkujte IR kolebanja pomoću kontrola na zaslonu za generiranje nasumičnih vrijednosti.
-- Izlazni podaci zapisuju se u `/ext/random_gen` na SD kartici.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/OrionW06/Flame-RNG" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Otvorite `Apps → Infrared → Flame RNG` i usmjerite IR prijamnik Flippera prema plamenu (npr. upaljaču) ili drugom promjenjivom IR izvoru.
+- Uzorkujte IR fluktuacije pomoću kontrola na zaslonu za generiranje nasumičnih vrijednosti koje se spremaju u `/ext/random_gen`.
+- Samo demonstracijski alat: IR entropija prikupljena iz plamena premalena je za kriptografsku ili sigurnosno kritičnu primjenu.
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

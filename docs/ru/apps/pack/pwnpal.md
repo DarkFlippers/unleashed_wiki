@@ -17,6 +17,8 @@ original: ["https://github.com/mrq1911/pwnpal", "https://github.com/xMasterX/all
 
 Полноценный Pwnagotchi на связке Flipper + ESP32: дружит с другими Pwnagotchi через pwngrid, перехватывает хендшейки WPA/WPA2 и PMKID, раскрывает скрытые SSID, ведёт GPS-вардрайвинг и развивает своего персонажа. Только для законного использования; захват и деаутентификация по умолчанию отключены за экраном подтверждения.
 
+![Скриншот Pwnpal на Flipper Zero](/pack/screens/pwnpal.png)
+
 | | |
 |---|---|
 | **Пак** | Extra-пак |
@@ -29,9 +31,12 @@ original: ["https://github.com/mrq1911/pwnpal", "https://github.com/xMasterX/all
 
 ## Как пользоваться
 
-- Подключите совместимую плату ESP32 через UART (`TX` 13 / `RX` 14) и 5V (контакт 1).
-- Откройте `Apps → GPIO → ESP32 → Pwnpal` для сканирования точек доступа, взаимодействия с узлами pwngrid и записи GPS-вардрайвинга.
-- Захват хендшейков/PMKID и деаутентификация скрыты за экраном подтверждения (только для авторизованного использования); `.pcap` и CSV-логи сохраняются в `/ext/apps_data/pwnpal/`.
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/mrq1911/pwnpal" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
+- Подключите Wi-Fi плату ESP32 с форком Marauder для pwnpal (например, Feberis Pro или совместимую ESP32/S2/S3) по UART (`TX` 13 / `RX` 14) и `5V` (контакт 1).
+- Откройте `Apps → GPIO → ESP32 → Pwnpal` для обмена и перехвата пиров pwngrid, просмотра точек доступа с уровнем сигнала и QR-картами, а также режимов `Wardrive` (только PMKID), `Roam`, `Siege` и `Auto`.
+- Опциональные ассоциация (PMKID), таргетированный деаут (хендшейки) и раскрытие скрытых ESSID защищены экраном подтверждения (только для авторизованного использования); при необходимости включите режим энергосбережения.
+- Захваты сохраняются в `/ext/apps_data/pwnpal/` как файлы `.pcap` по BSSID (готовы для hashcat `-m 22000`) и GPS-логи `wardrive.csv` в формате WiGLE.
 
 ## Заметки пака
 
@@ -39,7 +44,11 @@ original: ["https://github.com/mrq1911/pwnpal", "https://github.com/xMasterX/all
 
 ## Как установить
 
-Предустановлено в сборке Unleashed e. Чтобы добавить в стандартную сборку или сборку c, скачайте Extra-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в сборке Unleashed <span class="ul-build-tag ul-build-e">e</span>. Чтобы добавить в **стандартную** сборку или сборку <span class="ul-build-tag ul-build-c">c</span>, скачайте Extra-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

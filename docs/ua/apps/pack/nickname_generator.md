@@ -17,6 +17,8 @@ original: ["https://github.com/disaxq/Nickname-Generator", "https://github.com/x
 
 Генерація випадкових нікнеймів та імен користувачів безпосередньо на Flipper Zero.
 
+![Скриншот NickName Generator на Flipper Zero](/pack/screens/nickname_generator.png)
+
 | | |
 |---|---|
 | **Пакет** | Extra Pack |
@@ -27,12 +29,19 @@ original: ["https://github.com/disaxq/Nickname-Generator", "https://github.com/x
 
 ## Як користуватися
 
-- Відкрийте `Apps → Tools → NickName Generator`, щоб генерувати випадкові нікнейми та імена користувачів прямо на пристрої.
-- Створюйте нові варіанти за потреби й натисніть `Back`, коли завершите.
+<p class="ul-pack-manual-src">Коротку інструкцію складено за <a href="https://github.com/disaxq/Nickname-Generator" target="_blank" rel="noopener">оригінальною документацією</a>.</p>
+
+- Відкрийте `Apps → Tools → NickName Generator`, щоб генерувати випадкові нікнейми прямо на пристрої.
+- Натискайте `Left` або `Right`, щоб змінити тему/категорію імені, та `OK`, щоб згенерувати новий нікнейм.
+- Утримуйте кнопку виходу, коли завершите.
 
 ## Як отримати
 
-Попередньо встановлено у збірці Unleashed e. Щоб додати до стандартної збірки або збірки c, завантажте пакет Extra із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у збірці Unleashed <span class="ul-build-tag ul-build-e">e</span>. Щоб додати до **стандартної** збірки або збірки <span class="ul-build-tag ul-build-c">c</span>, завантажте пакет Extra із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

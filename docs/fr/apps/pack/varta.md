@@ -30,8 +30,12 @@ Application pour travailler avec les clés et lecteurs Varta-M.
 
 ## Utilisation
 
-- Ouvrez `Apps → RFID → Varta` et lisez un badge Varta-M au dos du Flipper, ou saisissez le numéro imprimé sur le badge pour reconstruire une clé fonctionnelle.
-- Choisissez `Emulate` pour ouvrir les interphones compatibles, `Info` pour consulter les détails, ou `Save T5577 Dump` pour enregistrer un dump `.rfid` dans `/ext/lfrfid`.
+<p class="ul-pack-manual-src">Instructions résumées depuis la <a href="https://github.com/DarkFlippers/varta" target="_blank" rel="noopener">documentation officielle du dépôt</a>.</p>
+
+- Ouvrez `Apps → RFID → Varta` et sélectionnez `Read` avec un badge Varta-M (`АКД-2020М`) au dos du Flipper pour vérifier son ID et son marqueur anti-copie caché.
+- La lecture indique `Genuine key`, `Unprotected clone` (simple copie EM4100 qui n'ouvrira pas les portes), `Not a Varta key` ou `Not an EM4100`.
+- Utilisez `Add Manually` pour reconstruire une clé fonctionnelle complète à partir du seul numéro d'ID imprimé sur un badge.
+- Lancez `Emulate` pour ouvrir les interphones compatibles, `Info` pour inspecter les champs ou `Save T5577 Dump` pour écrire un dump `.rfid` dans `/ext/lfrfid`.
 
 ## Notes du pack
 
@@ -39,7 +43,11 @@ Lire, identifier et émuler des clés d'interphone Варта-М (Varta-M), reco
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed par défaut et le build e. Pour l'installer séparément, téléchargez le pack Base depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed **par défaut** et le build <span class="ul-build-tag ul-build-e">e</span>. Pour l'installer séparément, téléchargez le pack Base depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

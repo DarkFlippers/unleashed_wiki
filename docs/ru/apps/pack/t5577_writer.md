@@ -17,6 +17,8 @@ original: ["https://github.com/zinongli/T5577_Raw_Writer", "https://github.com/x
 
 Прямая запись сырых блоков конфигурации и данных на 125 кГц RFID-метки T5577.
 
+![Скриншот T5577 Raw Writer на Flipper Zero](/pack/screens/t5577_writer.png)
+
 | | |
 |---|---|
 | **Пак** | Extra-пак |
@@ -28,12 +30,19 @@ original: ["https://github.com/zinongli/T5577_Raw_Writer", "https://github.com/x
 
 ## Как пользоваться
 
-- Откройте `Apps → RFID → T5577 Raw Writer` и выберите `Config`, чтобы задать сырые блоки конфигурации и данных T5577, или `Load` для загрузки сохранённого пресета.
-- Приложите 125 кГц метку T5577 к задней стороне Flipper Zero и выберите `Write` либо `Save`, чтобы сохранить раскладку блоков.
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/zinongli/T5577_Raw_Writer" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
+- Откройте `Apps → RFID → T5577 Raw Writer` и выберите `Config` для настройки модуляции, тактовой частоты RF, числа блоков и данных, либо `Load` для загрузки файла `.t5577`.
+- Приложите метку T5577 125 кГц к задней стороне Flipper и нажмите `Write`, либо выберите `Save` для сохранения конфигурации.
+- Примечание: конфигурация `.t5577` читается исключительно из данных блока 0 — правка текстовых полей (`Modulation`, `RF Clock`, `Number of User Blocks`) в файле ни на что не влияет.
 
 ## Как установить
 
-Предустановлено в сборке Unleashed e. Чтобы добавить в стандартную сборку или сборку c, скачайте Extra-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в сборке Unleashed <span class="ul-build-tag ul-build-e">e</span>. Чтобы добавить в **стандартную** сборку или сборку <span class="ul-build-tag ul-build-c">c</span>, скачайте Extra-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

@@ -28,8 +28,12 @@ USB mouse remote with a real motion engine: smooth acceleration, true diagonals,
 
 ## How to use
 
-- Connect the Flipper Zero over USB, open `Apps → USB → Better Mouse`, and check `Controls` for button mappings.
-- Open `Mouse` for smooth acceleration, diagonals, and scroll mode; tune momentum in `Settings` (saved to `/ext/apps_data/bettermouse/bettermouse.settings`).
+<p class="ul-pack-manual-src">Usage notes distilled from the <a href="https://github.com/Timon-sys/Bettermouse" target="_blank" rel="noopener">upstream documentation</a>.</p>
+
+- Connect the Flipper over USB and open `Apps → USB → Better Mouse`; it launches straight into the smooth fixed-rate motion mouse screen.
+- Controls: D-pad moves (vector-scaled diagonals), `OK` left-clicks, hold `OK` toggles drag lock (`OK` again drops), tap `Back` right-clicks, hold `Back` + `OK` toggles scroll mode, hold `Back` `0.8s` opens menu.
+- Tune speeds, accel ramp, scroll speed, report rate (default `50 Hz`; raise to lift the ~`6350 px/s` int8 HID cap), ice mode/glide, invert Y/scroll, and click vibro in `Settings`.
+- Settings save to `/ext/apps_data/bettermouse/bettermouse.settings`; press `Back` from the menu to exit.
 
 ## Pack notes
 
@@ -37,7 +41,11 @@ USB mouse remote with acceleration, diagonals, scroll & momentum.
 
 ## How to get it
 
-Preinstalled in the Unleashed e build. To add it to a default or c build, download the Extra pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the Unleashed <span class="ul-build-tag ul-build-e">e</span> build. To add it to a **default** or <span class="ul-build-tag ul-build-c">c</span> build, download the Extra pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

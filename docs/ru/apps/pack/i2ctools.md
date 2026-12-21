@@ -17,6 +17,8 @@ original: ["https://github.com/NaejEL/flipperzero-i2ctools", "https://github.com
 
 Набор инструментов для работы с шиной I2C на Flipper Zero.
 
+![Скриншот [GPIO] i2c Tools на Flipper Zero](/pack/screens/i2ctools.png)
+
 | | |
 |---|---|
 | **Пак** | Base-пак |
@@ -28,8 +30,10 @@ original: ["https://github.com/NaejEL/flipperzero-i2ctools", "https://github.com
 
 ## Как пользоваться
 
-- Подключите целевое 3.3V I2C-устройство к `C0` (`SCL`, контакт 16), `C1` (`SDA`, контакт 15) и `GND`; используйте I2C-изолятор, если не уверены в уровнях напряжения.
-- Откройте `Apps → GPIO → [GPIO] i2c Tools` для сканирования адресов, перехвата трафика шины или проверки подключённых I2C-устройств.
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/NaejEL/flipperzero-i2ctools" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
+- Подключите целевое устройство I2C на `3.3V` к `C0` (`SCL`, контакт 16), `C1` (`SDA`, контакт 15) и `GND`; используйте I2C-изолятор вроде `ISO1541`, если не уверены в уровне напряжения шины.
+- Откройте `Apps → GPIO → [GPIO] i2c Tools`, чтобы запустить `Scanner` (поиск адресов устройств), `Sender` (отправка команд и чтение ответов) или сниффер трафика шины.
 
 ## Заметки пака
 
@@ -37,7 +41,11 @@ C0 -> SCL / C1 -> SDA / GND -> GND.
 
 ## Как установить
 
-Предустановлено в стандартной сборке Unleashed и сборке e. Для отдельной установки скачайте Base-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в **стандартной** сборке Unleashed и сборке <span class="ul-build-tag ul-build-e">e</span>. Для отдельной установки скачайте Base-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

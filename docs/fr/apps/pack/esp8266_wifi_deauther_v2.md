@@ -17,6 +17,8 @@ original: ["https://github.com/Timmotools/flipperzero_esp8266_deautherv2", "http
 
 Fonctionne avec ESP8266 Deauther v2 par @SpacehuhnTech (GitHub).
 
+![Capture d'écran de Deauther v2 sur Flipper Zero](/pack/screens/esp8266_wifi_deauther_v2.png)
+
 | | |
 |---|---|
 | **Pack** | Pack Extra |
@@ -29,12 +31,19 @@ Fonctionne avec ESP8266 Deauther v2 par @SpacehuhnTech (GitHub).
 
 ## Utilisation
 
-- Connectez un ESP8266 flashé avec le firmware SpacehuhnTech Deauther v2 à l'UART du Flipper (`TX` 13 / `RX` 14) et au 5V (broche 1).
-- Ouvrez `Apps → GPIO → ESP8266 → Deauther v2` pour scanner les cibles Wi-Fi et piloter les actions du deauther depuis le Flipper.
+<p class="ul-pack-manual-src">Instructions résumées depuis la <a href="https://github.com/Timmotools/flipperzero_esp8266_deautherv2" target="_blank" rel="noopener">documentation officielle du dépôt</a>.</p>
+
+- Câblez un NodeMCU/ESP8266 flashé avec le firmware officiel SpacehuhnTech ESP8266 Deauther v2 : `G` → `GND`, `VIN` → `5V` (broche 1), `RX` → `U_TX` (broche 13), `TX` → `U_RX` (broche 14).
+- Ouvrez `Apps → GPIO → ESP8266 → Deauther v2` pour scanner des cibles Wi-Fi et déclencher des commandes deauther directement depuis le Flipper.
+- Aucun fork firmware ESP personnalisé n'est requis : les binaires standard SpacehuhnTech v2 fonctionnent directement.
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed e. Pour l'ajouter à un build par défaut ou c, téléchargez le pack Extra depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed <span class="ul-build-tag ul-build-e">e</span>. Pour l'ajouter à un build **par défaut** ou <span class="ul-build-tag ul-build-c">c</span>, téléchargez le pack Extra depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

@@ -17,6 +17,8 @@ original: ["https://github.com/spandox2/droidbeacon", "https://github.com/xMaste
 
 Emula balizas BLE de ubicación del parque Galaxy's Edge para droides de Droid Depot.
 
+![Captura de pantalla de Droid Beacon en Flipper Zero](/pack/screens/droidbeacon.png)
+
 | | |
 |---|---|
 | **Paquete** | Paquete Extra |
@@ -28,12 +30,20 @@ Emula balizas BLE de ubicación del parque Galaxy's Edge para droides de Droid D
 
 ## Cómo usarla
 
-- Abre `Apps → Bluetooth → Droid Beacon` y elige una baliza de ubicación del parque Galaxy's Edge para emular.
-- Mantén cerca tu droide de Droid Depot encendido para activar reacciones BLE específicas de la ubicación.
+<p class="ul-pack-manual-src">Instrucciones resumidas de la <a href="https://github.com/spandox2/droidbeacon" target="_blank" rel="noopener">documentación original</a>.</p>
+
+- Abre `Apps → Bluetooth → Droid Beacon`, pulsa `Next` en la pantalla inicial y elige una ubicación (`Market`, `Droid Depot`, `Resistance`, `Rides`, `Cantina`, `Dok Ondar / Savi's` o `First Order`).
+- Acerca el Flipper a un droide BLE de Droid Depot encendido (serie R o serie BB); reaccionará en pocos segundos.
+- Pulsa `Stop` o `Back` al terminar.
+- Solo para uso doméstico: no lo ejecutes dentro de parques Disney, donde las balizas pueden interferir con droides de otros visitantes.
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación e de Unleashed. Para añadirla a una compilación estándar o c, descarga el paquete Extra desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación <span class="ul-build-tag ul-build-e">e</span> de Unleashed. Para añadirla a una compilación **estándar** o <span class="ul-build-tag ul-build-c">c</span>, descarga el paquete Extra desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

@@ -49,6 +49,15 @@ function mdCellEscape(s) {
   return String(s ?? '').replace(/\|/g, '\\|').replace(/\r?\n/g, ' ').trim()
 }
 
+function formatInstallHtml(template) {
+  const eBadge = '<span class="ul-build-tag ul-build-e">e</span>'
+  const cBadge = '<span class="ul-build-tag ul-build-c">c</span>'
+  const releasesLink = '[xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest)'
+  return String(template || '')
+    .replaceAll('{e}', eBadge)
+    .replaceAll('{c}', cBadge)
+    .replaceAll('{releases}', releasesLink)
+}
 function htmlEscape(s) {
   return String(s ?? '')
     .replace(/&/g, '&amp;')
@@ -89,6 +98,10 @@ function main() {
   const rawApps = JSON.parse(fs.readFileSync(path.join(__dirname, 'raw-apps.json'), 'utf8'))
   const enLocale = loadLocaleJson('en')
   const enUsage = loadUsageJson('en')
+  const upstreamSrcPath = path.join(__dirname, 'upstream-sources.json')
+  const upstreamSources = fs.existsSync(upstreamSrcPath)
+    ? JSON.parse(fs.readFileSync(upstreamSrcPath, 'utf8'))
+    : {}
 
   // Refresh hasScreen / hasIcon dynamically from disk so newly captured screenshots appear immediately
   const apps = rawApps.map((a) => ({
@@ -286,6 +299,14 @@ function main() {
       const howto = locUsage[a.appid] || enUsage[a.appid]
       if (Array.isArray(howto) && howto.length) {
         lines.push(`## ${usageHeading}`, '')
+        const upstreamSrc = upstreamSources[a.appid]
+        if (upstreamSrc && ui.manualSourceNote) {
+          const noteHtml = ui.manualSourceNote.replace(
+            /\[([^\]]+)\]\(\{url\}\)/g,
+            `<a href="${htmlEscape(upstreamSrc)}" target="_blank" rel="noopener">$1</a>`
+          )
+          lines.push(`<p class="ul-pack-manual-src">${noteHtml}</p>`, '')
+        }
         for (const step of howto) {
           lines.push(`- ${String(step).trim()}`)
         }
@@ -304,10 +325,15 @@ function main() {
         lines.push(`## ${ui.guideHeading}`, '', `- [${ui.guideLinkText}](${targetHref})`, '')
       }
 
+      const installLine = formatInstallHtml(a.pack === 'base' ? ui.installBase : ui.installExtra)
       lines.push(
         `## ${ui.installHeading}`,
         '',
-        a.pack === 'base' ? ui.installBase : ui.installExtra,
+        '<div class="ul-pack-install-box">',
+        '',
+        installLine,
+        '',
+        '</div>',
         '',
         `## ${ui.linksHeading}`,
         ''

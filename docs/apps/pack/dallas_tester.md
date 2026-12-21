@@ -30,9 +30,12 @@ Read-only tester for Dallas iButton keys/blanks: measures the 1-Wire presence-de
 
 ## How to use
 
-- Open `Apps → iButton → Dallas Tester` and choose `Test` (read-only bench meter; never writes to keys).
-- Hold a Dallas iButton key or blank (DS1990A, RW1990, TM1990) against the Flipper iButton contacts.
-- Verify `FAM` (`01` for DS1990), `CRC ok`, and median `tPDL` (~100–160 µs indicates a reliable blank for strict intercoms).
+<p class="ul-pack-manual-src">Usage notes distilled from the <a href="https://github.com/DarkFlippers/flipper-dallas-tester" target="_blank" rel="noopener">upstream documentation</a>.</p>
+
+- Open `Apps → iButton → Dallas Tester`, select `Test` (read-only bench meter; never writes), and hold a DS1990A/RW1990/TM1990 key or blank to the Flipper iButton contacts.
+- Verify `FAM` (`01` for DS1990), `CRC ok`, median `tPDL` (`~100–160 µs` is healthy; clones around `80–90 µs` fail strict intercoms like Vizit), `lo`-`hi` range, and `sdN` jitter (`sd0`–`sd2` is steady).
+- Also reports median `tPDH` delay and `n=N` valid pulses out of 24 resets per batch.
+- A single green LED blink confirms key detection; `Bus low / Check contacts` indicates a shorted or stuck 1-Wire bus.
 
 ## Pack notes
 
@@ -40,7 +43,11 @@ Read-only tPDL & family-code bench meter for iButton / Dallas keys & blanks (DS1
 
 ## How to get it
 
-Preinstalled in the default Unleashed build and the e build. To install separately, download the Base pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the **default** Unleashed build and the <span class="ul-build-tag ul-build-e">e</span> build. To install separately, download the Base pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

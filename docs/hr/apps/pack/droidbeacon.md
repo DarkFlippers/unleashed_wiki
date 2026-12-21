@@ -17,6 +17,8 @@ original: ["https://github.com/spandox2/droidbeacon", "https://github.com/xMaste
 
 Emulira BLE lokacijske signale tematskog parka Galaxy's Edge za droide iz Droid Depota.
 
+![Snimka zaslona aplikacije Droid Beacon na Flipper Zero](/pack/screens/droidbeacon.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Extra |
@@ -28,12 +30,20 @@ Emulira BLE lokacijske signale tematskog parka Galaxy's Edge za droide iz Droid 
 
 ## Kako koristiti
 
-- Otvorite `Apps → Bluetooth → Droid Beacon` i odaberite lokacijski beacon parka Galaxy's Edge koji želite emulirati.
-- Držite uključeni Droid Depot droid u blizini kako biste pokrenuli BLE reakcije specifične za lokaciju.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/spandox2/droidbeacon" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Otvorite `Apps → Bluetooth → Droid Beacon`, pritisnite `Next` na uvodnom zaslonu i odaberite lokaciju (`Market`, `Droid Depot`, `Resistance`, `Rides`, `Cantina`, `Dok Ondar / Savi's` ili `First Order`).
+- Držite Flipper blizu uključenog BLE Droid Depot droida (serije R ili BB); reagirat će unutar nekoliko sekundi.
+- Pritisnite `Stop` ili `Back` kada završite.
+- Samo za kućnu upotrebu — nemojte pokretati unutar Disney parkova gdje signali mogu ometati droide drugih posjetitelja.
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

@@ -17,6 +17,8 @@ original: ["https://github.com/xMasterX/all-the-plugins/tree/dev/base_pack/music
 
 Воспроизведение чиптюн-мелодий в формате Flipper Music Format (.fmf) с SD-карты через динамик.
 
+![Скриншот Music Player на Flipper Zero](/pack/screens/music_player.png)
+
 | | |
 |---|---|
 | **Пак** | Base-пак |
@@ -32,7 +34,11 @@ original: ["https://github.com/xMasterX/all-the-plugins/tree/dev/base_pack/music
 
 ## Как установить
 
-Предустановлено в стандартной сборке Unleashed и сборке e. Для отдельной установки скачайте Base-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в **стандартной** сборке Unleashed и сборке <span class="ul-build-tag ul-build-e">e</span>. Для отдельной установки скачайте Base-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

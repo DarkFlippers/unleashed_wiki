@@ -17,6 +17,8 @@ original: ["https://github.com/tomxposed/flipper-bounce", "https://github.com/xM
 
 Nokia-style Bounce: roll, jump, collect every ring and reach the exit.
 
+![Bounce screenshot on Flipper Zero](/pack/screens/bounce.png)
+
 | | |
 |---|---|
 | **Pack** | Extra Pack |
@@ -29,9 +31,12 @@ Nokia-style Bounce: roll, jump, collect every ring and reach the exit.
 
 ## How to use
 
-- Open `Apps → Games → Arcade → Bounce`.
-- Use the D-pad and `OK` to roll and jump through levels, collecting every ring before heading to the exit; press `Back` to exit.
-- Progress saves to `/ext/apps_data/bounce/bounce.save`.
+<p class="ul-pack-manual-src">Usage notes distilled from the <a href="https://github.com/tomxposed/flipper-bounce" target="_blank" rel="noopener">upstream documentation</a>.</p>
+
+- Open `Apps → Games → Arcade → Bounce`; on the title screen use `Left`/`Right` to pick an unlocked level, `Up`/`Down` to switch between level and sound, and `Back` to exit.
+- In-game controls: `Left`/`Right` roll, `Up` or `OK` jump (hold to keep bouncing), `Down` dives while in water, and `Back` pauses (`Resume`, `Restart level`, `Title screen`).
+- Roll or jump through every ring to open the exit gate while avoiding spikes/spikers; touch checkpoint flags to set respawn, use springs for 5-tile leaps, and grab hearts for extra balls (start with 3).
+- Unlocked levels, best score, and sound preference save to `/ext/apps_data/bounce/bounce.save`.
 
 ## Pack notes
 
@@ -39,7 +44,11 @@ Nokia-style Bounce - roll, jump, collect every ring and reach the exit.
 
 ## How to get it
 
-Preinstalled in the Unleashed e build. To add it to a default or c build, download the Extra pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the Unleashed <span class="ul-build-tag ul-build-e">e</span> build. To add it to a **default** or <span class="ul-build-tag ul-build-c">c</span> build, download the Extra pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

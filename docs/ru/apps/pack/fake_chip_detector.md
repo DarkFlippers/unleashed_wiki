@@ -17,6 +17,8 @@ original: ["https://github.com/hleserg/flipper-fake-chip-detector", "https://git
 
 Проверка, действительно ли I2C-датчик является заявленной микросхемой, ещё до пайки.
 
+![Скриншот Fake Chip Detector на Flipper Zero](/pack/screens/fake_chip_detector.png)
+
 | | |
 |---|---|
 | **Пак** | Extra-пак |
@@ -29,9 +31,12 @@ original: ["https://github.com/hleserg/flipper-fake-chip-detector", "https://git
 
 ## Как пользоваться
 
-- Подключите I2C-датчик (сначала землю, строго 3.3V): контакт 8 → GND, контакт 9 → 3V3, контакт 15 → SDA, контакт 16 → SCL.
-- Откройте `Apps → GPIO → Programmers → Fake Chip Detector` и выберите `Scan I2C bus` или `Scan 1-Wire` (подробнее в `How to wire`).
-- Используйте `Live tests`, `UART self-test` и `Settings` для настройки скорости опроса, уведомлений и автосохранения логов.
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/hleserg/flipper-fake-chip-detector" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
+- Подключите I2C-датчик (только `3.3V`, сначала землю): контакт 8 → `GND`, контакт 9 → `3V3`, контакт 15 → `SDA`, контакт 16 → `SCL`; экран `How to wire` показывает активные линии и определяет ошибочно подключённые подтяжки `SDA` на других контактах.
+- Откройте `Apps → GPIO → Programmers → Fake Chip Detector` и запустите `Scan I2C bus` или `Scan 1-Wire`, чтобы распознать 82 поддерживаемых чипа по регистру ID и назначению (например, BMP280 против BME280, MPU6500 против MPU9250).
+- Запустите `Live tests` (включая пользовательские тесты с SD-карты), чтобы проверить реальную работу датчика и получить отчёт проверки на экране.
+- Используйте `UART self-test` и `Settings` для настройки скорости опроса, уведомлений и автосохранения логов.
 
 ## Заметки пака
 
@@ -39,7 +44,11 @@ original: ["https://github.com/hleserg/flipper-fake-chip-detector", "https://git
 
 ## Как установить
 
-Предустановлено в сборке Unleashed e. Чтобы добавить в стандартную сборку или сборку c, скачайте Extra-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в сборке Unleashed <span class="ul-build-tag ul-build-e">e</span>. Чтобы добавить в **стандартную** сборку или сборку <span class="ul-build-tag ul-build-c">c</span>, скачайте Extra-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

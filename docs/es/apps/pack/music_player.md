@@ -17,6 +17,8 @@ original: ["https://github.com/xMasterX/all-the-plugins/tree/dev/base_pack/music
 
 Reproduce melodías chiptune en formato Flipper Music Format (.fmf) desde la tarjeta SD por el altavoz.
 
+![Captura de pantalla de Music Player en Flipper Zero](/pack/screens/music_player.png)
+
 | | |
 |---|---|
 | **Paquete** | Paquete Base |
@@ -32,7 +34,11 @@ Reproduce melodías chiptune en formato Flipper Music Format (.fmf) desde la tar
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación estándar de Unleashed y en la compilación e. Para instalarla por separado, descarga el paquete Base desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación **estándar** de Unleashed y en la compilación <span class="ul-build-tag ul-build-e">e</span>. Para instalarla por separado, descarga el paquete Base desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

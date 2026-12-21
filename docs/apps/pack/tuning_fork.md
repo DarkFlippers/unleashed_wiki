@@ -31,9 +31,12 @@ Generate accurate reference pitch tones on the Flipper Zero speaker for tuning m
 
 ## How to use
 
-- Open `Apps → Media → Instruments → Tuning Fork` to play reference pitch tones on the speaker.
-- Select tuning fork frequencies (`440Hz`, `432Hz`), scientific pitch (`256Hz`/`512Hz`/`1024Hz`), or guitar and bass presets.
-- Use `OK` to play or stop a tone and `Back` to return.
+<p class="ul-pack-manual-src">Usage notes distilled from the <a href="https://github.com/besya/flipperzero-tuning-fork" target="_blank" rel="noopener">upstream documentation</a>.</p>
+
+- Open `Apps → Media → Instruments → Tuning Fork` to generate reference tones through the Flipper speaker.
+- Pick presets for 6/7-string Guitar (Standard, Drop D/C/A, DADGAD), 4/5-string Bass, Ukulele, Banjo, or 3/4-string Cigar Box.
+- Also includes Tuning Forks (`440Hz`, `436Hz`, `435Hz`, `423.5Hz`, `256Hz`) and Scientific Pitch (`C0` 16Hz to `C11` 32768Hz).
+- Press `OK` to start or stop a tone and `Back` to return.
 
 ## Pack notes
 
@@ -41,7 +44,11 @@ Fixes by WillyJL.
 
 ## How to get it
 
-Preinstalled in the Unleashed e build. To add it to a default or c build, download the Extra pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the Unleashed <span class="ul-build-tag ul-build-e">e</span> build. To add it to a **default** or <span class="ul-build-tag ul-build-c">c</span> build, download the Extra pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

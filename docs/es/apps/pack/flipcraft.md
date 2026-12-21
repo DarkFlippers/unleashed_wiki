@@ -17,6 +17,8 @@ original: ["https://github.com/apfxtech/Flipcraft.git", "https://github.com/xMas
 
 Minijuego de supervivencia y fabricación inspirado en mundos vóxel para Flipper Zero.
 
+![Captura de pantalla de Flipcraft en Flipper Zero](/pack/screens/flipcraft.png)
+
 | | |
 |---|---|
 | **Paquete** | Paquete Extra |
@@ -29,12 +31,20 @@ Minijuego de supervivencia y fabricación inspirado en mundos vóxel para Flippe
 
 ## Cómo usarla
 
-- Abre `Apps → Games → Simulation → Flipcraft` y entra en `Worlds` para usar `Create` en un mundo nuevo (configura `Name`, `Seed`, `Gamemode` o `Templates`) o elegir uno existente.
-- Selecciona `Play` para explorar y fabricar con la cruceta y `OK`, o gestiona mundos con `Info`, `Settings`, `Rename` y `Delete`.
+<p class="ul-pack-manual-src">Instrucciones resumidas de la <a href="https://github.com/apfxtech/Flipcraft.git" target="_blank" rel="noopener">documentación original</a>.</p>
+
+- Abre `Apps → Games → Simulation → Flipcraft` y entra en `Worlds` para usar `Create` en un mundo (`Name`, `Seed`, `Gamemode`, `Terrain`, `Templates`), `Play` o gestionar mundos (`Info`, `Settings`, `Rename`, `Delete`).
+- Los mundos se transmiten desde archivos `.fcw` únicos en SD en 4 tamaños (`128x128` a `1024x1024` bloques) generados determinísticamente desde semillas de texto.
+- Elige `Gamemode` (`Survival` reaparece al morir, `Hardmode` borra el mundo al morir, `Creative` bloques infinitos/sin daño) y `Terrain` (`Normal`, `Flat` con árboles/casa o `Superflat` vacío).
+- Explora, mina 17 tipos de bloques, fabrica en mesas, funde en hornos, guarda objetos en cofres, domestica lobos y sobrevive a creepers y dinamita con la cruceta y `OK`.
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación e de Unleashed. Para añadirla a una compilación estándar o c, descarga el paquete Extra desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación <span class="ul-build-tag ul-build-e">e</span> de Unleashed. Para añadirla a una compilación **estándar** o <span class="ul-build-tag ul-build-c">c</span>, descarga el paquete Extra desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

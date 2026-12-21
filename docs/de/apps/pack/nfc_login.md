@@ -17,6 +17,8 @@ original: ["https://github.com/Play2BReal/NFC-Login", "https://github.com/xMaste
 
 NFC-basierte Desktop-Anmeldung über USB-HID oder BLE-HID.
 
+![NFC Login-Screenshot auf dem Flipper Zero](/pack/screens/nfc_login.png)
+
 | | |
 |---|---|
 | **Pack** | Extra-Pack |
@@ -28,13 +30,20 @@ NFC-basierte Desktop-Anmeldung über USB-HID oder BLE-HID.
 
 ## Verwendung
 
-- Verbinde den Flipper Zero per USB-HID oder BLE-HID mit deinem Computer und öffne `Apps → NFC → NFC Login`.
-- Registriere Tags über `Add NFC Card`, prüfe Einträge unter `List Cards` und starte `Start Scan`, um dich beim Auflegen eines registrierten Tags anzumelden.
-- Konfiguriere das Verhalten unter `Settings`; `.kl`-Tastaturlayouts werden aus `/ext/badusb/assets/layouts` geladen, App-Daten liegen in `/ext/apps_data/nfc_login`.
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/Play2BReal/NFC-Login" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Verbinde den Flipper per USB-HID oder BLE-HID mit deinem Computer und öffne `Apps → NFC → NFC Login` (beim ersten Start wird optional eine AES-256-CBC-PIN abgefragt, die an die Secure Enclave deines Flippers gebunden ist).
+- Wähle `Add NFC Card` (oder importiere aus `.nfc`), benenne sie, halte den Tag an und vergib ein Passwort; verwalte gespeicherte Einträge unter `List Cards` (gespeichert in `/ext/apps_data/nfc_login`).
+- Wähle `Start Scan` und halte einen registrierten Tag an, um das Passwort automatisch einzutippen; drücke `Back` zum Beenden des Scans.
+- Wechsle unter `Settings` USB/BLE-Modus, Verzögerungen, Enter-Verhalten, `.kl`-Layouts (`/ext/badusb/assets/layouts`) oder `Active Scan` (`ON` hält das Feld aktiv; `OFF` erfordert `OK` pro Scan).
 
 ## Bezug & Installation
 
-Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder <span class="ul-build-tag ul-build-c">c</span>-Build hinzuzufügen, das Extra-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

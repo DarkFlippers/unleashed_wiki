@@ -17,6 +17,8 @@ original: ["https://github.com/RocketGod-Git/Flipper-Zero-Laser-Tag", "https://g
 
 Igra Laser Tag za Flipper Zero.
 
+![Snimka zaslona aplikacije Laser Tag na Flipper Zero](/pack/screens/laser_tag.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Extra |
@@ -29,8 +31,12 @@ Igra Laser Tag za Flipper Zero.
 
 ## Kako koristiti
 
-- Otvorite `Apps → Games → Arcade → Laser Tag` na Flipper Zero uređajima koji sudjeluju (koristi IR; podržava opcijski vanjski GPIO hardver na 5V pin 1 / `A7` pin 2).
-- Usmjerite IR primopredajnik prema protivnicima i pritisnite `OK` za pucanje; pritisnite `Back` za izlaz.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/RocketGod-Git/Flipper-Zero-Laser-Tag" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Otvorite `Apps → Games → Arcade → Laser Tag` na svim Flipperima koji sudjeluju i pritisnite `Left`/`Right` za odabir Crvenog ili Plavog tima.
+- Usmjerite IR primopredajnik prema protivnicima i pritisnite `OK` za pucanje, pritisnite `Down` za punjenje kada ostanete bez streljiva te `Back` za izlaz.
+- Priključite ili zamijenite vanjski GPIO IR odašiljač (npr. Rabbit Labs Masta-Blasta na `5V` pin 1 / `A7` pin 2) u bilo kojem trenutku tijekom igre za promjenu oružja.
+- Skenirajte `T5577`/`EM4100` RFID oznake za streljivo: `13 37 00 FD 0A` (univerzalno), `13 37 A1 FD 0A` (Crveni) ili `13 37 B2 FD 0A` (Plavi) — promijenite zadnji bajt za prilagodbu količine punjenja.
 
 ## Napomene paketa
 
@@ -38,7 +44,11 @@ Radi putem infracrvene (IR) veze.
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

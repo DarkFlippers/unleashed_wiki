@@ -17,6 +17,8 @@ original: ["https://github.com/aaronjamt/saflip", "https://github.com/xMasterX/a
 
 Инструмент SaFlip для анализа гостиничных NFC-карт на Flipper Zero.
 
+![Скриншот SaFlip на Flipper Zero](/pack/screens/saflip.png)
+
 | | |
 |---|---|
 | **Пак** | Extra-пак |
@@ -29,13 +31,19 @@ original: ["https://github.com/aaronjamt/saflip", "https://github.com/xMasterX/a
 
 ## Как пользоваться
 
-- Откройте `Apps → NFC → Access → SaFlip` и выберите `Read Card` для сканирования ключ-карты, `Create` для создания новой или `Saved` для открытия `.nfc`-файла.
-- Используйте `Edit`, `Change UID` или `Info` для просмотра и правки полей, затем выберите `Emulate` или `Write`.
-- Сохраните результат в `/ext/nfc` с помощью `Save` или `Save as NFC`.
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/aaronjamt/saflip" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
+- Откройте `Apps → NFC → Access → SaFlip` для работы с ключами и замками Saflok на базе MIFARE Classic (MFC): `Read Card`, `Create` или `Saved` `.nfc`-файлы.
+- Просматривайте и редактируйте данные Basic Access, переменные ключи, UID (`Edit`, `Change UID`, `Info`) или читайте журналы замка/карты в реальном времени.
+- Используйте `Emulate`, `Write`, `Save` или `Save as NFC` (в `/ext/nfc`); учтите, что `Write` автоматически форматирует под приложенную карту (игнорируя тип карты из `Edit`/`Create`), а `Optional Function` для Variable Key не тестировалась.
 
 ## Как установить
 
-Предустановлено в сборке Unleashed e. Чтобы добавить в стандартную сборку или сборку c, скачайте Extra-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в сборке Unleashed <span class="ul-build-tag ul-build-e">e</span>. Чтобы добавить в **стандартную** сборку или сборку <span class="ul-build-tag ul-build-c">c</span>, скачайте Extra-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

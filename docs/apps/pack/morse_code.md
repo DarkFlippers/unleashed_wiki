@@ -30,12 +30,19 @@ Simple Morse Code parser.
 
 ## How to use
 
-- Open `Apps → Media → Morse Code` to launch the on-device Morse parser.
-- Key in dots and dashes with the Flipper buttons to decode Morse sequences into text on screen; press `Back` to exit.
+<p class="ul-pack-manual-src">Usage notes distilled from the <a href="https://github.com/wh00hw/MorseCodeFAP" target="_blank" rel="noopener">upstream documentation</a>.</p>
+
+- Open `Apps → Media → Morse Code` to launch the on-device Morse parser and tone keyer.
+- Press `OK` for a Dit, hold `OK` for a Dah, use `Left`/`Right` to set Dit length in milliseconds, and `Up`/`Down` to adjust volume.
+- Decoded text appears on screen; press `Back` to exit.
 
 ## How to get it
 
-Preinstalled in the default Unleashed build and the e build. To install separately, download the Base pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the **default** Unleashed build and the <span class="ul-build-tag ul-build-e">e</span> build. To install separately, download the Base pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

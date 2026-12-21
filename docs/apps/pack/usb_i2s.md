@@ -28,9 +28,12 @@ USB Audio Class 1 sound card: stereo 16-bit up to 96 kHz / 24-bit up to 48 kHz, 
 
 ## How to use
 
-- Open `Apps → USB → USB I2S Audio` and check `Wiring` to connect an external I2S DAC (and optional MCLK) to the GPIO header.
-- Configure `Clock` and `Settings`, then plug Flipper into a host over USB to stream 16-bit/96 kHz or 24-bit/48 kHz audio.
-- Monitor active stream rate, host volume, and mute state from the `Status` view.
+<p class="ul-pack-manual-src">Usage notes distilled from the <a href="https://github.com/xMasterX/flipper_i2s" target="_blank" rel="noopener">upstream documentation</a>.</p>
+
+- Wire a 3.3V Philips I2S DAC: `pin 5` (`PB3`)→`BCK`, `pin 4` (`PA4`)→`LRCK`/`WS`, `pin 7` (`PC3`)→`DIN`, `pin 9` (`3V3`)→`VCC`, `pin 8`→`GND`.
+- For default `Internal` clock (no MCLK): wire `PCM5102A` (`SCK`/`FMT`/`FLT`/`DEMP`→`GND`, `XSMT`→`3V3`) or `MAX98357A` (`SD`→`VIN`); `TDA1541A` needs 16-bit mode and external power.
+- Open `Apps → USB → USB I2S Audio`, configure `Clock` (`Internal`, MCLK out, or external oscillator) and `Settings`, then connect via USB (driverless UAC1).
+- Streams stereo 16-bit (`32–96 kHz`) or 24-bit (`32–48 kHz`); check `Status` for sample rate, buffer fill, dropouts, host volume/mute, and L/R meters.
 
 ## Pack notes
 
@@ -38,7 +41,11 @@ USB Audio Class 1 sound card into an I2S DAC on the GPIO header - stereo 16-bit 
 
 ## How to get it
 
-Preinstalled in the default Unleashed build and the e build. To install separately, download the Base pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the **default** Unleashed build and the <span class="ul-build-tag ul-build-e">e</span> build. To install separately, download the Base pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

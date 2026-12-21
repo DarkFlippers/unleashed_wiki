@@ -29,9 +29,12 @@ Führt SSH-Befehle und Skripte von der SD-Karte über ein ESP32-S3 + W5500 (LAN/
 
 ## Verwendung
 
-- Verbinde ein ESP32-S3-+-W5500-Add-on-Board (LAN/Wi-Fi) über UART (`TX` 13 / `RX` 14).
-- Öffne `Apps → GPIO → ESP32 → SSH Runner`, stelle `Transport`, `Protocol`, `Auth` sowie `Host Key` / `Trusted Keys` ein und wähle `Connect`.
-- Speichere Host-`.conf`-Profile und SD-Karten-Skripte in `/ext/apps_data/ssh_runner` oder teste den Durchsatz mit `Link Test 1 MiB`.
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/SeanChangX/flipper-ssh-runner" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Verbinde ein ESP32-S3-+-W5500-Add-on (oder Waveshare ESP32-S3-ETH) mit SSH-Runner-Firmware über UART (`TX` Pin 13 / `RX` Pin 14).
+- Öffne `Apps → GPIO → ESP32 → SSH Runner` und richte Ethernet oder 2,4-GHz-WLAN (`Transport`, DHCP/statisch), `Auth` und `Host Key`-Pinning (`prompt`/`strict`/`off`) ein.
+- Authentifiziere dich per Passwort oder Ed25519-/ECDSA-/RSA-Schlüsseln (auf dem Gerät erzeugt oder von SD) und führe Einzeiler, gespeicherte Befehle oder SD-Skripte aus.
+- Speichere Host-`.conf`-Profile und Skripte in `/ext/apps_data/ssh_runner` (oder bearbeite sie über den `sshrunner`-USB-Companion); teste den Durchsatz mit `Link Test 1 MiB`.
 
 ## Pack-Hinweise
 
@@ -39,7 +42,11 @@ SSH-Client über LAN oder 2,4-GHz-WLAN mit einem ESP32-S3 + W5500 Add-on-Board �
 
 ## Bezug & Installation
 
-Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder <span class="ul-build-tag ul-build-c">c</span>-Build hinzuzufügen, das Extra-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

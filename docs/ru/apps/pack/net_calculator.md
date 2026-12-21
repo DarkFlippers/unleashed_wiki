@@ -17,6 +17,8 @@ original: ["https://www.wolfror.com/products/netcalculator-for-flipper-zero", "h
 
 Офлайн-калькулятор подсетей IPv4 VLSM.
 
+![Скриншот Net Calculator на Flipper Zero](/pack/screens/net_calculator.png)
+
 | | |
 |---|---|
 | **Пак** | Extra-пак |
@@ -28,8 +30,12 @@ original: ["https://www.wolfror.com/products/netcalculator-for-flipper-zero", "h
 
 ## Как пользоваться
 
-- Откройте `Apps → Tools → Net Calculator` и используйте `Add host request`, чтобы указать нужное число хостов для каждой подсети.
-- Выберите `Calculate` для расчёта подсетей IPv4 VLSM или `Reset` для очистки всех запросов.
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/WolfRorDev/Net-Calculator-for-Flipper-Zero" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
+- Откройте `Apps → Tools → Net Calculator`, задайте родительскую сеть `IP` (4 десятичных октета, автоматически нормализуется к адресу сети) и `Prefix` (от `/8` до `/30`).
+- Выберите `Add host request`, чтобы добавить до 16 подсетей по числу хостов (автосортировка от большей к меньшей с контролем переполнения).
+- Откройте `Requests` (`Up`/`Down` выбор, `OK` удаление) для правки списка или `Reset` для очистки всех записей.
+- Нажмите `Calculate`, чтобы офлайн рассчитать IPv4 VLSM: адрес сети, первый/последний доступный хост и широковещательный адрес.
 
 ## Заметки пака
 
@@ -37,7 +43,11 @@ original: ["https://www.wolfror.com/products/netcalculator-for-flipper-zero", "h
 
 ## Как установить
 
-Предустановлено в сборке Unleashed e. Чтобы добавить в стандартную сборку или сборку c, скачайте Extra-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в сборке Unleashed <span class="ul-build-tag ul-build-e">e</span>. Чтобы добавить в **стандартную** сборку или сборку <span class="ul-build-tag ul-build-c">c</span>, скачайте Extra-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

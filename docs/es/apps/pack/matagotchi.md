@@ -17,6 +17,8 @@ original: ["https://github.com/MrModd/Matagotchi", "https://github.com/xMasterX/
 
 Juego al estilo Tamagotchi.
 
+![Captura de pantalla de Matagotchi en Flipper Zero](/pack/screens/matagotchi.png)
+
 | | |
 |---|---|
 | **Paquete** | Paquete Extra |
@@ -29,12 +31,19 @@ Juego al estilo Tamagotchi.
 
 ## Cómo usarla
 
-- Abre `Apps → Games → Simulation → Matagotchi` y usa la cruceta y `OK` para cuidar de tu mascota virtual.
-- Activa o desactiva `Sound` y `Vibration` en el menú, o selecciona `Reset game` para reiniciar.
+<p class="ul-pack-manual-src">Instrucciones resumidas de la <a href="https://github.com/MrModd/Matagotchi" target="_blank" rel="noopener">documentación original</a>.</p>
+
+- Abre `Apps → Games → Simulation → Matagotchi` y usa la cruceta y `OK` para criar a tu gato virtual de huevo a adulto mediante ganancias periódicas de XP.
+- El tiempo sigue avanzando con la app cerrada (el estado se autoguarda al salir); dale caramelos para evitar hambre y pérdida de salud, y cura enfermedades con pastillas.
+- Alterna `Sound` y `Vibration` en el menú o selecciona `Reset game` para reiniciar.
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación e de Unleashed. Para añadirla a una compilación estándar o c, descarga el paquete Extra desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación <span class="ul-build-tag ul-build-e">e</span> de Unleashed. Para añadirla a una compilación **estándar** o <span class="ul-build-tag ul-build-c">c</span>, descarga el paquete Extra desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

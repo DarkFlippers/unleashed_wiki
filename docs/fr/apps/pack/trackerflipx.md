@@ -17,6 +17,8 @@ original: ["https://github.com/MassivDash/flipper-tracker", "https://github.com/
 
 Flipper Time Tracker permet de suivre le temps consacré à plusieurs tâches simultanément sur Flipper Zero.
 
+![Capture d'écran de Flipper Time Tracker sur Flipper Zero](/pack/screens/trackerflipx.png)
+
 | | |
 |---|---|
 | **Pack** | Pack Extra |
@@ -28,13 +30,19 @@ Flipper Time Tracker permet de suivre le temps consacré à plusieurs tâches si
 
 ## Utilisation
 
+<p class="ul-pack-manual-src">Instructions résumées depuis la <a href="https://github.com/MassivDash/flipper-tracker" target="_blank" rel="noopener">documentation officielle du dépôt</a>.</p>
+
 - Ouvrez `Apps → Tools → Timers → Flipper Time Tracker` et choisissez `Create a new task` (`Name`, `Description`, `Price per Hour`) ou `Continue last task`.
-- Utilisez `View tasks` pour `Start`, `Stop`, `Edit`, `Mark as done` ou consulter `Stats` sur plusieurs tâches simultanées.
-- Les tâches et durées sont enregistrées dans `/ext/apps_data/trackerflipx/data.csv`.
+- Utilisez `View tasks` pour `Start`, `Stop`, `Edit`, `Mark as done` ou voir `Stats` sur plusieurs tâches simultanées.
+- Les chronomètres actifs continuent de tourner même en arrière-plan ou Flipper éteint ; exportez les relevés CSV depuis `/ext/apps_data/trackerflipx/data.csv`.
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed e. Pour l'ajouter à un build par défaut ou c, téléchargez le pack Extra depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed <span class="ul-build-tag ul-build-e">e</span>. Pour l'ajouter à un build **par défaut** ou <span class="ul-build-tag ul-build-c">c</span>, téléchargez le pack Extra depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

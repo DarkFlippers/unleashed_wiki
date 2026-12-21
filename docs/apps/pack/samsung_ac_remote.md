@@ -17,6 +17,8 @@ original: ["https://github.com/dappermint/samsung-ac-remote-flipper-app", "https
 
 IR remote for Samsung-protocol air conditioners.
 
+![Samsung (Full) screenshot on Flipper Zero](/pack/screens/samsung_ac_remote.png)
+
 | | |
 |---|---|
 | **Pack** | Extra Pack |
@@ -29,13 +31,19 @@ IR remote for Samsung-protocol air conditioners.
 
 ## How to use
 
-- Open `Apps → Infrared → ACs → Samsung (Full)` and aim the Flipper IR LED at a Samsung-protocol AC unit.
-- Use the D-pad and `OK` to adjust settings and transmit IR commands.
-- Remote state is saved automatically to `/ext/apps_data/samsung_ac_remote/state.txt`.
+<p class="ul-pack-manual-src">Usage notes distilled from the <a href="https://github.com/dappermint/samsung-ac-remote-flipper-app" target="_blank" rel="noopener">upstream documentation</a>.</p>
+
+- Open `Apps → Infrared → ACs → Samsung (Full)` and aim the Flipper IR LED at a Samsung AC unit.
+- Use the D-pad and `OK` to control `Power` (on/off), `Mode` (`cool`/`heat`/`dry`/`fan`/`auto`), `Temp +/-` (`16`–`30 °C`, locked in fan mode), `Fan` (`auto`/`low`/`med`/`high`), and vertical `Swing`.
+- Every press sends the full stateful Samsung A/C frame; state saves automatically to `/ext/apps_data/samsung_ac_remote/state.txt`.
 
 ## How to get it
 
-Preinstalled in the Unleashed e build. To add it to a default or c build, download the Extra pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the Unleashed <span class="ul-build-tag ul-build-e">e</span> build. To add it to a **default** or <span class="ul-build-tag ul-build-c">c</span> build, download the Extra pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

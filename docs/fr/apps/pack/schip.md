@@ -17,6 +17,8 @@ original: ["https://github.com/Milk-Cool/fz-schip", "https://github.com/xMasterX
 
 Émulateur SUPER-CHIP (CHIP-8) pour Flipper Zero.
 
+![Capture d'écran de SUPER-CHIP sur Flipper Zero](/pack/screens/schip.png)
+
 | | |
 |---|---|
 | **Pack** | Pack Extra |
@@ -39,7 +41,11 @@ En cours de développement (WIP), merci de signaler les bugs ici.
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed e. Pour l'ajouter à un build par défaut ou c, téléchargez le pack Extra depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed <span class="ul-build-tag ul-build-e">e</span>. Pour l'ajouter à un build **par défaut** ou <span class="ul-build-tag ul-build-c">c</span>, téléchargez le pack Extra depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

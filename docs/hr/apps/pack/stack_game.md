@@ -17,6 +17,8 @@ original: ["https://github.com/bergr22/Stack", "https://github.com/xMasterX/all-
 
 Igra slaganja tornja temeljena na refleksima i ritmu.
 
+![Snimka zaslona aplikacije Stack na Flipper Zero](/pack/screens/stack_game.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Extra |
@@ -39,7 +41,11 @@ slažite padajuće blokove u najviši toranj — efekti vibracije, zvuka i LED-a
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

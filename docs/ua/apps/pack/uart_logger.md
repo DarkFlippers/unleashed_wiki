@@ -17,6 +17,8 @@ original: ["https://github.com/2p4g0/flipper-uart-logger", "https://github.com/x
 
 Логування даних UART (USART/LPUART) на SD-карту у текстовому або HEX-форматі.
 
+![Скриншот UART Logger на Flipper Zero](/pack/screens/uart_logger.png)
+
 | | |
 |---|---|
 | **Пакет** | Extra Pack |
@@ -29,8 +31,12 @@ original: ["https://github.com/2p4g0/flipper-uart-logger", "https://github.com/x
 
 ## Як користуватися
 
-- Підключіть послідовний пристрій до UART Flipper (`TX` 13 / `RX` 14) або LPUART (`C0`/`C1`).
-- Відкрийте `Apps → GPIO → UART → UART Logger`, виберіть параметри текстового або hex-логування і натисніть `Start` для запису вхідних даних в `apps_data`.
+<p class="ul-pack-manual-src">Коротку інструкцію складено за <a href="https://github.com/2p4g0/flipper-uart-logger" target="_blank" rel="noopener">оригінальною документацією</a>.</p>
+
+- Підключіть 3.3V UART: USART `TX` пристрою→`pin 14` (`RX`) і `RX`→`pin 13` (`TX`), або LPUART `TX`→`pin 16` і `RX`→`pin 15`, плюс `GND` (`pin 8` або `18`).
+- Відкрийте `Apps → GPIO → UART → UART Logger` і задайте `Baudrate` (`9600`–`921600`, типово `115200`), `Pins`, `Mode` (`Text` або 16-байтний `Hex`) і папку `Save in`.
+- Виберіть `Start` для початку автозапису в `/ext/apps_data/uart_logger/log_YYYYMMDD_HHMMSS.txt` (або вашу вибрану папку на SD).
+- На екрані логу натисніть `OK` для паузи/продовження, `Up`/`Down` для прокрутки історії та `Back` для зупинки й вибору, чи зберігати файл.
 
 ## Примітки пакету
 
@@ -38,7 +44,11 @@ original: ["https://github.com/2p4g0/flipper-uart-logger", "https://github.com/x
 
 ## Як отримати
 
-Попередньо встановлено у збірці Unleashed e. Щоб додати до стандартної збірки або збірки c, завантажте пакет Extra із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у збірці Unleashed <span class="ul-build-tag ul-build-e">e</span>. Щоб додати до **стандартної** збірки або збірки <span class="ul-build-tag ul-build-c">c</span>, завантажте пакет Extra із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

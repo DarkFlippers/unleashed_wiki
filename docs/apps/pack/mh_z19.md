@@ -17,6 +17,8 @@ original: ["https://github.com/meshchaninov/flipper-zero-mh-z19", "https://githu
 
 Read real-time CO2 concentration in ppm from an MH-Z19 / MH-Z19B infrared gas sensor over UART.
 
+![[MH-Z19] CO2 sensor screenshot on Flipper Zero](/pack/screens/mh_z19.png)
+
 | | |
 |---|---|
 | **Pack** | Extra Pack |
@@ -28,12 +30,18 @@ Read real-time CO2 concentration in ppm from an MH-Z19 / MH-Z19B infrared gas se
 
 ## How to use
 
-- Wire an MH-Z19 or MH-Z19B CO2 sensor to `5V` (pin 1), `GND`, and data pin `A6` (pin 3).
+<p class="ul-pack-manual-src">Usage notes distilled from the <a href="https://github.com/meshchaninov/flipper-zero-mh-z19" target="_blank" rel="noopener">upstream documentation</a>.</p>
+
+- Wire an MH-Z19 or MH-Z19B CO2 sensor to Flipper GPIO: `5V` (pin 1) → `5V`, `GND` (pin 8) → `GND`, and `A6` (pin 3) → `PWM`.
 - Open `Apps → GPIO → Sensors → [MH-Z19] CO2 sensor` to read real-time CO2 concentration in ppm on screen.
 
 ## How to get it
 
-Preinstalled in the Unleashed e build. To add it to a default or c build, download the Extra pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the Unleashed <span class="ul-build-tag ul-build-e">e</span> build. To add it to a **default** or <span class="ul-build-tag ul-build-c">c</span> build, download the Extra pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

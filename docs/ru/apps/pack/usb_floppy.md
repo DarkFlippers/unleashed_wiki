@@ -28,12 +28,19 @@ original: ["https://github.com/piersroberts/flipperfloppy", "https://github.com/
 
 ## Как пользоваться
 
-- Поместите образы дискет `.img` объёмом 720K или 1.44M на SD-карту, подключитесь по USB и откройте `Apps → USB → USB Floppy`.
-- Настройте `Transport` и `Write protect`, затем выберите `Select disk image`, чтобы смонтировать файл `.img` как USB UFI-дисковод.
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/piersroberts/flipperfloppy" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
+- Поместите образы дискет `.img` точного размера (`1,474,560` байт для 1.44M или `737,280` байт для 720K) на SD-карту.
+- Откройте `Apps → USB → USB Floppy`, выберите `Transport` (сначала `CBI`, либо `Bulk-Only`, если BIOS не видит диск) и `Write protect` (только чтение), затем нажмите `Select disk image`.
+- Для загрузки старого ПК сначала выберите образ, подключитесь напрямую к заднему USB-порту (без хабов), включите поддержку USB Legacy и загрузитесь с `USB-FDD` или `USB Floppy`.
 
 ## Как установить
 
-Предустановлено в сборке Unleashed e. Чтобы добавить в стандартную сборку или сборку c, скачайте Extra-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в сборке Unleashed <span class="ul-build-tag ul-build-e">e</span>. Чтобы добавить в **стандартную** сборку или сборку <span class="ul-build-tag ul-build-c">c</span>, скачайте Extra-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

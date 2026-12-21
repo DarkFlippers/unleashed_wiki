@@ -17,6 +17,8 @@ original: ["https://github.com/mhasbini/ServoTesterApp/tree/master", "https://gi
 
 Використовує пін A7 для генерації ШІМ-сигналу (PWM) керування сервоприводом.
 
+![Скриншот Servo Tester 2 на Flipper Zero](/pack/screens/servotester2.png)
+
 | | |
 |---|---|
 | **Пакет** | Extra Pack |
@@ -29,12 +31,20 @@ original: ["https://github.com/mhasbini/ServoTesterApp/tree/master", "https://gi
 
 ## Як користуватися
 
-- Підключіть сигнальний провід PWM сервоприводу до піна `A7` Flipper (а також відповідне живлення сервоприводу та спільний GND).
-- Відкрийте `Apps → GPIO → Testers → Servo Tester 2` і використовуйте екранні елементи керування для переміщення й тестування сервоприводу.
+<p class="ul-pack-manual-src">Коротку інструкцію складено за <a href="https://github.com/mhasbini/ServoTesterApp/tree/master" target="_blank" rel="noopener">оригінальною документацією</a>.</p>
+
+- Підключіть сигнальний ШІМ-пін сервоприводу до Flipper `A7` та з'єднайте живлення сервоприводу зі спільним `GND` Flipper.
+- Відкрийте `Apps → GPIO → Testers → Servo Tester 2` і натискайте `Up`/`Down`, щоб перемикатися між режимами `Manual`, `Center` і `Sweep`.
+- У режимі `Manual` (0°–180°) натискайте `Left`, щоб збільшити кут на 10°, і `Right`, щоб зменшити на 10°.
+- `Center` переводить сервопривід у 90°; `Sweep` чергує 0° і 180° кожну 1 секунду.
 
 ## Як отримати
 
-Попередньо встановлено у збірці Unleashed e. Щоб додати до стандартної збірки або збірки c, завантажте пакет Extra із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у збірці Unleashed <span class="ul-build-tag ul-build-e">e</span>. Щоб додати до **стандартної** збірки або збірки <span class="ul-build-tag ul-build-c">c</span>, завантажте пакет Extra із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

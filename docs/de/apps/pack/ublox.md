@@ -17,6 +17,8 @@ original: ["https://github.com/liamhays/ublox", "https://github.com/xMasterX/all
 
 App zum Anzeigen und Protokollieren von Daten aus u-blox-GPS-Modulen über I2C.
 
+![u-blox GPS-Screenshot auf dem Flipper Zero](/pack/screens/ublox.png)
+
 | | |
 |---|---|
 | **Pack** | Extra-Pack |
@@ -28,13 +30,20 @@ App zum Anzeigen und Protokollieren von Daten aus u-blox-GPS-Modulen über I2C.
 
 ## Verwendung
 
-- Öffne `Apps → GPIO → GPS → u-blox GPS` und prüfe `Wiring`, um ein u-blox-GPS-Modul über I2C (`C0` SCL / `C1` SDA) anzuschließen.
-- Wähle `Data Display` für Live-Telemetrie, `Sync Time to GPS` zum Synchronisieren der Flipper-Uhr oder stelle `Refresh Rate`, `Display Mode`, `Platform Model` und `Odo Mode` ein.
-- Aufgezeichnete GPS-Tracks werden im `.kml`-Format gespeichert.
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/liamhays/ublox" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Verbinde ein UBX-v15+-u-blox-GPS (z. B. SAM-M8Q, NEO-M9N, MAX-M10S) über I2C: `3V3` (Rot), `GND` (Schwarz), `C1` `SDA` (Blau) und `C0` `SCL` (Gelb).
+- Öffne `Apps → GPIO → GPS → u-blox GPS` und wähle `Data Display` für Live-Telemetrie (`Handheld`-Vollansicht oder großschriftige `Car`-Ansicht in den metrischen/imperialen Flipper-Einheiten).
+- Drücke auf der Datenanzeige `Right`, um `.kml`-Track-Logging umzuschalten, oder stelle die Flipper-Uhr im Menü über `Sync Time to GPS`.
+- Passe `Refresh Rate`, `Display Mode`, `Platform Model` und `Odo Mode` in der App an (Pinbelegung jederzeit unter `Wiring`).
 
 ## Bezug & Installation
 
-Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder <span class="ul-build-tag ul-build-c">c</span>-Build hinzuzufügen, das Extra-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

@@ -17,6 +17,8 @@ original: ["https://github.com/anfractuosity/flipperscope", "https://github.com/
 
 Осциллограф: подайте сигнал напряжением от 0 до 2,5 В на пин 16/PC0 и землю на пин 18/GND.
 
+![Скриншот Scope на Flipper Zero](/pack/screens/flipperscope.png)
+
 | | |
 |---|---|
 | **Пак** | Extra-пак |
@@ -29,8 +31,12 @@ original: ["https://github.com/anfractuosity/flipperscope", "https://github.com/
 
 ## Как пользоваться
 
-- Подайте входной сигнал (от 0V до 2.5V макс.) на контакт 16 (`PC0`) и подключите землю к контакту 18 (`GND`).
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/anfractuosity/flipperscope" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
+- Подключите входной сигнал (от `0V` до `2.5V` макс.) к контакту 16 (`PC0`), а землю — к контакту 18 (`GND`).
 - Откройте `Apps → GPIO → Testers → Scope`, настройте `Time period`, `Scale`, `FFT window` и `Measurement` в `Setup`, затем выберите `Run`.
+- Нажмите `OK`, чтобы приостановить или возобновить осциллограмму; измеряет частоту (Гц), min/max/`Vpp` напряжение и выполняет спектральный FFT-анализ.
+- Сохранённые записи `.dat` содержат сырые 16-битные беззнаковые отсчёты АЦП в little-endian (`<H`), переводимые в вольты по формуле `(raw / 2500) * 2.5 V`.
 
 ## Заметки пака
 
@@ -38,7 +44,11 @@ original: ["https://github.com/anfractuosity/flipperscope", "https://github.com/
 
 ## Как установить
 
-Предустановлено в сборке Unleashed e. Чтобы добавить в стандартную сборку или сборку c, скачайте Extra-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в сборке Unleashed <span class="ul-build-tag ul-build-e">e</span>. Чтобы добавить в **стандартную** сборку или сборку <span class="ul-build-tag ul-build-c">c</span>, скачайте Extra-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

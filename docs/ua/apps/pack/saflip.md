@@ -17,6 +17,8 @@ original: ["https://github.com/aaronjamt/saflip", "https://github.com/xMasterX/a
 
 Інструмент SaFlip для готельних систем доступу на Flipper Zero.
 
+![Скриншот SaFlip на Flipper Zero](/pack/screens/saflip.png)
+
 | | |
 |---|---|
 | **Пакет** | Extra Pack |
@@ -29,13 +31,19 @@ original: ["https://github.com/aaronjamt/saflip", "https://github.com/xMasterX/a
 
 ## Як користуватися
 
-- Відкрийте `Apps → NFC → Access → SaFlip` і виберіть `Read Card` для сканування ключ-карти, `Create` для створення нової або `Saved` для відкриття `.nfc`-файлу.
-- Використовуйте `Edit`, `Change UID` або `Info` для перегляду й редагування полів, а потім виберіть `Emulate` чи `Write`.
-- Зберігайте результати у `/ext/nfc` за допомогою `Save` або `Save as NFC`.
+<p class="ul-pack-manual-src">Коротку інструкцію складено за <a href="https://github.com/aaronjamt/saflip" target="_blank" rel="noopener">оригінальною документацією</a>.</p>
+
+- Відкрийте `Apps → NFC → Access → SaFlip` для роботи з обліковими даними й замками MIFARE Classic (MFC) Saflok (`Read Card`, `Create` або збережені `.nfc`-файли у `Saved`).
+- Переглядайте або змінюйте дані Basic Access, змінні ключі, UID (`Edit`, `Change UID`, `Info`) чи читайте журнали подій замка/карти в реальному часі.
+- Використовуйте `Emulate`, `Write`, `Save` або `Save as NFC` (у `/ext/nfc`); зауважте, що `Write` автоматично форматує під прикладену карту (ігноруючи тип карти з `Edit`/`Create`), а `Optional Function` для Variable Key не перевірено.
 
 ## Як отримати
 
-Попередньо встановлено у збірці Unleashed e. Щоб додати до стандартної збірки або збірки c, завантажте пакет Extra із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у збірці Unleashed <span class="ul-build-tag ul-build-e">e</span>. Щоб додати до **стандартної** збірки або збірки <span class="ul-build-tag ul-build-c">c</span>, завантажте пакет Extra із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

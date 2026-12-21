@@ -17,6 +17,8 @@ original: ["https://github.com/xMasterX/all-the-plugins/tree/dev/base_pack/nfc_m
 
 Aplicación para escribir en etiquetas NFC con sector 0 modificable.
 
+![Captura de pantalla de NFC Magic en Flipper Zero](/pack/screens/nfc_magic.png)
+
 | | |
 |---|---|
 | **Paquete** | Paquete Base |
@@ -34,7 +36,11 @@ Aplicación para escribir en etiquetas NFC con sector 0 modificable.
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación estándar de Unleashed y en la compilación e. Para instalarla por separado, descarga el paquete Base desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación **estándar** de Unleashed y en la compilación <span class="ul-build-tag ul-build-e">e</span>. Para instalarla por separado, descarga el paquete Base desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

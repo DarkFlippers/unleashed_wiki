@@ -7,3 +7,4 @@ scripts/screens/.build/
 /.vitepress/
 *.tar.gz
 *.zip
+__pycache__/

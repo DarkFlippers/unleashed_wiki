@@ -17,6 +17,8 @@ original: ["https://github.com/Tyl3rA/FlipCrypt", "https://github.com/xMasterX/a
 
 Verschlüsselt, entschlüsselt und hasht Text mit einer großen Auswahl klassischer und moderner Kryptografie-Werkzeuge.
 
+![FlipCrypt-Screenshot auf dem Flipper Zero](/pack/screens/flip_crypt.png)
+
 | | |
 |---|---|
 | **Pack** | Extra-Pack |
@@ -29,12 +31,20 @@ Verschlüsselt, entschlüsselt und hasht Text mit einer großen Auswahl klassisc
 
 ## Verwendung
 
-- Öffne `Apps → Tools → Crypto → FlipCrypt` und wähle `Ciphers`, `Hashes`, `Other` oder `Decode Text`.
-- Gib den zu verarbeitenden Text ein, lies Erklärungen zu Algorithmen unter `Learn` und greife auf gespeicherte Einträge in `/ext/apps_data/flip_crypt/saved` zu.
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/Tyl3rA/FlipCrypt" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Öffne `Apps → Tools → Crypto → FlipCrypt` und wähle `Ciphers`, `Hashes`, `Other`, `Decode Text` oder `Learn`.
+- Enthält 20 Chiffren (AES-128, 3DES, Blowfish, Vigenère, Caesar, ROT-13 usw.), 10 Hashes (SHA-1/224/256/384/512, BLAKE-2s, MurmurHash3) sowie Base16/32/58/64-Kodierungen.
+- Speichere im Ausgabebildschirm `.txt`-Ergebnisse nach `/ext/apps_data/flip_crypt/saved/`, emuliere per NFC (`NTAG215`) oder zeige einen QR-Code an (Optionen hängen von Ausgabelänge und freiem RAM ab).
+- Trenne `qFlipper` vor dem Erzeugen von QR-Codes, um Abstürze durch Speichermangel zu vermeiden, und nutze die Ausgaben nicht für sicherheitskritische Verschlüsselung.
 
 ## Bezug & Installation
 
-Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder <span class="ul-build-tag ul-build-c">c</span>-Build hinzuzufügen, das Extra-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

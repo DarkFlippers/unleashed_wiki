@@ -17,6 +17,8 @@ original: ["https://github.com/polarikus/flipper-zero_fn_tester", "https://githu
 
 Testeur pour modules fiscaux (FN/FN-M) de caisses enregistreuses russes.
 
+![Capture d'écran de FN Tester sur Flipper Zero](/pack/screens/fn_test.png)
+
 | | |
 |---|---|
 | **Pack** | Pack Extra |
@@ -28,8 +30,12 @@ Testeur pour modules fiscaux (FN/FN-M) de caisses enregistreuses russes.
 
 ## Utilisation
 
-- Ouvrez `Apps → GPIO → Testers → FN Tester` et suivez le schéma de câblage à l'écran pour connecter un module fiscal FN/FN-M via UART (`TX` 13 / `RX` 14) ou LPUART (`C0`/`C1`).
-- Inspectez l'identité du module, son statut fiscal et ses compteurs de durée de vie à l'écran ; les réglages sont enregistrés dans `/ext/apps_data/fn_test/settings.txt`.
+<p class="ul-pack-manual-src">Instructions résumées depuis la <a href="https://github.com/polarikus/flipper-zero_fn_tester" target="_blank" rel="noopener">documentation officielle du dépôt</a>.</p>
+
+- Connectez un lecteur fiscal FN/FN-M à l'UART du Flipper : `TX` (broche 13), `RX` (broche 14), `GND` et `+3.3V` (ou LPUART `C0`/`C1`) ; la détection d'extension est désactivée pendant l'exécution tandis que les journaux USB restent actifs.
+- Ouvrez `Apps → GPIO → Testers → FN Tester` (choisissez EN/RU au premier lancement ou via `Language / Язык` ; enregistré dans `/ext/apps_data/fn_test/settings.txt`) et consultez le schéma de brochage intégré si besoin.
+- Lit le numéro de série FN, l'étape de cycle de vie, les numéros de poste/reçu, l'état OFD, les versions FFD, le type MGM vs production, la mémoire restante 5 ans/30 jours et les indicateurs d'alerte.
+- Parcourez les résultats avec `Up`/`Down` (lignes), `Left`/`Right` (pages ou boutons de confirmation), `OK` (ouvrir/confirmer) et `Back` (retour) ; l'effacement de lecteur de test MGM (`60 16`) exige confirmation et ne peut être interrompu (~30 s).
 
 ## Notes du pack
 
@@ -37,7 +43,11 @@ Banc de test sur UART pour modules fiscaux (FN/FN-M) de caisses enregistreuses r
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed e. Pour l'ajouter à un build par défaut ou c, téléchargez le pack Extra depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed <span class="ul-build-tag ul-build-e">e</span>. Pour l'ajouter à un build **par défaut** ou <span class="ul-build-tag ul-build-c">c</span>, téléchargez le pack Extra depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

@@ -17,6 +17,8 @@ original: ["https://github.com/grugnoymeme/flipperzero-stepcounter-fap", "https:
 
 Brojač koraka (pedometar) pomoću modula Memsic2125.
 
+![Snimka zaslona aplikacije [Mx2125] Step Counter na Flipper Zero](/pack/screens/stepcounter.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Extra |
@@ -33,7 +35,11 @@ Brojač koraka (pedometar) pomoću modula Memsic2125.
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

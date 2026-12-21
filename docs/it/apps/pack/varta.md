@@ -30,8 +30,12 @@ Applicazione per lavorare con chiavi e lettori Varta-M.
 
 ## Come usarla
 
-- Apri `Apps → RFID → Varta` e leggi un portachiavi Varta-M sul retro di Flipper, oppure inserisci il numero stampato per ricostruire una chiave funzionante.
-- Scegli `Emulate` per aprire citofoni compatibili, `Info` per vedere i dettagli o `Save T5577 Dump` per salvare un dump `.rfid` in `/ext/lfrfid`.
+<p class="ul-pack-manual-src">Note d'uso riassunte dalla <a href="https://github.com/DarkFlippers/varta" target="_blank" rel="noopener">documentazione originale</a>.</p>
+
+- Apri `Apps → RFID → Varta` e seleziona `Read` con un portachiavi Varta-M (`АКД-2020М`) sul retro di Flipper per verificarne ID e marcatore anti-copia nascosto.
+- La lettura riporta `Genuine key`, `Unprotected clone` (semplice copia EM4100 che non apre le porte), `Not a Varta key` o `Not an EM4100`.
+- Usa `Add Manually` per ricostruire una chiave completamente funzionante usando solo il numero ID stampato sul portachiavi.
+- Esegui `Emulate` per aprire citofoni compatibili, `Info` per ispezionare i campi o `Save T5577 Dump` per scrivere un dump `.rfid` in `/ext/lfrfid`.
 
 ## Note del pacchetto
 
@@ -39,7 +43,11 @@ Legge, identifica ed emula chiavi citofoniche Варта-М (Varta-M), ricostrui
 
 ## Come ottenerla
 
-Preinstallata nella build predefinita di Unleashed e nella build e. Per installarla separatamente, scarica il pacchetto Base dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build **predefinita** di Unleashed e nella build <span class="ul-build-tag ul-build-e">e</span>. Per installarla separatamente, scarica il pacchetto Base dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

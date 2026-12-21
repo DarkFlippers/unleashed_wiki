@@ -17,6 +17,8 @@ original: ["https://github.com/ch4istO/unleashed-firmware/tree/dev/applications_
 
 Lit et écrit des blocs de données sur des tags RFID/NFC haute fréquence ISO 15693-3 (NFC-V).
 
+![Capture d'écran de ISO 15693-3 NFC Writer sur Flipper Zero](/pack/screens/iso15693_nfc_writer.png)
+
 | | |
 |---|---|
 | **Pack** | Pack Extra |
@@ -27,13 +29,19 @@ Lit et écrit des blocs de données sur des tags RFID/NFC haute fréquence ISO 1
 
 ## Utilisation
 
-- Ouvrez `Apps → NFC → ISO 15693-3 NFC Writer` et placez un tag ISO 15693-3 (NFC-V) au dos du Flipper.
-- Utilisez `Read Single Block`, `Read Dump`, `Write Single Block`, `Write Dump` ou `FF to All Block` (fichiers `.txt` dans `/ext/apps_data/ISO15693-3_Writer`).
-- Configurez `AFI`/`DSFID` ou verrouillez des blocs via `Lock Block`, `Lock All Blocks` et `Lock AFI` (le verrouillage est irréversible).
+<p class="ul-pack-manual-src">Instructions résumées depuis la <a href="https://github.com/ch4istO/unleashed-firmware/tree/dev/applications_user/iso15693_nfc_writer" target="_blank" rel="noopener">documentation officielle du dépôt</a>.</p>
+
+- Ouvrez `Apps → NFC → ISO 15693-3 NFC Writer` et plaquez un tag ISO 15693-3 / NFC-V (ex. `ICODE SLIX`) contre le dos du Flipper.
+- Définissez `Set Address` et `Set Data` (4 octets par défaut) avant `Read/Write Single Block`, ou utilisez `Read Dump`, `Write Dump` et `FF to All Block` (dumps `.txt` dans `/ext/apps_data/ISO15693-3_Writer/`).
+- Configurez les valeurs hex via `Set AFI` / `Set DSFID` pour écrire les identifiants système, ou utilisez `Lock Block`, `Lock All Blocks`, `Lock AFI` et `Lock DSFID` (tous les verrouillages sont permanents et irréversibles).
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed e. Pour l'ajouter à un build par défaut ou c, téléchargez le pack Extra depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed <span class="ul-build-tag ul-build-e">e</span>. Pour l'ajouter à un build **par défaut** ou <span class="ul-build-tag ul-build-c">c</span>, téléchargez le pack Extra depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

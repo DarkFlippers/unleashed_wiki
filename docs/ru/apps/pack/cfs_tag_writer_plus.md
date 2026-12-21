@@ -17,6 +17,8 @@ original: ["https://github.com/BaniMun/cfs-tag-writer", "https://github.com/xMas
 
 Чтение, запись и клонирование NFC-меток катушек филамента CFS.
 
+![Скриншот CFS Tag Writer+ на Flipper Zero](/pack/screens/cfs_tag_writer_plus.png)
+
 | | |
 |---|---|
 | **Пак** | Extra-пак |
@@ -28,9 +30,12 @@ original: ["https://github.com/BaniMun/cfs-tag-writer", "https://github.com/xMas
 
 ## Как пользоваться
 
-- Откройте `Apps → NFC → CFS Tag Writer+` и приложите NFC-метку катушки филамента CFS к задней стороне Flipper.
-- Используйте `Reading tags`, `Writing tags` (бренд/материал/цвет/вес), `Clone & Edit`, `Dual tag (x2)` или `Erasing`.
-- Управляйте сохранёнными метками `.nfc` и шаблонами катушек в `Saved Tags` и `Template` в `/ext/apps_data/cfs_tag_writer_plus`.
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/BaniMun/cfs-tag-writer" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
+- Откройте `Apps → NFC → CFS Tag Writer+` и поднесите метку катушки Creality CFS — или любую перезаписываемую метку `MIFARE Classic 1K` — к задней стороне Flipper.
+- Используйте `Reading tags`, чтобы просмотреть бренд, материал, цвет, вес, длину, серийный номер, UID и 48-байтную полезную нагрузку ASCII+hex в `Raw / Details`.
+- Используйте `Writing tags` (`brand → material → color → weight`, 240 именованных оттенков), `Clone & Edit`, `Dual tag (x2)` (с подсказкой смены обеих меток катушки) или `Erasing`.
+- Управляйте сохранёнными стандартными `.nfc`-метками и шаблонами в разделах `Saved Tags` и `Template` в `/ext/apps_data/cfs_tag_writer_plus`.
 
 ## Заметки пака
 
@@ -38,7 +43,11 @@ original: ["https://github.com/BaniMun/cfs-tag-writer", "https://github.com/xMas
 
 ## Как установить
 
-Предустановлено в сборке Unleashed e. Чтобы добавить в стандартную сборку или сборку c, скачайте Extra-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в сборке Unleashed <span class="ul-build-tag ul-build-e">e</span>. Чтобы добавить в **стандартную** сборку или сборку <span class="ul-build-tag ul-build-c">c</span>, скачайте Extra-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

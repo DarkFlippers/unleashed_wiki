@@ -17,6 +17,8 @@ original: ["https://github.com/hleserg/flipper-fake-chip-detector", "https://git
 
 Provjerite je li I2C senzor doista čip pod kojim je prodan prije nego što ga zalemite.
 
+![Snimka zaslona aplikacije Fake Chip Detector na Flipper Zero](/pack/screens/fake_chip_detector.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Extra |
@@ -29,9 +31,12 @@ Provjerite je li I2C senzor doista čip pod kojim je prodan prije nego što ga z
 
 ## Kako koristiti
 
-- Spojite I2C senzor (prvo masu, isključivo 3.3V): pin 8 → GND, pin 9 → 3V3, pin 15 → SDA, pin 16 → SCL.
-- Otvorite `Apps → GPIO → Programmers → Fake Chip Detector` i odaberite `Scan I2C bus` ili `Scan 1-Wire` (upute pogledajte u `How to wire`).
-- Koristite `Live tests`, `UART self-test` i `Settings` za podešavanje brzine ispitivanja, obavijesti i automatskog spremanja zapisa.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/hleserg/flipper-fake-chip-detector" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Spojite I2C senzor (samo `3.3V`, najprije masu): pin 8 → `GND`, pin 9 → `3V3`, pin 15 → `SDA`, pin 16 → `SCL`; `How to wire` prikazuje linije spajanja uživo i otkriva pogrešno spojene `SDA` pull-up otpornike na drugim pinovima.
+- Otvorite `Apps → GPIO → Programmers → Fake Chip Detector` i pokrenite `Scan I2C bus` ili `Scan 1-Wire` za prepoznavanje 82 podržana čipa po ID registru i opisu namjene (npr. BMP280 vs BME280, MPU6500 vs MPU9250).
+- Pokrenite `Live tests` (uključujući prilagođene testove sa SD kartice) kako biste provjerili stvarni rad senzora i generirali izvješće o provjeri na zaslonu.
+- Koristite `UART self-test` i `Settings` za podešavanje brzine ispitivanja, obavijesti i automatskog zapisivanja dnevnika.
 
 ## Napomene paketa
 
@@ -39,7 +44,11 @@ Provjerite je li I2C senzor doista čip pod kojim je prodan prije nego što ga z
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

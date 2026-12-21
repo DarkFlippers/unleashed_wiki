@@ -17,6 +17,8 @@ original: ["https://github.com/jsammarco/FlipIRFreq", "https://github.com/xMaste
 
 Émet en infrarouge en mode porteuse ou impulsions basse fréquence, en salve ou en continu.
 
+![Capture d'écran de FlipIRFreq sur Flipper Zero](/pack/screens/flipirfreq.png)
+
 | | |
 |---|---|
 | **Pack** | Pack Extra |
@@ -28,9 +30,12 @@ original: ["https://github.com/jsammarco/FlipIRFreq", "https://github.com/xMaste
 
 ## Utilisation
 
-- Ouvrez `Apps → Infrared → FlipIRFreq` et choisissez le mode porteuse ou impulsions basse fréquence.
-- Réglez la fréquence, le rapport cyclique et l'émission en rafale ou continue, puis transmettez via l'IR interne ou GPIO `A7` (broche 2).
-- Les réglages sont enregistrés dans `/ext/apps_data/flipirfreq/flipirfreq.settings`.
+<p class="ul-pack-manual-src">Instructions résumées depuis la <a href="https://github.com/jsammarco/FlipIRFreq" target="_blank" rel="noopener">documentation officielle du dépôt</a>.</p>
+
+- Ouvrez `Apps → Infrared → FlipIRFreq` et réglez `Signal Type` sur `CARR` (`10 kHz`–`1 MHz`) ou `PULSE` (`10.0 Hz`–`500.0 Hz`).
+- Réglez `Frequency` avec `Left`/`Right` (`CARR` : appui ±`100 Hz`, maintien ±`1 kHz` ; `PULSE` : appui ±`0.1 Hz`, maintien ±`1.0 Hz`), `Duty Cycle` (`1%`–`99%`) et `Burst Time` (`1 ms`–`5000 ms` en `BURST` vs `CONT`).
+- Sélectionnez `IR Output` (`AUTO`, `INT` ou `EXT` sur GPIO `PA7` broche 2) et activez `Transmit` (passe à `STOP` pendant l'émission).
+- Les réglages sont conservés entre les lancements dans `/ext/apps_data/flipirfreq/flipirfreq.settings`.
 
 ## Notes du pack
 
@@ -38,7 +43,11 @@ original: ["https://github.com/jsammarco/FlipIRFreq", "https://github.com/xMaste
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed e. Pour l'ajouter à un build par défaut ou c, téléchargez le pack Extra depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed <span class="ul-build-tag ul-build-e">e</span>. Pour l'ajouter à un build **par défaut** ou <span class="ul-build-tag ul-build-c">c</span>, téléchargez le pack Extra depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

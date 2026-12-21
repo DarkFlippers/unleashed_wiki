@@ -17,6 +17,8 @@ original: ["https://github.com/BaniMun/cfs-tag-writer", "https://github.com/xMas
 
 Lee, escribe y clona etiquetas NFC de bobinas de filamento CFS.
 
+![Captura de pantalla de CFS Tag Writer+ en Flipper Zero](/pack/screens/cfs_tag_writer_plus.png)
+
 | | |
 |---|---|
 | **Paquete** | Paquete Extra |
@@ -28,9 +30,12 @@ Lee, escribe y clona etiquetas NFC de bobinas de filamento CFS.
 
 ## Cómo usarla
 
-- Abre `Apps → NFC → CFS Tag Writer+` y acerca una etiqueta NFC de bobina de filamento CFS a la parte trasera del Flipper.
-- Usa `Reading tags`, `Writing tags` (marca/material/color/peso), `Clone & Edit`, `Dual tag (x2)` o `Erasing`.
-- Gestiona etiquetas `.nfc` guardadas y plantillas de bobina en `Saved Tags` y `Template` dentro de `/ext/apps_data/cfs_tag_writer_plus`.
+<p class="ul-pack-manual-src">Instrucciones resumidas de la <a href="https://github.com/BaniMun/cfs-tag-writer" target="_blank" rel="noopener">documentación original</a>.</p>
+
+- Abre `Apps → NFC → CFS Tag Writer+` y acerca una etiqueta de bobina Creality CFS —o cualquier etiqueta genérica escribible `MIFARE Classic 1K`— a la parte trasera del Flipper.
+- Usa `Reading tags` para inspeccionar marca, material, color, peso, longitud, serie, UID y el payload ASCII+hex de 48 bytes en `Raw / Details`.
+- Usa `Writing tags` (`brand → material → color → weight`, con 240 tonos con nombre), `Clone & Edit`, `Dual tag (x2)` (con aviso para cambiar ambas etiquetas de la bobina) o `Erasing`.
+- Gestiona etiquetas `.nfc` estándar y plantillas en `Saved Tags` y `Template` dentro de `/ext/apps_data/cfs_tag_writer_plus`.
 
 ## Notas del paquete
 
@@ -38,7 +43,11 @@ Lee, escribe, clona y borra etiquetas NFC de bobinas de filamento CFS: selector 
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación e de Unleashed. Para añadirla a una compilación estándar o c, descarga el paquete Extra desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación <span class="ul-build-tag ul-build-e">e</span> de Unleashed. Para añadirla a una compilación **estándar** o <span class="ul-build-tag ul-build-c">c</span>, descarga el paquete Extra desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

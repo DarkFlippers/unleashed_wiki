@@ -17,6 +17,8 @@ original: ["https://github.com/dappermint/samsung-ac-remote-flipper-app", "https
 
 Mando IR para aires acondicionados con protocolo Samsung.
 
+![Captura de pantalla de Samsung (Full) en Flipper Zero](/pack/screens/samsung_ac_remote.png)
+
 | | |
 |---|---|
 | **Paquete** | Paquete Extra |
@@ -29,13 +31,19 @@ Mando IR para aires acondicionados con protocolo Samsung.
 
 ## Cómo usarla
 
-- Abre `Apps → Infrared → ACs → Samsung (Full)` y apunta el LED IR del Flipper a un aire acondicionado con protocolo Samsung.
-- Usa la cruceta y `OK` para ajustar los parámetros y transmitir comandos IR.
-- El estado del mando se guarda automáticamente en `/ext/apps_data/samsung_ac_remote/state.txt`.
+<p class="ul-pack-manual-src">Instrucciones resumidas de la <a href="https://github.com/dappermint/samsung-ac-remote-flipper-app" target="_blank" rel="noopener">documentación original</a>.</p>
+
+- Abre `Apps → Infrared → ACs → Samsung (Full)` y apunta el LED IR del Flipper a un aire acondicionado Samsung.
+- Usa la cruceta y `OK` para controlar `Power` (encender/apagar), `Mode` (`cool`/`heat`/`dry`/`fan`/`auto`), `Temp +/-` (`16`–`30 °C`, bloqueado en modo ventilador), `Fan` (`auto`/`low`/`med`/`high`) y `Swing` vertical.
+- Cada pulsación envía la trama completa con estado de Samsung A/C; el estado se guarda automáticamente en `/ext/apps_data/samsung_ac_remote/state.txt`.
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación e de Unleashed. Para añadirla a una compilación estándar o c, descarga el paquete Extra desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación <span class="ul-build-tag ul-build-e">e</span> de Unleashed. Para añadirla a una compilación **estándar** o <span class="ul-build-tag ul-build-c">c</span>, descarga el paquete Extra desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

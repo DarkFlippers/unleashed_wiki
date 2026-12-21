@@ -17,6 +17,8 @@ original: ["https://github.com/Str4ch/flipperzero-mitsubishi-ac-remote-new-proto
 
 Mando a distancia para aires acondicionados Mitsubishi (protocolo nuevo).
 
+![Captura de pantalla de Mitsubishi (New) en Flipper Zero](/pack/screens/mitsubishi_ac_remote_new_protocol.png)
+
 | | |
 |---|---|
 | **Paquete** | Paquete Extra |
@@ -29,13 +31,19 @@ Mando a distancia para aires acondicionados Mitsubishi (protocolo nuevo).
 
 ## Cómo usarla
 
-- Abre `Apps → Infrared → ACs → Mitsubishi (New)` y apunta el LED IR del Flipper a un aire acondicionado Mitsubishi compatible.
+<p class="ul-pack-manual-src">Instrucciones resumidas de la <a href="https://github.com/Str4ch/flipperzero-mitsubishi-ac-remote-new-protocol" target="_blank" rel="noopener">documentación original</a>.</p>
+
+- Abre `Apps → Infrared → ACs → Mitsubishi (New)` y apunta el LED IR del Flipper a un aire acondicionado Mitsubishi reciente (probado con `SRK20ZSP-S`, `SRK25ZSP-S`, `SRK35ZSP-S`, `SRK45ZSP-S`).
 - Usa la cruceta y `OK` para ajustar los parámetros y transmitir comandos IR.
-- Los ajustes se guardan en `/ext/apps_data/mitsubishi_ac_remote_new_protocol/settings.txt`.
+- Los ajustes se guardan automáticamente en `/ext/apps_data/mitsubishi_ac_remote_new_protocol/settings.txt`.
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación e de Unleashed. Para añadirla a una compilación estándar o c, descarga el paquete Extra desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación <span class="ul-build-tag ul-build-e">e</span> de Unleashed. Para añadirla a una compilación **estándar** o <span class="ul-build-tag ul-build-c">c</span>, descarga el paquete Extra desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

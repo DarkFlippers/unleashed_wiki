@@ -17,6 +17,8 @@ original: ["https://github.com/koloideal/FlipJump", "https://github.com/xMasterX
 
 Doodle-Jump-Adaption für den Flipper Zero.
 
+![FlipJump-Screenshot auf dem Flipper Zero](/pack/screens/flipjump.png)
+
 | | |
 |---|---|
 | **Pack** | Extra-Pack |
@@ -29,9 +31,11 @@ Doodle-Jump-Adaption für den Flipper Zero.
 
 ## Verwendung
 
-- Öffne `Apps → Games → Arcade → FlipJump`.
-- Springe mit `Left`/`Right` zwischen Plattformen, weiche Gegnern aus und schalte bis zu 10 Skins frei; drücke `Back` zum Beenden.
-- Fortschritt und freigeschaltete Skins werden in `/ext/apps_data/flipjump/save.txt` gespeichert.
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/koloideal/FlipJump" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Öffne `Apps → Games → Arcade → FlipJump` und halte den Flipper hochkant (im Uhrzeigersinn gedreht).
+- Nutze `Left`/`Right`, um über feste, bewegliche und zerbrechliche Plattformen zu springen, Federn zu treffen, Gegnern auszuweichen oder sie im Flug abzuschießen (gepanzerte Gegner brauchen bei hohen Punkten zwei Treffer), und drücke `Back` zum Beenden.
+- Sammle Münzen für bis zu 10 Skins im Shop; Highscore, Münzen, Skins und Ton-/Vibrationseinstellungen werden in `/ext/apps_data/flipjump/save.txt` gespeichert.
 
 ## Pack-Hinweise
 
@@ -39,7 +43,11 @@ Vertikale Doodle-Jump-Adaption mit steigendem Schwierigkeitsgrad, Gegnern, 10 fr
 
 ## Bezug & Installation
 
-Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder <span class="ul-build-tag ul-build-c">c</span>-Build hinzuzufügen, das Extra-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

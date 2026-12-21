@@ -17,6 +17,8 @@ original: ["https://github.com/mhasbini/ServoTesterApp/tree/master", "https://gi
 
 App uses A7 pin for servo PWM output.
 
+![Servo Tester 2 screenshot on Flipper Zero](/pack/screens/servotester2.png)
+
 | | |
 |---|---|
 | **Pack** | Extra Pack |
@@ -29,12 +31,20 @@ App uses A7 pin for servo PWM output.
 
 ## How to use
 
-- Connect the servo PWM signal wire to Flipper pin `A7` (plus suitable servo power and common GND).
-- Open `Apps → GPIO → Testers → Servo Tester 2` and use the on-screen controls to move and test the servo.
+<p class="ul-pack-manual-src">Usage notes distilled from the <a href="https://github.com/mhasbini/ServoTesterApp/tree/master" target="_blank" rel="noopener">upstream documentation</a>.</p>
+
+- Wire the servo PWM signal pin to Flipper `A7` and connect servo power with a common `GND` to the Flipper.
+- Open `Apps → GPIO → Testers → Servo Tester 2` and press `Up`/`Down` to switch between `Manual`, `Center`, and `Sweep` modes.
+- In `Manual` mode (0°–180°), press `Left` to increase angle by 10° and `Right` to decrease by 10°.
+- `Center` moves the servo to 90°; `Sweep` alternates between 0° and 180° every 1 second.
 
 ## How to get it
 
-Preinstalled in the Unleashed e build. To add it to a default or c build, download the Extra pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the Unleashed <span class="ul-build-tag ul-build-e">e</span> build. To add it to a **default** or <span class="ul-build-tag ul-build-c">c</span> build, download the Extra pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

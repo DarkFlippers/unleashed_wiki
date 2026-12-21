@@ -17,6 +17,8 @@ original: ["https://github.com/derskythe/flipperzero-shapshup", "https://github.
 
 Предпросмотр RAW-файлов Sub-GHz (+ исправлен выход из приложения).
 
+![Скриншот ShapShup на Flipper Zero](/pack/screens/shapshup.png)
+
 | | |
 |---|---|
 | **Пак** | Extra-пак |
@@ -28,12 +30,19 @@ original: ["https://github.com/derskythe/flipperzero-shapshup", "https://github.
 
 ## Как пользоваться
 
-- Откройте `Apps → Sub-GHz → Files → ShapShup` и выберите RAW-захват `.sub` из `/ext/subghz`.
-- Просмотрите форму захваченного сигнала на экране, чтобы изучить импульсы перед передачей или редактированием.
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/derskythe/flipperzero-shapshup" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
+- Откройте `Apps → Sub-GHz → Files → ShapShup` и выберите RAW-файл `.sub` из `/ext/subghz`, чтобы просмотреть уровни сигнала.
+- Используйте `Left`/`Right` для прокрутки записанной осциллограммы назад и вперёд.
+- Нажмите `Down` для приближения, `Up` для отдаления, `OK` для выбора другого файла и удерживайте `Back` для выхода.
 
 ## Как установить
 
-Предустановлено в сборке Unleashed e. Чтобы добавить в стандартную сборку или сборку c, скачайте Extra-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в сборке Unleashed <span class="ul-build-tag ul-build-e">e</span>. Чтобы добавить в **стандартную** сборку или сборку <span class="ul-build-tag ul-build-c">c</span>, скачайте Extra-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

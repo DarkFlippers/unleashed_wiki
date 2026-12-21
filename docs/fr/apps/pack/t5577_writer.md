@@ -17,6 +17,8 @@ original: ["https://github.com/zinongli/T5577_Raw_Writer", "https://github.com/x
 
 Écrit directement des blocs de configuration et de données bruts sur des tags RFID 125 kHz T5577.
 
+![Capture d'écran de T5577 Raw Writer sur Flipper Zero](/pack/screens/t5577_writer.png)
+
 | | |
 |---|---|
 | **Pack** | Pack Extra |
@@ -28,12 +30,19 @@ original: ["https://github.com/zinongli/T5577_Raw_Writer", "https://github.com/x
 
 ## Utilisation
 
-- Ouvrez `Apps → RFID → T5577 Raw Writer` et choisissez `Config` pour définir les blocs bruts de configuration et de données T5577, ou `Load` pour un préréglage enregistré.
-- Placez un tag T5577 125 kHz au dos du Flipper Zero et sélectionnez `Write`, ou choisissez `Save` pour conserver la disposition des blocs.
+<p class="ul-pack-manual-src">Instructions résumées depuis la <a href="https://github.com/zinongli/T5577_Raw_Writer" target="_blank" rel="noopener">documentation officielle du dépôt</a>.</p>
+
+- Ouvrez `Apps → RFID → T5577 Raw Writer` et choisissez `Config` pour régler la modulation, l'horloge RF, le nombre de blocs et les données de blocs, ou `Load` pour charger un fichier `.t5577`.
+- Maintenez un tag T5577 125 kHz contre le dos du Flipper et sélectionnez `Write`, ou choisissez `Save` pour enregistrer la configuration.
+- Note : la configuration `.t5577` est lue uniquement depuis les données du Bloc 0 — modifier les libellés texte (`Modulation`, `RF Clock`, `Number of User Blocks`) dans le fichier n'a aucun effet.
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed e. Pour l'ajouter à un build par défaut ou c, téléchargez le pack Extra depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed <span class="ul-build-tag ul-build-e">e</span>. Pour l'ajouter à un build **par défaut** ou <span class="ul-build-tag ul-build-c">c</span>, téléchargez le pack Extra depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

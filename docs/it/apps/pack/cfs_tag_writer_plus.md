@@ -17,6 +17,8 @@ original: ["https://github.com/BaniMun/cfs-tag-writer", "https://github.com/xMas
 
 Legge, scrive e clona i tag NFC delle bobine di filamento CFS.
 
+![Screenshot di CFS Tag Writer+ su Flipper Zero](/pack/screens/cfs_tag_writer_plus.png)
+
 | | |
 |---|---|
 | **Pacchetto** | Pacchetto Extra |
@@ -28,9 +30,12 @@ Legge, scrive e clona i tag NFC delle bobine di filamento CFS.
 
 ## Come usarla
 
-- Apri `Apps → NFC → CFS Tag Writer+` e avvicina un tag NFC di bobina filamento CFS al retro di Flipper.
-- Usa `Reading tags`, `Writing tags` (marca/materiale/colore/peso), `Clone & Edit`, `Dual tag (x2)` o `Erasing`.
-- Gestisci i tag `.nfc` salvati e i modelli di bobina in `Saved Tags` e `Template` sotto `/ext/apps_data/cfs_tag_writer_plus`.
+<p class="ul-pack-manual-src">Note d'uso riassunte dalla <a href="https://github.com/BaniMun/cfs-tag-writer" target="_blank" rel="noopener">documentazione originale</a>.</p>
+
+- Apri `Apps → NFC → CFS Tag Writer+` e appoggia una bobina Creality CFS — o un qualsiasi tag generico scrivibile `MIFARE Classic 1K` — sul retro di Flipper.
+- Usa `Reading tags` per ispezionare marca, materiale, colore, peso, lunghezza, seriale, UID e il payload `Raw / Details` ASCII+hex da 48 byte.
+- Usa `Writing tags` (`brand → material → color → weight`, con 240 tonalità di colore), `Clone & Edit`, `Dual tag (x2)` (con richiesta di scambio per entrambi i tag della bobina) o `Erasing`.
+- Gestisci i tag `.nfc` standard e i modelli salvati in `Saved Tags` e `Template` sotto `/ext/apps_data/cfs_tag_writer_plus`.
 
 ## Note del pacchetto
 
@@ -38,7 +43,11 @@ Legge, scrive, clona e cancella tag NFC di bobine di filamento CFS: selettore ma
 
 ## Come ottenerla
 
-Preinstallata nella build e di Unleashed. Per aggiungerla a una build predefinita o c, scarica il pacchetto Extra dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build <span class="ul-build-tag ul-build-e">e</span> di Unleashed. Per aggiungerla a una build **predefinita** o <span class="ul-build-tag ul-build-c">c</span>, scarica il pacchetto Extra dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

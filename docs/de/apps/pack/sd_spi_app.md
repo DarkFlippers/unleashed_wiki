@@ -17,6 +17,8 @@ original: ["https://github.com/Gl1tchub/Flipperzero-SD-SPI", "https://github.com
 
 Verwaltung der SD-SPI-Sperre.
 
+![SD SPI-Screenshot auf dem Flipper Zero](/pack/screens/sd_spi_app.png)
+
 | | |
 |---|---|
 | **Pack** | Extra-Pack |
@@ -27,13 +29,20 @@ Verwaltung der SD-SPI-Sperre.
 
 ## Verwendung
 
-- Verbinde ein externes SD-Karten-Breakout mit Flipper-SPI (`A7` MOSI, `A6` MISO, `B3` SCK, `A4` CS).
-- Öffne `Apps → GPIO → SD SPI` und führe `SD Init` oder `SD Status` aus, um die angeschlossene Karte zu prüfen.
-- Konfiguriere `Password` und führe `SD Lock`, `SD Unlock` oder `SD Force Erase` aus; App-Daten werden in `/ext/apps_data/sdspi` gespeichert.
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/Gl1tchub/Flipperzero-SD-SPI" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Verbinde ein externes SD-Breakout mit Flipper-SPI: `9/3.3V`→`+3.3V`, `8/GND`→`GND`, `2/A7`→MOSI, `3/A6`→MISO, `4/A4`→CS, `5/B3`→SCK.
+- Öffne `Apps → GPIO → SD SPI` und führe nach jedem Einlegen einer Karte `SD Init` aus; prüfe in `SD Status`, dass `R1` `NO ERROR` meldet, bevor du CMD42-Befehle sendest.
+- Lege `Password` fest und führe `SD Lock` oder `SD Unlock` aus; `SD Force Erase` entfernt ein unbekanntes Passwort, löscht dabei aber dauerhaft alle Kartendaten.
+- Nach dem ersten Speichern liegt das Passwort in `/ext/apps_data/sdspi/pwd.txt` und kann extern bearbeitet werden, um Zeichen außerhalb der Flipper-Tastatur zu nutzen.
 
 ## Bezug & Installation
 
-Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder <span class="ul-build-tag ul-build-c">c</span>-Build hinzuzufügen, das Extra-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

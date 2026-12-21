@@ -17,6 +17,8 @@ original: ["https://github.com/molodos/dcf77-clock-spoof", "https://github.com/x
 
 Usurpe un signal horaire DCF77 avec l'heure de votre choix sur l'antenne RFID et la broche GPIO A4.
 
+![Capture d'écran de DCF77 Clock Spoof sur Flipper Zero](/pack/screens/dcf77_clock_spoof.png)
+
 | | |
 |---|---|
 | **Pack** | Pack Extra |
@@ -29,8 +31,12 @@ Usurpe un signal horaire DCF77 avec l'heure de votre choix sur l'antenne RFID et
 
 ## Utilisation
 
-- Ouvrez `Apps → Tools → Clocks → DCF77 Clock Spoof` et réglez l'heure que vous souhaitez transmettre.
-- Placez une horloge radio-pilotée DCF77 près de l'antenne RFID du Flipper Zero, ou récupérez le signal simulé sur GPIO `A4 (pin 4)`.
+<p class="ul-pack-manual-src">Instructions résumées depuis la <a href="https://github.com/molodos/dcf77-clock-spoof" target="_blank" rel="noopener">documentation officielle du dépôt</a>.</p>
+
+- Ouvrez `Apps → Tools → Clocks → DCF77 Clock Spoof` ; placez une horloge DCF77 à moins de `50 cm` de l'antenne RFID (synchronisation en 2 à 5 min), ou utilisez le PWM `77.5 kHz` sur GPIO `A4` (broche 4).
+- Commandes par défaut : `OK` active/désactive le clignotement LED, `Up`/`Down` bascule entre `CEST` (heure d'été) et `CET`, et `Left`/`Right` ouvre le mode édition.
+- En mode édition : `Left`/`Right` sélectionne heures/minutes/secondes, `Up`/`Down` ajuste la valeur (incrémente la date en cas de dépassement), `OK` enregistre et `Back` annule.
+- Pour la sortie GPIO `A4`, reliez une antenne ferrite via une résistance de `330 Ω` et un condensateur vers `GND` (ou un petit buzzer/écouteur) ; limitez la portée pour les tests locaux.
 
 ## Notes du pack
 
@@ -38,7 +44,11 @@ fork de dcf77-clock-sync.
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed e. Pour l'ajouter à un build par défaut ou c, téléchargez le pack Extra depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed <span class="ul-build-tag ul-build-e">e</span>. Pour l'ajouter à un build **par défaut** ou <span class="ul-build-tag ul-build-c">c</span>, téléchargez le pack Extra depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

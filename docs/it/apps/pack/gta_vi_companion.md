@@ -17,6 +17,8 @@ original: ["https://github.com/RogueMaster/GTA_VI_Companion", "https://github.co
 
 Guide, segreti, veicoli e liste di controllo dei collezionabili per GTA VI.
 
+![Screenshot di GTA VI Companion su Flipper Zero](/pack/screens/gta_vi_companion.png)
+
 | | |
 |---|---|
 | **Pacchetto** | Pacchetto Extra |
@@ -28,8 +30,11 @@ Guide, segreti, veicoli e liste di controllo dei collezionabili per GTA VI.
 
 ## Come usarla
 
-- Apri `Apps → Games → GTA VI Companion` per consultare guide, trucchi PS5/Xbox, codici di casseforti/porte, missioni segrete e schermate splash.
-- Spunta veicoli e collezionabili (salvati in `/ext/apps_data/gta_vi_cheats`) oppure condividi le voci tramite tag URL NFC.
+<p class="ul-pack-manual-src">Note d'uso riassunte dalla <a href="https://github.com/RogueMaster/GTA_VI_Companion" target="_blank" rel="noopener">documentazione originale</a>.</p>
+
+- Apri `Apps → Games → GTA VI Companion` per una guida offline alla modalità Storia e un tracker dei progressi (non si collega al gioco né modifica i salvataggi).
+- Esplora 16 menu a icone su 2 pagine: Glitch, Trucchi PS5/Xbox, Collezionabili, 74 codici casseforti/porte, 38 missioni segrete, Lista desideri, Consegne, Veicoli, Garage, Case/Rifugi, Dispatch, Mock Loader e Guida rapida.
+- Spunta collezionabili e veicoli (salvati in `/ext/apps_data/gta_vi_cheats`) oppure condividi le voci tramite tag URL NFC.
 
 ## Note del pacchetto
 
@@ -37,7 +42,11 @@ Guide per GTA VI, codici cheat PS5/Xbox, codici di casseforti/porte, missioni se
 
 ## Come ottenerla
 
-Preinstallata nella build e di Unleashed. Per aggiungerla a una build predefinita o c, scarica il pacchetto Extra dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build <span class="ul-build-tag ul-build-e">e</span> di Unleashed. Per aggiungerla a una build **predefinita** o <span class="ul-build-tag ul-build-c">c</span>, scarica il pacchetto Extra dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

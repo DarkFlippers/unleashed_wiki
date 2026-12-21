@@ -17,6 +17,8 @@ original: ["https://github.com/apfxtech/FlipperATM", "https://github.com/xMaster
 
 Lettore musicale ATM tratto da Arduventure.
 
+![Screenshot di ATM player su Flipper Zero](/pack/screens/atm.png)
+
 | | |
 |---|---|
 | **Pacchetto** | Pacchetto Extra |
@@ -29,12 +31,20 @@ Lettore musicale ATM tratto da Arduventure.
 
 ## Come usarla
 
-- Apri `Apps → Media → Players → ATM player` per riprodurre la musica chiptune ATM di Arduventure.
+<p class="ul-pack-manual-src">Note d'uso riassunte dalla <a href="https://github.com/apfxtech/FlipperATM" target="_blank" rel="noopener">documentazione originale</a>.</p>
+
+- Apri `Apps → Media → Players → ATM player` per riprodurre brani chiptune ATMsynth a 4 canali.
+- Posiziona i file DSL testuali `.atm` in `/ext/apps_assets/ATM/`; il player li compila in bytecode ATM al caricamento.
+- La sintassi dei brani usa `ATM1`, `NAME` opzionale, `ENTRY a b c d`, `TRACK ... ENDTRACK` e `END` (con commenti `#`, `NOTE 0..63`, `DELAY`, loop, tempo/volume/vibrato e byte grezzi `DB`).
 - Usa il D-pad e `OK` per controllare la riproduzione e premi `Back` per uscire.
 
 ## Come ottenerla
 
-Preinstallata nella build e di Unleashed. Per aggiungerla a una build predefinita o c, scarica il pacchetto Extra dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build <span class="ul-build-tag ul-build-e">e</span> di Unleashed. Per aggiungerla a una build **predefinita** o <span class="ul-build-tag ul-build-c">c</span>, scarica il pacchetto Extra dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

@@ -17,6 +17,8 @@ original: ["https://github.com/Defensor7/flipperzero-mfp-reader", "https://githu
 
 Считыватель, дампер и эмулятор карт MIFARE Plus SL3.
 
+![Скриншот MFP Reader на Flipper Zero](/pack/screens/mfp_reader.png)
+
 | | |
 |---|---|
 | **Пак** | Extra-пак |
@@ -28,13 +30,20 @@ original: ["https://github.com/Defensor7/flipperzero-mfp-reader", "https://githu
 
 ## Как пользоваться
 
-- Откройте `Apps → NFC → MIFARE → MFP Reader` и выберите `Read card`, приложив карту MIFARE Plus SL3 к Flipper.
-- Откройте `Card Info` или `View dump`, нажмите `Save` (в `/ext/apps_data/mfp_reader`) или зайдите в `Saved cards` для `Emulate` или `Delete`.
-- Выберите эмуляцию `Writable` или `Read-only (discard)`; дампы только для эмуляции также можно класть в `/ext/mfp_emuonly`.
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/Defensor7/flipperzero-mfp-reader" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
+- Откройте `Apps → NFC → MIFARE → MFP Reader`, выберите `Read card` и приложите карту MIFARE Plus SL3 к задней стороне Flipper для просмотра `Card Info` (UID, SAK, ATQA, ATS, BCC).
+- Нажмите `Right` (`Dump`), чтобы запустить атаку по словарю со встроенными ключами и дополнительными файлами `.dic` на SD-карте; сетка в реальном времени отмечает сектора с найденными `KeyA` и `KeyB`.
+- Просматривайте блоки в `View dump`, сохраняйте версионированные дампы `.mfp` в `/ext/apps_data/mfp_reader` или откройте `Saved cards` для `Emulate` или `Delete`.
+- Выберите `Writable` (сохраняет записи считывателя) или `Read-only (discard)` для полноценной эмуляции SL3; дампы только для эмуляции также можно поместить в `/ext/mfp_emuonly`.
 
 ## Как установить
 
-Предустановлено в сборке Unleashed e. Чтобы добавить в стандартную сборку или сборку c, скачайте Extra-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в сборке Unleashed <span class="ul-build-tag ul-build-e">e</span>. Чтобы добавить в **стандартную** сборку или сборку <span class="ul-build-tag ul-build-c">c</span>, скачайте Extra-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

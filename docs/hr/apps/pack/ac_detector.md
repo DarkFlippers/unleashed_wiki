@@ -17,6 +17,8 @@ original: ["https://github.com/xMasterX/flipper_ac", "https://github.com/xMaster
 
 Prepoznaje infracrveni (IR) protokol kojim komunicira daljinski upravljač klima-uređaja.
 
+![Snimka zaslona aplikacije AC Detector na Flipper Zero](/pack/screens/ac_detector.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Extra |
@@ -29,9 +31,12 @@ Prepoznaje infracrveni (IR) protokol kojim komunicira daljinski upravljač klima
 
 ## Kako koristiti
 
-- Otvorite `Apps → Infrared → ACs → AC Detector` za osluškivanje IR signala klima-uređaja.
-- Usmjerite daljinski upravljač klima-uređaja prema IR prijemniku Flippera i pritisnite tipku za prepoznavanje protokola.
-- Prema prepoznatom protokolu odaberite odgovarajući daljinski upravljač u `Apps → Infrared → ACs`.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/xMasterX/flipper_ac" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Otvorite `Apps → Infrared → ACs → AC Detector` kako biste utvrdili koja aplikacija za daljinski upravljač odgovara vašem klima-uređaju.
+- Usmjerite izvorni daljinski upravljač klime prema IR prozorčiću Flippera i pritisnite `Power` za hvatanje i dekodiranje okvira.
+- Detektor prikazuje stvarni IR protokol, uobičajene marke koje ga koriste i odgovarajući daljinski upravljač koji treba otvoriti pod `Apps → Infrared → ACs`.
+- Uvijek izvršite detekciju umjesto pogađanja prema marki — OEM uređaji često dijele protokole među brendovima (npr. Mitsubishi Electric i Heavy Industries, ili daljinski upravljači Sharp/Gree koji koriste Kelvinator).
 
 ## Napomene paketa
 
@@ -39,7 +44,11 @@ Prepoznaje koji protokol klima-uređaja koristi daljinski upravljač.
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

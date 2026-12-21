@@ -17,6 +17,8 @@ original: ["https://github.com/kala13x/flipper-xremote", "https://github.com/xMa
 
 Applicazione avanzata di telecomando a infrarossi.
 
+![Screenshot di XRemote su Flipper Zero](/pack/screens/flipper_xremote.png)
+
 | | |
 |---|---|
 | **Pacchetto** | Pacchetto Extra |
@@ -34,7 +36,11 @@ Applicazione avanzata di telecomando a infrarossi.
 
 ## Come ottenerla
 
-Preinstallata nella build e di Unleashed. Per aggiungerla a una build predefinita o c, scarica il pacchetto Extra dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build <span class="ul-build-tag ul-build-e">e</span> di Unleashed. Per aggiungerla a una build **predefinita** o <span class="ul-build-tag ul-build-c">c</span>, scarica il pacchetto Extra dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

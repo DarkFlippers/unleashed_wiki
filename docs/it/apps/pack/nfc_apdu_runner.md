@@ -30,13 +30,19 @@ Esegue comandi APDU a partire da file di script.
 
 ## Come usarla
 
-- Posiziona i file script APDU in `/ext/apps_data/nfc_apdu_runner` sulla scheda SD.
-- Apri `Apps → NFC → NFC APDU Runner` e scegli `Load Script` per selezionare uno script.
-- Avvicina la carta NFC target al retro di Flipper per eseguire i comandi APDU e visualizzare le risposte.
+<p class="ul-pack-manual-src">Note d'uso riassunte dalla <a href="https://github.com/SpenserCai/nfc_apdu_runner" target="_blank" rel="noopener">documentazione originale</a>.</p>
+
+- Salva gli script `.apduscr` in `/ext/apps_data/nfc_apdu_runner` con `Filetype: APDU Script`, `Version: 1`, `CardType: iso14443_4a` (o `iso14443_4b`) e `Data: ["<HEX>", ...]`.
+- Apri `Apps → NFC → NFC APDU Runner`, seleziona `Load Script` e appoggia la carta ISO14443-4A/4B target al retro di Flipper per eseguire i comandi.
+- Visualizza le risposte APDU live sullo schermo e salva i risultati di esecuzione in file `.apdures` per la decodifica template/TLV sulla piattaforma web companion NARD.
 
 ## Come ottenerla
 
-Preinstallata nella build e di Unleashed. Per aggiungerla a una build predefinita o c, scarica il pacchetto Extra dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build <span class="ul-build-tag ul-build-e">e</span> di Unleashed. Per aggiungerla a una build **predefinita** o <span class="ul-build-tag ul-build-c">c</span>, scarica il pacchetto Extra dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

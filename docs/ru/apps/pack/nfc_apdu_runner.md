@@ -30,13 +30,19 @@ original: ["https://github.com/SpenserCai/nfc_apdu_runner", "https://github.com/
 
 ## Как пользоваться
 
-- Поместите файлы APDU-скриптов в `/ext/apps_data/nfc_apdu_runner` на SD-карте.
-- Откройте `Apps → NFC → NFC APDU Runner` и выберите `Load Script` для загрузки скрипта.
-- Приложите целевую NFC-карту к задней стороне Flipper, чтобы выполнить APDU-команды и увидеть ответы.
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/SpenserCai/nfc_apdu_runner" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
+- Сохраните скрипты `.apduscr` в `/ext/apps_data/nfc_apdu_runner` с заголовками `Filetype: APDU Script`, `Version: 1`, `CardType: iso14443_4a` (или `iso14443_4b`) и `Data: ["<HEX>", ...]`.
+- Откройте `Apps → NFC → NFC APDU Runner`, выберите `Load Script` и приложите целевую карту ISO14443-4A/4B к задней стороне Flipper для выполнения команд.
+- Просматривайте ответы APDU на экране и сохраняйте результаты в файлы `.apdures` для декодирования шаблонов/TLV на веб-платформе NARD.
 
 ## Как установить
 
-Предустановлено в сборке Unleashed e. Чтобы добавить в стандартную сборку или сборку c, скачайте Extra-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в сборке Unleashed <span class="ul-build-tag ul-build-e">e</span>. Чтобы добавить в **стандартную** сборку или сборку <span class="ul-build-tag ul-build-c">c</span>, скачайте Extra-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

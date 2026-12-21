@@ -17,6 +17,8 @@ original: ["https://github.com/jblanked", "https://github.com/xMasterX/all-the-p
 
 Flipper-Zero-Konsole zur Darstellung von Spielgrafiken und Weiterleitung von Eingaben.
 
+![Video Game Module Console-Screenshot auf dem Flipper Zero](/pack/screens/video_game_module_console.png)
+
 | | |
 |---|---|
 | **Pack** | Extra-Pack |
@@ -38,7 +40,11 @@ VGM mit dieser Firmware flashen (Link).
 
 ## Bezug & Installation
 
-Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder <span class="ul-build-tag ul-build-c">c</span>-Build hinzuzufügen, das Extra-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

@@ -30,9 +30,12 @@ Mando universal de acceso rápido: organiza y lanza acciones de Sub-GHz, Infrarr
 
 ## Cómo usarla
 
-- Abre `Apps → Tools → Quac!` para organizar y lanzar acciones Sub-GHz, IR, NFC, RFID, iButton, Picopass y listas desde un único menú.
-- Mantén pulsado `Right` para gestionar elementos mediante `* IMPORT ALL *`, `Import Here`, `Import Link Here`, `Create Group`, `Rename` o `Delete`.
-- Pulsa cualquier entrada `.sub`, `.ir`, `.nfc`, `.rfid` o `.ibtn` para transmitirla o emularla, y ajusta el diseño en `Settings`.
+<p class="ul-pack-manual-src">Instrucciones resumidas de la <a href="https://github.com/rdefeo/quac" target="_blank" rel="noopener">documentación original</a>.</p>
+
+- Graba primero las señales en las apps nativas del Flipper y luego abre `Apps → Tools → Quac!` para lanzar archivos `.sub`, `.ir`, `.nfc`, `.rfid`, `.ibtn`, `.picopass` y listas desde un único menú.
+- Pulsa `OK` para abrir una carpeta o emitir una señal (el LED azul parpadea al transmitir), `Up`/`Down` para navegar y `Back` para subir de carpeta.
+- Mantén `Right` sobre un elemento para `* IMPORT ALL *`, `Import Here`, `Import Link Here`, `Create Group`, `Rename` o `Delete`.
+- Las duraciones de emulación por defecto (`RFID` 2.5 s; `NFC`/`iButton`/`Picopass` 1 s) y el diseño se configuran en `Settings`; los `.sub` de código rodante guardan el contador automáticamente tras emitir.
 
 ## Notas del paquete
 
@@ -40,7 +43,11 @@ Varias correcciones por @WillyJL, correcciones de último Sub-GHz y archivos de 
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación estándar de Unleashed y en la compilación e. Para instalarla por separado, descarga el paquete Base desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación **estándar** de Unleashed y en la compilación <span class="ul-build-tag ul-build-e">e</span>. Para instalarla por separado, descarga el paquete Base desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

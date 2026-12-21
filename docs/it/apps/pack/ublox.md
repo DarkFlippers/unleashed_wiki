@@ -17,6 +17,8 @@ original: ["https://github.com/liamhays/ublox", "https://github.com/xMasterX/all
 
 App per visualizzare e registrare dati da moduli GPS u-blox via I2C.
 
+![Screenshot di u-blox GPS su Flipper Zero](/pack/screens/ublox.png)
+
 | | |
 |---|---|
 | **Pacchetto** | Pacchetto Extra |
@@ -28,13 +30,20 @@ App per visualizzare e registrare dati da moduli GPS u-blox via I2C.
 
 ## Come usarla
 
-- Apri `Apps → GPIO → GPS → u-blox GPS` e controlla `Wiring` per collegare un modulo GPS u-blox su I2C (`C0` SCL / `C1` SDA).
-- Seleziona `Data Display` per la telemetria live, `Sync Time to GPS` per sincronizzare l'orologio di Flipper o regola `Refresh Rate`, `Display Mode`, `Platform Model` e `Odo Mode`.
-- Le tracce GPS registrate vengono salvate in formato `.kml`.
+<p class="ul-pack-manual-src">Note d'uso riassunte dalla <a href="https://github.com/liamhays/ublox" target="_blank" rel="noopener">documentazione originale</a>.</p>
+
+- Collega un GPS u-blox UBX v15+ (es. SAM-M8Q, NEO-M9N, MAX-M10S) via I2C: `3V3` (Rosso), `GND` (Nero), `C1` `SDA` (Blu) e `C0` `SCL` (Giallo).
+- Apri `Apps → GPIO → GPS → u-blox GPS` e seleziona `Data Display` per la telemetria live (vista completa `Handheld` o caratteri grandi `Car`, usando le unità metriche/imperiali di Flipper).
+- Premi `Right` nella schermata dati per attivare/disattivare il tracciamento `.kml`, oppure usa `Sync Time to GPS` dal menu per sincronizzare l'orologio di Flipper.
+- Regola `Refresh Rate`, `Display Mode`, `Platform Model` e `Odo Mode` nell'app (controlla `Wiring` in qualsiasi momento per il pinout).
 
 ## Come ottenerla
 
-Preinstallata nella build e di Unleashed. Per aggiungerla a una build predefinita o c, scarica il pacchetto Extra dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build <span class="ul-build-tag ul-build-e">e</span> di Unleashed. Per aggiungerla a una build **predefinita** o <span class="ul-build-tag ul-build-c">c</span>, scarica il pacchetto Extra dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

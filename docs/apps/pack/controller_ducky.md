@@ -28,8 +28,12 @@ Controller Ducky turns your Flipper Zero into a USB game controller with live in
 
 ## How to use
 
-- Place `.txt` Ducky gameplay scripts in `/ext/apps_data/controller_ducky/scripts`, connect over USB, and open `Apps → USB → Controller Ducky`.
-- Pick a controller mode (Switch Pro, DualSense, or Xbox/XInput) to send live controls or run automated scripts.
+<p class="ul-pack-manual-src">Usage notes distilled from the <a href="https://github.com/eric-m-holub/controller-ducky" target="_blank" rel="noopener">upstream documentation</a>.</p>
+
+- Place Ducky gameplay `.txt` scripts in `/ext/apps_data/controller_ducky/scripts`, open `Apps → USB → Controller Ducky`, and select `Switch Pro`, `DualSense (PS5)`, or `Xbox`.
+- Plug the Flipper into your console or PC over USB (tested including Switch 2) and wait for host recognition, then choose `Controller Mode`, `Ducky Mode`, or `Switch Controller`.
+- In `Controller Mode`, hold `OK` to cycle through 6 button layouts while the live controller diagram shows which inputs are sent.
+- Choosing `Switch Controller`, pressing `Back` on the main/connect screen, or unplugging (`Connection Lost`) stops emulation and restores normal Flipper USB mode.
 
 ## Pack notes
 
@@ -37,7 +41,11 @@ USB wired game controller emulator (Switch Pro, DualSense, Xbox/XInput) with liv
 
 ## How to get it
 
-Preinstalled in the Unleashed e build. To add it to a default or c build, download the Extra pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the Unleashed <span class="ul-build-tag ul-build-e">e</span> build. To add it to a **default** or <span class="ul-build-tag ul-build-c">c</span> build, download the Extra pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

@@ -17,6 +17,8 @@ original: ["https://github.com/Play2BReal/NFC-Login", "https://github.com/xMaste
 
 Prijava na računalo pomoću NFC-a putem USB HID ili BLE HID sučelja.
 
+![Snimka zaslona aplikacije NFC Login na Flipper Zero](/pack/screens/nfc_login.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Extra |
@@ -28,13 +30,20 @@ Prijava na računalo pomoću NFC-a putem USB HID ili BLE HID sučelja.
 
 ## Kako koristiti
 
-- Spojite Flipper Zero na računalo putem USB HID-a ili BLE HID-a, zatim otvorite `Apps → NFC → NFC Login`.
-- Koristite `Add NFC Card` za registraciju oznake, pregledajte unose u `List Cards` i odaberite `Start Scan` za prijavu prislanjanjem registrirane oznake.
-- Podesite ponašanje u `Settings`; `.kl` rasporedi tipkovnice učitavaju se iz `/ext/badusb/assets/layouts`, a podaci aplikacije nalaze se u `/ext/apps_data/nfc_login`.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/Play2BReal/NFC-Login" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Spojite Flipper s računalom putem USB HID-a ili BLE HID-a i otvorite `Apps → NFC → NFC Login` (prvo pokretanje nudi neobaveznu AES-256-CBC lozinku vezanu za sigurnosnu enklavu Flippera).
+- Odaberite `Add NFC Card` (ili uvezite iz `.nfc`), imenujte je, prislonite oznaku i dodijelite lozinku; spremljenim unosima upravljajte u `List Cards` (pohranjeno u `/ext/apps_data/nfc_login`).
+- Odaberite `Start Scan` i prislonite registriranu oznaku za automatsko upisivanje njezine lozinke; pritisnite `Back` za zaustavljanje skeniranja.
+- U `Settings` promijenite USB/BLE način rada, podesite kašnjenja, ponašanje tipke Enter, `.kl` rasporede (`/ext/badusb/assets/layouts`) ili `Active Scan` (`ON` održava polje aktivnim; `OFF` traži pritisak `OK` za svako skeniranje).
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

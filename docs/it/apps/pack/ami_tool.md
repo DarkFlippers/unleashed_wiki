@@ -17,6 +17,8 @@ original: ["https://github.com/Firefox2100/ami-tool", "https://github.com/xMaste
 
 Toolkit NTAG215 per Flipper Zero pensato per lavorare con tag usati sulle console da gioco.
 
+![Screenshot di AmiTool su Flipper Zero](/pack/screens/ami_tool.png)
+
 | | |
 |---|---|
 | **Pacchetto** | Pacchetto Extra |
@@ -29,13 +31,20 @@ Toolkit NTAG215 per Flipper Zero pensato per lavorare con tag usati sulle consol
 
 ## Come usarla
 
-- Apri `Apps → NFC → Gaming → AmiTool` e scegli `Read`, `Generate` (`Select by Name` o `Select by Games`) o `Blank Tag Emulation`.
-- Da una voce, seleziona `Emulate`, `Write to Tag` (NTAG215), `Change UID`, `Usage Info` o `Save to Storage` come `.nfc`.
-- Tieni il retro di Flipper contro il lettore della console o un tag fisico durante l'emulazione o la scrittura.
+<p class="ul-pack-manual-src">Note d'uso riassunte dalla <a href="https://github.com/Firefox2100/ami-tool" target="_blank" rel="noopener">documentazione originale</a>.</p>
+
+- Apri `Apps → NFC → Gaming → AmiTool` e scegli `Read`, `Generate` (`Select by Name` o `Select by Games`) oppure `Blank Tag Emulation`.
+- Copia il tuo file `key_retail.bin` in `/ext/apps_data/ami_tool` per abilitare la generazione di personaggi e la randomizzazione `Change UID` (non incluso).
+- Da un tag caricato scegli `Emulate`, `Write to Tag` (`NTAG215` vergine), `Change UID`, `Usage Info` o `Save to Storage` come `.nfc`; i tag generati sono inizialmente vuoti senza dati proprietario/gioco.
+- Tieni il retro di Flipper appoggiato al lettore della console o al tag fisico durante emulazione e scrittura, ed esegui prima il backup dei tag importanti.
 
 ## Come ottenerla
 
-Preinstallata nella build e di Unleashed. Per aggiungerla a una build predefinita o c, scarica il pacchetto Extra dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build <span class="ul-build-tag ul-build-e">e</span> di Unleashed. Per aggiungerla a una build **predefinita** o <span class="ul-build-tag ul-build-c">c</span>, scarica il pacchetto Extra dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

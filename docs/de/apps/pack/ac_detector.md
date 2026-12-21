@@ -17,6 +17,8 @@ original: ["https://github.com/xMasterX/flipper_ac", "https://github.com/xMaster
 
 Erkennt, welches Infrarotprotokoll eine Klimaanlagen-Fernbedienung verwendet.
 
+![AC Detector-Screenshot auf dem Flipper Zero](/pack/screens/ac_detector.png)
+
 | | |
 |---|---|
 | **Pack** | Extra-Pack |
@@ -29,9 +31,12 @@ Erkennt, welches Infrarotprotokoll eine Klimaanlagen-Fernbedienung verwendet.
 
 ## Verwendung
 
-- Öffne `Apps → Infrared → ACs → AC Detector`, um auf IR-Signale von Klimaanlagen zu lauschen.
-- Richte eine Klimaanlagen-Fernbedienung auf den IR-Empfänger des Flippers und drücke eine Taste, um das Protokoll zu erkennen.
-- Wähle anhand des erkannten Protokolls die passende Fernbedienung unter `Apps → Infrared → ACs`.
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/xMasterX/flipper_ac" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Öffne `Apps → Infrared → ACs → AC Detector`, um herauszufinden, welche Klimaanlagen-Fernbedienungs-App zu deinem Gerät passt.
+- Richte deine Original-Klimaanlagen-Fernbedienung auf das IR-Fenster des Flippers und drücke `Power`, um deren Frame aufzuzeichnen und zu dekodieren.
+- Der Detektor zeigt das tatsächliche IR-Protokoll, übliche Marken dafür und die passende Fernbedienung unter `Apps → Infrared → ACs` an.
+- Erkenne das Protokoll immer statt nach dem Markennamen zu raten – OEM-Geräte teilen sich oft Protokolle markenübergreifend (z. B. Mitsubishi Electric vs. Heavy Industries oder Sharp/Gree-Fernbedienungen mit Kelvinator).
 
 ## Pack-Hinweise
 
@@ -39,7 +44,11 @@ Erkennt, welches Klimaanlagen-Protokoll eine Fernbedienung nutzt.
 
 ## Bezug & Installation
 
-Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder <span class="ul-build-tag ul-build-c">c</span>-Build hinzuzufügen, das Extra-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

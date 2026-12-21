@@ -17,6 +17,8 @@ original: ["https://github.com/RocketGod-Git/Flipper-Zero-SubGHz-Signal-Generato
 
 Sub-GHz-Signalgenerator für den Flipper Zero.
 
+![SubGHz Signal Generator-Screenshot auf dem Flipper Zero](/pack/screens/subghz_signal_gen.png)
+
 | | |
 |---|---|
 | **Pack** | Extra-Pack |
@@ -28,12 +30,20 @@ Sub-GHz-Signalgenerator für den Flipper Zero.
 
 ## Verwendung
 
-- Öffne `Apps → Sub-GHz → SubGHz Signal Generator`, um Parameter für ein RF-Testsignal auf dem Display einzustellen.
-- Starte oder stoppe die Übertragung nach Bedarf (`5V GPIO (pin 1)` wird für externe RF-Module unterstützt).
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/RocketGod-Git/Flipper-Zero-SubGHz-Signal-Generator" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Wenn du ein externes CC1101-Modul nutzt (unterstützt `5V` an `pin 1`), stecke es vor dem Start der App auf die GPIO-Leiste.
+- Öffne `Apps → Sub-GHz → SubGHz Signal Generator` und wähle eine Frequenz in `300–348 MHz`, `387–464 MHz` oder `779–928 MHz`.
+- Wechsle mit `Left`/`Right` zwischen den Frequenzziffern und ändere die gewählte Ziffer mit `Up`/`Down` (Werte außerhalb des Bands werden automatisch korrigiert).
+- Wähle einen Modulations-/Mustermodus (z. B. OOK 650 kHz Dauerträger) und starte oder stoppe die Sendung auf dem Display.
 
 ## Bezug & Installation
 
-Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder <span class="ul-build-tag ul-build-c">c</span>-Build hinzuzufügen, das Extra-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

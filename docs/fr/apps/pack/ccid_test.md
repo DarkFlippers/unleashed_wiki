@@ -28,12 +28,20 @@ original: ["https://github.com/kidbomb/flipper-ccid-app", "https://github.com/xM
 
 ## Utilisation
 
-- Branchez le Flipper Zero sur un hôte en USB et ouvrez `Apps → USB → CCID Emu` pour émuler un lecteur de carte à puce USB CCID.
-- Choisissez `Insert smartcard` pour simuler l'insertion d'une carte ISO7816 T=0 et `Remove smartcard` pour l'éjecter.
+<p class="ul-pack-manual-src">Instructions résumées depuis la <a href="https://github.com/kidbomb/flipper-ccid-app" target="_blank" rel="noopener">documentation officielle du dépôt</a>.</p>
+
+- Connectez le Flipper en USB-C et ouvrez `Apps → USB → CCID Emu` ; il s'énumère comme lecteur de carte à puce USB CCID (`VID 0x076B`, `PID 0x3A21`) avec une carte virtuelle ISO7816 `T=0` (`ATR 3B 00`) insérée automatiquement.
+- Interagissez avec lui depuis un client PC/SC hôte tel que `pcsc_scan` ou `opensc-tool` (Linux nécessite `pcscd` actif ; APDU courts jusqu'à 255 octets).
+- Sélectionnez `Insert smartcard` ou `Remove smartcard` pour simuler des événements carte, et appuyez sur `Back` pour quitter et restaurer le mode USB normal du Flipper.
+- Émulateur de développement/test uniquement : il répond à des APDU de test, ne peut ni lire ni cloner de cartes physiques, et la console série USB est indisponible pendant son exécution.
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed e. Pour l'ajouter à un build par défaut ou c, téléchargez le pack Extra depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed <span class="ul-build-tag ul-build-e">e</span>. Pour l'ajouter à un build **par défaut** ou <span class="ul-build-tag ul-build-c">c</span>, téléchargez le pack Extra depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

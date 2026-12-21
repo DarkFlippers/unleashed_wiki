@@ -17,6 +17,8 @@ original: ["https://github.com/leedave/flipper-zero-cross-remote", "https://gith
 
 One-Click, sends multiple commands.
 
+![Cross Remote screenshot on Flipper Zero](/pack/screens/xremote.png)
+
 | | |
 |---|---|
 | **Pack** | Extra Pack |
@@ -28,10 +30,12 @@ One-Click, sends multiple commands.
 
 ## How to use
 
-- Open `Apps → Infrared → Cross Remote` and select `New Command Chain` to build a multi-step macro.
-- Add `Infrared` (`.ir` from `/ext/infrared`), `SubGhz` (`.sub`), and `Pause` steps, adjust `Set Timing`, and `Save`.
-- Use `Run Saved Command` or `Edit / Delete Command` to replay or manage macros in `/ext/apps_data/xremote`.
-- Supports 5V GPIO (`pin 1`) power when transmitting via external IR or Sub-GHz modules.
+<p class="ul-pack-manual-src">Usage notes distilled from the <a href="https://github.com/leedave/flipper-zero-cross-remote" target="_blank" rel="noopener">upstream documentation</a>.</p>
+
+- Open `Apps → Infrared → Cross Remote`, pick `New Command Chain`, and chain `Infrared` (`.ir` from `/ext/infrared`), `SubGhz` (`.sub`), and `Pause` steps.
+- Run or manage saved chains in `/ext/apps_data/xremote` via `Run Saved Command` or `Edit / Delete Command`.
+- Configure `IR time ms`, `SubG. time ms` (encoded signals only; RAW plays in full), `Loop transmit`, `LED FX`, and `External IR & 5V on GPIO` (`pin 1`) in Settings.
+- Warning: moving, renaming, or deleting referenced `.sub` files breaks Sub-GHz steps in existing command chains.
 
 ## Pack notes
 
@@ -39,7 +43,11 @@ One-click macro remote: sends multiple IR/Sub-GHz commands.
 
 ## How to get it
 
-Preinstalled in the Unleashed e build. To add it to a default or c build, download the Extra pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the Unleashed <span class="ul-build-tag ul-build-e">e</span> build. To add it to a **default** or <span class="ul-build-tag ul-build-c">c</span> build, download the Extra pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

@@ -17,6 +17,8 @@ original: ["https://github.com/vazgen3201/flipper-subghz-editor", "https://githu
 
 Редактор Sub-GHz: изменение частотных пресетов, пользовательских частот и кодов ключей в сохранённых Sub-GHz-файлах.
 
+![Скриншот Sub-GHz Editor на Flipper Zero](/pack/screens/subghz_editor.png)
+
 | | |
 |---|---|
 | **Пак** | Extra-пак |
@@ -29,9 +31,12 @@ original: ["https://github.com/vazgen3201/flipper-subghz-editor", "https://githu
 
 ## Как пользоваться
 
-- Откройте `Apps → Sub-GHz → Files → Sub-GHz Editor` и выберите `Open .sub File`, чтобы загрузить сохранённый захват из `/ext/subghz`.
-- Проверьте `Proto:` и измените `Freq:` (пресет или произвольную частоту) либо шестнадцатеричный код `Key:`.
-- Выберите `Save (Overwrite)`, чтобы перезаписать исходный `.sub`-файл, или `Save As Copy`, чтобы сохранить копию.
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/vazgen3201/flipper-subghz-editor" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
+- Откройте `Apps → Sub-GHz → Files → Sub-GHz Editor` и выберите `Open .sub File` из `/ext/subghz` (или откройте `.sub` напрямую из File Manager).
+- Просмотрите `Proto:`, переключите стандартные пресеты частот (`315`–`915 MHz`) или введите произвольное значение в Гц/МГц с проверкой диапазонов CC1101 (`300–348`, `387–464`, `779–928 MHz`).
+- Редактируйте шестнадцатеричный ключ `Key:` прямо на устройстве с проверкой hex на лету.
+- Выберите `Save (Overwrite)` для перезаписи файла на месте или `Save As Copy` для создания отдельной копии `_edit.sub`.
 
 ## Заметки пака
 
@@ -39,7 +44,11 @@ original: ["https://github.com/vazgen3201/flipper-subghz-editor", "https://githu
 
 ## Как установить
 
-Предустановлено в сборке Unleashed e. Чтобы добавить в стандартную сборку или сборку c, скачайте Extra-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в сборке Unleashed <span class="ul-build-tag ul-build-e">e</span>. Чтобы добавить в **стандартную** сборку или сборку <span class="ul-build-tag ul-build-c">c</span>, скачайте Extra-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

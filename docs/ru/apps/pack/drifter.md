@@ -17,6 +17,8 @@ original: ["https://github.com/jean-edouard/drifter", "https://github.com/xMaste
 
 Управляйте лодкой на извилистой реке, уклоняясь от препятствий в этой аркадной игре.
 
+![Скриншот Drifter на Flipper Zero](/pack/screens/drifter.png)
+
 | | |
 |---|---|
 | **Пак** | Extra-пак |
@@ -29,13 +31,19 @@ original: ["https://github.com/jean-edouard/drifter", "https://github.com/xMaste
 
 ## Как пользоваться
 
-- Откройте `Apps → Games → Arcade → Drifter`.
-- Управляйте лодкой крестовиной, проходя извилистую реку и обходя препятствия; нажмите `Back` для выхода.
-- Рекорды сохраняются в `/ext/apps_data/drifter/highscore`.
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/jean-edouard/drifter" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
+- Откройте `Apps → Games → Arcade → Drifter`, чтобы провести лодку по извилистой реке.
+- Управление: удерживайте `Left`/`Right` для заноса (чем дольше нажатие, тем сильнее дрифт), нажмите `OK` после столкновения для новой игры и `Back` для выхода.
+- Множитель очков непрерывно растёт, пока не нажата ни одна кнопка; рекорды сохраняются в `/ext/apps_data/drifter/highscore`.
 
 ## Как установить
 
-Предустановлено в сборке Unleashed e. Чтобы добавить в стандартную сборку или сборку c, скачайте Extra-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в сборке Unleashed <span class="ul-build-tag ul-build-e">e</span>. Чтобы добавить в **стандартную** сборку или сборку <span class="ul-build-tag ul-build-c">c</span>, скачайте Extra-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

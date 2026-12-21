@@ -31,13 +31,20 @@ Digital signal detection, visualization, editing and reply tool.
 
 ## How to use
 
-- Open `Apps → Sub-GHz → Analyzers → ProtoView` to capture and visualize incoming Sub-GHz pulse trains.
-- Press `Left` and `Right` to switch between waveform views, modulation/frequency settings, and editing or replay screens.
-- Press `Back` to return to the main view displaying the longest coherent signal detected.
+<p class="ul-pack-manual-src">Usage notes distilled from the <a href="https://github.com/antirez/protoview" target="_blank" rel="noopener">upstream documentation</a>.</p>
+
+- Open `Apps → Sub-GHz → Analyzers → ProtoView` to capture and visualize raw Sub-GHz pulse trains.
+- Press `Left` and `Right` to cycle between waveform views, frequency/modulation settings, protocol decoders, and editing/replay screens; press `Back` to return to the longest coherent signal.
+- Built-in decoders identify TPMS sensors (Renault, Toyota, Schrader, Citroen, Ford), Microchip HCS200/300/301 KeeLoq, Oregon thermometer v2, and PT2262/SC5262 remotes.
+- Decoded signals can be resampled into clean theoretical pulse widths and retransmitted.
 
 ## How to get it
 
-Preinstalled in the default Unleashed build and the e build. To install separately, download the Base pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the **default** Unleashed build and the <span class="ul-build-tag ul-build-e">e</span> build. To install separately, download the Base pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

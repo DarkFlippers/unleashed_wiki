@@ -17,6 +17,8 @@ original: ["https://github.com/mentoster/Flipper-hero", "https://github.com/xMas
 
 Ритмічна аркада на реакцію: вчасно натискайте відповідні стрілки в такт, коли вони проходять по екрану.
 
+![Скриншот Flipper Hero на Flipper Zero](/pack/screens/flipper_hero.png)
+
 | | |
 |---|---|
 | **Пакет** | Extra Pack |
@@ -29,13 +31,19 @@ original: ["https://github.com/mentoster/Flipper-hero", "https://github.com/xMas
 
 ## Як користуватися
 
-- Відкрийте `Apps → Games → Arcade → Flipper Hero` (власні `.fmf`-треки можна додати у `/ext/apps_data/flipper_hero`).
-- Натискайте відповідні стрілки хрестовини в такт, коли вони проходять позначку; натисніть `Back` для виходу.
-- Очки й конфігурація зберігаються у `/ext/apps/Games/game_flipper_hero.save` та `game_flipper_hero_config.save`.
+<p class="ul-pack-manual-src">Коротку інструкцію складено за <a href="https://github.com/mentoster/Flipper-hero" target="_blank" rel="noopener">оригінальною документацією</a>.</p>
+
+- Відкрийте `Apps → Games → Arcade → Flipper Hero`, щоб зіграти в гру зі швидкісного введення комбінацій стрілок у стилі Stratagem Hero (власні треки `.fmf` завантажуються з `/ext/apps_data/flipper_hero`).
+- Швидко вводьте показані послідовності стрілок хрестовини для набору очок; натисніть `Back`, щоб відкрити меню паузи та налаштувань.
+- Увімкніть `New Strgms:` у налаштуваннях, щоб додати стратагеми з warbond і місій, та натисніть `OK` для збереження; дані зберігаються в `/ext/apps/Games/game_flipper_hero.save` і `game_flipper_hero_config.save`.
 
 ## Як отримати
 
-Попередньо встановлено у збірці Unleashed e. Щоб додати до стандартної збірки або збірки c, завантажте пакет Extra із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у збірці Unleashed <span class="ul-build-tag ul-build-e">e</span>. Щоб додати до **стандартної** збірки або збірки <span class="ul-build-tag ul-build-c">c</span>, завантажте пакет Extra із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

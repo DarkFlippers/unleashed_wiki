@@ -17,6 +17,8 @@ original: ["https://github.com/jlaughter/flipper_oregon_trail", "https://github.
 
 Text adventure port of the classic Oregon Trail pioneer survival game.
 
+![Oregon Trail screenshot on Flipper Zero](/pack/screens/oregon_trail.png)
+
 | | |
 |---|---|
 | **Pack** | Extra Pack |
@@ -28,12 +30,20 @@ Text adventure port of the classic Oregon Trail pioneer survival game.
 
 ## How to use
 
-- Open `Apps → Games → Simulation → Oregon Trail`.
-- Use the D-pad and `OK` to pick choices, manage supplies, and survive the pioneer journey; press `Back` to exit.
+<p class="ul-pack-manual-src">Usage notes distilled from the <a href="https://github.com/jlaughter/flipper_oregon_trail" target="_blank" rel="noopener">upstream documentation</a>.</p>
+
+- Open `Apps → Games → Simulation → Oregon Trail` to lead a two-player party 2,000 miles westward.
+- Trail controls: `OK` advances 1 day, hold `OK` fast-advances (1 day/800 ms), `Right` goes hunting (time shots as animals cross), `Left` rests (+0.5 HP, costs food), `Back` exits.
+- Press `Down` for the 3-page Map/Progress/Settings screen to check landmarks and adjust Pace (`Steady`/`Strenuous`/`Grueling`) and Rations (`Filling`/`Meager`/`Bare Bones`).
+- Watch oxen fatigue: 5 consecutive days at `Grueling` pace triggers a mandatory 2-day rest.
 
 ## How to get it
 
-Preinstalled in the Unleashed e build. To add it to a default or c build, download the Extra pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the Unleashed <span class="ul-build-tag ul-build-e">e</span> build. To add it to a **default** or <span class="ul-build-tag ul-build-c">c</span> build, download the Extra pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

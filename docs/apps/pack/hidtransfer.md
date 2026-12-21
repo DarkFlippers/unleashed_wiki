@@ -27,12 +27,20 @@ Get client app in original repo.
 
 ## How to use
 
-- Connect over USB, get the companion client from the original repo (or use `Send Client`), and open `Apps → USB → HID File Transfer`.
-- Choose `Send File` or `Receive File` to transfer files over USB HID, or use `Debug Send` / `Debug Receive` for testing.
+<p class="ul-pack-manual-src">Usage notes distilled from the <a href="https://github.com/Kavakuo/HID-File-Transfer" target="_blank" rel="noopener">upstream documentation</a>.</p>
+
+- Transfers files over USB HID (~260 KB/s via 6 endpoints) without USB mass storage access; requires Windows (PowerShell, low-priv OK) or Linux (root required).
+- Stage 1: Open a text editor on the host, run the BadUSB `HIDMinimalClient` payload (~3 min), save and execute the resulting PowerShell/Bash script, then extract and run the created `.zip`.
+- Stage 2: Open `Apps → USB → HID File Transfer`, pick `Send Client` to push `HIDFullClient.zip`/`HIDFullClient.exe.zip` (~60 KB/s), then run `HIDFullClient` on the PC.
+- Use `Send File` or `Receive File` (or `Debug Send`/`Debug Receive`) to exchange files with the host.
 
 ## How to get it
 
-Preinstalled in the Unleashed e build. To add it to a default or c build, download the Extra pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the Unleashed <span class="ul-build-tag ul-build-e">e</span> build. To add it to a **default** or <span class="ul-build-tag ul-build-c">c</span> build, download the Extra pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

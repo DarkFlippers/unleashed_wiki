@@ -31,13 +31,19 @@ ARM SWD (Single Wire Debug) sonda.
 
 ## Kako koristiti
 
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/g3gg0/flipper-swd_probe" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
 - Spojite Flipper `GND` na ciljnu ploču i pričvrstite dvije ispitne sonde na bilo koja dva pina Flipper GPIO konektora.
-- Otvorite `Apps → GPIO → Programmers → SWD Probe` i dodirujte ispitne točke ploče dok Flipper ne zapisti na valjan SWD odziv.
-- Pročitajte otkriveni SWD raspored pinova i ID registar čipa izravno sa zaslona.
+- Otvorite `Apps → GPIO → Programmers → SWD Probe` i dodirujte ispitne točke ploče dok Flipper ne zapisti i prikaže otkriveni SWD raspored pinova i ID registar čipa.
+- Za automatizaciju postavite `.swd` skripte u `/sd/swd/` pomoću naredbi kao što su `apscan`, `apselect`, `mem_dump`, `mem_write`, `swd_clock_delay` i `block_size` (`4`–`4096`).
 
 ## Kako preuzeti
 
-Predinstalirano u zadanoj Unleashed inačici i e inačici. Za zasebnu instalaciju preuzmite paket Base iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u **zadanoj** Unleashed inačici i <span class="ul-build-tag ul-build-e">e</span> inačici. Za zasebnu instalaciju preuzmite paket Base iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

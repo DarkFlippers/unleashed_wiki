@@ -17,6 +17,8 @@ original: ["https://github.com/kbembedded/Flipper-Zero-Game-Boy-Pokemon-Trading"
 
 Échange de Pokémon entre le Flipper Zero et la Game Boy, compatible avec les jeux non japonais de 1re et 2e génération.
 
+![Capture d'écran de Pokemon Trade Tool sur Flipper Zero](/pack/screens/pokemon.png)
+
 | | |
 |---|---|
 | **Pack** | Pack Extra |
@@ -28,9 +30,12 @@ original: ["https://github.com/kbembedded/Flipper-Zero-Game-Boy-Pokemon-Trading"
 
 ## Utilisation
 
-- Reliez un câble link Game Boy aux broches GPIO configurables du Flipper et assignez `SI`/`SO` dans `Select EXT Pinout`.
-- Ouvrez `Apps → GPIO → Pokemon Trade Tool`, choisissez `Gen I (R/B/Y non-JPN)` ou `Gen II (G/S/C non-JPN)`, puis définissez `Select Types`, `Select Moves` et le genre.
-- Choisissez `Trade PKMN` pour lancer l'échange avec la Game Boy, ou `Reset Connection` si la liaison doit être réinitialisée.
+<p class="ul-pack-manual-src">Instructions résumées depuis la <a href="https://github.com/kbembedded/Flipper-Zero-Game-Boy-Pokemon-Trading" target="_blank" rel="noopener">documentation officielle du dépôt</a>.</p>
+
+- Câblez un câble link Game Boy Color (ou un module GB Link) au GPIO du Flipper et assignez `SI`/`SO` dans `Select EXT Pinout`.
+- Ouvrez `Apps → GPIO → Pokemon Trade Tool` et sélectionnez `Gen I (R/B/Y non-JPN)` ou `Gen II (G/S/C non-JPN)` — n'échangez PAS avec des cartouches japonaises, au risque de corrompre ou d'effacer les sauvegardes.
+- Personnalisez Pokémon, surnom, niveau, attaques, EV/IV, nom/ID du dresseur, types Gen I ou objet tenu, chromatique, genre, Pokérus et forme de Zarbi en Gen II.
+- Lancez `Trade PKMN` (les Pokémon échangés restent en mémoire sur le Flipper pour sortir, les modifier et les renvoyer) ou utilisez `Reset Connection` pour réinitialiser la liaison.
 
 ## Notes du pack
 
@@ -38,7 +43,11 @@ Mises à jour par R4g3D.
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed e. Pour l'ajouter à un build par défaut ou c, téléchargez le pack Extra depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed <span class="ul-build-tag ul-build-e">e</span>. Pour l'ajouter à un build **par défaut** ou <span class="ul-build-tag ul-build-c">c</span>, téléchargez le pack Extra depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

@@ -17,6 +17,8 @@ original: ["https://github.com/Dmitry422/subghz_wardriving", "https://github.com
 
 Collect and autosave subghz signals with GPS (NMEA-UART) module, based on features from Momentum FW (by @WillyJL).
 
+![Sub-GHz WarDriving screenshot on Flipper Zero](/pack/screens/subghz_wardriving.png)
+
 | | |
 |---|---|
 | **Pack** | Base Pack |
@@ -33,7 +35,11 @@ Collect and autosave subghz signals with GPS (NMEA-UART) module, based on featur
 
 ## How to get it
 
-Preinstalled in the default Unleashed build and the e build. To install separately, download the Base pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the **default** Unleashed build and the <span class="ul-build-tag ul-build-e">e</span> build. To install separately, download the Base pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

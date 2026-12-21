@@ -17,6 +17,8 @@ original: ["https://github.com/schaene/Flipper-DVD-Bounce", "https://github.com/
 
 Clásico salvapantallas del logotipo de DVD rebotando en la pantalla del Flipper Zero.
 
+![Captura de pantalla de DVD Bouncer en Flipper Zero](/pack/screens/dvd_bounce.png)
+
 | | |
 |---|---|
 | **Paquete** | Paquete Extra |
@@ -33,7 +35,11 @@ Clásico salvapantallas del logotipo de DVD rebotando en la pantalla del Flipper
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación e de Unleashed. Para añadirla a una compilación estándar o c, descarga el paquete Extra desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación <span class="ul-build-tag ul-build-e">e</span> de Unleashed. Para añadirla a una compilación **estándar** o <span class="ul-build-tag ul-build-c">c</span>, descarga el paquete Extra desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

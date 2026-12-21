@@ -17,6 +17,8 @@ original: ["https://github.com/bolknote/Flipper-Zero-Hangman-Game", "https://git
 
 Löst IFTTT-Webhooks über WLAN mit einem externen, über GPIO angeschlossenen ESP8266-Board aus.
 
+![IFTTT Btn-Screenshot auf dem Flipper Zero](/pack/screens/esp8266_ifttt_virtual_button.png)
+
 | | |
 |---|---|
 | **Pack** | Extra-Pack |
@@ -33,7 +35,11 @@ Löst IFTTT-Webhooks über WLAN mit einem externen, über GPIO angeschlossenen E
 
 ## Bezug & Installation
 
-Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder <span class="ul-build-tag ul-build-c">c</span>-Build hinzuzufügen, das Extra-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

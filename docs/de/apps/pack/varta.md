@@ -30,8 +30,12 @@ Anwendung für die Arbeit mit Varta-M-Schlüsseln und -Lesern.
 
 ## Verwendung
 
-- Öffne `Apps → RFID → Varta` und lies einen Varta-M-Transponder über die Rückseite des Flippers aus oder gib die aufgedruckte Nummer ein, um einen funktionierenden Schlüssel zu rekonstruieren.
-- Wähle `Emulate` für kompatible Gegensprechanlagen, `Info` für Details oder `Save T5577 Dump`, um einen `.rfid`-Dump in `/ext/lfrfid` zu speichern.
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/DarkFlippers/varta" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Öffne `Apps → RFID → Varta` und wähle `Read` mit einem Varta-M-Transponder (`АКД-2020М`) an der Flipper-Rückseite, um ID und versteckte Kopierschutzmarkierung zu prüfen.
+- Das Auslesen meldet `Genuine key`, `Unprotected clone` (einfache EM4100-Kopie, die keine Türen öffnet), `Not a Varta key` oder `Not an EM4100`.
+- Nutze `Add Manually`, um einen vollständigen funktionsfähigen Schlüssel allein aus der aufgedruckten ID-Nummer nachzubauen.
+- Starte `Emulate` zum Öffnen kompatibler Gegensprechanlagen, `Info` zur Feldinspektion oder `Save T5577 Dump` zum Speichern eines `.rfid`-Dumps in `/ext/lfrfid`.
 
 ## Pack-Hinweise
 
@@ -39,7 +43,11 @@ Gegensprechanlagen-Schlüssel des Typs Варта-М (Varta-M) lesen, identifizi
 
 ## Bezug & Installation
 
-Im Standard-Build und im e-Build von Unleashed vorinstalliert. Zur separaten Installation das Base-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im **Standard**-Build und im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Zur separaten Installation das Base-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

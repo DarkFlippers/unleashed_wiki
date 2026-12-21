@@ -17,6 +17,8 @@ original: ["https://github.com/zinongli/T5577_Raw_Writer", "https://github.com/x
 
 Write raw configuration and data blocks directly to T5577 125 kHz RFID tags.
 
+![T5577 Raw Writer screenshot on Flipper Zero](/pack/screens/t5577_writer.png)
+
 | | |
 |---|---|
 | **Pack** | Extra Pack |
@@ -28,12 +30,19 @@ Write raw configuration and data blocks directly to T5577 125 kHz RFID tags.
 
 ## How to use
 
-- Open `Apps → RFID → T5577 Raw Writer` and pick `Config` to set raw T5577 configuration and data blocks, or `Load` a saved preset.
-- Hold a T5577 125 kHz tag to the back of the Flipper Zero and select `Write`, or choose `Save` to keep the block layout.
+<p class="ul-pack-manual-src">Usage notes distilled from the <a href="https://github.com/zinongli/T5577_Raw_Writer" target="_blank" rel="noopener">upstream documentation</a>.</p>
+
+- Open `Apps → RFID → T5577 Raw Writer` and pick `Config` to set modulation, RF clock, block count, and block data, or `Load` a `.t5577` file.
+- Hold a T5577 125 kHz tag against the back of the Flipper and select `Write`, or choose `Save` to store the layout.
+- Note: `.t5577` config is read solely from Block 0 data—editing text labels (`Modulation`, `RF Clock`, `Number of User Blocks`) in the file has no effect.
 
 ## How to get it
 
-Preinstalled in the Unleashed e build. To add it to a default or c build, download the Extra pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the Unleashed <span class="ul-build-tag ul-build-e">e</span> build. To add it to a **default** or <span class="ul-build-tag ul-build-c">c</span> build, download the Extra pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

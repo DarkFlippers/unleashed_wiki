@@ -30,9 +30,12 @@ original: ["https://github.com/DarkFlippers/flipper-dallas-tester", "https://git
 
 ## Как пользоваться
 
-- Откройте `Apps → iButton → Dallas Tester` и выберите `Test` (режим только чтения; ничего не записывает на ключи).
-- Приложите ключ или заготовку Dallas iButton (DS1990A, RW1990, TM1990) к контактам iButton Flipper.
-- Проверьте `FAM` (`01` для DS1990), `CRC ok` и медианное `tPDL` (~100–160 мкс указывает на надёжную заготовку для строгих домофонов).
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/DarkFlippers/flipper-dallas-tester" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
+- Откройте `Apps → iButton → Dallas Tester`, выберите `Test` (измеритель только для чтения; никогда не записывает) и приложите ключ или заготовку DS1990A/RW1990/TM1990 к контактам iButton Flipper.
+- Проверьте `FAM` (`01` для DS1990), `CRC ok`, медианное `tPDL` (`~100–160 µs` — норма; клоны с `80–90 µs` не проходят строгие домофоны вроде Vizit), разброс `lo`-`hi` и джиттер `sdN` (`sd0`–`sd2` — стабильный сигнал).
+- Также отображаются медианная задержка `tPDH` и `n=N` валидных импульсов из 24 сбросов в серии.
+- Одиночная зелёная вспышка светодиода подтверждает обнаружение ключа; сообщение `Bus low / Check contacts` указывает на замыкание или зависание линии 1-Wire.
 
 ## Заметки пака
 
@@ -40,7 +43,11 @@ original: ["https://github.com/DarkFlippers/flipper-dallas-tester", "https://git
 
 ## Как установить
 
-Предустановлено в стандартной сборке Unleashed и сборке e. Для отдельной установки скачайте Base-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в **стандартной** сборке Unleashed и сборке <span class="ul-build-tag ul-build-e">e</span>. Для отдельной установки скачайте Base-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

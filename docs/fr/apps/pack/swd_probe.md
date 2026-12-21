@@ -31,13 +31,19 @@ Sonde ARM SWD (Single Wire Debug).
 
 ## Utilisation
 
-- Reliez le `GND` du Flipper à la carte cible et connectez deux pointes de touche à deux broches quelconques du connecteur GPIO du Flipper.
-- Ouvrez `Apps → GPIO → Programmers → SWD Probe` et touchez les pastilles de test de la cible jusqu'à ce que le Flipper émette un bip sur une réponse SWD valide.
-- Lisez le brochage SWD détecté et le registre d'identifiant de puce directement à l'écran.
+<p class="ul-pack-manual-src">Instructions résumées depuis la <a href="https://github.com/g3gg0/flipper-swd_probe" target="_blank" rel="noopener">documentation officielle du dépôt</a>.</p>
+
+- Reliez le `GND` du Flipper à la carte cible et branchez deux pointes de touche sur deux broches quelconques du connecteur GPIO du Flipper.
+- Ouvrez `Apps → GPIO → Programmers → SWD Probe` et sondez les pastilles de la cible jusqu'à ce que le Flipper émette un bip et affiche le brochage SWD détecté ainsi que le registre d'identifiant de puce.
+- Pour l'automatisation, placez des scripts `.swd` dans `/sd/swd/` utilisant des commandes telles que `apscan`, `apselect`, `mem_dump`, `mem_write`, `swd_clock_delay` et `block_size` (`4`–`4096`).
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed par défaut et le build e. Pour l'installer séparément, téléchargez le pack Base depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed **par défaut** et le build <span class="ul-build-tag ul-build-e">e</span>. Pour l'installer séparément, téléchargez le pack Base depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

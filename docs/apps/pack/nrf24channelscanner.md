@@ -17,6 +17,8 @@ original: ["https://github.com/htotoo/NRF24ChannelScanner", "https://github.com/
 
 Scans 2.4Ghz frequency for usage data.
 
+![Channel Scanner screenshot on Flipper Zero](/pack/screens/nrf24channelscanner.png)
+
 | | |
 |---|---|
 | **Pack** | Extra Pack |
@@ -28,12 +30,20 @@ Scans 2.4Ghz frequency for usage data.
 
 ## How to use
 
-- Connect an nRF24L01+ module to Flipper SPI (`A7` MOSI, `A6` MISO, `B3` SCK, `A4` CS), `B2` (pin 6), and 5V (pin 1) if required.
-- Open `Apps → GPIO → NRF24 → Channel Scanner` to view live 2.4 GHz channel occupancy across the spectrum.
+<p class="ul-pack-manual-src">Usage notes distilled from the <a href="https://github.com/htotoo/NRF24ChannelScanner" target="_blank" rel="noopener">upstream documentation</a>.</p>
+
+- Wire an nRF24L01+ module: `2/A7`→MOSI, `3/A6`→MISO, `4/A4`→CSN, `5/B3`→SCK, `6/B2`→CE, `8/GND`→GND, `9/3V3`→VCC (IRQ unconnected; add a 3.3–10 µF cap across VCC/GND if flaky).
+- Open `Apps → GPIO → NRF24 → Channel Scanner`, short-press `OK` to start/stop a sweep, or long-press `OK` for an infinite scan until stopped.
+- When stopped, press `Left`/`Right` to inspect channel frequencies (short press steps 1, long press steps 10); use `Up`/`Down` to change channel dwell time (suggested `150 us`).
+- Long-press `Back` to exit.
 
 ## How to get it
 
-Preinstalled in the Unleashed e build. To add it to a default or c build, download the Extra pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the Unleashed <span class="ul-build-tag ul-build-e">e</span> build. To add it to a **default** or <span class="ul-build-tag ul-build-c">c</span> build, download the Extra pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

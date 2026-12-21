@@ -17,6 +17,8 @@ original: ["https://github.com/Defensor7/flipperzero-mfp-reader", "https://githu
 
 Lector, volcador y emulador para MIFARE Plus SL3.
 
+![Captura de pantalla de MFP Reader en Flipper Zero](/pack/screens/mfp_reader.png)
+
 | | |
 |---|---|
 | **Paquete** | Paquete Extra |
@@ -28,13 +30,20 @@ Lector, volcador y emulador para MIFARE Plus SL3.
 
 ## Cómo usarla
 
-- Abre `Apps → NFC → MIFARE → MFP Reader` y selecciona `Read card` mientras acercas una tarjeta MIFARE Plus SL3 al Flipper.
-- Consulta `Card Info` o `View dump`, usa `Save` en `/ext/apps_data/mfp_reader` o abre `Saved cards` para `Emulate` o `Delete`.
-- Elige emulación `Writable` o `Read-only (discard)`; los volcados solo de emulación también pueden colocarse en `/ext/mfp_emuonly`.
+<p class="ul-pack-manual-src">Instrucciones resumidas de la <a href="https://github.com/Defensor7/flipperzero-mfp-reader" target="_blank" rel="noopener">documentación original</a>.</p>
+
+- Abre `Apps → NFC → MIFARE → MFP Reader`, selecciona `Read card` y apoya una tarjeta MIFARE Plus SL3 en la parte trasera del Flipper para ver `Card Info` (UID, SAK, ATQA, ATS, BCC).
+- Pulsa `Right` (`Dump`) para ejecutar un ataque de diccionario con las claves integradas más archivos `.dic` extra en la SD; una cuadrícula en vivo marca los sectores con `KeyA` y `KeyB` recuperadas.
+- Inspecciona bloques en `View dump`, guarda volcados `.mfp` versionados en `/ext/apps_data/mfp_reader` o abre `Saved cards` para `Emulate` o `Delete`.
+- Elige `Writable` (conserva escrituras del lector) o `Read-only (discard)` para emulación SL3 completa; los volcados solo de emulación también pueden colocarse en `/ext/mfp_emuonly`.
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación e de Unleashed. Para añadirla a una compilación estándar o c, descarga el paquete Extra desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación <span class="ul-build-tag ul-build-e">e</span> de Unleashed. Para añadirla a una compilación **estándar** o <span class="ul-build-tag ul-build-c">c</span>, descarga el paquete Extra desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

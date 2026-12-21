@@ -17,6 +17,8 @@ original: ["https://github.com/barismert98/flipper-morse-trainer", "https://gith
 
 Изучение азбуки Морзе с нуля по уровням возрастающей сложности.
 
+![Скриншот Morse Trainer на Flipper Zero](/pack/screens/morse_trainer.png)
+
 | | |
 |---|---|
 | **Пак** | Extra-пак |
@@ -29,12 +31,20 @@ original: ["https://github.com/barismert98/flipper-morse-trainer", "https://gith
 
 ## Как пользоваться
 
-- Откройте `Apps → Games → Puzzle → Morse Trainer` и выберите `Encoding`, `Decoding`, `Mixed` или `Practice` для обучения по уровням.
-- Отслеживайте `Progress` или откройте `Settings`, чтобы переключить `Sound`, `Vibration`, `Letter gaps`, `Visuals` и `LED`; данные сохраняются в `/ext/apps_data/morse_trainer`.
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/barismert98/flipper-morse-trainer" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
+- Откройте `Apps → Games → Puzzle → Morse Trainer` и выберите `Encoding`, `Decoding`, `Mixed` или `Practice` (каждый режим хранит отдельный прогресс уровней).
+- В `Encoding` коротко нажимайте `OK` для точки и удерживайте `OK` для тире (следите за шкалой), сделайте паузу для фиксации, нажмите `Left` для очистки или `Up` для подсказки.
+- В `Decoding` выбирайте вариант кнопками `Left`/`Right`, подтверждайте `OK`, повторяйте звук через `Up` или нажмите `Down`, чтобы убрать два неверных варианта (2 подсказки на уровень); дважды `Back` — выход из уровня.
+- Пропущенные буквы выпадают чаще; открывайте `Progress` для звёзд и серий или `Settings` для переключения `Sound`, `Vibration`, `Letter gaps` (Фарнсворт), `Visuals` и `LED` (сохраняется в `/ext/apps_data/morse_trainer`).
 
 ## Как установить
 
-Предустановлено в сборке Unleashed e. Чтобы добавить в стандартную сборку или сборку c, скачайте Extra-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в сборке Unleashed <span class="ul-build-tag ul-build-e">e</span>. Чтобы добавить в **стандартную** сборку или сборку <span class="ul-build-tag ul-build-c">c</span>, скачайте Extra-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

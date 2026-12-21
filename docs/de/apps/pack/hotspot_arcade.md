@@ -17,6 +17,8 @@ original: ["https://github.com/tarikbc/hotspot-arcade", "https://github.com/xMas
 
 Startet einen Offline-Mehrspieler-Spiele-Hotspot auf einem ESP32-WLAN-Board (offizielles S2-Dev-Board, WROOM oder C5).
 
+![Hotspot Arcade-Screenshot auf dem Flipper Zero](/pack/screens/hotspot_arcade.png)
+
 | | |
 |---|---|
 | **Pack** | Extra-Pack |
@@ -29,13 +31,19 @@ Startet einen Offline-Mehrspieler-Spiele-Hotspot auf einem ESP32-WLAN-Board (off
 
 ## Verwendung
 
-- Verbinde ein unterstütztes ESP32-Board (Official Dev Board, WROOM oder C5) über UART (`TX` 13 / `RX` 14) und 5V (Pin 1).
-- Öffne `Apps → GPIO → ESP32 → Hotspot Arcade`, wähle dein Board-Modell und starte den Offline-Multiplayer-Spiele-Hotspot.
-- Starte Partyspiele wie `Trivia`, `Would You Rather`, `Word Scramble`, `Spectrum`, `Kiss Marry Kill` und `Secrets`.
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/tarikbc/hotspot-arcade" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Verbinde ein unterstütztes ESP32-Board (offizielles WiFi Dev Board `ESP32-S2`, `ESP32 WROOM` oder `ESP32-C5`) mit UART (`TX` 13 / `RX` 14) und `5V` (Pin 1).
+- Öffne `Apps → GPIO → ESP32 → Hotspot Arcade`, wähle dein Board-Modell und starte den offenen WLAN-AP; Smartphones in der Nähe treten per Captive Portal im Browser ohne Internet oder App-Installation bei.
+- Der Flipper steuert Lobby/Punktetafel, während der ESP32 20 Smartphone-Spiele hostet (`Trivia` aus SD-Paketen, `Would You Rather`, `Word Scramble`, `Spectrum`, `Kiss Marry Kill`, `Secrets`) inklusive Emoji-Avataren und Reaktionen.
 
 ## Bezug & Installation
 
-Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder <span class="ul-build-tag ul-build-c">c</span>-Build hinzuzufügen, das Extra-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

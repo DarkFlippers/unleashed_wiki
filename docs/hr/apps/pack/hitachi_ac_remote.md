@@ -17,6 +17,8 @@ original: ["https://github.com/dogtopus/flipperzero-hitachi-ac-remote", "https:/
 
 Infracrveni daljinski upravljač za klima-uređaje Hitachi.
 
+![Snimka zaslona aplikacije Hitachi na Flipper Zero](/pack/screens/hitachi_ac_remote.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Extra |
@@ -29,13 +31,19 @@ Infracrveni daljinski upravljač za klima-uređaje Hitachi.
 
 ## Kako koristiti
 
-- Otvorite `Apps → Infrared → ACs → Hitachi` i usmjerite IR LED Flippera prema klima-uređaju Hitachi.
-- Koristite D-pad i `OK` za slanje naredbi ili podesite `Side`, `Timer step`, `Allow auto` i `Reset settings`.
-- Postavke se spremaju u `/ext/apps_data/hitachi_ac_remote/settings.txt`.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/dogtopus/flipperzero-hitachi-ac-remote" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Otvorite `Apps → Infrared → ACs → Hitachi` i usmjerite IR LED Flippera prema Hitachi klima-uređaju koji koristi protokol serije `PC-LHxx` (serija `PC-LH3` i varijante `PC-LH6Q`).
+- Koristite D-pad i `OK` za slanje naredbi ili konfigurirajte `Side`, `Timer step`, `Allow auto` i `Reset settings`.
+- Postavke se automatski spremaju u `/ext/apps_data/hitachi_ac_remote/settings.txt`.
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

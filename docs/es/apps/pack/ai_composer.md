@@ -17,6 +17,8 @@ original: ["https://github.com/TheProductAgency/flipper-ai-composer", "https://g
 
 Una diminuta red neuronal que compone melodías nuevas directamente en el Flipper.
 
+![Captura de pantalla de AI Composer en Flipper Zero](/pack/screens/ai_composer.png)
+
 | | |
 |---|---|
 | **Paquete** | Paquete Extra |
@@ -28,9 +30,12 @@ Una diminuta red neuronal que compone melodías nuevas directamente en el Flippe
 
 ## Cómo usarla
 
-- Abre `Apps → Media → AI Composer` para generar nuevas melodías en el dispositivo con la red neuronal.
-- Selecciona o mezcla entre los ocho estilos integrados y observa las notas reproducirse en el piano roll en directo.
-- Guarda las melodías generadas como archivos `.fmf` en `/ext/apps_data/ai_composer`.
+<p class="ul-pack-manual-src">Instrucciones resumidas de la <a href="https://github.com/TheProductAgency/flipper-ai-composer" target="_blank" rel="noopener">documentación original</a>.</p>
+
+- Abre `Apps → Media → AI Composer` para generar melodías originales de 8 compases en el propio Flipper usando el altavoz, el LED y la pantalla (sin hardware externo).
+- Elige o mezcla por porcentaje dos de los 8 estilos (`Chiptune`, `Blues`, `Classical`, `Folk`, `Game`, `Phonk`, `Hip-Hop`, `Jazz`), además de 5 niveles de creatividad, tonalidad fija/aleatoria y volumen.
+- Observa cómo se componen las notas en el piano roll de 128 píxeles (1 px por semicorchea) y reprodúcelas con cursor móvil y parpadeo LED en cada compás.
+- Guarda las melodías como archivos `.fmf` en `/ext/apps_data/ai_composer` para reproducirlas en el Music Player integrado.
 
 ## Notas del paquete
 
@@ -38,7 +43,11 @@ Una diminuta red neuronal que compone melodías nuevas en el dispositivo: ocho e
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación e de Unleashed. Para añadirla a una compilación estándar o c, descarga el paquete Extra desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación <span class="ul-build-tag ul-build-e">e</span> de Unleashed. Para añadirla a una compilación **estándar** o <span class="ul-build-tag ul-build-c">c</span>, descarga el paquete Extra desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

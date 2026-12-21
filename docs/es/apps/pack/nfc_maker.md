@@ -17,6 +17,8 @@ original: ["https://github.com/Next-Flip/Momentum-Apps/tree/dev/nfc_maker", "htt
 
 Crea archivos NFC para direcciones MAC Bluetooth, contactos, enlaces, correos electrónicos, teléfonos, texto y redes Wi-Fi.
 
+![Captura de pantalla de NFC Maker en Flipper Zero](/pack/screens/nfc_maker.png)
+
 | | |
 |---|---|
 | **Paquete** | Paquete Base |
@@ -28,9 +30,12 @@ Crea archivos NFC para direcciones MAC Bluetooth, contactos, enlaces, correos el
 
 ## Cómo usarla
 
-- Abre `Apps → NFC → NFC Maker` y elige una plantilla (`HTTPS Link`, `Plain URL`, `WiFi Login`, `Contact Vcard`, `Bluetooth MAC`, `Text Note`, etc.).
-- Rellena los campos (eligiendo `Open`, `WPA 2 Personal` o `WPA 2 Enterprise` para Wi-Fi) y guarda el archivo `.nfc` en `/ext/nfc`.
-- Emula o escribe el archivo `.nfc` generado con la aplicación NFC del Flipper.
+<p class="ul-pack-manual-src">Instrucciones resumidas de la <a href="https://github.com/Next-Flip/Momentum-Apps/tree/dev/nfc_maker" target="_blank" rel="noopener">documentación original</a>.</p>
+
+- Abre `Apps → NFC → NFC Maker` y elige una plantilla NDEF (`HTTPS Link`, `Plain URL`, `WiFi Login`, `Contact Vcard`, `Bluetooth MAC`, `Mail Address`, `Text Note` o `Empty`).
+- Elige el tipo de etiqueta objetivo: `NTAG 203/213/215/216`, `NTAG I2C 1K/2K`, `MIFARE Classic 0.3K/1K/4K` o `SLIX`/`SLIX-S`/`SLIX-L`/`SLIX2`.
+- Rellena los campos (`Open`, `WPA 2 Personal` o `WPA 2 Enterprise` para Wi-Fi) y guarda el archivo `.nfc` generado en `/ext/nfc`.
+- Emula o escribe el archivo guardado desde `NFC → Saved`; ten en cuenta que iOS/iPhone no admite algunos tipos NDEF como `Contact Vcard` y `WiFi Login`.
 
 ## Notas del paquete
 
@@ -38,7 +43,11 @@ crea etiquetas con URLs, Wi-Fi y otros datos.
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación estándar de Unleashed y en la compilación e. Para instalarla por separado, descarga el paquete Base desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación **estándar** de Unleashed y en la compilación <span class="ul-build-tag ul-build-e">e</span>. Para instalarla por separado, descarga el paquete Base desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

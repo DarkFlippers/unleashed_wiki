@@ -17,6 +17,8 @@ original: ["https://github.com/hypery11/flipper-tesla-fsd", "https://github.com/
 
 Набор инструментов CAN-шины для Tesla — обход региональных ограничений FSD, отключение предупреждений (nag killer), панель BMS и многое другое. Требуется CAN-модуль.
 
+![Скриншот Tesla Mod на Flipper Zero](/pack/screens/tesla_mod.png)
+
 | | |
 |---|---|
 | **Пак** | Extra-пак |
@@ -28,13 +30,20 @@ original: ["https://github.com/hypery11/flipper-tesla-fsd", "https://github.com/
 
 ## Как пользоваться
 
-- Подключите плату расширения CAN к GPIO Flipper (`A4`, `A6`, `A7`, `B3`) и подсоедините её к шине CAN автомобиля.
-- Откройте `Apps → GPIO → Tesla Mod`, выберите `HW3` или `HW4 (FSD V14)` и используйте панель BMS или переключатели автомобиля (`Hazard Lights`, `Auto Wipers Off` и др.).
-- Захваты (`.bin`, `.json`) сохраняются в `/ext/apps_data/tesla_mod/captures`.
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/hypery11/flipper-tesla-fsd" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
+- Подключите CAN-модуль к GPIO Flipper (`A4`, `A6`, `A7`, `B3`) и подсоедините его к CAN-шине автомобиля Tesla (Model 3/Y/S/X).
+- Откройте `Apps → GPIO → Tesla Mod` и выберите `HW3`, `HW4 (FSD V14)` или Legacy (`HW1`/`HW2`), либо используйте автоопределение оборудования по `0x398`.
+- Пользуйтесь панелью BMS в реальном времени, диагностикой, отключением напоминаний руля, переключателями автомобиля (`Hazard Lights`, `Auto Wipers Off`) или `TLSSC Restore` (`0x331`).
+- Примечание: функции FSD требуют активной лицензии Tesla FSD (остальные инструменты — нет), а модификации по CAN несут риск бана по VIN; захваты сохраняются в `/ext/apps_data/tesla_mod/captures`.
 
 ## Как установить
 
-Предустановлено в сборке Unleashed e. Чтобы добавить в стандартную сборку или сборку c, скачайте Extra-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в сборке Unleashed <span class="ul-build-tag ul-build-e">e</span>. Чтобы добавить в **стандартную** сборку или сборку <span class="ul-build-tag ul-build-c">c</span>, скачайте Extra-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

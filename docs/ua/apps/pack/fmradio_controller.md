@@ -17,6 +17,8 @@ original: ["https://coolshrimp/flipperzero-firmware-wPlugins/", "https://github.
 
 Налаштування та керування зовнішнім I2C FM-радіоприймачем TEA5767 із Flipper Zero.
 
+![Скриншот [TEA5767] FM Radio на Flipper Zero](/pack/screens/fmradio_controller.png)
+
 | | |
 |---|---|
 | **Пакет** | Extra Pack |
@@ -34,7 +36,11 @@ original: ["https://coolshrimp/flipperzero-firmware-wPlugins/", "https://github.
 
 ## Як отримати
 
-Попередньо встановлено у збірці Unleashed e. Щоб додати до стандартної збірки або збірки c, завантажте пакет Extra із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у збірці Unleashed <span class="ul-build-tag ul-build-e">e</span>. Щоб додати до **стандартної** збірки або збірки <span class="ul-build-tag ul-build-c">c</span>, завантажте пакет Extra із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

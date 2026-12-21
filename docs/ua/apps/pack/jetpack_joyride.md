@@ -17,6 +17,8 @@ original: ["https://github.com/timstrasser", "https://github.com/xMasterX/all-th
 
 Нескінченний раннер із боковою прокруткою у стилі Jetpack Joyride: уникайте перешкод і збирайте монети.
 
+![Скриншот Jetpack Joyride на Flipper Zero](/pack/screens/jetpack_joyride.png)
+
 | | |
 |---|---|
 | **Пакет** | Base Pack |
@@ -33,7 +35,11 @@ original: ["https://github.com/timstrasser", "https://github.com/xMasterX/all-th
 
 ## Як отримати
 
-Попередньо встановлено у стандартній збірці Unleashed та збірці e. Для окремого встановлення завантажте пакет Base із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у **стандартній** збірці Unleashed та збірці <span class="ul-build-tag ul-build-e">e</span>. Для окремого встановлення завантажте пакет Base із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

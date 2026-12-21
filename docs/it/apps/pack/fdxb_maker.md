@@ -17,6 +17,8 @@ original: ["https://github.com/snowsign/fdxb-maker", "https://github.com/xMaster
 
 Creatore di file in formato FDX-B per microchip veterinari.
 
+![Screenshot di FDX-B Maker su Flipper Zero](/pack/screens/fdxb_maker.png)
+
 | | |
 |---|---|
 | **Pacchetto** | Pacchetto Extra |
@@ -28,12 +30,20 @@ Creatore di file in formato FDX-B per microchip veterinari.
 
 ## Come usarla
 
-- Apri `Apps → RFID → FDX-B Maker` e scegli `New` per creare un file microchip animale o `Edit` per caricare un file `.rfid` esistente.
-- Configura `Animal bit`, `Retagging`, `RUDI bit`, `Data block`, `Visual start digit` e `Set user info`, poi procedi con `Next` per salvare in `/ext/lfrfid`.
+<p class="ul-pack-manual-src">Note d'uso riassunte dalla <a href="https://github.com/snowsign/fdxb-maker" target="_blank" rel="noopener">documentazione originale</a>.</p>
+
+- Apri `Apps → RFID → FDX-B Maker` e scegli `New` o `Edit` per creare o modificare file `.rfid` FDX-B conformi ISO in `/ext/lfrfid` (pronti per la scrittura su chip `T5577` o `EM4305`).
+- Imposta `Country Code` (`0`–`999` ISO 3166; `900`–`998` produttore, `999` test; `1000`–`1023` non standard) e `National Identification Code` a 12 cifre (`0`–`274877906943`).
+- Configura `Animal bit`, `Retagging` (`0`–`7`), `User info` (`0`–`31`), `Visual start digit` (`0`–`7`) e `RUDI bit` (lascia `No` per FDX-B standard).
+- Usa `Data block` da 3 byte per byte personalizzati, `Off`, oppure la modalità `Temp` per codificare temperature da `74°F` a `125°F`.
 
 ## Come ottenerla
 
-Preinstallata nella build e di Unleashed. Per aggiungerla a una build predefinita o c, scarica il pacchetto Extra dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build <span class="ul-build-tag ul-build-e">e</span> di Unleashed. Per aggiungerla a una build **predefinita** o <span class="ul-build-tag ul-build-c">c</span>, scarica il pacchetto Extra dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

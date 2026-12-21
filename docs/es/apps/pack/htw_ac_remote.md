@@ -17,6 +17,8 @@ original: ["https://github.com/sokogen/flipperzero-htw-ac-remote", "https://gith
 
 Mando a distancia IR para aires acondicionados HTW.
 
+![Captura de pantalla de HTW en Flipper Zero](/pack/screens/htw_ac_remote.png)
+
 | | |
 |---|---|
 | **Paquete** | Paquete Extra |
@@ -29,13 +31,20 @@ Mando a distancia IR para aires acondicionados HTW.
 
 ## Cómo usarla
 
-- Abre `Apps → Infrared → ACs → HTW` y apunta el LED IR del Flipper a un aire acondicionado HTW.
-- Usa la cruceta y `OK` para ajustar los parámetros y transmitir comandos IR.
-- El estado del mando se guarda automáticamente en `/ext/apps_data/htw_ac_remote/state.txt`.
+<p class="ul-pack-manual-src">Instrucciones resumidas de la <a href="https://github.com/sokogen/flipperzero-htw-ac-remote" target="_blank" rel="noopener">documentación original</a>.</p>
+
+- Abre `Apps → Infrared → ACs → HTW` (diseño vertical) y apunta el LED IR del Flipper a un aire acondicionado HTW.
+- Navega filas con `Up`/`Down`, botones dentro de una fila con `Left`/`Right`, `OK` para activar/seleccionar y `Back` para volver o salir.
+- Ajusta `Mode` (`Off`/`Cool`/`Auto`/`Dry`/`Heat`/`Fan`), `Fan` (`Auto`/`Low`/`Med`/`High`), temperatura (`17–30°C` con `-`/`+`) y opciones (`Swing`, `Turbo`, `Fresh`, `LED`, `Clean`).
+- Usa `Timer` (`Left`/`Right` para `0.5h`–`24h`, `OK` para enviar) para encendido/apagado automático, y activa `Save state` en `Setup` para guardarlo en `/ext/apps_data/htw_ac_remote/state.txt`.
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación e de Unleashed. Para añadirla a una compilación estándar o c, descarga el paquete Extra desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación <span class="ul-build-tag ul-build-e">e</span> de Unleashed. Para añadirla a una compilación **estándar** o <span class="ul-build-tag ul-build-c">c</span>, descarga el paquete Extra desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

@@ -17,6 +17,8 @@ original: ["https://github.com/tarikbc/hotspot-arcade", "https://github.com/xMas
 
 Host an offline multiplayer game hotspot on an ESP32 WiFi board (official S2 dev board, WROOM, or C5).
 
+![Hotspot Arcade screenshot on Flipper Zero](/pack/screens/hotspot_arcade.png)
+
 | | |
 |---|---|
 | **Pack** | Extra Pack |
@@ -29,13 +31,19 @@ Host an offline multiplayer game hotspot on an ESP32 WiFi board (official S2 dev
 
 ## How to use
 
-- Attach a supported ESP32 board (Official Dev Board, WROOM, or C5) over UART (`TX` 13 / `RX` 14) and 5V (pin 1).
-- Open `Apps → GPIO → ESP32 → Hotspot Arcade`, pick your board model, and start the offline multiplayer game hotspot.
-- Launch party games including `Trivia`, `Would You Rather`, `Word Scramble`, `Spectrum`, `Kiss Marry Kill`, and `Secrets`.
+<p class="ul-pack-manual-src">Usage notes distilled from the <a href="https://github.com/tarikbc/hotspot-arcade" target="_blank" rel="noopener">upstream documentation</a>.</p>
+
+- Attach a supported ESP32 board (Official WiFi Dev Board `ESP32-S2`, `ESP32 WROOM`, or `ESP32-C5`) to UART (`TX` 13 / `RX` 14) and `5V` (pin 1).
+- Open `Apps → GPIO → ESP32 → Hotspot Arcade`, pick your board model, and start the open Wi-Fi AP; nearby phones join via captive portal in their browser with no internet or app install.
+- Flipper runs lobby/scoreboard while ESP32 hosts 20 phone-driven games (`Trivia` from SD packs, `Would You Rather`, `Word Scramble`, `Spectrum`, `Kiss Marry Kill`, `Secrets`) with emoji avatars and reactions.
 
 ## How to get it
 
-Preinstalled in the Unleashed e build. To add it to a default or c build, download the Extra pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the Unleashed <span class="ul-build-tag ul-build-e">e</span> build. To add it to a **default** or <span class="ul-build-tag ul-build-c">c</span> build, download the Extra pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

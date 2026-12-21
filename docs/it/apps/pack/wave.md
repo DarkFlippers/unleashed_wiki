@@ -17,6 +17,8 @@ original: ["https://github.com/Sladkisnovraper/Wave-game-for-Flipper-Zero", "htt
 
 Gioco in cui controlli un'onda evitando gli ostacoli.
 
+![Screenshot di Wave su Flipper Zero](/pack/screens/wave.png)
+
 | | |
 |---|---|
 | **Pacchetto** | Pacchetto Extra |
@@ -29,13 +31,19 @@ Gioco in cui controlli un'onda evitando gli ostacoli.
 
 ## Come usarla
 
-- Apri `Apps → Games → Arcade → Wave` e scegli la difficoltà Easy, Medium o Hard.
-- Guida l'onda attraverso gli ostacoli per migliorare il tuo record.
-- I record per ciascuna difficoltà e le impostazioni della lingua vengono salvati in `/ext/wave_game`.
+<p class="ul-pack-manual-src">Note d'uso riassunte dalla <a href="https://github.com/Sladkisnovraper/Wave-game-for-Flipper-Zero" target="_blank" rel="noopener">documentazione originale</a>.</p>
+
+- Apri `Apps → Games → Arcade → Wave` e scegli difficoltà Easy, Medium o Hard (tieni premuto `Up` nel menu principale per cambiare lingua).
+- Tieni premuto `OK` o `Up` per volare verso l'alto e rilascia per scendere schivando gli ostacoli.
+- Premi `Back` in partita per mettere in pausa, `OK` per ricominciare e `Back` nel menu per uscire; punteggi e impostazioni si salvano in `/ext/wave_game`.
 
 ## Come ottenerla
 
-Preinstallata nella build e di Unleashed. Per aggiungerla a una build predefinita o c, scarica il pacchetto Extra dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build <span class="ul-build-tag ul-build-e">e</span> di Unleashed. Per aggiungerla a una build **predefinita** o <span class="ul-build-tag ul-build-c">c</span>, scarica il pacchetto Extra dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

@@ -17,6 +17,8 @@ original: ["https://github.com/nostrumuva/secret_toggle.git", "https://github.co
 
 Un gioco puzzle basato sull'inversione dei quadrati.
 
+![Screenshot di Secret Toggle su Flipper Zero](/pack/screens/secret_toggle.png)
+
 | | |
 |---|---|
 | **Pacchetto** | Pacchetto Extra |
@@ -27,13 +29,19 @@ Un gioco puzzle basato sull'inversione dei quadrati.
 
 ## Come usarla
 
-- Apri `Apps → Games → Secret Toggle` per avviare il puzzle di commutazione dei quadrati.
-- Spostati sulla griglia con il D-pad e premi `OK` per commutare i quadrati.
-- Premi `Back` per uscire.
+<p class="ul-pack-manual-src">Note d'uso riassunte dalla <a href="https://github.com/nostrumuva/secret_toggle.git" target="_blank" rel="noopener">documentazione originale</a>.</p>
+
+- Apri `Apps → Games → Secret Toggle` per avviare il puzzle a 10 livelli con caselle da commutare.
+- Muoviti sulla griglia con il D-pad e premi `OK` per invertire una casella (alcune caselle sono collegate tra loro).
+- Rendi chiare tutte le caselle per superare ogni livello e completa il livello 10 per vincere; premi `Back` per uscire.
 
 ## Come ottenerla
 
-Preinstallata nella build e di Unleashed. Per aggiungerla a una build predefinita o c, scarica il pacchetto Extra dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build <span class="ul-build-tag ul-build-e">e</span> di Unleashed. Per aggiungerla a una build **predefinita** o <span class="ul-build-tag ul-build-c">c</span>, scarica il pacchetto Extra dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

@@ -28,13 +28,21 @@ original: ["https://github.com/yo3gnd/morse-flipper/", "https://github.com/xMast
 
 ## Як користуватися
 
+<p class="ul-pack-manual-src">Коротку інструкцію складено за <a href="https://github.com/yo3gnd/morse-flipper" target="_blank" rel="noopener">оригінальною документацією</a>.</p>
+
 - Відкрийте `Apps → Tools → Morse Flipper` і виберіть `Training` (`Listening`, `Straight key trainer`, `ICR`, `RX Callsigns`), `Free Practice`, `Flipper Radio` або `Ham Keyer`.
-- Стежте за прогресом у `Progress`, переглядайте `Help` або додавайте власні набори в `/ext/apps_data/morse_flipper/flipper-cw-custom-characters.txt`.
-- Виберіть налаштовуваний пін GPIO у `Settings` під час підключення зовнішнього телеграфного ключа.
+- Тренуйтеся за уроками LCWO/Koch, адаптивним ICR, позивними 20 країн або Passive Listening (CW + фонетичний алфавіт НАТО через динамік, `P2/A7` або FM TX).
+- Додавайте власні набори символів у `/ext/apps_data/morse_flipper/flipper-cw-custom-characters.txt` і переглядайте результати та серії у `Progress`.
+- Використовуйте `Flipper Radio` для передачі Морзе між двома Flipper через Sub-GHz або 700 Гц CWFM, чутний на звичайних FM-раціях.
+- Налаштуйте піни GPIO у `Settings` для підключення зовнішнього прямого ключа, маніпулятора, керування трансивером чи PTT та перегляньте вбудовану довідку `Help` щодо схем і навчання.
 
 ## Як отримати
 
-Попередньо встановлено у збірці Unleashed e. Щоб додати до стандартної збірки або збірки c, завантажте пакет Extra із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у збірці Unleashed <span class="ul-build-tag ul-build-e">e</span>. Щоб додати до **стандартної** збірки або збірки <span class="ul-build-tag ul-build-c">c</span>, завантажте пакет Extra із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

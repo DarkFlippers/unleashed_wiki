@@ -17,6 +17,8 @@ original: ["https://github.com/apfxtech/FlipperCatacombs", "https://github.com/x
 
 Ego-3D-Dungeon-Crawler, portiert vom Arduboy: erkunde Katakomben und kämpfe gegen Monster.
 
+![Catacombs Of The Damned!-Screenshot auf dem Flipper Zero](/pack/screens/catacombs.png)
+
 | | |
 |---|---|
 | **Pack** | Extra-Pack |
@@ -29,12 +31,20 @@ Ego-3D-Dungeon-Crawler, portiert vom Arduboy: erkunde Katakomben und kämpfe geg
 
 ## Verwendung
 
-- Öffne `Apps → Games → Arcade → Catacombs Of The Damned!`.
-- Erkunde den 3D-Dungeon mit dem Steuerkreuz, bekämpfe Monster mit `OK` und beende mit `Back`; der Fortschritt wird in `/ext/apps_data/catacombs/eeprom.bin` gespeichert.
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/apfxtech/FlipperCatacombs" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Öffne `Apps → Games → Arcade → Catacombs Of The Damned!` und nutze das native Menü für Titelbildschirm, Highscore sowie Ton-/Beleuchtungs-Umschalter.
+- Steige 10 prozedural generierte 3D-Dungeon-Ebenen hinab (bis zu 24 Monster und 8 Schätze – Tränke, Gold, Truhen, Kronen, Schriftrollen – pro Ebene), um den Ausgang auf Ebene 10 zu erreichen.
+- Verwalte `100` Leben und `100` Mana: Feuerbälle kosten `20` Mana (`10` Schaden), Mana regeneriert sich langsam und füllt sich beim Abstieg auf, während Leben über Ebenen hinweg erhalten bleibt.
+- Bewege dich mit dem Steuerkreuz, wirke Feuerbälle/interagiere mit `OK` und öffne Menü/Beenden mit `Back`; der Fortschritt speichert in `/ext/apps_data/catacombs/eeprom.bin`.
 
 ## Bezug & Installation
 
-Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder <span class="ul-build-tag ul-build-c">c</span>-Build hinzuzufügen, das Extra-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

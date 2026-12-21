@@ -17,6 +17,8 @@ original: ["https://seader.ericbetts.dev", "https://github.com/xMasterX/all-the-
 
 `Взаємодія з модулем SAM із Flipper Zero через UART`.
 
+![Скриншот Seader на Flipper Zero](/pack/screens/seader.png)
+
 | | |
 |---|---|
 | **Пакет** | Extra Pack |
@@ -34,7 +36,11 @@ original: ["https://seader.ericbetts.dev", "https://github.com/xMasterX/all-the-
 
 ## Як отримати
 
-Попередньо встановлено у збірці Unleashed e. Щоб додати до стандартної збірки або збірки c, завантажте пакет Extra із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у збірці Unleashed <span class="ul-build-tag ul-build-e">e</span>. Щоб додати до **стандартної** збірки або збірки <span class="ul-build-tag ul-build-c">c</span>, завантажте пакет Extra із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

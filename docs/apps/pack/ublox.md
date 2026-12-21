@@ -17,6 +17,8 @@ original: ["https://github.com/liamhays/ublox", "https://github.com/xMasterX/all
 
 App to display and log data from u-blox GPS modules over I2C.
 
+![u-blox GPS screenshot on Flipper Zero](/pack/screens/ublox.png)
+
 | | |
 |---|---|
 | **Pack** | Extra Pack |
@@ -28,13 +30,20 @@ App to display and log data from u-blox GPS modules over I2C.
 
 ## How to use
 
-- Open `Apps → GPIO → GPS → u-blox GPS` and check `Wiring` to connect a u-blox GPS module to I2C (`C0` SCL / `C1` SDA).
-- Select `Data Display` for live telemetry, `Sync Time to GPS` to update Flipper's clock, or tune `Refresh Rate`, `Display Mode`, `Platform Model`, and `Odo Mode`.
-- Logged GPS tracks are saved in `.kml` format.
+<p class="ul-pack-manual-src">Usage notes distilled from the <a href="https://github.com/liamhays/ublox" target="_blank" rel="noopener">upstream documentation</a>.</p>
+
+- Wire a UBX v15+ u-blox GPS (e.g., SAM-M8Q, NEO-M9N, MAX-M10S) over I2C: `3V3` (Red), `GND` (Black), `C1` `SDA` (Blue), and `C0` `SCL` (Yellow).
+- Open `Apps → GPIO → GPS → u-blox GPS` and select `Data Display` for live telemetry (`Handheld` full readout or large-font `Car` view, using Flipper metric/imperial units).
+- Press `Right` on the data screen to toggle `.kml` track logging, or use `Sync Time to GPS` from the menu to set the Flipper clock.
+- Tune `Refresh Rate`, `Display Mode`, `Platform Model`, and `Odo Mode` in-app (check `Wiring` anytime for pinouts).
 
 ## How to get it
 
-Preinstalled in the Unleashed e build. To add it to a default or c build, download the Extra pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the Unleashed <span class="ul-build-tag ul-build-e">e</span> build. To add it to a **default** or <span class="ul-build-tag ul-build-c">c</span> build, download the Extra pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

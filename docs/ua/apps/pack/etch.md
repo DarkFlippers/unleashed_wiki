@@ -17,6 +17,8 @@ original: ["https://github.com/SimplyMinimal/FlipperZero-Etch-A-Sketch", "https:
 
 Перетворює Flipper Zero на класичну іграшку для малювання Etch A Sketch.
 
+![Скриншот Etch A Sketch на Flipper Zero](/pack/screens/etch.png)
+
 | | |
 |---|---|
 | **Пакет** | Extra Pack |
@@ -29,12 +31,19 @@ original: ["https://github.com/SimplyMinimal/FlipperZero-Etch-A-Sketch", "https:
 
 ## Як користуватися
 
-- Відкрийте `Apps → Games → Arcade → Etch A Sketch`.
-- Малюйте безперервні лінії на екрані хрестовиною, натискайте `OK` для дій і `Back` для виходу.
+<p class="ul-pack-manual-src">Коротку інструкцію складено за <a href="https://github.com/SimplyMinimal/FlipperZero-Etch-A-Sketch" target="_blank" rel="noopener">оригінальною документацією</a>.</p>
+
+- Відкрийте `Apps → Games → Arcade → Etch A Sketch`, щоб малювати безперервні однолінійні ескізи тонким пером.
+- Утримуйте хрестовину для безперервного малювання, використовуйте `OK` для дій та натисніть `Back` для виходу.
+- Світлодіод Flipper світиться червоним в активному режимі малювання разом із вібро- та звуковим відгуком.
 
 ## Як отримати
 
-Попередньо встановлено у збірці Unleashed e. Щоб додати до стандартної збірки або збірки c, завантажте пакет Extra із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у збірці Unleashed <span class="ul-build-tag ul-build-e">e</span>. Щоб додати до **стандартної** збірки або збірки <span class="ul-build-tag ul-build-c">c</span>, завантажте пакет Extra із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

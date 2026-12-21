@@ -17,6 +17,8 @@ original: ["https://github.com/SimplyMinimal/FlipperZero-SimonSays", "https://gi
 
 Гра на запам’ятовування послідовностей: стежте за шаблоном напрямків і повторюйте дедалі довші комбінації.
 
+![Скриншот Simon Says на Flipper Zero](/pack/screens/simon_says.png)
+
 | | |
 |---|---|
 | **Пакет** | Extra Pack |
@@ -28,13 +30,19 @@ original: ["https://github.com/SimplyMinimal/FlipperZero-SimonSays", "https://gi
 
 ## Як користуватися
 
-- Відкрийте `Apps → Games → Puzzle → Simon Says` і запам'ятовуйте послідовність напрямків.
-- Повторюйте комбінацію хрестовиною, поки вона подовжується з кожним раундом.
+<p class="ul-pack-manual-src">Коротку інструкцію складено за <a href="https://github.com/SimplyMinimal/FlipperZero-SimonSays" target="_blank" rel="noopener">оригінальною документацією</a>.</p>
+
+- Відкрийте `Apps → Games → Puzzle → Simon Says` і стежте за кожною послідовністю напрямків (світлодіод світиться червоним, поки грає Simon).
+- Повторюйте шаблон хрестовиною, поки послідовність подовжується з кожним раундом.
 - Натисніть `Back` для виходу.
 
 ## Як отримати
 
-Попередньо встановлено у збірці Unleashed e. Щоб додати до стандартної збірки або збірки c, завантажте пакет Extra із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у збірці Unleashed <span class="ul-build-tag ul-build-e">e</span>. Щоб додати до **стандартної** збірки або збірки <span class="ul-build-tag ul-build-c">c</span>, завантажте пакет Extra із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

@@ -17,6 +17,8 @@ original: ["https://github.com/SimplyMinimal/FlipperZero-Etch-A-Sketch", "https:
 
 Transforme le Flipper Zero en Écran Magique (Etch A Sketch).
 
+![Capture d'écran de Etch A Sketch sur Flipper Zero](/pack/screens/etch.png)
+
 | | |
 |---|---|
 | **Pack** | Pack Extra |
@@ -29,12 +31,19 @@ Transforme le Flipper Zero en Écran Magique (Etch A Sketch).
 
 ## Utilisation
 
-- Ouvrez `Apps → Games → Arcade → Etch A Sketch`.
-- Utilisez le D-pad pour tracer des lignes continues à l'écran, `OK` pour les actions et `Back` pour quitter.
+<p class="ul-pack-manual-src">Instructions résumées depuis la <a href="https://github.com/SimplyMinimal/FlipperZero-Etch-A-Sketch" target="_blank" rel="noopener">documentation officielle du dépôt</a>.</p>
+
+- Ouvrez `Apps → Games → Arcade → Etch A Sketch` pour tracer des dessins continus d'un seul trait au pinceau fin.
+- Maintenez le D-pad pour dessiner en continu, utilisez `OK` pour les actions et appuyez sur `Back` pour quitter.
+- La LED du Flipper passe au rouge lorsque le mode dessin est actif, accompagnée de retours haptiques et sonores.
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed e. Pour l'ajouter à un build par défaut ou c, téléchargez le pack Extra depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed <span class="ul-build-tag ul-build-e">e</span>. Pour l'ajouter à un build **par défaut** ou <span class="ul-build-tag ul-build-c">c</span>, téléchargez le pack Extra depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

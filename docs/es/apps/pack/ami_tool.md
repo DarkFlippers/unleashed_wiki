@@ -17,6 +17,8 @@ original: ["https://github.com/Firefox2100/ami-tool", "https://github.com/xMaste
 
 Kit de herramientas NTAG215 para Flipper Zero orientado a etiquetas usadas con consolas de videojuegos.
 
+![Captura de pantalla de AmiTool en Flipper Zero](/pack/screens/ami_tool.png)
+
 | | |
 |---|---|
 | **Paquete** | Paquete Extra |
@@ -29,13 +31,20 @@ Kit de herramientas NTAG215 para Flipper Zero orientado a etiquetas usadas con c
 
 ## Cómo usarla
 
+<p class="ul-pack-manual-src">Instrucciones resumidas de la <a href="https://github.com/Firefox2100/ami-tool" target="_blank" rel="noopener">documentación original</a>.</p>
+
 - Abre `Apps → NFC → Gaming → AmiTool` y elige `Read`, `Generate` (`Select by Name` o `Select by Games`) o `Blank Tag Emulation`.
-- Desde una entrada, selecciona `Emulate`, `Write to Tag` (NTAG215), `Change UID`, `Usage Info` o `Save to Storage` como `.nfc`.
-- Mantén la parte trasera del Flipper contra el lector de la consola o la etiqueta física mientras emulas o escribes.
+- Coloca tu propio `key_retail.bin` en `/ext/apps_data/ami_tool` para habilitar la generación de personajes y la aleatorización de `Change UID` (no incluido).
+- Con una etiqueta cargada, elige `Emulate`, `Write to Tag` (`NTAG215` en blanco), `Change UID`, `Usage Info` o `Save to Storage` como `.nfc`; las etiquetas generadas empiezan vacías sin datos de propietario ni juego.
+- Mantén la parte trasera del Flipper apoyada en el lector de la consola o en la etiqueta física mientras emulas o escribes, y haz copia de seguridad de etiquetas importantes antes.
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación e de Unleashed. Para añadirla a una compilación estándar o c, descarga el paquete Extra desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación <span class="ul-build-tag ul-build-e">e</span> de Unleashed. Para añadirla a una compilación **estándar** o <span class="ul-build-tag ul-build-c">c</span>, descarga el paquete Extra desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

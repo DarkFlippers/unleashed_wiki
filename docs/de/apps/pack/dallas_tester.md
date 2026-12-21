@@ -30,9 +30,12 @@ Nur-Lese-Tester für Dallas-iButton-Schlüssel und -Rohlinge: misst die 1-Wire-P
 
 ## Verwendung
 
-- Öffne `Apps → iButton → Dallas Tester` und wähle `Test` (reines Messgerät im Nur-Lese-Modus; beschreibt niemals Schlüssel).
-- Halte einen Dallas-iButton-Schlüssel oder -Rohling (DS1990A, RW1990, TM1990) an die iButton-Kontakte des Flippers.
-- Prüfe `FAM` (`01` für DS1990), `CRC ok` und den Median von `tPDL` (~100–160 µs spricht für einen zuverlässigen Rohling bei strengen Gegensprechanlagen).
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/DarkFlippers/flipper-dallas-tester" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Öffne `Apps → iButton → Dallas Tester`, wähle `Test` (reines Lese-Messgerät, schreibt niemals) und halte einen DS1990A/RW1990/TM1990-Schlüssel oder Rohling an die iButton-Kontakte des Flippers.
+- Prüfe `FAM` (`01` für DS1990), `CRC ok`, Median-`tPDL` (`~100–160 µs` sind gesund; Klone um `80–90 µs` scheitern an strengen Gegensprechanlagen wie Vizit), `lo`-`hi`-Spanne und `sdN`-Jitter (`sd0`–`sd2` ist stabil).
+- Zeigt außerdem die Median-`tPDH`-Verzögerung und `n=N` gültige Pulse aus 24 Resets pro Durchlauf an.
+- Ein einzelnes grünes LED-Blinken bestätigt die Schlüsselerkennung; `Bus low / Check contacts` weist auf einen kurzgeschlossenen oder blockierten 1-Wire-Bus hin.
 
 ## Pack-Hinweise
 
@@ -40,7 +43,11 @@ Nur-Lese-Messgerät für tPDL & Familiencode bei iButton-/Dallas-Schlüsseln und
 
 ## Bezug & Installation
 
-Im Standard-Build und im e-Build von Unleashed vorinstalliert. Zur separaten Installation das Base-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im **Standard**-Build und im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Zur separaten Installation das Base-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

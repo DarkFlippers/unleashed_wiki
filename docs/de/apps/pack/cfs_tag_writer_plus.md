@@ -17,6 +17,8 @@ original: ["https://github.com/BaniMun/cfs-tag-writer", "https://github.com/xMas
 
 Liest, beschreibt und klont NFC-Tags von CFS-Filamentspulen.
 
+![CFS Tag Writer+-Screenshot auf dem Flipper Zero](/pack/screens/cfs_tag_writer_plus.png)
+
 | | |
 |---|---|
 | **Pack** | Extra-Pack |
@@ -28,9 +30,12 @@ Liest, beschreibt und klont NFC-Tags von CFS-Filamentspulen.
 
 ## Verwendung
 
-- Öffne `Apps → NFC → CFS Tag Writer+` und halte ein CFS-Filamentspulen-NFC-Tag an die Rückseite des Flippers.
-- Nutze `Reading tags`, `Writing tags` (Marke/Material/Farbe/Gewicht), `Clone & Edit`, `Dual tag (x2)` oder `Erasing`.
-- Verwalte gespeicherte `.nfc`-Tags und Spulenvorlagen unter `Saved Tags` und `Template` in `/ext/apps_data/cfs_tag_writer_plus`.
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/BaniMun/cfs-tag-writer" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Öffne `Apps → NFC → CFS Tag Writer+` und halte einen Creality-CFS-Spulen-Tag – oder einen beliebigen beschreibbaren generischen `MIFARE Classic 1K`-Tag – an die Rückseite des Flippers.
+- Nutze `Reading tags`, um Marke, Material, Farbe, Gewicht, Länge, Seriennummer, UID und die 48-Byte-ASCII+Hex-Payload unter `Raw / Details` auszulesen.
+- Nutze `Writing tags` (`brand → material → color → weight`, mit 240 benannten Farbtönen), `Clone & Edit`, `Dual tag (x2)` (mit Wechselhinweis für beide Spulen-Tags) oder `Erasing`.
+- Verwalte gespeicherte Standard-`.nfc`-Tags und Vorlagen unter `Saved Tags` und `Template` in `/ext/apps_data/cfs_tag_writer_plus`.
 
 ## Pack-Hinweise
 
@@ -38,7 +43,11 @@ CFS-Filamentspulen-NFC-Tags lesen, schreiben, klonen und löschen – Auswahl f�
 
 ## Bezug & Installation
 
-Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder <span class="ul-build-tag ul-build-c">c</span>-Build hinzuzufügen, das Extra-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

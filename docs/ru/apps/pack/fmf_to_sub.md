@@ -17,6 +17,8 @@ original: ["https://github.com/jamisonderek/flipper-zero-tutorials/tree/main/sub
 
 Конвертирует музыкальные файлы Flipper (.FMF и .TXT) в файлы Sub-GHz (.SUB).
 
+![Скриншот Music to Sub-GHz Radio на Flipper Zero](/pack/screens/fmf_to_sub.png)
+
 | | |
 |---|---|
 | **Пак** | Extra-пак |
@@ -28,12 +30,19 @@ original: ["https://github.com/jamisonderek/flipper-zero-tutorials/tree/main/sub
 
 ## Как пользоваться
 
-- Откройте `Apps → Sub-GHz → Music to Sub-GHz Radio` и выберите `Configure`, чтобы указать исходный музыкальный файл `.fmf` (или `.txt`) и параметры конвертации.
-- Запустите `Convert`, чтобы экспортировать готовый радиофайл `.sub` в `/ext/subghz/`.
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/jamisonderek/flipper-zero-tutorials/tree/main/subghz/fmf_to_sub" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
+- Откройте `Apps → Sub-GHz → Music to Sub-GHz Radio`, выберите `Configure`, задайте `Frequency` и `Modulation` (`AM650` хорошо подходит по умолчанию), затем нажмите `Back`.
+- Выберите `Convert`, кнопками `Left`/`Right` укажите номер выходного файла `.sub`, нажмите `OK` и выберите мелодию `.fmf` или `.txt` для экспорта `Flip<N>.sub` в `/ext/subghz/`.
+- Чтобы прослушать на другом Flipper, откройте `Sub-GHz → Read RAW → Configure`, выставьте те же `Frequency` и `Modulation`, переключите `Sound` в `On`, нажмите `Back` и затем `OK` (`Rec`).
 
 ## Как установить
 
-Предустановлено в сборке Unleashed e. Чтобы добавить в стандартную сборку или сборку c, скачайте Extra-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в сборке Unleashed <span class="ul-build-tag ul-build-e">e</span>. Чтобы добавить в **стандартную** сборку или сборку <span class="ul-build-tag ul-build-c">c</span>, скачайте Extra-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

@@ -31,13 +31,20 @@ Kniffel-/Yahtzee-Spiel für den Flipper Zero.
 
 ## Verwendung
 
-- Öffne `Apps → Games → Board → Yatzee` und drücke `Up` zum Würfeln (bis zu 3 Würfe pro Runde).
-- Wähle mit `Left`/`Right` Würfel aus und halte sie mit `OK` zwischen den Würfen fest.
-- Bewege dich über die Würfel hinaus auf die Punktetabelle für eine Vorschau und bestätige mit `Down`.
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/emfleak/flipperzero-yatzee" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Öffne `Apps → Games → Board → Yatzee` und drücke `Up` zum Würfeln (bis zu 3 Würfe pro Runde, danach musst du werten).
+- Wechsle mit `Left`/`Right` zwischen den Würfeln und drücke `OK`, um Würfel für den nächsten Wurf festzuhalten.
+- Scrolle mit `Left`/`Right` über die Würfel hinaus in die Punktetabelle für eine Punktevorschau und drücke `Down`, um die unterstrichene Kategorie einzutragen.
+- Kategorien: `1`–`6`, `3k`/`4k` (Augensumme), `Fh` (25), `Sm` (30), `Lg` (40), `Ch` (Summe) und `Yz` (50, plus +100 pro weiterem Kniffel zur Gesamtsumme).
 
 ## Bezug & Installation
 
-Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder <span class="ul-build-tag ul-build-c">c</span>-Build hinzuzufügen, das Extra-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

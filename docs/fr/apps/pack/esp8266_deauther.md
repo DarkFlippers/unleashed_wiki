@@ -17,6 +17,8 @@ original: ["https://github.com/SequoiaSan/FlipperZero-Wifi-ESP8266-Deauther-Modu
 
 Interface pour le module DSTIKE Deauther, basé sur ESP8266.
 
+![Capture d'écran de [ESP8266] Deauther sur Flipper Zero](/pack/screens/esp8266_deauther.png)
+
 | | |
 |---|---|
 | **Pack** | Pack Base |
@@ -29,8 +31,11 @@ Interface pour le module DSTIKE Deauther, basé sur ESP8266.
 
 ## Utilisation
 
-- Connectez une carte DSTIKE ESP8266 Deauther à l'UART du Flipper (`TX 13` / `RX 14`) et au GPIO `5V` (broche 1).
-- Ouvrez `Apps → GPIO → ESP8266 → [ESP8266] Deauther` pour contrôler le module connecté et lancer des scans réseau ou des commandes deauth.
+<p class="ul-pack-manual-src">Instructions résumées depuis la <a href="https://github.com/SequoiaSan/FlipperZero-Wifi-ESP8266-Deauther-Module" target="_blank" rel="noopener">documentation officielle du dépôt</a>.</p>
+
+- Connectez une carte DSTIKE Deauther ou un Wemos D1 Mini (flashé avec le `.bin` compagnon ESP8266) à l'UART du Flipper (`TX` 13 / `RX` 14) et au `5V` (broche 1).
+- Ouvrez `Apps → GPIO → ESP8266 → [ESP8266] Deauther` pour scanner les réseaux Wi-Fi et lancer des actions deauth.
+- Commandes : `Up`/`Down` parcourent les listes (maintenir pour défiler en continu), `OK` sélectionne, `Back` remonte d'un menu et un appui long sur `Back` quitte l'application.
 
 ## Guide détaillé
 
@@ -38,7 +43,11 @@ Interface pour le module DSTIKE Deauther, basé sur ESP8266.
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed par défaut et le build e. Pour l'installer séparément, téléchargez le pack Base depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed **par défaut** et le build <span class="ul-build-tag ul-build-e">e</span>. Pour l'installer séparément, téléchargez le pack Base depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

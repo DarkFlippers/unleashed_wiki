@@ -28,12 +28,19 @@ USB Toy Pad emulator za igru Lego Dimensions.
 
 ## Kako koristiti
 
-- Spojite Flipper Zero putem USB-a na svoju LEGO Dimensions konzolu ili računalo, zatim otvorite `Apps → USB → LEGO Dimensions Toy Pad`.
-- Konfigurirajte `Skip vehicle selection / Minifig only mode` ili `Quick minifig switching` u `Config`, zatim odaberite `Emulate`.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/SegerEnd/Flipper-Zero-LD-Toypad-Emulator" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Spojite Flipper Zero putem USB-a na podržanu LEGO Dimensions konzolu (samo `PS5`, `PS4`, `PS3` ili `Wii U`) i otvorite `Apps → USB → LEGO Dimensions Toy Pad`.
+- Konfigurirajte `Skip vehicle selection / Minifig only mode` ili `Quick minifig switching` u `Config`, zatim odaberite `Emulate` za plug-and-play emulaciju ToyPada.
+- Postavljajte likove i vozila na bilo koje mjesto na ToyPadu, označite omiljene likove u `Favorites` te spremajte i učitavajte nadograđena vozila putem `saved vehicles`.
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

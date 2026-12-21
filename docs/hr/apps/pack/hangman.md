@@ -17,6 +17,8 @@ original: ["https://github.com/bolknote/Flipper-Zero-Hangman-Game", "https://git
 
 Klasična igra pogađanja riječi Vješala (podržava ruski i engleski popis riječi) na Flipper Zero.
 
+![Snimka zaslona aplikacije Hangman na Flipper Zero](/pack/screens/hangman.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Extra |
@@ -28,12 +30,18 @@ Klasična igra pogađanja riječi Vješala (podržava ruski i engleski popis rij
 
 ## Kako koristiti
 
-- Otvorite `Apps → Games → Puzzle → Hangman` i odaberite engleski ili ruski popis riječi.
-- Koristite D-pad i `OK` za pogađanje slova prije nego što potrošite pokušaje; pritisnite `Back` za izlaz.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/bolknote/Flipper-Zero-Hangman-Game" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Otvorite `Apps → Games → Puzzle → Hangman` i odaberite jedan od 4 ugrađena popisa riječi: engleski, španjolski, ruski ili tatarski.
+- Koristite D-pad i `OK` za pogađanje slova prije nego što se nacrtaju vješala; pritisnite `Back` za izlaz.
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

@@ -30,13 +30,20 @@ Envía mensajes de texto por radio Sub-GHz a otros Flippers.
 
 ## Cómo usarla
 
-- Abre `Apps → Sub-GHz → Enhanced Sub-Ghz Chat`, elige un modo de clave (`No encryption`, `Password`, `Hex Key`, `Generate Key` o `Read Key from NFC`) e introduce la frecuencia en Hz.
-- Escribe un mensaje (o déjalo en blanco para abrir directamente la vista de chat); pulsa `Back` para volver a escribir y `Right` para mostrar la clave hexadecimal al emparejar otro Flipper.
-- En la vista de chat, mantén pulsado `OK` para bloquear el teclado y pulsa `Back` tres veces seguidas para desbloquear (`5V GPIO (pin 1)` compatible con placas RF externas).
+<p class="ul-pack-manual-src">Instrucciones resumidas de la <a href="https://github.com/twisted-pear/esubghz_chat" target="_blank" rel="noopener">documentación original</a>.</p>
+
+- Abre `Apps → Sub-GHz → Enhanced Sub-Ghz Chat`, elige un modo de clave (`No encryption`, `Password`, `Hex Key`, `Generate Key` o `Read Key from NFC`) e introduce la frecuencia en `Hz`.
+- Escribe un mensaje (o déjalo vacío para abrir el chat directamente); pulsa `Back` para volver a escribir y `Right` para mostrar la clave hex o compartirla por NFC con otro Flipper.
+- En la vista de chat, mantén `OK` para bloquear el teclado y pulsa `Back` tres veces rápido para desbloquear (admite `5V GPIO` pin 1 para módulos RF externos).
+- En modo `No encryption`, interopera con el chat Sub-GHz integrado de la CLI del Flipper (las secuencias de escape crudas de la CLI aparecerán en el chat).
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación e de Unleashed. Para añadirla a una compilación estándar o c, descarga el paquete Extra desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación <span class="ul-build-tag ul-build-e">e</span> de Unleashed. Para añadirla a una compilación **estándar** o <span class="ul-build-tag ul-build-c">c</span>, descarga el paquete Extra desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

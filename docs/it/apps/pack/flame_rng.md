@@ -17,6 +17,8 @@ original: ["https://github.com/OrionW06/Flame-RNG", "https://github.com/xMasterX
 
 Generatore di numeri casuali (RNG) basato su fiamme e altre sorgenti IR.
 
+![Screenshot di Flame RNG su Flipper Zero](/pack/screens/flame_rng.png)
+
 | | |
 |---|---|
 | **Pacchetto** | Pacchetto Extra |
@@ -28,13 +30,19 @@ Generatore di numeri casuali (RNG) basato su fiamme e altre sorgenti IR.
 
 ## Come usarla
 
-- Apri `Apps → Infrared → Flame RNG` e punta il ricevitore IR di Flipper verso una fiamma o una sorgente IR variabile.
-- Campiona le fluttuazioni IR con i controlli sullo schermo per generare valori casuali.
-- I dati in uscita vengono salvati sulla scheda SD in `/ext/random_gen`.
+<p class="ul-pack-manual-src">Note d'uso riassunte dalla <a href="https://github.com/OrionW06/Flame-RNG" target="_blank" rel="noopener">documentazione originale</a>.</p>
+
+- Apri `Apps → Infrared → Flame RNG` e punta il ricevitore IR di Flipper verso una fiamma (come un accendino) o un'altra sorgente IR variabile.
+- Campiona le fluttuazioni IR con i controlli su schermo per generare valori casuali salvati in `/ext/random_gen`.
+- Solo strumento dimostrativo: l'entropia IR raccolta da una fiamma è troppo limitata per scopi crittografici o di sicurezza.
 
 ## Come ottenerla
 
-Preinstallata nella build e di Unleashed. Per aggiungerla a una build predefinita o c, scarica il pacchetto Extra dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build <span class="ul-build-tag ul-build-e">e</span> di Unleashed. Per aggiungerla a una build **predefinita** o <span class="ul-build-tag ul-build-c">c</span>, scarica il pacchetto Extra dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

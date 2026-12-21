@@ -29,9 +29,12 @@ Run SSH commands and SD-card scripts through an ESP32-S3 + W5500 (LAN/WiFi) add-
 
 ## How to use
 
-- Attach an ESP32-S3 + W5500 (LAN/Wi-Fi) add-on board via UART (`TX` 13 / `RX` 14).
-- Open `Apps → GPIO → ESP32 → SSH Runner`, set `Transport`, `Protocol`, `Auth`, and `Host Key` / `Trusted Keys`, then select `Connect`.
-- Store host `.conf` profiles and SD-card scripts in `/ext/apps_data/ssh_runner`, or run `Link Test 1 MiB` to test throughput.
+<p class="ul-pack-manual-src">Usage notes distilled from the <a href="https://github.com/SeanChangX/flipper-ssh-runner" target="_blank" rel="noopener">upstream documentation</a>.</p>
+
+- Attach an ESP32-S3 + W5500 add-on (or Waveshare ESP32-S3-ETH) running SSH Runner firmware via UART (`TX` pin 13 / `RX` pin 14).
+- Open `Apps → GPIO → ESP32 → SSH Runner` and set Ethernet or 2.4 GHz Wi-Fi (`Transport`, DHCP/static), `Auth`, and `Host Key` pinning (`prompt`/`strict`/`off`).
+- Authenticate with password or Ed25519/ECDSA/RSA keys (generated on-device or from SD) and run one-liners, saved commands, or SD scripts.
+- Store host `.conf` profiles and scripts in `/ext/apps_data/ssh_runner` (or edit via the `sshrunner` USB companion); run `Link Test 1 MiB` for throughput.
 
 ## Pack notes
 
@@ -39,7 +42,11 @@ SSH client over LAN or 2.4GHz WiFi through an ESP32-S3 + W5500 add-on board - sa
 
 ## How to get it
 
-Preinstalled in the Unleashed e build. To add it to a default or c build, download the Extra pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the Unleashed <span class="ul-build-tag ul-build-e">e</span> build. To add it to a **default** or <span class="ul-build-tag ul-build-c">c</span> build, download the Extra pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

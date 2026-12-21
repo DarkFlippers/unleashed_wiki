@@ -30,12 +30,19 @@ DTMF (Dual-Tone Multi-Frequency) dialer, Bluebox, and Redbox.
 
 ## How to use
 
-- Open `Apps → Tools → DTMF Dolphin` and select `Dialer`, `Bluebox`, `Redbox (US)`/`(UK)`/`(CA)`, or `Misc`.
-- Use the D-pad and `OK` to play selected tone sequences over the Flipper speaker or GPIO `A6` (pin 3).
+<p class="ul-pack-manual-src">Usage notes distilled from the <a href="https://github.com/litui/dtmf_dolphin" target="_blank" rel="noopener">upstream documentation</a>.</p>
+
+- Open `Apps → Tools → DTMF Dolphin` and choose `Dialer`, `Bluebox`, `Redbox (US)`/`(UK)`/`(CA)`, or `Misc`.
+- Use the D-pad and `OK` to play tone sequences over the Flipper speaker or GPIO `A6` (pin 3).
+- Hardware note: the `2600 Hz` tone outputs ~`33 Hz` sharp due to sample-rate limits, and the Flipper's PWM buzzer degrades sine purity so strict DTMF decoders may not recognize speaker audio.
 
 ## How to get it
 
-Preinstalled in the default Unleashed build and the e build. To install separately, download the Base pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the **default** Unleashed build and the <span class="ul-build-tag ul-build-e">e</span> build. To install separately, download the Base pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

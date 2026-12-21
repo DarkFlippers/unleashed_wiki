@@ -17,6 +17,8 @@ original: ["https://github.com/Tyl3rA/FlipCrypt", "https://github.com/xMasterX/a
 
 Chiffre, déchiffre et hache du texte avec un large éventail d'outils cryptographiques classiques et modernes.
 
+![Capture d'écran de FlipCrypt sur Flipper Zero](/pack/screens/flip_crypt.png)
+
 | | |
 |---|---|
 | **Pack** | Pack Extra |
@@ -29,12 +31,20 @@ Chiffre, déchiffre et hache du texte avec un large éventail d'outils cryptogra
 
 ## Utilisation
 
-- Ouvrez `Apps → Tools → Crypto → FlipCrypt` et choisissez `Ciphers`, `Hashes`, `Other` ou `Decode Text`.
-- Saisissez le texte à traiter, consultez `Learn` pour les explications d'algorithmes et retrouvez les éléments sauvegardés dans `/ext/apps_data/flip_crypt/saved`.
+<p class="ul-pack-manual-src">Instructions résumées depuis la <a href="https://github.com/Tyl3rA/FlipCrypt" target="_blank" rel="noopener">documentation officielle du dépôt</a>.</p>
+
+- Ouvrez `Apps → Tools → Crypto → FlipCrypt` et choisissez `Ciphers`, `Hashes`, `Other`, `Decode Text` ou `Learn`.
+- Inclut 20 chiffrements (AES-128, 3DES, Blowfish, Vigenère, César, ROT-13, etc.), 10 hachages (SHA-1/224/256/384/512, BLAKE-2s, MurmurHash3) et les encodages Base16/32/58/64.
+- Sur l'écran de sortie, enregistrez les résultats `.txt` dans `/ext/apps_data/flip_crypt/saved/`, émulez via NFC (`NTAG215`) ou affichez un code QR (options selon la longueur de sortie et la RAM libre).
+- Déconnectez `qFlipper` avant de générer des codes QR pour éviter les plantages par manque de mémoire, et ne vous fiez pas aux résultats pour un chiffrement critique.
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed e. Pour l'ajouter à un build par défaut ou c, téléchargez le pack Extra depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed <span class="ul-build-tag ul-build-e">e</span>. Pour l'ajouter à un build **par défaut** ou <span class="ul-build-tag ul-build-c">c</span>, téléchargez le pack Extra depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

@@ -17,6 +17,8 @@ original: ["https://github.com/koloideal/FlipJump", "https://github.com/xMasterX
 
 Prilagodba igre Doodle Jump za Flipper Zero.
 
+![Snimka zaslona aplikacije FlipJump na Flipper Zero](/pack/screens/flipjump.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Extra |
@@ -29,9 +31,11 @@ Prilagodba igre Doodle Jump za Flipper Zero.
 
 ## Kako koristiti
 
-- Otvorite `Apps → Games → Arcade → FlipJump`.
-- Koristite `Left`/`Right` za skakanje između platformi, izbjegavajte neprijatelje i otključajte do 10 izgleda; pritisnite `Back` za izlaz.
-- Napredak i otključani izgledi spremaju se u `/ext/apps_data/flipjump/save.txt`.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/koloideal/FlipJump" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Otvorite `Apps → Games → Arcade → FlipJump` i držite Flipper okomito (zakrenut u smjeru kazaljke na satu).
+- Koristite `Left`/`Right` za skakanje po statičnim, pomičnim i lomljivim platformama, skačite na opruge, izbjegavajte ili gađajte neprijatelje u letu (oklopljeni neprijatelji na visokim rezultatima zahtijevaju dva pogotka) i pritisnite `Back` za izlaz.
+- Skupljajte novčiće za kupnju do 10 skinova u trgovini; najbolji rezultat, novčići, skinovi i postavke zvuka/vibracije spremaju se u `/ext/apps_data/flipjump/save.txt`.
 
 ## Napomene paketa
 
@@ -39,7 +43,11 @@ Okomita prilagodba igre Doodle Jump s rastućom težinom, neprijateljima, 10 ski
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

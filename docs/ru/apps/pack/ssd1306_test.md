@@ -17,6 +17,8 @@ original: ["https://github.com/martinbogo/ssd1306_test", "https://github.com/xMa
 
 Диагностический инструмент для I2C OLED-дисплеев SSD1306 (128×64, монохромных и с жёлтой полосой).
 
+![Скриншот SSD1306 Test на Flipper Zero](/pack/screens/ssd1306_test.png)
+
 | | |
 |---|---|
 | **Пак** | Extra-пак |
@@ -29,13 +31,20 @@ original: ["https://github.com/martinbogo/ssd1306_test", "https://github.com/xMa
 
 ## Как пользоваться
 
-- Подключите I2C OLED-дисплей SSD1306 128x64 (монохромный или с жёлтой полосой) к контактам I2C Flipper (`C0` SCL / `C1` SDA).
-- Откройте `Apps → GPIO → Displays → SSD1306 Test`, чтобы запустить диагностические экраны и проверить вывод OLED.
-- Состояние приложения сохраняется в `/ext/apps_data/ssd1306_test`.
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/martinbogo/ssd1306_test" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
+- Подключите OLED-дисплей SSD1306: `VCC` → `3.3V` (`pin 9`), `GND` → `pin 18`, `SCL` → `C0` (`pin 16`), `SDA` → `C1` (`pin 15`) (линии I2C должны быть рассчитаны на 3.3V).
+- Откройте `Apps → GPIO → Displays → SSD1306 Test` для автоопределения адреса I2C и запуска диагностики или экрана часов и статуса.
+- Проверяйте пиксели и разметку тестовыми шаблонами (белый/чёрный, шахматная доска, линии, рамка, цветовые зоны, заливка страниц, градиент, фигуры/текст) и 8-скоростной аппаратной прокруткой.
+- Настраивайте контраст (`0`–`255`), команды инверсии/отражения/питания или переключайте монохромный и двухцветный режим; состояние сохраняется в `/ext/apps_data/ssd1306_test`.
 
 ## Как установить
 
-Предустановлено в сборке Unleashed e. Чтобы добавить в стандартную сборку или сборку c, скачайте Extra-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в сборке Unleashed <span class="ul-build-tag ul-build-e">e</span>. Чтобы добавить в **стандартную** сборку или сборку <span class="ul-build-tag ul-build-c">c</span>, скачайте Extra-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

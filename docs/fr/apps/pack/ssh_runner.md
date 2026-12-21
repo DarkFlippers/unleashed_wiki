@@ -29,9 +29,12 @@ Exécute des commandes SSH et des scripts sur carte SD via une carte d'extension
 
 ## Utilisation
 
-- Connectez une carte d'extension ESP32-S3 + W5500 (LAN/Wi-Fi) via UART (`TX` 13 / `RX` 14).
-- Ouvrez `Apps → GPIO → ESP32 → SSH Runner`, définissez `Transport`, `Protocol`, `Auth` et `Host Key` / `Trusted Keys`, puis sélectionnez `Connect`.
-- Enregistrez les profils d'hôtes `.conf` et scripts de carte SD dans `/ext/apps_data/ssh_runner`, ou lancez `Link Test 1 MiB` pour tester le débit.
+<p class="ul-pack-manual-src">Instructions résumées depuis la <a href="https://github.com/SeanChangX/flipper-ssh-runner" target="_blank" rel="noopener">documentation officielle du dépôt</a>.</p>
+
+- Connectez un module ESP32-S3 + W5500 (ou Waveshare ESP32-S3-ETH) exécutant le firmware SSH Runner via UART (`TX` broche 13 / `RX` broche 14).
+- Ouvrez `Apps → GPIO → ESP32 → SSH Runner` et réglez Ethernet ou Wi-Fi 2,4 GHz (`Transport`, DHCP/statique), `Auth` et l'épinglage `Host Key` (`prompt`/`strict`/`off`).
+- Authentifiez-vous par mot de passe ou clés Ed25519/ECDSA/RSA (générées sur l'appareil ou depuis la SD) et exécutez commandes ponctuelles, commandes enregistrées ou scripts SD.
+- Stockez profils `.conf` et scripts dans `/ext/apps_data/ssh_runner` (ou éditez via le compagnon USB `sshrunner`) ; lancez `Link Test 1 MiB` pour mesurer le débit.
 
 ## Notes du pack
 
@@ -39,7 +42,11 @@ Client SSH sur LAN ou Wi-Fi 2,4 GHz via une carte d'extension ESP32-S3 + W5500 :
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed e. Pour l'ajouter à un build par défaut ou c, téléchargez le pack Extra depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed <span class="ul-build-tag ul-build-e">e</span>. Pour l'ajouter à un build **par défaut** ou <span class="ul-build-tag ul-build-c">c</span>, téléchargez le pack Extra depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

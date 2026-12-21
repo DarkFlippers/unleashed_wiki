@@ -17,6 +17,8 @@ original: ["https://github.com/TheProductAgency/flipper-ai-composer", "https://g
 
 Un minuscule réseau de neurones qui compose de nouvelles mélodies directement sur le Flipper.
 
+![Capture d'écran de AI Composer sur Flipper Zero](/pack/screens/ai_composer.png)
+
 | | |
 |---|---|
 | **Pack** | Pack Extra |
@@ -28,9 +30,12 @@ Un minuscule réseau de neurones qui compose de nouvelles mélodies directement 
 
 ## Utilisation
 
-- Ouvrez `Apps → Media → AI Composer` pour générer de nouvelles mélodies directement sur l'appareil grâce au réseau de neurones.
-- Sélectionnez ou mélangez les huit styles intégrés et observez les notes défiler en direct sur le piano roll.
-- Enregistrez les mélodies générées au format `.fmf` dans `/ext/apps_data/ai_composer`.
+<p class="ul-pack-manual-src">Instructions résumées depuis la <a href="https://github.com/TheProductAgency/flipper-ai-composer" target="_blank" rel="noopener">documentation officielle du dépôt</a>.</p>
+
+- Ouvrez `Apps → Media → AI Composer` pour générer des mélodies originales de 8 mesures sur l'appareil avec le haut-parleur, la LED et l'écran du Flipper (aucun matériel externe requis).
+- Choisissez ou mixez en pourcentage deux styles parmi 8 (`Chiptune`, `Blues`, `Classical`, `Folk`, `Game`, `Phonk`, `Hip-Hop`, `Jazz`), plus 5 niveaux de créativité, tonalité fixe/aléatoire et volume.
+- Observez les notes se composer sur le piano roll de 128 pixels (1 px par double croche), puis écoutez avec une tête de lecture mobile et un clignotement LED à chaque mesure.
+- Enregistrez les mélodies en fichiers `.fmf` dans `/ext/apps_data/ai_composer` pour les lire dans le lecteur de musique intégré.
 
 ## Notes du pack
 
@@ -38,7 +43,11 @@ Un minuscule réseau de neurones qui compose de nouvelles mélodies sur l'appare
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed e. Pour l'ajouter à un build par défaut ou c, téléchargez le pack Extra depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed <span class="ul-build-tag ul-build-e">e</span>. Pour l'ajouter à un build **par défaut** ou <span class="ul-build-tag ul-build-c">c</span>, téléchargez le pack Extra depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

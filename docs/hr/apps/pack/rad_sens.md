@@ -17,6 +17,8 @@ original: ["https://github.com/sionyx/flipper_radsens", "https://github.com/xMas
 
 Radi s vanjskim modulom RadSens.
 
+![Snimka zaslona aplikacije Radiation Sensor na Flipper Zero](/pack/screens/rad_sens.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Extra |
@@ -29,8 +31,11 @@ Radi s vanjskim modulom RadSens.
 
 ## Kako koristiti
 
-- Spojite vanjski modul senzora zračenja RadSens na Flipper I2C pinove (`C0` SCL / `C1` SDA).
-- Otvorite `Apps → GPIO → Sensors → Radiation Sensor` za praćenje razine zračenja uživo.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/sionyx/flipper_radsens" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Spojite modul dozimetra RadSens s Geigerovom cijevi na I2C pinove Flippera (`C0` SCL / `C1` SDA) i otvorite `Apps → GPIO → Sensors → Radiation Sensor`.
+- Pritisnite `Up` za uključivanje/isključivanje vibracijskog impulsa na svaku otkrivenu česticu, `Right` za prelazak u grafički prikaz (Plot Mode) i `Left` za povratak u način mjerenja.
+- RadSens nastavlja brojati čestice dok je pod napajanjem, a aplikacija zadržava prikupljeni zbroj između pokretanja.
 
 ## Napomene paketa
 
@@ -38,7 +43,11 @@ radi s modulom RadSens.
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

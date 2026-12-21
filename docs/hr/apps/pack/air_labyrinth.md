@@ -17,6 +17,8 @@ original: ["https://github.com/jamisonderek/flipper-zero-tutorials/tree/main/vgm
 
 Igra Labirint v0.1 s podrškom za senzor pokreta modula Video Game Module.
 
+![Snimka zaslona aplikacije Air Labyrinth na Flipper Zero](/pack/screens/air_labyrinth.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Extra |
@@ -29,12 +31,19 @@ Igra Labirint v0.1 s podrškom za senzor pokreta modula Video Game Module.
 
 ## Kako koristiti
 
-- Spojite Video Game Module kako biste omogućili upravljanje nagibom putem senzora pokreta.
-- Otvorite `Apps → Games → Arcade → Air Labyrinth` i naginjite Flipper za kretanje kroz labirint; pritisnite `Back` za izlaz.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/jamisonderek/flipper-zero-tutorials/tree/main/vgm/apps/air_labyrinth" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Otvorite `Apps → Games → Arcade → Air Labyrinth` i provedite lopticu kroz labirint.
+- Spojite Video Game Module za upravljanje naginjanjem Flippera Zero ili igrajte izravno pomoću D-pada.
+- Pritisnite `Back` za izlaz.
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

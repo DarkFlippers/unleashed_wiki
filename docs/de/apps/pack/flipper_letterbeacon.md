@@ -17,6 +17,8 @@ original: ["https://github.com/nmrr/flipperzero-rfidbeacon", "https://github.com
 
 `Ein Buchstaben-/Zahlen-Morse-Beacon auf 125 kHz / 13,56 MHz`.
 
+![Letter Beacon-Screenshot auf dem Flipper Zero](/pack/screens/flipper_letterbeacon.png)
+
 | | |
 |---|---|
 | **Pack** | Extra-Pack |
@@ -27,12 +29,19 @@ original: ["https://github.com/nmrr/flipperzero-rfidbeacon", "https://github.com
 
 ## Verwendung
 
-- Öffne `Apps → Tools → Letter Beacon` und stelle Buchstaben oder Zahlen sowie das Frequenzband (`125 kHz` oder `13.56 MHz`) ein.
-- Starte die Übertragung, um die Morse-Bake über die RFID- oder NFC-Antenne des Flipper Zero auszusenden.
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/nmrr/flipperzero-rfidbeacon" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Öffne `Apps → Tools → Letter Beacon` und wähle Buchstaben (`A`–`Z`), Ziffern (`0`–`9`) oder Symbole, Morsegeschwindigkeit und Frequenzband (`125 kHz` RFID oder `13.56 MHz` NFC).
+- Starte die Übertragung, um den Morse-Beacon über die RFID- oder NFC-Antenne des Flipper Zero auszusenden.
+- Typische Empfangsreichweite mit kleiner Rahmenantenne liegt bei ca. 5 m auf `125 kHz` (ca. 15 m mit verstärkter Loop) und ca. 50 m auf `13.56 MHz`.
 
 ## Bezug & Installation
 
-Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder <span class="ul-build-tag ul-build-c">c</span>-Build hinzuzufügen, das Extra-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

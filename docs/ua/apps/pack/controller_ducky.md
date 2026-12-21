@@ -28,8 +28,12 @@ Controller Ducky перетворює Flipper Zero на USB-геймпад із 
 
 ## Як користуватися
 
-- Помістіть `.txt`-скрипти Ducky для ігор у `/ext/apps_data/controller_ducky/scripts`, підключіться через USB і відкрийте `Apps → USB → Controller Ducky`.
-- Виберіть режим геймпада (Switch Pro, DualSense або Xbox/XInput), щоб керувати наживо або запускати автоматизовані скрипти.
+<p class="ul-pack-manual-src">Коротку інструкцію складено за <a href="https://github.com/eric-m-holub/controller-ducky" target="_blank" rel="noopener">оригінальною документацією</a>.</p>
+
+- Розмістіть ігрові Ducky-скрипти `.txt` у `/ext/apps_data/controller_ducky/scripts`, відкрийте `Apps → USB → Controller Ducky` і виберіть `Switch Pro`, `DualSense (PS5)` або `Xbox`.
+- Підключіть Flipper до консолі чи ПК через USB (перевірено включно зі Switch 2) і дочекайтеся розпізнавання хостом, після чого виберіть `Controller Mode`, `Ducky Mode` або `Switch Controller`.
+- У `Controller Mode` утримуйте `OK`, щоб циклічно перемикати 6 розкладок кнопок, тоді як жива схема контролера показує, які натискання надсилаються.
+- Вибір `Switch Controller`, натискання `Back` на головному екрані чи екрані підключення або від'єднання (`Connection Lost`) зупиняє емуляцію й відновлює звичайний USB-режим Flipper.
 
 ## Примітки пакету
 
@@ -37,7 +41,11 @@ Controller Ducky перетворює Flipper Zero на USB-геймпад із 
 
 ## Як отримати
 
-Попередньо встановлено у збірці Unleashed e. Щоб додати до стандартної збірки або збірки c, завантажте пакет Extra із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у збірці Unleashed <span class="ul-build-tag ul-build-e">e</span>. Щоб додати до **стандартної** збірки або збірки <span class="ul-build-tag ul-build-c">c</span>, завантажте пакет Extra із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

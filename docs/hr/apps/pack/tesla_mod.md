@@ -17,6 +17,8 @@ original: ["https://github.com/hypery11/flipper-tesla-fsd", "https://github.com/
 
 Alat za Tesla CAN sabirnicu — zaobilaženje regionalnog ograničenja za FSD, uklanjanje upozorenja za volan (nag killer), BMS nadzorna ploča i više. Zahtijeva CAN dodatak.
 
+![Snimka zaslona aplikacije Tesla Mod na Flipper Zero](/pack/screens/tesla_mod.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Extra |
@@ -28,13 +30,20 @@ Alat za Tesla CAN sabirnicu — zaobilaženje regionalnog ograničenja za FSD, u
 
 ## Kako koristiti
 
-- Spojite CAN Add-On ploču na Flipper GPIO (`A4`, `A6`, `A7`, `B3`) i povežite se na CAN sabirnicu vozila.
-- Otvorite `Apps → GPIO → Tesla Mod`, odaberite `HW3` ili `HW4 (FSD V14)` i koristite BMS nadzornu ploču ili prekidače vozila (`Hazard Lights`, `Auto Wipers Off` itd.).
-- Snimke (`.bin`, `.json`) spremaju se u `/ext/apps_data/tesla_mod/captures`.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/hypery11/flipper-tesla-fsd" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Spojite CAN Add-On ploču na Flipper GPIO (`A4`, `A6`, `A7`, `B3`) i povežite je s CAN sabirnicom vozila Tesla (Model 3/Y/S/X).
+- Otvorite `Apps → GPIO → Tesla Mod` i odaberite `HW3`, `HW4 (FSD V14)` ili Legacy (`HW1`/`HW2`), ili pustite da `0x398` automatski prepozna hardver.
+- Koristite BMS nadzornu ploču uživo, dijagnostiku, uklanjanje upozorenja (nag killer), prekidače vozila (`Hazard Lights`, `Auto Wipers Off`) ili `TLSSC Restore` (`0x331`).
+- Napomena: FSD značajke zahtijevaju aktivno Tesla FSD ovlaštenje (ostali alati ne), a CAN izmjene nose rizik blokade na razini VIN-a; snimke se spremaju u `/ext/apps_data/tesla_mod/captures`.
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

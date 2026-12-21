@@ -17,6 +17,8 @@ original: ["https://github.com/GMMan/flipperzero-vb-migrate", "https://github.co
 
 Olakšava prijenos likova u aplikaciji VB Lab.
 
+![Snimka zaslona aplikacije VB Migration Assistant na Flipper Zero](/pack/screens/vb_migrate.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Extra |
@@ -28,12 +30,19 @@ Olakšava prijenos likova u aplikaciji VB Lab.
 
 ## Kako koristiti
 
-- Otvorite `Apps → NFC → Gaming → VB Migration Assistant` i odaberite `Register Vital Bracelet` za spremanje svog uređaja putem NFC-a.
-- Odaberite spremljeni `.nfc` profil putem `Select Vital Bracelet` i slijedite upute za pojednostavljeni prijenos likova u VB Labu.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/GMMan/flipperzero-vb-migrate" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Prije registracije prenesite aktivnog lika s vašeg Vital Braceleta u VB Lab/Arena kako bi aktivno mjesto na narukvici bilo prazno.
+- Otvorite `Apps → NFC → Gaming → VB Migration Assistant`, odaberite `Register Vital Bracelet`, pritisnite `Right` i slijedite upute NFC skeniranja za spremanje predloška.
+- Koristite `Select Vital Bracelet` za odabir spremljenog `.nfc` profila te pohranu i prijenos likova na Flipperu bez stalnog učitavanja Dim/VBM kartica.
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

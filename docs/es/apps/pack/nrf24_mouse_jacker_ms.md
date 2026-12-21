@@ -17,6 +17,8 @@ original: ["https://github.com/bolknote/Flipper-Zero-Hangman-Game", "https://git
 
 Aplicación Mouse Jacker MS para Flipper Zero (GPIO).
 
+![Captura de pantalla de Mouse Jacker MS en Flipper Zero](/pack/screens/nrf24_mouse_jacker_ms.png)
+
 | | |
 |---|---|
 | **Paquete** | Paquete Extra |
@@ -34,7 +36,11 @@ Aplicación Mouse Jacker MS para Flipper Zero (GPIO).
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación e de Unleashed. Para añadirla a una compilación estándar o c, descarga el paquete Extra desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación <span class="ul-build-tag ul-build-e">e</span> de Unleashed. Para añadirla a una compilación **estándar** o <span class="ul-build-tag ul-build-c">c</span>, descarga el paquete Extra desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

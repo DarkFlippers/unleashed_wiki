@@ -17,6 +17,8 @@ original: ["https://github.com/leedave/flipper-zero-meal-pager", "https://github
 
 Activa avisadores de restaurante por fuerza bruta, útil para comprobar si siguen funcionando.
 
+![Captura de pantalla de Restaurant Pager Trigger en Flipper Zero](/pack/screens/meal_pager.png)
+
 | | |
 |---|---|
 | **Paquete** | Paquete Extra |
@@ -28,13 +30,19 @@ Activa avisadores de restaurante por fuerza bruta, útil para comprobar si sigue
 
 ## Cómo usarla
 
-- Abre `Apps → Sub-GHz → Restaurant Pager Trigger` y configura `Pager Type:`, `Signal Repeat`, `Set First/Last Station` y `Set First/Last Pager` en `Settings`.
-- Elige `Send Data` para transmitir disparos de prueba en el rango elegido (`5V GPIO (pin 1)` compatible con placas RF externas).
-- Los datos de la app y los archivos `.sub` se guardan en `/ext/apps_data/meal_pager` y `/ext/subghz`.
+<p class="ul-pack-manual-src">Instrucciones resumidas de la <a href="https://github.com/leedave/flipper-zero-meal-pager" target="_blank" rel="noopener">documentación original</a>.</p>
+
+- Abre `Apps → Sub-GHz → Restaurant Pager Trigger`; en `Settings`, elige `Pager Type:`, `Signal Repeat` (`1`–`10`; `0` no envía nada), `First/Last Station` (≤10 rec.) y `First/Last Pager` (`0`–`31` habitual).
+- Elige `Send Data` para transmitir avisos en todo el rango (admite `5V` GPIO pin 1 para placas RF externas); LED amarillo parpadeando = generando códigos, LED morado parpadeando = transmitiendo.
+- Mantén pequeños los rangos de estación/buscapersonas para que las señales generadas no agoten la RAM; los datos y archivos `.sub` se guardan en `/ext/apps_data/meal_pager` y `/ext/subghz`.
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación e de Unleashed. Para añadirla a una compilación estándar o c, descarga el paquete Extra desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación <span class="ul-build-tag ul-build-e">e</span> de Unleashed. Para añadirla a una compilación **estándar** o <span class="ul-build-tag ul-build-c">c</span>, descarga el paquete Extra desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

@@ -17,6 +17,8 @@ original: ["https://github.com/2p4g0/flipper-uart-logger", "https://github.com/x
 
 Protokolliert UART-(USART/LPUART)-Daten im Text- oder Hex-Format auf der SD-Karte.
 
+![UART Logger-Screenshot auf dem Flipper Zero](/pack/screens/uart_logger.png)
+
 | | |
 |---|---|
 | **Pack** | Extra-Pack |
@@ -29,8 +31,12 @@ Protokolliert UART-(USART/LPUART)-Daten im Text- oder Hex-Format auf der SD-Kart
 
 ## Verwendung
 
-- Verbinde dein serielles Gerät mit Flipper-UART (`TX` 13 / `RX` 14) oder LPUART (`C0`/`C1`).
-- Öffne `Apps → GPIO → UART → UART Logger`, wähle Text- oder Hex-Protokollierung und starte mit `Start` die Aufzeichnung eingehender Daten nach `apps_data`.
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/2p4g0/flipper-uart-logger" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Verbinde 3,3V-Logik-UART: USART-Gerät `TX`→`pin 14` (`RX`) & `RX`→`pin 13` (`TX`) oder LPUART `TX`→`pin 16` & `RX`→`pin 15`, plus `GND` (`pin 8` oder `18`).
+- Öffne `Apps → GPIO → UART → UART Logger` und stelle `Baudrate` (`9600`–`921600`, Standard `115200`), `Pins`, `Mode` (`Text` oder 16-Byte-`Hex`) sowie `Save in`-Ordner ein.
+- Wähle `Start`, um automatisch in `/ext/apps_data/uart_logger/log_YYYYMMDD_HHMMSS.txt` (oder deinen gewählten SD-Ordner) aufzuzeichnen.
+- Im Log-Bildschirm pausiert/setzt `OK` fort, `Up`/`Down` scrollt den Verlauf und `Back` stoppt mit Abfrage, ob die Datei behalten werden soll.
 
 ## Pack-Hinweise
 
@@ -38,7 +44,11 @@ Protokolliert UART-(USART/LPUART)-Daten im Text- oder Hex-Format unter `apps_dat
 
 ## Bezug & Installation
 
-Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder <span class="ul-build-tag ul-build-c">c</span>-Build hinzuzufügen, das Extra-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

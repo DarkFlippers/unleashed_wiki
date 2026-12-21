@@ -31,13 +31,20 @@ Advanced Snake Game (Remake of original Snake).
 
 ## How to use
 
-- Open `Apps → Games → Arcade → Snake 2.0` and steer the snake with the D-pad toward apples.
-- Hold a direction arrow to speed up, pause mid-run when needed, and track the completion bar.
-- Save data is stored in `/ext/apps_data/snake20/snake2.save`.
+<p class="ul-pack-manual-src">Usage notes distilled from the <a href="https://github.com/Willzvul/Snake_2.0" target="_blank" rel="noopener">upstream documentation</a>.</p>
+
+- Open `Apps → Games → Arcade → Snake 2.0` and steer the snake with the D-pad to collect apples while tracking the timer and `%` progress bar.
+- Hold your movement direction to speed up, hold the opposite direction arrow to brake, or pause mid-run.
+- Toggle Endless mode to keep playing even after colliding with the tail or border.
+- Progress auto-saves on exit and resumes at launch via `/ext/apps_data/snake20/snake2.save`.
 
 ## How to get it
 
-Preinstalled in the Unleashed e build. To add it to a default or c build, download the Extra pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the Unleashed <span class="ul-build-tag ul-build-e">e</span> build. To add it to a **default** or <span class="ul-build-tag ul-build-c">c</span> build, download the Extra pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

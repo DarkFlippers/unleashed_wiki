@@ -30,8 +30,12 @@ Application for working with Varta-M keys and readers.
 
 ## How to use
 
-- Open `Apps → RFID → Varta` and read a Varta-M fob on the Flipper's back, or enter the printed fob number to rebuild a working key.
-- Choose `Emulate` to open compatible intercoms, `Info` to inspect details, or `Save T5577 Dump` to store a `.rfid` dump in `/ext/lfrfid`.
+<p class="ul-pack-manual-src">Usage notes distilled from the <a href="https://github.com/DarkFlippers/varta" target="_blank" rel="noopener">upstream documentation</a>.</p>
+
+- Open `Apps → RFID → Varta` and select `Read` with a Varta-M (`АКД-2020М`) fob on the Flipper's back to check its ID and hidden anti-copy marker.
+- Read reports `Genuine key`, `Unprotected clone` (plain EM4100 copy that will not open doors), `Not a Varta key`, or `Not an EM4100`.
+- Use `Add Manually` to rebuild a complete working key using only the ID number printed on a fob.
+- Run `Emulate` to open compatible intercoms, `Info` to inspect fields, or `Save T5577 Dump` to write a `.rfid` dump to `/ext/lfrfid`.
 
 ## Pack notes
 
@@ -39,7 +43,11 @@ Read, identify and emulate Варта-М (Varta-M) intercom keys, rebuild a work
 
 ## How to get it
 
-Preinstalled in the default Unleashed build and the e build. To install separately, download the Base pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the **default** Unleashed build and the <span class="ul-build-tag ul-build-e">e</span> build. To install separately, download the Base pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

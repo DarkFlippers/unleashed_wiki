@@ -17,6 +17,8 @@ original: ["https://github.com/jlaughter/flipper_oregon_trail", "https://github.
 
 Tekstualna avantura prenesena iz klasične igre preživljavanja pionira Oregon Trail.
 
+![Snimka zaslona aplikacije Oregon Trail na Flipper Zero](/pack/screens/oregon_trail.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Extra |
@@ -28,12 +30,20 @@ Tekstualna avantura prenesena iz klasične igre preživljavanja pionira Oregon T
 
 ## Kako koristiti
 
-- Otvorite `Apps → Games → Simulation → Oregon Trail`.
-- Koristite D-pad i `OK` za donošenje odluka, upravljanje zalihama i preživljavanje pionirskog putovanja; pritisnite `Back` za izlaz.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/jlaughter/flipper_oregon_trail" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Otvorite `Apps → Games → Simulation → Oregon Trail` i povedite dvočlanu družinu 2.000 milja na zapad.
+- Kontrole na stazi: `OK` pomiče za 1 dan, držanje `OK` ubrzava (1 dan/800 ms), `Right` ide u lov (tempirajte hitce dok životinje prolaze), `Left` odmara (+0.5 HP, troši hranu), `Back` izlazi.
+- Pritisnite `Down` za trostranični zaslon Karta/Napredak/Postavke radi provjere znamenitosti i podešavanja tempa (`Steady`/`Strenuous`/`Grueling`) i obroka (`Filling`/`Meager`/`Bare Bones`).
+- Pazite na umor volova: 5 uzastopnih dana u tempu `Grueling` nameće obavezni dvodnevni odmor.
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

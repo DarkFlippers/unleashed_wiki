@@ -17,6 +17,8 @@ original: ["https://github.com/jamisonderek/flipper-zero-tutorials/tree/main/sub
 
 Converts Flipper music files (.FMF and .TXT) into Sub-GHz files (.SUB).
 
+![Music to Sub-GHz Radio screenshot on Flipper Zero](/pack/screens/fmf_to_sub.png)
+
 | | |
 |---|---|
 | **Pack** | Extra Pack |
@@ -28,12 +30,19 @@ Converts Flipper music files (.FMF and .TXT) into Sub-GHz files (.SUB).
 
 ## How to use
 
-- Open `Apps → Sub-GHz → Music to Sub-GHz Radio` and select `Configure` to pick your `.fmf` (or `.txt`) music source and conversion settings.
-- Run `Convert` to export a playable `.sub` radio file under `/ext/subghz/`.
+<p class="ul-pack-manual-src">Usage notes distilled from the <a href="https://github.com/jamisonderek/flipper-zero-tutorials/tree/main/subghz/fmf_to_sub" target="_blank" rel="noopener">upstream documentation</a>.</p>
+
+- Open `Apps → Sub-GHz → Music to Sub-GHz Radio`, choose `Configure`, set `Frequency` and `Modulation` (`AM650` is a good default), then press `Back`.
+- Select `Convert`, use `Left`/`Right` to pick the output `.sub` file number, press `OK`, and pick an `.fmf` or `.txt` song to export `Flip<N>.sub` to `/ext/subghz/`.
+- To listen on another Flipper, open `Sub-GHz → Read RAW → Configure`, match `Frequency` and `Modulation`, set `Sound` to `On`, press `Back`, and press `OK` (`Rec`).
 
 ## How to get it
 
-Preinstalled in the Unleashed e build. To add it to a default or c build, download the Extra pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the Unleashed <span class="ul-build-tag ul-build-e">e</span> build. To add it to a **default** or <span class="ul-build-tag ul-build-c">c</span> build, download the Extra pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

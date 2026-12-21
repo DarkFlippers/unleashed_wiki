@@ -30,12 +30,19 @@ Analizador sencillo de código Morse.
 
 ## Cómo usarla
 
-- Abre `Apps → Media → Morse Code` para iniciar el decodificador de Morse integrado.
-- Introduce puntos y rayas con los botones del Flipper para decodificar secuencias Morse a texto en pantalla; pulsa `Back` para salir.
+<p class="ul-pack-manual-src">Instrucciones resumidas de la <a href="https://github.com/wh00hw/MorseCodeFAP" target="_blank" rel="noopener">documentación original</a>.</p>
+
+- Abre `Apps → Media → Morse Code` para iniciar el analizador Morse y manipulador de tono integrado.
+- Pulsa `OK` para un punto (Dit), mantén `OK` para una raya (Dah), usa `Left`/`Right` para ajustar la duración del Dit en milisegundos y `Up`/`Down` para el volumen.
+- El texto decodificado aparece en pantalla; pulsa `Back` para salir.
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación estándar de Unleashed y en la compilación e. Para instalarla por separado, descarga el paquete Base desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación **estándar** de Unleashed y en la compilación <span class="ul-build-tag ul-build-e">e</span>. Para instalarla por separado, descarga el paquete Base desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

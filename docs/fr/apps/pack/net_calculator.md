@@ -17,6 +17,8 @@ original: ["https://www.wolfror.com/products/netcalculator-for-flipper-zero", "h
 
 Calculatrice de sous-réseaux IPv4 VLSM hors ligne.
 
+![Capture d'écran de Net Calculator sur Flipper Zero](/pack/screens/net_calculator.png)
+
 | | |
 |---|---|
 | **Pack** | Pack Extra |
@@ -28,8 +30,12 @@ Calculatrice de sous-réseaux IPv4 VLSM hors ligne.
 
 ## Utilisation
 
-- Ouvrez `Apps → Tools → Net Calculator` et utilisez `Add host request` pour indiquer le nombre d'hôtes requis pour chaque sous-réseau.
-- Sélectionnez `Calculate` pour calculer les sous-réseaux IPv4 VLSM, ou choisissez `Reset` pour effacer toutes les demandes.
+<p class="ul-pack-manual-src">Instructions résumées depuis la <a href="https://github.com/WolfRorDev/Net-Calculator-for-Flipper-Zero" target="_blank" rel="noopener">documentation officielle du dépôt</a>.</p>
+
+- Ouvrez `Apps → Tools → Net Calculator`, définissez le réseau parent `IP` (4 octets décimaux, normalisé automatiquement en adresse réseau) et `Prefix` (`/8` à `/30`).
+- Sélectionnez `Add host request` pour ajouter jusqu'à 16 besoins en hôtes par sous-réseau (triés automatiquement du plus grand au plus petit avec détection de dépassement).
+- Ouvrez `Requests` (`Up`/`Down` sélectionnent, `OK` supprime) pour modifier la liste, ou choisissez `Reset` pour tout effacer.
+- Sélectionnez `Calculate` pour calculer hors ligne les adresses IPv4 VLSM de réseau, premier/dernier hôte utilisable et diffusion.
 
 ## Notes du pack
 
@@ -37,7 +43,11 @@ Calculatrice réseau et sous-réseaux IP.
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed e. Pour l'ajouter à un build par défaut ou c, téléchargez le pack Extra depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed <span class="ul-build-tag ul-build-e">e</span>. Pour l'ajouter à un build **par défaut** ou <span class="ul-build-tag ul-build-c">c</span>, téléchargez le pack Extra depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

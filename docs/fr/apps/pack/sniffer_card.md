@@ -30,9 +30,12 @@ Lit les traces d'authentification MIFARE Classic collectées sur un lecteur par 
 
 ## Utilisation
 
-- Ouvrez `Apps → NFC → Sniffer Card`, choisissez `Set Sniffer UID` et copiez un UID cible de 4 ou 7 octets (depuis un tag, un dump `.nfc` ou par saisie manuelle) sur une carte Super Sniffer compatible.
-- Passez la carte sniffer sur le lecteur cible au moins deux fois par secteur pour capturer les traces d'authentification MIFARE Classic.
-- Sélectionnez `Read Sniffer Card` pour écrire les nonces dans `/ext/nfc/.mfkey32.log` afin de récupérer les clés avec l'application MFKey.
+<p class="ul-pack-manual-src">Instructions résumées depuis la <a href="https://github.com/DarkFlippers/super-sniffer-card" target="_blank" rel="noopener">documentation officielle du dépôt</a>.</p>
+
+- Ouvrez `Apps → NFC → Sniffer Card` et choisissez `Set Sniffer UID` pour charger un UID cible depuis un tag, un dump `.nfc` enregistré ou une saisie manuelle.
+- Maintenez une carte Super Sniffer 4 octets ou 7 octets correspondante sur le Flipper pour écrire et vérifier l'UID (chaque carte n'accepte que sa longueur d'UID physique).
+- Présentez la carte sniffer au lecteur MIFARE Classic cible au moins deux fois par secteur pour capturer les nonces d'authentification.
+- Lancez `Read Sniffer Card` pour inspecter les secteurs capturés, types de clés et nonces, et enregistrez-les dans `/ext/nfc/.mfkey32.log` pour MFKey.
 
 ## Notes du pack
 
@@ -40,7 +43,11 @@ Lit les authentifications MIFARE Classic capturées sur un lecteur par une carte
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed par défaut et le build e. Pour l'installer séparément, téléchargez le pack Base depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed **par défaut** et le build <span class="ul-build-tag ul-build-e">e</span>. Pour l'installer séparément, téléchargez le pack Base depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

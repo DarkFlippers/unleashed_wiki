@@ -61,9 +61,9 @@ export function buildSidebar(loc: LocaleStrings): DefaultTheme.SidebarItem[] {
       .sort((a, b) => (+a.fm.order || 999) - (+b.fm.order || 999) || a.fm.title.localeCompare(b.fm.title))
       .map((p) => ({ text: p.fm.sidebarTitle || p.fm.title, link: `${base}${sec}/${p.f.replace(/\.md$/, '')}` }))
 
-    // Add collapsible App Packs subcategory inside the Apps section without cluttering default items
+    // Add collapsible App Packs subcategory at the top of the Apps section without cluttering default items
     if (sec === 'apps' && packMeta && packUi) {
-      pages.push({
+      pages.unshift({
         text: `${packUi.packSection} (${packMeta.total})`,
         link: `${base}apps/pack/`,
         collapsed: true,

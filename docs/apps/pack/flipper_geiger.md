@@ -31,8 +31,11 @@ Works with J305 Geiger tube on external board.
 
 ## How to use
 
-- Connect an external J305 Geiger counter board to `5V` (pin 1), `GND`, and pulse input `A7` (pin 2).
-- Open `Apps → GPIO → Sensors → [J305] Geiger Counter` to view live counts; timestamped logs save as `/ext/geiger-*.csv`.
+<p class="ul-pack-manual-src">Usage notes distilled from the <a href="https://github.com/nmrr/flipperzero-geigercounter" target="_blank" rel="noopener">upstream documentation</a>.</p>
+
+- Connect an external J305 Geiger counter board to `5V` (pin 1), `GND`, and pulse input `A7` (pin 2); jumper `A4` to `A7` to test the app without a Geiger board.
+- Open `Apps → GPIO → Sensors → [J305] Geiger Counter` to view live counts, auto-scaled graphs, and multiple zoom levels; timestamped logs save as `/ext/geiger-*.csv`.
+- The J305 tube detects beta and gamma rays only (not alpha rays); `Sv`/`Rad` readouts use a `0.0081` gamma conversion factor and are approximate.
 
 ## Pack notes
 
@@ -40,7 +43,11 @@ works with external module!
 
 ## How to get it
 
-Preinstalled in the Unleashed e build. To add it to a default or c build, download the Extra pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the Unleashed <span class="ul-build-tag ul-build-e">e</span> build. To add it to a **default** or <span class="ul-build-tag ul-build-c">c</span> build, download the Extra pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

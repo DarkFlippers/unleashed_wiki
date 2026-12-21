@@ -30,8 +30,12 @@ original: ["https://github.com/DarkFlippers/varta", "https://github.com/xMasterX
 
 ## Как пользоваться
 
-- Откройте `Apps → RFID → Varta` и считайте брелок Varta-M задней стороной Flipper или введите напечатанный на брелоке номер для восстановления рабочего ключа.
-- Выберите `Emulate` для открытия совместимых домофонов, `Info` для просмотра сведений или `Save T5577 Dump` для сохранения дампа `.rfid` в `/ext/lfrfid`.
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/DarkFlippers/varta" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
+- Откройте `Apps → RFID → Varta` и выберите `Read`, приложив брелок Varta-M (`АКД-2020М`) к задней стороне Flipper для проверки ID и скрытой метки защиты от копирования.
+- Чтение сообщает `Genuine key`, `Unprotected clone` (обычная копия EM4100, не откроет дверь), `Not a Varta key` или `Not an EM4100`.
+- Используйте `Add Manually`, чтобы восстановить полностью рабочий ключ только по номеру ID, напечатанному на брелоке.
+- Запустите `Emulate` для открытия совместимых домофонов, `Info` для просмотра полей или `Save T5577 Dump` для сохранения дампа `.rfid` в `/ext/lfrfid`.
 
 ## Заметки пака
 
@@ -39,7 +43,11 @@ original: ["https://github.com/DarkFlippers/varta", "https://github.com/xMasterX
 
 ## Как установить
 
-Предустановлено в стандартной сборке Unleashed и сборке e. Для отдельной установки скачайте Base-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в **стандартной** сборке Unleashed и сборке <span class="ul-build-tag ul-build-e">e</span>. Для отдельной установки скачайте Base-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

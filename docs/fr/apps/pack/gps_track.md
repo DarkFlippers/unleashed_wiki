@@ -17,6 +17,8 @@ original: ["https://github.com/xumbax/GPS-Track", "https://github.com/xMasterX/a
 
 Traceur GPS NMEA avec navigation par fil d'Ariane.
 
+![Capture d'écran de GPS Track sur Flipper Zero](/pack/screens/gps_track.png)
+
 | | |
 |---|---|
 | **Pack** | Pack Extra |
@@ -29,12 +31,20 @@ Traceur GPS NMEA avec navigation par fil d'Ariane.
 
 ## Utilisation
 
-- Connectez un récepteur GPS NMEA externe à l'UART du Flipper (`TX` 13 / `RX` 14) et au 5V (broche 1).
-- Ouvrez `Apps → GPIO → GPS → GPS Track` pour afficher les positions GPS en direct et suivre la trace fil d'Ariane ; les données sont enregistrées dans `/ext/apps_data`.
+<p class="ul-pack-manual-src">Instructions résumées depuis la <a href="https://github.com/xumbax/GPS-Track" target="_blank" rel="noopener">documentation officielle du dépôt</a>.</p>
+
+- Connectez un module GPS NMEA 0183 au GPIO du Flipper : `VCC` → broche `9` (`3.3V`), `GND` → broche `11`, GPS `TX` → broche `14` (`RX`) et GPS `RX` optionnel → broche `13` (`TX`).
+- Ouvrez `Apps → GPIO → GPS → GPS Track` pour voir coordonnées, vitesse, cap, altitude, satellites et heure locale ; la LED clignote en rouge (aucun signal), bleu (signal sans fix) ou vert (fix).
+- Utilisez `Breadcrumbs (CRUMBS)` pour journaliser automatiquement des points (1 min après fix, puis toutes les 10 min / ≥50 m) et revenir sur vos pas par flèche + LED (vert <15°, jaune/cyan 15–45°, magenta/bleu 45–90°, rouge >90°).
+- Prend en charge la mesure de surface (jusqu'à 30 sommets adaptatifs en v2.0) ou les diagnostics de dump NMEA (v1.0) ; les données sont enregistrées dans `/ext/apps_data`.
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed e. Pour l'ajouter à un build par défaut ou c, téléchargez le pack Extra depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed <span class="ul-build-tag ul-build-e">e</span>. Pour l'ajouter à un build **par défaut** ou <span class="ul-build-tag ul-build-c">c</span>, téléchargez le pack Extra depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

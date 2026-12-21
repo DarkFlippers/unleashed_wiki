@@ -17,6 +17,8 @@ original: ["https://github.com/bmatcuk/flipperzero-qrcode", "https://github.com/
 
 Генерація та відображення QR-кодів на екрані Flipper Zero зі збережених текстових файлів на SD-карті.
 
+![Скриншот QR Code на Flipper Zero](/pack/screens/qrcode.png)
+
 | | |
 |---|---|
 | **Пакет** | Extra Pack |
@@ -27,12 +29,19 @@ original: ["https://github.com/bmatcuk/flipperzero-qrcode", "https://github.com/
 
 ## Як користуватися
 
-- Збережіть текстові файли з вмістом, який потрібно закодувати, у `/ext/qrcodes` на SD-карті.
-- Відкрийте `Apps → Tools → QR Code` і виберіть файл, щоб відобразити його QR-код на екрані Flipper Zero.
+<p class="ul-pack-manual-src">Коротку інструкцію складено за <a href="https://github.com/bmatcuk/flipperzero-qrcode" target="_blank" rel="noopener">оригінальною документацією</a>.</p>
+
+- Створіть текстові файли `.qrcode` у `/ext/qrcodes` із полями `Filetype: QRCode`, `Version: 0` (швидший) і `Message: <text>`.
+- Для багаторядкового тексту або ручного кодування використовуйте `Version: 1` із кількома рядками `Message:` та опціональними `QRMode` (`N` числовий тощо), `QRVersion` і `QRECC` саме в такому порядку (автовибір, якщо пропущено).
+- Відкрийте `Apps → Tools → QR Code` і виберіть файл `.qrcode` для відображення на екрані.
 
 ## Як отримати
 
-Попередньо встановлено у збірці Unleashed e. Щоб додати до стандартної збірки або збірки c, завантажте пакет Extra із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у збірці Unleashed <span class="ul-build-tag ul-build-e">e</span>. Щоб додати до **стандартної** збірки або збірки <span class="ul-build-tag ul-build-c">c</span>, завантажте пакет Extra із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

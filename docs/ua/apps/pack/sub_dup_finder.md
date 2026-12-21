@@ -17,6 +17,8 @@ original: ["https://github.com/Endika/flipper-sub-dup", "https://github.com/xMas
 
 Пошук та очищення дублікатів файлів .sub у сховищі.
 
+![Скриншот Sub Duplicate Finder на Flipper Zero](/pack/screens/sub_dup_finder.png)
+
 | | |
 |---|---|
 | **Пакет** | Extra Pack |
@@ -29,12 +31,19 @@ original: ["https://github.com/Endika/flipper-sub-dup", "https://github.com/xMas
 
 ## Як користуватися
 
-- Відкрийте `Apps → Sub-GHz → Files → Sub Duplicate Finder`, перейдіть до потрібної теки (типово `/ext/subghz`) і виберіть `[Use this folder]`.
-- Натисніть `Find Duplicates`, щоб знайти й видалити дублікати `.sub`-файлів у цій теці.
+<p class="ul-pack-manual-src">Коротку інструкцію складено за <a href="https://github.com/Endika/flipper-sub-dup" target="_blank" rel="noopener">оригінальною документацією</a>.</p>
+
+- Відкрийте `Apps → Sub-GHz → Files → Sub Duplicate Finder`, виберіть `Folder:` (`..` піднімає вище) і натисніть `[Use this folder]` (зберігається між запусками, типово `/ext/subghz`).
+- Запустіть `Find Duplicates`, щоб просканувати файли `*.sub` на одному рівні у вибраній папці (підпапки не скануються; макс. 128 файлів за сканування).
+- Кандидати зіставляються за CRC32 і розміром, після чого перевіряються побайтово, перш ніж `Delete` видалить вибраний `.sub`-файл із SD-карти.
 
 ## Як отримати
 
-Попередньо встановлено у збірці Unleashed e. Щоб додати до стандартної збірки або збірки c, завантажте пакет Extra із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у збірці Unleashed <span class="ul-build-tag ul-build-e">e</span>. Щоб додати до **стандартної** збірки або збірки <span class="ul-build-tag ul-build-c">c</span>, завантажте пакет Extra із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

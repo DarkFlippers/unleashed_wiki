@@ -17,6 +17,8 @@ original: ["https://github.com/jblanked", "https://github.com/xMasterX/all-the-p
 
 Consola de Flipper Zero que gestiona el renderizado de pantalla y el reenvío de controles para juegos.
 
+![Captura de pantalla de Video Game Module Console en Flipper Zero](/pack/screens/video_game_module_console.png)
+
 | | |
 |---|---|
 | **Paquete** | Paquete Extra |
@@ -38,7 +40,11 @@ Flashea el VGM con este firmware: Enlace.
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación e de Unleashed. Para añadirla a una compilación estándar o c, descarga el paquete Extra desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación <span class="ul-build-tag ul-build-e">e</span> de Unleashed. Para añadirla a una compilación **estándar** o <span class="ul-build-tag ul-build-c">c</span>, descarga el paquete Extra desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

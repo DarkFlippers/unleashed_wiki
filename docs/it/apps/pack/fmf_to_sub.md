@@ -17,6 +17,8 @@ original: ["https://github.com/jamisonderek/flipper-zero-tutorials/tree/main/sub
 
 Converte file musicali Flipper (.FMF e .TXT) in file Sub-GHz (.SUB).
 
+![Screenshot di Music to Sub-GHz Radio su Flipper Zero](/pack/screens/fmf_to_sub.png)
+
 | | |
 |---|---|
 | **Pacchetto** | Pacchetto Extra |
@@ -28,12 +30,19 @@ Converte file musicali Flipper (.FMF e .TXT) in file Sub-GHz (.SUB).
 
 ## Come usarla
 
-- Apri `Apps → Sub-GHz → Music to Sub-GHz Radio` e seleziona `Configure` per scegliere il file musicale `.fmf` (o `.txt`) e le impostazioni di conversione.
-- Esegui `Convert` per esportare un file radio `.sub` riproducibile in `/ext/subghz/`.
+<p class="ul-pack-manual-src">Note d'uso riassunte dalla <a href="https://github.com/jamisonderek/flipper-zero-tutorials/tree/main/subghz/fmf_to_sub" target="_blank" rel="noopener">documentazione originale</a>.</p>
+
+- Apri `Apps → Sub-GHz → Music to Sub-GHz Radio`, scegli `Configure`, imposta `Frequency` e `Modulation` (`AM650` è un buon valore predefinito), poi premi `Back`.
+- Seleziona `Convert`, usa `Left`/`Right` per scegliere il numero del file `.sub` di uscita, premi `OK` e scegli un brano `.fmf` o `.txt` per esportare `Flip<N>.sub` in `/ext/subghz/`.
+- Per ascoltare su un altro Flipper, apri `Sub-GHz → Read RAW → Configure`, imposta gli stessi valori di `Frequency` e `Modulation`, metti `Sound` su `On`, premi `Back` e poi `OK` (`Rec`).
 
 ## Come ottenerla
 
-Preinstallata nella build e di Unleashed. Per aggiungerla a una build predefinita o c, scarica il pacchetto Extra dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build <span class="ul-build-tag ul-build-e">e</span> di Unleashed. Per aggiungerla a una build **predefinita** o <span class="ul-build-tag ul-build-c">c</span>, scarica il pacchetto Extra dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

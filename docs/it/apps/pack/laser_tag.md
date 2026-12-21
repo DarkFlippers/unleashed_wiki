@@ -17,6 +17,8 @@ original: ["https://github.com/RocketGod-Git/Flipper-Zero-Laser-Tag", "https://g
 
 Gioco Laser Tag per Flipper Zero.
 
+![Screenshot di Laser Tag su Flipper Zero](/pack/screens/laser_tag.png)
+
 | | |
 |---|---|
 | **Pacchetto** | Pacchetto Extra |
@@ -29,8 +31,12 @@ Gioco Laser Tag per Flipper Zero.
 
 ## Come usarla
 
-- Apri `Apps → Games → Arcade → Laser Tag` sui Flipper Zero partecipanti (usa IR; supporta hardware GPIO esterno opzionale su 5V pin 1 / `A7` pin 2).
-- Punta il ricetrasmettitore IR verso gli avversari e premi `OK` per sparare; premi `Back` per uscire.
+<p class="ul-pack-manual-src">Note d'uso riassunte dalla <a href="https://github.com/RocketGod-Git/Flipper-Zero-Laser-Tag" target="_blank" rel="noopener">documentazione originale</a>.</p>
+
+- Apri `Apps → Games → Arcade → Laser Tag` sui Flipper partecipanti e premi `Left`/`Right` per scegliere la squadra Rossa o Blu.
+- Punta il ricetrasmettitore IR verso gli avversari e premi `OK` per sparare, premi `Down` per ricaricare a munizioni finite e `Back` per uscire.
+- Collega a caldo un blaster IR GPIO esterno (es. Rabbit Labs Masta-Blasta su `5V` pin 1 / `A7` pin 2) in qualsiasi momento della partita per cambiare arma.
+- Scansiona i power-up munizioni RFID `T5577`/`EM4100`: `13 37 00 FD 0A` (universale), `13 37 A1 FD 0A` (Rossa) o `13 37 B2 FD 0A` (Blu) — modifica l'ultimo byte per cambiare la quantità di ricarica.
 
 ## Note del pacchetto
 
@@ -38,7 +44,11 @@ Funziona via IR.
 
 ## Come ottenerla
 
-Preinstallata nella build e di Unleashed. Per aggiungerla a una build predefinita o c, scarica il pacchetto Extra dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build <span class="ul-build-tag ul-build-e">e</span> di Unleashed. Per aggiungerla a una build **predefinita** o <span class="ul-build-tag ul-build-c">c</span>, scarica il pacchetto Extra dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

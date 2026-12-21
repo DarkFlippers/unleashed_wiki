@@ -17,6 +17,8 @@ original: ["https://github.com/ch4istO/unleashed-firmware/tree/dev/applications_
 
 Lee y escribe bloques de datos en etiquetas RFID/NFC de alta frecuencia ISO 15693-3 (NFC-V).
 
+![Captura de pantalla de ISO 15693-3 NFC Writer en Flipper Zero](/pack/screens/iso15693_nfc_writer.png)
+
 | | |
 |---|---|
 | **Paquete** | Paquete Extra |
@@ -27,13 +29,19 @@ Lee y escribe bloques de datos en etiquetas RFID/NFC de alta frecuencia ISO 1569
 
 ## Cómo usarla
 
-- Abre `Apps → NFC → ISO 15693-3 NFC Writer` y acerca una etiqueta ISO 15693-3 (NFC-V) a la parte trasera del Flipper.
-- Usa `Read Single Block`, `Read Dump`, `Write Single Block`, `Write Dump` o `FF to All Block` (archivos `.txt` en `/ext/apps_data/ISO15693-3_Writer`).
-- Configura `AFI`/`DSFID` o bloquea bloques mediante `Lock Block`, `Lock All Blocks` y `Lock AFI` (el bloqueo es irreversible).
+<p class="ul-pack-manual-src">Instrucciones resumidas de la <a href="https://github.com/ch4istO/unleashed-firmware/tree/dev/applications_user/iso15693_nfc_writer" target="_blank" rel="noopener">documentación original</a>.</p>
+
+- Abre `Apps → NFC → ISO 15693-3 NFC Writer` y apoya una etiqueta ISO 15693-3 / NFC-V (p. ej., `ICODE SLIX`) en la parte trasera del Flipper.
+- Ajusta `Set Address` y `Set Data` (4 bytes por defecto) antes de `Read/Write Single Block`, o usa `Read Dump`, `Write Dump` y `FF to All Block` (volcados `.txt` en `/ext/apps_data/ISO15693-3_Writer/`).
+- Configura valores hexadecimales mediante `Set AFI` / `Set DSFID` para escribir identificadores del sistema, o usa `Lock Block`, `Lock All Blocks`, `Lock AFI` y `Lock DSFID` (todas las operaciones de bloqueo son permanentes e irreversibles).
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación e de Unleashed. Para añadirla a una compilación estándar o c, descarga el paquete Extra desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación <span class="ul-build-tag ul-build-e">e</span> de Unleashed. Para añadirla a una compilación **estándar** o <span class="ul-build-tag ul-build-c">c</span>, descarga el paquete Extra desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

@@ -17,6 +17,8 @@ original: ["https://github.com/barismert98/flipper-morse-trainer", "https://gith
 
 Apprenez le code Morse de zéro à travers des niveaux progressifs.
 
+![Capture d'écran de Morse Trainer sur Flipper Zero](/pack/screens/morse_trainer.png)
+
 | | |
 |---|---|
 | **Pack** | Pack Extra |
@@ -29,12 +31,20 @@ Apprenez le code Morse de zéro à travers des niveaux progressifs.
 
 ## Utilisation
 
-- Ouvrez `Apps → Games → Puzzle → Morse Trainer` et sélectionnez `Encoding`, `Decoding`, `Mixed` ou `Practice` pour progresser par niveaux.
-- Consultez `Progress` ou ouvrez `Settings` pour activer/désactiver `Sound`, `Vibration`, `Letter gaps`, `Visuals` et `LED` ; les données sont enregistrées dans `/ext/apps_data/morse_trainer`.
+<p class="ul-pack-manual-src">Instructions résumées depuis la <a href="https://github.com/barismert98/flipper-morse-trainer" target="_blank" rel="noopener">documentation officielle du dépôt</a>.</p>
+
+- Ouvrez `Apps → Games → Puzzle → Morse Trainer` et choisissez `Encoding`, `Decoding`, `Mixed` ou `Practice` (chaque mode suit sa propre progression de niveau).
+- Dans `Encoding`, appuyez brièvement sur `OK` pour un point et maintenez `OK` pour un trait (suivez la barre de remplissage), marquez une pause pour valider, appuyez sur `Left` pour effacer ou `Up` pour un indice.
+- Dans `Decoding`, choisissez avec `Left`/`Right`, validez avec `OK`, réécoutez avec `Up` ou appuyez sur `Down` pour éliminer deux mauvais choix (2 indices par niveau) ; appuyez deux fois sur `Back` pour quitter un niveau.
+- Les lettres ratées reviennent plus souvent ; ouvrez `Progress` pour les étoiles/séries ou `Settings` pour régler `Sound`, `Vibration`, `Letter gaps` (Farnsworth), `Visuals` et `LED` (enregistrés dans `/ext/apps_data/morse_trainer`).
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed e. Pour l'ajouter à un build par défaut ou c, téléchargez le pack Extra depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed <span class="ul-build-tag ul-build-e">e</span>. Pour l'ajouter à un build **par défaut** ou <span class="ul-build-tag ul-build-c">c</span>, téléchargez le pack Extra depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

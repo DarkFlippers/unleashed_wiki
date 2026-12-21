@@ -17,6 +17,8 @@ original: ["https://github.com/zacharyweiss/magspoof_flipper", "https://github.c
 
 Ermöglicht die drahtlose Übertragung von Magnetstreifendaten.
 
+![MagSpoof-Screenshot auf dem Flipper Zero](/pack/screens/magspoof.png)
+
 | | |
 |---|---|
 | **Pack** | Extra-Pack |
@@ -27,9 +29,12 @@ Ermöglicht die drahtlose Übertragung von Magnetstreifendaten.
 
 ## Verwendung
 
-- Verbinde deine MagSpoof-Sendespule/Treiberstufe (oder einen Leser) mit konfigurierbaren Flipper-GPIO-Pins und bei Bedarf 5V (Pin 1).
-- Lege Magnetstreifen-Spurdateien in `/ext/mag` oder `/ext/magspoof` ab und öffne `Apps → GPIO → MagSpoof`.
-- Konfiguriere `Input pin`, `Output pin`, `TX via`, `Clock`, `Track`, `Reverse`, `Repeat` und `Interpacket` und wähle `Emulate`.
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/zacharyweiss/magspoof_flipper" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Verbinde ein MagSpoof-H-Brücken-/Spulen-TX-Board (z. B. Multi Pass, flipspoof, Electronic Cats Magspoof; nur Emulation, kein Lesen) mit den Standard-GPIOs `A7`, `A6`, `A4` (umbelegbar) und bei Bedarf `5V` (Pin 1).
+- Der erste Start legt `/ext/apps_data/magspoof/` mit `.mag`-Beispielvorlagen an (liest auch `/ext/mag` oder `/ext/magspoof`); öffne `Apps → GPIO → MagSpoof`.
+- Konfiguriere `Input pin`, `Output pin`, `TX via` (GPIO oder experimentelles internes RFID/NFC/RF/Piezo), `Clock`, `Track`, `Reverse`, `Repeat` und `Interpacket` und wähle anschließend `Emulate`.
+- Positioniere die Ecke der Spule direkt über dem Lesekopf des Kartenlesers und probiere bei abgeschirmten Lesern leichte Winkel-/Tiefenänderungen aus.
 
 ## Pack-Hinweise
 
@@ -37,7 +42,11 @@ Lesemodus von hummusec – + GPIO- & Stromversorgungs-Fixes.
 
 ## Bezug & Installation
 
-Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder <span class="ul-build-tag ul-build-c">c</span>-Build hinzuzufügen, das Extra-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

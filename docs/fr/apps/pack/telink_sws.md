@@ -17,6 +17,8 @@ original: ["https://github.com/ngxson/flipper-telink", "https://github.com/xMast
 
 Maître Telink SWire (SWS) : sonde, lit la RAM/les registres et extrait la mémoire flash SPI.
 
+![Capture d'écran de Telink SWS sur Flipper Zero](/pack/screens/telink_sws.png)
+
 | | |
 |---|---|
 | **Pack** | Pack Extra |
@@ -29,8 +31,12 @@ Maître Telink SWire (SWS) : sonde, lit la RAM/les registres et extrait la mémo
 
 ## Utilisation
 
-- Branchez les lignes SWS Telink TLSR aux broches GPIO `C0` (broche 16), `C1` (broche 15) et `C3` (broche 7) du Flipper, ainsi qu'à GND.
-- Ouvrez `Apps → GPIO → Programmers → Telink SWS` et utilisez la commande CLI `sws` pour sonder les puces, lire la RAM/les registres et dumper la flash SPI.
+<p class="ul-pack-manual-src">Instructions résumées depuis la <a href="https://github.com/ngxson/flipper-telink" target="_blank" rel="noopener">documentation officielle du dépôt</a>.</p>
+
+- Câblez le signal `SWS` de la cible sur `C0` (`pin 16`), `C1` (`pin 15`) ou `C3` (`pin 7`) du Flipper, `VCC` de la cible sur `3V3` (`pin 9`) et `GND` sur `GND`.
+- Ouvrez `Apps → GPIO → Programmers → Telink SWS` et exécutez `sws help` dans la CLI du Flipper pour afficher les commandes ainsi que l'état des broches et temporisations.
+- Initialisez une puce TLSR avec `sws power on`, `sws pin c0` et `sws act`, puis identifiez-la via `sws id` et `sws jedec`.
+- Extrayez la mémoire flash SPI vérifiée sur la carte SD avec des commandes telles que `sws dump 0 0x80000 /ext/fw.bin`.
 
 ## Notes du pack
 
@@ -38,7 +44,11 @@ Maître SWire (SWS) pour puces Telink TLSR : sondage, lecture RAM/registres et d
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed e. Pour l'ajouter à un build par défaut ou c, téléchargez le pack Extra depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed <span class="ul-build-tag ul-build-e">e</span>. Pour l'ajouter à un build **par défaut** ou <span class="ul-build-tag ul-build-c">c</span>, téléchargez le pack Extra depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

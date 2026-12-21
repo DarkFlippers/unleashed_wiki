@@ -17,6 +17,8 @@ original: ["https://github.com/dogtopus/flipperzero-hitachi-ac-remote", "https:/
 
 Fernbedienung für Hitachi-Klimaanlagen.
 
+![Hitachi-Screenshot auf dem Flipper Zero](/pack/screens/hitachi_ac_remote.png)
+
 | | |
 |---|---|
 | **Pack** | Extra-Pack |
@@ -29,13 +31,19 @@ Fernbedienung für Hitachi-Klimaanlagen.
 
 ## Verwendung
 
-- Öffne `Apps → Infrared → ACs → Hitachi` und richte die IR-LED des Flippers auf eine Hitachi-Klimaanlage.
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/dogtopus/flipperzero-hitachi-ac-remote" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Öffne `Apps → Infrared → ACs → Hitachi` und richte die Flipper-IR-LED auf eine Hitachi-Klimaanlage mit `PC-LHxx`-Serienprotokoll (`PC-LH3`-Serie und `PC-LH6Q`-Varianten).
 - Sende Befehle mit Steuerkreuz und `OK` oder konfiguriere `Side`, `Timer step`, `Allow auto` und `Reset settings`.
-- Einstellungen werden in `/ext/apps_data/hitachi_ac_remote/settings.txt` gespeichert.
+- Einstellungen werden automatisch in `/ext/apps_data/hitachi_ac_remote/settings.txt` gespeichert.
 
 ## Bezug & Installation
 
-Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder <span class="ul-build-tag ul-build-c">c</span>-Build hinzuzufügen, das Extra-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

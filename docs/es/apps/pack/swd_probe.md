@@ -31,13 +31,19 @@ Sonda ARM SWD (Single Wire Debug).
 
 ## Cómo usarla
 
+<p class="ul-pack-manual-src">Instrucciones resumidas de la <a href="https://github.com/g3gg0/flipper-swd_probe" target="_blank" rel="noopener">documentación original</a>.</p>
+
 - Conecta `GND` del Flipper a la placa objetivo y acopla dos puntas de prueba a dos pines cualesquiera del cabezal GPIO del Flipper.
-- Abre `Apps → GPIO → Programmers → SWD Probe` y toca los pads de prueba objetivo hasta que el Flipper pite al recibir una respuesta SWD válida.
-- Lee el pinout SWD detectado y el registro ID del chip directamente en la pantalla.
+- Abre `Apps → GPIO → Programmers → SWD Probe` y toca los pads objetivo hasta que el Flipper pite y muestre el pinout SWD detectado y el registro ID del chip.
+- Para automatización, coloca scripts `.swd` en `/sd/swd/` usando comandos como `apscan`, `apselect`, `mem_dump`, `mem_write`, `swd_clock_delay` y `block_size` (`4`–`4096`).
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación estándar de Unleashed y en la compilación e. Para instalarla por separado, descarga el paquete Base desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación **estándar** de Unleashed y en la compilación <span class="ul-build-tag ul-build-e">e</span>. Para instalarla por separado, descarga el paquete Base desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

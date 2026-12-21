@@ -17,6 +17,8 @@ original: ["https://github.com/apfxtech/FlipperGolf.git", "https://github.com/xM
 
 Igrajte inačicu igre ArduGolf (Wolfenduino port) na svom Flipper Zero.
 
+![Snimka zaslona aplikacije ArduGolf na Flipper Zero](/pack/screens/ardugolf.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Extra |
@@ -34,7 +36,11 @@ Igrajte inačicu igre ArduGolf (Wolfenduino port) na svom Flipper Zero.
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

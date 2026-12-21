@@ -17,6 +17,8 @@ original: ["https://github.com/rdefeo/iconedit", "https://github.com/xMasterX/al
 
 Zeichne und bearbeite 1-Bit-Pixel-Art-Symbole direkt auf dem Flipper Zero und speichere sie auf der SD-Karte.
 
+![IconEdit-Screenshot auf dem Flipper Zero](/pack/screens/iconedit.png)
+
 | | |
 |---|---|
 | **Pack** | Extra-Pack |
@@ -29,12 +31,20 @@ Zeichne und bearbeite 1-Bit-Pixel-Art-Symbole direkt auf dem Flipper Zero und sp
 
 ## Verwendung
 
-- Öffne `Apps → Tools → Editors → IconEdit`, um ein neues 1-Bit-Pixel-Art-Icon zu erstellen oder ein vorhandenes zu bearbeiten.
-- Setze Pixel mit den Flipper-Tasten und speichere das fertige Icon direkt auf deiner SD-Karte.
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/rdefeo/iconedit" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Öffne `Apps → Tools → Editors → IconEdit`, um statische und animierte 1-Bit-Icons bis `128×64` (scrollbare Zeichenfläche bei >32 px) mit Pixeln, Linien, Kreisen und Rechtecken zu erstellen oder zu bearbeiten.
+- Verwalte Animationsframes (Einfügen, Duplizieren, Löschen, Bildrate) und prüfe die Wiedergabe mit Play/Pause, Zoom und Einzelbild-Vorschub.
+- Öffne `.png`- oder `.bmx`-Dateien und speichere als `.png`, mehrframefähiges `.c`, `.bmx` oder `.xbm` unter `/ext/apps_data/iconedit/` (Animationen exportieren nummerierte `.png`/`.xbm`-Dateien in einem Unterordner).
+- Sende `.c`-Icon-Ausgaben direkt per USB an den PC (oder empfange binäre `.png`/`.bmx` über den Python-Helfer des Repos), ohne die SD-Karte zu entnehmen.
 
 ## Bezug & Installation
 
-Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder <span class="ul-build-tag ul-build-c">c</span>-Build hinzuzufügen, das Extra-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

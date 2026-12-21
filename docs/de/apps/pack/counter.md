@@ -31,12 +31,19 @@ Einfaches Plugin für den Flipper Zero mit einem Zähler, der über die Tasten A
 
 ## Verwendung
 
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/Krulknul/dolphin-counter" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
 - Öffne `Apps → Tools → Timers → Counter`, um direkt auf dem Display zu zählen.
-- Drücke `Up` zum Erhöhen und `Down` zum Verringern des Zählers.
+- Drücke `Up` zum Hochzählen und `Down` zum Herunterzählen.
+- Halte `OK` gedrückt, um Vibrationsfeedback beim Zählen umzuschalten, und halte `Back` gedrückt, um den Zähler zurückzusetzen.
 
 ## Bezug & Installation
 
-Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder <span class="ul-build-tag ul-build-c">c</span>-Build hinzuzufügen, das Extra-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

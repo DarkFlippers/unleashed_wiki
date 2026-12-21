@@ -17,6 +17,8 @@ original: ["https://github.com/spandox2/KyberWrite", "https://github.com/xMaster
 
 Программирование капсул EM4x05 под кайбер-кристаллы Disney Galaxy's Edge.
 
+![Скриншот KyberWrite на Flipper Zero](/pack/screens/kyberwrite.png)
+
 | | |
 |---|---|
 | **Пак** | Extra-пак |
@@ -28,8 +30,11 @@ original: ["https://github.com/spandox2/KyberWrite", "https://github.com/xMaster
 
 ## Как пользоваться
 
-- Откройте `Apps → RFID → KyberWrite` и приложите капсулу EM4x05 к RFID-антенне 125 кГц Flipper Zero.
-- Выберите `Read Crystal` для чтения кристалла, `Quick Change (color)` для смены цветового кода или `Full Init (new chip)` для инициализации нового чипа.
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/spandox2/KyberWrite" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
+- Откройте `Apps → RFID → KyberWrite`, чтобы программировать чистые RFID-капсулы `EM4x05` (включая метки для животных `FDX-B`) как кайбер-кристаллы Disney Galaxy's Edge.
+- Приложите капсулу плашмя к задней стороне Flipper по центру верхней каплевидной антенны RFID `125 kHz` и держите полностью неподвижно при записи во избежание сбоев записи блоков.
+- Выберите `Full Init (new chip)` для чистых чипов (записывает все 13 блоков), `Quick Change (color)` для уже отформатированных кристаллов (меняет только адрес 6) или `Read Crystal` для чтения.
 
 ## Заметки пака
 
@@ -37,7 +42,11 @@ original: ["https://github.com/spandox2/KyberWrite", "https://github.com/xMaster
 
 ## Как установить
 
-Предустановлено в сборке Unleashed e. Чтобы добавить в стандартную сборку или сборку c, скачайте Extra-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в сборке Unleashed <span class="ul-build-tag ul-build-e">e</span>. Чтобы добавить в **стандартную** сборку или сборку <span class="ul-build-tag ul-build-c">c</span>, скачайте Extra-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

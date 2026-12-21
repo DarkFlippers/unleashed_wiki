@@ -17,6 +17,8 @@ original: ["https://github.com/regaly/flipperzero-lidar_emulator", "https://gith
 
 Випромінювання інфрачервоних імпульсних послідовностей, що емулюють сигнали LIDAR / лазерних радарів швидкості через ІЧ-передавач.
 
+![Скриншот LIDAR Emulator на Flipper Zero](/pack/screens/lidar_emulator.png)
+
 | | |
 |---|---|
 | **Пакет** | Extra Pack |
@@ -28,13 +30,19 @@ original: ["https://github.com/regaly/flipperzero-lidar_emulator", "https://gith
 
 ## Як користуватися
 
-- Відкрийте `Apps → Infrared → LIDAR Emulator` і виберіть шаблон у розділі `Predefined GUNs`.
-- Відкрийте `Settings`, щоб вибрати `IR Output` (вбудований ІЧ-світлодіод або зовнішній GPIO `A7`, пін 2) і перемкнути `5V on GPIO`.
-- Спрямуйте ІЧ-передавач на тестову ціль і натисніть `OK` для випромінювання імпульсів.
+<p class="ul-pack-manual-src">Коротку інструкцію складено за <a href="https://github.com/regaly/flipperzero-lidar_emulator" target="_blank" rel="noopener">оригінальною документацією</a>.</p>
+
+- Відкрийте `Apps → Infrared → LIDAR Emulator`, виберіть шаблон у `Predefined GUNs` або зайдіть у `Settings`, щоб задати `IR Output` (внутрішній ІЧ-світлодіод чи зовнішній GPIO `A7`, пін 2) і `5V on GPIO`.
+- Спрямуйте на тестову ціль і утримуйте `OK` для безперервної передачі (під час роботи світиться синій світлодіод); натисніть `Back` для виходу.
+- Призначений для перевірки реакції джамерів LIDAR (не може глушити поліцейські LIDAR; мінімальний імпульс внутрішнього ІЧ становить ~`2 µs` проти `10–30 ns` у справжніх радарів LIDAR).
 
 ## Як отримати
 
-Попередньо встановлено у збірці Unleashed e. Щоб додати до стандартної збірки або збірки c, завантажте пакет Extra із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у збірці Unleashed <span class="ul-build-tag ul-build-e">e</span>. Щоб додати до **стандартної** збірки або збірки <span class="ul-build-tag ul-build-c">c</span>, завантажте пакет Extra із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

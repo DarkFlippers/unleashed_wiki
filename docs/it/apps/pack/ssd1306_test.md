@@ -17,6 +17,8 @@ original: ["https://github.com/martinbogo/ssd1306_test", "https://github.com/xMa
 
 Strumento diagnostico per display OLED I2C SSD1306 (128x64, varianti con barra gialla e monocromatiche).
 
+![Screenshot di SSD1306 Test su Flipper Zero](/pack/screens/ssd1306_test.png)
+
 | | |
 |---|---|
 | **Pacchetto** | Pacchetto Extra |
@@ -29,13 +31,20 @@ Strumento diagnostico per display OLED I2C SSD1306 (128x64, varianti con barra g
 
 ## Come usarla
 
-- Collega un display OLED I2C SSD1306 128x64 (monocromatico o con barra gialla) ai pin I2C di Flipper (`C0` SCL / `C1` SDA).
-- Apri `Apps → GPIO → Displays → SSD1306 Test` per eseguire le schermate diagnostiche e verificare l'uscita OLED.
-- Lo stato dell'app viene salvato in `/ext/apps_data/ssd1306_test`.
+<p class="ul-pack-manual-src">Note d'uso riassunte dalla <a href="https://github.com/martinbogo/ssd1306_test" target="_blank" rel="noopener">documentazione originale</a>.</p>
+
+- Collega l'OLED SSD1306: `VCC` → `3.3V` (`pin 9`), `GND` → `pin 18`, `SCL` → `C0` (`pin 16`), `SDA` → `C1` (`pin 15`) (mantieni linee I2C compatibili 3.3V).
+- Apri `Apps → GPIO → Displays → SSD1306 Test` per rilevare automaticamente l'indirizzo I2C ed eseguire diagnostica o Clock + Status Board dal vivo.
+- Verifica pixel e layout con i pattern (bianco/nero, scacchiera, linee, bordo, zona colore, riempimento pagina, gradiente, forme/testo) e scorrimento hardware a 8 velocità.
+- Regola contrasto (`0`–`255`), comandi di inversione/ribaltamento/alimentazione o alterna modalità mono e barra gialla; lo stato viene salvato in `/ext/apps_data/ssd1306_test`.
 
 ## Come ottenerla
 
-Preinstallata nella build e di Unleashed. Per aggiungerla a una build predefinita o c, scarica il pacchetto Extra dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build <span class="ul-build-tag ul-build-e">e</span> di Unleashed. Per aggiungerla a una build **predefinita** o <span class="ul-build-tag ul-build-c">c</span>, scarica il pacchetto Extra dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

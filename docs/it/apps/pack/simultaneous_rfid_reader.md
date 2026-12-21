@@ -17,6 +17,8 @@ original: ["https://github.com/haffnerriley/Simultaneous-UHF-RFID-FlipperZero", 
 
 Lettore RFID UHF simultaneo compatibile con lettori serie M6E Nano, M7E Hecto e YRM1000. Legge fino a 150 tag UHF al secondo con lettori ThingMagic.
 
+![Screenshot di Simultaneous UHF RFID Reader su Flipper Zero](/pack/screens/simultaneous_rfid_reader.png)
+
 | | |
 |---|---|
 | **Pacchetto** | Pacchetto Extra |
@@ -29,13 +31,20 @@ Lettore RFID UHF simultaneo compatibile con lettori serie M6E Nano, M7E Hecto e 
 
 ## Come usarla
 
-- Collega un lettore UHF ThingMagic M6E Nano, M7E Hecto o YRM1000 alla UART di Flipper (`TX` 13 / `RX` 14) e a 5V (pin 1).
-- Apri `Apps → GPIO → UHF → Simultaneous UHF RFID Reader`, regola le impostazioni in `Configure` e seleziona `Read` per l'inventario dei tag.
-- Usa `Saved` per ispezionare `Tag Data` o usare `Write`, `Lock`, `Kill`, `Rename` o `Delete` sui tag; gli EPC salvati risiedono in `/ext/apps_data/simultaneous_rfid_reader/`.
+<p class="ul-pack-manual-src">Note d'uso riassunte dalla <a href="https://github.com/haffnerriley/Simultaneous-UHF-RFID-FlipperZero" target="_blank" rel="noopener">documentazione originale</a>.</p>
+
+- Collega un lettore UHF M6E Nano, M7E Hecto o YRM1000 alla UART di Flipper (`TX` pin 13 / `RX` pin 14) e a `5V` (`pin 1`).
+- Apri `Apps → GPIO → UHF → Simultaneous UHF RFID Reader`, regola `Configure` e avvia `Read` (M6E/M7E leggono fino a 150 tag/s e scorrono più tag).
+- Ispeziona in scorrimento i banchi EPC, TID, User e Reserved, oppure gestisci i tag in `Saved` (`Tag Data`, `Write`, `Lock`, `Kill`, `Rename`, `Delete`).
+- I tag salvati risiedono in `/ext/apps_data/simultaneous_rfid_reader/`; la scrittura TID fallisce sui tag bloccati e lock/kill sono limitati su M6E/M7E.
 
 ## Come ottenerla
 
-Preinstallata nella build e di Unleashed. Per aggiungerla a una build predefinita o c, scarica il pacchetto Extra dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build <span class="ul-build-tag ul-build-e">e</span> di Unleashed. Per aggiungerla a una build **predefinita** o <span class="ul-build-tag ul-build-c">c</span>, scarica il pacchetto Extra dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

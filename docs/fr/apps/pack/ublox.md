@@ -17,6 +17,8 @@ original: ["https://github.com/liamhays/ublox", "https://github.com/xMasterX/all
 
 Affiche et enregistre les données des modules GPS u-blox via I2C.
 
+![Capture d'écran de u-blox GPS sur Flipper Zero](/pack/screens/ublox.png)
+
 | | |
 |---|---|
 | **Pack** | Pack Extra |
@@ -28,13 +30,20 @@ Affiche et enregistre les données des modules GPS u-blox via I2C.
 
 ## Utilisation
 
-- Ouvrez `Apps → GPIO → GPS → u-blox GPS` et consultez `Wiring` pour relier un module GPS u-blox en I2C (`C0` SCL / `C1` SDA).
-- Sélectionnez `Data Display` pour la télémétrie en direct, `Sync Time to GPS` pour régler l'horloge du Flipper, ou ajustez `Refresh Rate`, `Display Mode`, `Platform Model` et `Odo Mode`.
-- Les traces GPS enregistrées sont sauvegardées au format `.kml`.
+<p class="ul-pack-manual-src">Instructions résumées depuis la <a href="https://github.com/liamhays/ublox" target="_blank" rel="noopener">documentation officielle du dépôt</a>.</p>
+
+- Câblez un GPS u-blox UBX v15+ (ex. SAM-M8Q, NEO-M9N, MAX-M10S) en I2C : `3V3` (Rouge), `GND` (Noir), `C1` `SDA` (Bleu) et `C0` `SCL` (Jaune).
+- Ouvrez `Apps → GPIO → GPS → u-blox GPS` et sélectionnez `Data Display` pour la télémétrie en direct (affichage complet `Handheld` ou grande police `Car`, selon les unités métriques/impériales du Flipper).
+- Appuyez sur `Right` sur l'écran de données pour activer/désactiver l'enregistrement de trace `.kml`, ou utilisez `Sync Time to GPS` depuis le menu pour régler l'horloge du Flipper.
+- Ajustez `Refresh Rate`, `Display Mode`, `Platform Model` et `Odo Mode` dans l'application (consultez `Wiring` à tout moment pour le brochage).
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed e. Pour l'ajouter à un build par défaut ou c, téléchargez le pack Extra depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed <span class="ul-build-tag ul-build-e">e</span>. Pour l'ajouter à un build **par défaut** ou <span class="ul-build-tag ul-build-c">c</span>, téléchargez le pack Extra depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

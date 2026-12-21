@@ -17,6 +17,8 @@ original: ["https://github.com/rdefeo/pinball0", "https://github.com/xMasterX/al
 
 Playable tabletop pinball game with flippers, bumpers, and high-score tracking.
 
+![Pinball0 screenshot on Flipper Zero](/pack/screens/pinball0.png)
+
 | | |
 |---|---|
 | **Pack** | Extra Pack |
@@ -29,13 +31,20 @@ Playable tabletop pinball game with flippers, bumpers, and high-score tracking.
 
 ## How to use
 
-- Open `Apps → Games → Arcade → Pinball0` to launch the tabletop pinball machine.
-- Use the D-pad and `OK` to plunge the ball, fire the flippers, and hit bumpers for points.
-- Beat your high score across rounds and press `Back` to quit.
+<p class="ul-pack-manual-src">Usage notes distilled from the <a href="https://github.com/rdefeo/pinball0" target="_blank" rel="noopener">upstream documentation</a>.</p>
+
+- Open `Apps → Games → Arcade → Pinball0` and pick a table (default and custom JSON tables live in `/apps_assets/pinball0/tables`).
+- Controls: `OK` launches the ball, `Left`/`Right` fire flippers, `Back` returns to menu or exits, and `Up` bumps the table (max 1/sec; a 3rd bump tilts and loses the ball when `tilt_detect` is enabled).
+- Select `SETTINGS` (last entry in the table list) to toggle Sound, LED, Vibration, and Debug mode (`Up`/`Down` to navigate, `OK` to toggle; saved in `/data/.pinball0.conf`).
+- The menu auto-exits after ~2 minutes of inactivity to save battery.
 
 ## How to get it
 
-Preinstalled in the Unleashed e build. To add it to a default or c build, download the Extra pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the Unleashed <span class="ul-build-tag ul-build-e">e</span> build. To add it to a **default** or <span class="ul-build-tag ul-build-c">c</span> build, download the Extra pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

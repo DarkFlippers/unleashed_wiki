@@ -17,6 +17,8 @@ original: ["https://github.com/leedave/flipper-zero-cross-remote", "https://gith
 
 Envoie plusieurs commandes en un seul clic.
 
+![Capture d'écran de Cross Remote sur Flipper Zero](/pack/screens/xremote.png)
+
 | | |
 |---|---|
 | **Pack** | Pack Extra |
@@ -28,10 +30,12 @@ Envoie plusieurs commandes en un seul clic.
 
 ## Utilisation
 
-- Ouvrez `Apps → Infrared → Cross Remote` et sélectionnez `New Command Chain` pour créer une macro multi-étapes.
-- Ajoutez des étapes `Infrared` (`.ir` depuis `/ext/infrared`), `SubGhz` (`.sub`) et `Pause`, ajustez `Set Timing`, puis `Save`.
-- Utilisez `Run Saved Command` ou `Edit / Delete Command` pour rejouer ou gérer les macros dans `/ext/apps_data/xremote`.
-- Prend en charge l'alimentation GPIO 5V (`pin 1`) lors d'émissions via des modules IR ou Sub-GHz externes.
+<p class="ul-pack-manual-src">Instructions résumées depuis la <a href="https://github.com/leedave/flipper-zero-cross-remote" target="_blank" rel="noopener">documentation officielle du dépôt</a>.</p>
+
+- Ouvrez `Apps → Infrared → Cross Remote`, choisissez `New Command Chain` et enchaînez des étapes `Infrared` (`.ir` depuis `/ext/infrared`), `SubGhz` (`.sub`) et `Pause`.
+- Exécutez ou gérez les chaînes enregistrées dans `/ext/apps_data/xremote` via `Run Saved Command` ou `Edit / Delete Command`.
+- Configurez `IR time ms`, `SubG. time ms` (signaux encodés uniquement ; les RAW jouent en entier), `Loop transmit`, `LED FX` et `External IR & 5V on GPIO` (`pin 1`) dans Settings.
+- Avertissement : déplacer, renommer ou supprimer des fichiers `.sub` référencés casse les étapes Sub-GHz des chaînes de commandes existantes.
 
 ## Notes du pack
 
@@ -39,7 +43,11 @@ Télécommande macro en un clic : envoie plusieurs commandes IR/Sub-GHz.
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed e. Pour l'ajouter à un build par défaut ou c, téléchargez le pack Extra depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed <span class="ul-build-tag ul-build-e">e</span>. Pour l'ajouter à un build **par défaut** ou <span class="ul-build-tag ul-build-c">c</span>, téléchargez le pack Extra depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

@@ -17,6 +17,8 @@ original: ["https://github.com/VishovVladimir/flipper-zero-tpms", "https://githu
 
 Reads car tyre pressure sensors: 39 protocols, pressure, temperature, signal.
 
+![TPMS Bridge screenshot on Flipper Zero](/pack/screens/tpms_bridge.png)
+
 | | |
 |---|---|
 | **Pack** | Extra Pack |
@@ -29,8 +31,12 @@ Reads car tyre pressure sensors: 39 protocols, pressure, temperature, signal.
 
 ## How to use
 
-- Open `Apps → Sub-GHz → Sensors → TPMS Bridge` to listen for automotive tyre-pressure broadcasts across 39 supported protocols.
-- Watch incoming sensor readings for tyre pressure, temperature, and signal strength.
+<p class="ul-pack-manual-src">Usage notes distilled from the <a href="https://github.com/VishovVladimir/flipper-zero-tpms" target="_blank" rel="noopener">upstream documentation</a>.</p>
+
+- Open `Apps → Sub-GHz → Sensors → TPMS Bridge` to scan 39 automotive TPMS protocols simultaneously via the CC1101.
+- View detected sensors with signal levels on-screen and open any entry for pressure, temperature, and detail readouts.
+- Decoded frames also stream as line-delimited JSON over the USB CLI for optional desktop charting and CSV export.
+- Note: Jeep/Citroen and Schrader 3039/Subaru SMD3MA4 share overlapping frame formats that can scale reported pressure.
 
 ## Pack notes
 
@@ -38,7 +44,11 @@ Reads TPMS tyre-pressure sensors.
 
 ## How to get it
 
-Preinstalled in the Unleashed e build. To add it to a default or c build, download the Extra pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the Unleashed <span class="ul-build-tag ul-build-e">e</span> build. To add it to a **default** or <span class="ul-build-tag ul-build-c">c</span> build, download the Extra pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

@@ -17,6 +17,8 @@ original: ["https://github.com/csBlueChip/FlipperZero_WiiEC", "https://github.co
 
 Aplikacija za testiranje dodataka Wii Extension Controllers.
 
+![Snimka zaslona aplikacije Wii EC Analyser na Flipper Zero](/pack/screens/wii_ec_anal.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Extra |
@@ -29,12 +31,20 @@ Aplikacija za testiranje dodataka Wii Extension Controllers.
 
 ## Kako koristiti
 
-- Spojite adapter za Wii Extension Controller na GPIO konektor Flippera Zero.
-- Otvorite `Apps → GPIO → Testers → Wii EC Analyser` za pregled očitanja tipki, palice i senzora uživo.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/csBlueChip/FlipperZero_WiiEC" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Spojite Wii Extension Controller (putem WiiChuck/Nunchucky adaptera) na Flipper I2C: `+3V3`→`pin 9`, `SCL`→`C0` (`pin 16`), `SDA`→`C1` (`pin 15`), `GND`→`pin 18`.
+- Upozorenje: WiiChuck/Nunchucky adapteri nemaju zaštitu od obrnute polarizacije — dvaput provjerite orijentaciju pinova prije spajanja kako biste izbjegli obrnuti napon.
+- Otvorite `Apps → GPIO → Testers → Wii EC Analyser` (uvodni zaslon nestaje na bilo koju tipku ili nakon 3.5 s) za testiranje i kalibraciju službenih Nunchuck i Classic kontrolera.
+- Rade samo kontroleri koji podržavaju inicijalizaciju s zaobilaženjem šifriranja; na zaslonu čekanja pritisnite `Left` za uvodni zaslon ili `Back` za izlaz.
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

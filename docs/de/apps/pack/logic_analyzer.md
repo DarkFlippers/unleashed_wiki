@@ -31,9 +31,11 @@ Nutze den Flipper als Openbench-Logic-Sniffer-(OLS)-Logikanalysator in PulseView
 
 ## Verwendung
 
-- Verbinde bis zu 8 Digitalkanäle (`C0` als Kanal 0, `C1` als Kanal 1 bis `A7` als Kanal 7) und schließe den Flipper per USB an deinen Computer an.
-- Öffne `Apps → GPIO → Testers → Logic Analyzer` und füge in PulseView ein `Openbench Logic Sniffer (ols)`-Gerät am zweiten seriellen Flipper-Port hinzu.
-- Starte eine Einmalaufnahme (bis zu 16.384 Samples) in PulseView; öffne das Aufnahmefenster bei Bedarf zwischen Durchläufen neu.
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/g3gg0/flipper-logic_analyzer" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Verbinde bis zu 8 digitale Kanäle (`C0` ch0, `C1` ch1, `C3` ch2, `B2` ch3, `B3` ch4, `A4` ch5, `A6` ch6, `A7` ch7) und schließe den Flipper per USB am PC an.
+- Öffne `Apps → GPIO → Testers → Logic Analyzer` und füge in PulseView ein `Openbench Logic Sniffer (ols)`-Gerät am zweiten seriellen Port des Flippers hinzu (oder starte `pulseview -d ols:conn=/dev/ttyACM1`).
+- Starte eine Einmalaufnahme (bis zu `16,384` Samples, ~100-kHz-Bereich; jeder definierte Trigger löst bei Signalwechsel aus) und schließe/öffne das PulseView-Aufnahmefenster zwischen Durchläufen erneut.
 
 ## Pack-Hinweise
 
@@ -41,7 +43,11 @@ Nutzungshinweise.
 
 ## Bezug & Installation
 
-Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder <span class="ul-build-tag ul-build-c">c</span>-Build hinzuzufügen, das Extra-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

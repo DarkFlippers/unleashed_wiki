@@ -17,6 +17,8 @@ original: ["https://github.com/ginkage/FlippAirMouse/", "https://github.com/xMas
 
 Control a computer mouse cursor by tilting the Flipper Zero using an external BMI160 or LSM6DS3 IMU sensor over GPIO.
 
+![[BMI/LSM] Air Mouse screenshot on Flipper Zero](/pack/screens/air_mouse.png)
+
 | | |
 |---|---|
 | **Pack** | Extra Pack |
@@ -29,13 +31,20 @@ Control a computer mouse cursor by tilting the Flipper Zero using an external BM
 
 ## How to use
 
-- Wire an external BMI160 or LSM6DS3 IMU sensor to I2C (`C0` SCL, `C1` SDA, `3.3V`, `GND`), then open `Apps → GPIO → VGM → [BMI/LSM] Air Mouse`.
-- Run `Calibration` first (saved to `/ext/apps_data/air_mouse/calibration.data`), then select `Bluetooth` or `USB` to steer the cursor by tilting.
-- Use `Clear Bluetooth Pairings` when pairing with a new host.
+<p class="ul-pack-manual-src">Usage notes distilled from the <a href="https://github.com/ginkage/FlippAirMouse" target="_blank" rel="noopener">upstream documentation</a>.</p>
+
+- Wire a supported I2C IMU (`BMI160` at `0x69`, `LSM6DS3` at `0x6A`, or `LSM6DSO` at `0x6B`) to `C0` (`SCL`), `C1` (`SDA`), `3.3V`, and `GND`, then open `Apps → GPIO → VGM → [BMI/LSM] Air Mouse`.
+- Place the Flipper flat and motionless, run `Calibration` (2 seconds, saved to `/ext/apps_data/air_mouse/calibration.data`), then choose `USB` or `Bluetooth` (`Clear Bluetooth Pairings` to re-pair).
+- Hold the Flipper with buttons facing the screen and wave it to move the cursor.
+- Controls: `Up` left-clicks, `Down` right-clicks, `OK` middle-clicks, and `Left`/`Right` scroll.
 
 ## How to get it
 
-Preinstalled in the Unleashed e build. To add it to a default or c build, download the Extra pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the Unleashed <span class="ul-build-tag ul-build-e">e</span> build. To add it to a **default** or <span class="ul-build-tag ul-build-c">c</span> build, download the Extra pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

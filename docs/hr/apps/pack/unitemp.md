@@ -17,6 +17,8 @@ original: ["https://github.com/quen0n/unitemp-flipperzero", "https://github.com/
 
 Univerzalni čitač senzora temperature.
 
+![Snimka zaslona aplikacije Temp sensors reader na Flipper Zero](/pack/screens/unitemp.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Base |
@@ -29,9 +31,12 @@ Univerzalni čitač senzora temperature.
 
 ## Kako koristiti
 
-- Povežite podržani digitalni senzor (DHT11/22, DS18B20, BMP280, HTU21x itd.) putem I2C, SPI, 1-Wire ili podesivog GPIO pina.
-- Otvorite `Apps → GPIO → Sensors → Temp sensors reader`, odaberite `Add a new sensor`, postavite `Model`, `Name` i pin ili `I2C address`, zatim `Save`.
-- Promijenite mjerne jedinice temperature i tlaka u `Settings`; definicije senzora spremaju se u `/ext/unitemp/sensors.cfg`.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/quen0n/unitemp-flipperzero" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Spojite senzore na `3V3` (`pin 9`) i `GND` (`8`/`11`/`18`): Single/1-Wire `Data` na GPIO (preporučeno `pin 17` `1W`); SPI `MOSI` `A7`/`2`, `MISO` `A6`/`3`, `SCK` `B3`/`5`, `CS` GPIO; ili I2C.
+- Otvorite `Apps → GPIO → Sensors → Temp sensors reader`, odaberite `Add a new sensor`, konfigurirajte `Model`, `Name` i pin ili `I2C address`, zatim `Save`.
+- Čitajte uživo temperaturu, vlažnost, tlak, CO2, toplinski indeks, rosište i pokazatelje kvalitete okoliša.
+- Promijenite mjerne jedinice (`°C`/`°F`, `mmHg`/`inHg`/`kPa`/`hPa`) u `Settings`; spremljeni senzori pohranjuju se u `/ext/unitemp/sensors.cfg`.
 
 ## Napomene paketa
 
@@ -39,7 +44,11 @@ DHT11/22, DS18B20, BMP280, HTU21x i drugi.
 
 ## Kako preuzeti
 
-Predinstalirano u zadanoj Unleashed inačici i e inačici. Za zasebnu instalaciju preuzmite paket Base iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u **zadanoj** Unleashed inačici i <span class="ul-build-tag ul-build-e">e</span> inačici. Za zasebnu instalaciju preuzmite paket Base iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

@@ -17,6 +17,8 @@ original: ["https://github.com/alaviation/flipper-pulse", "https://github.com/xM
 
 Tapez au rythme d'un pouls pour mesurer la fréquence cardiaque ; BPM en direct, verrouillage au bout de 20 secondes.
 
+![Capture d'écran de Pulse BPM sur Flipper Zero](/pack/screens/pulse_bpm.png)
+
 | | |
 |---|---|
 | **Pack** | Pack Extra |
@@ -29,12 +31,19 @@ Tapez au rythme d'un pouls pour mesurer la fréquence cardiaque ; BPM en direct,
 
 ## Utilisation
 
-- Ouvrez `Apps → Tools → Timers → Pulse BPM` tout en prenant un pouls.
-- Appuyez au rythme de chaque battement pour afficher le BPM en direct ; la mesure se verrouille automatiquement après 20 secondes.
+<p class="ul-pack-manual-src">Instructions résumées depuis la <a href="https://github.com/alaviation/flipper-pulse" target="_blank" rel="noopener">documentation officielle du dépôt</a>.</p>
+
+- Ouvrez `Apps → Tools → Timers → Pulse BPM`, prenez un pouls au poignet ou au cou et appuyez sur `OK` au premier battement pour démarrer le minuteur de 20 secondes.
+- Appuyez sur `OK` à chaque battement pour mettre à jour les BPM en direct (les appuis espacés de moins de 250 ms sont ignorés en anti-rebond) ; la mesure se verrouille automatiquement à 20 secondes.
+- Une fois verrouillée, appuyez sur `OK` pour recommencer ou `Back`/`Left` pour quitter (outil de chronométrage uniquement, pas un dispositif médical).
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed e. Pour l'ajouter à un build par défaut ou c, téléchargez le pack Extra depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed <span class="ul-build-tag ul-build-e">e</span>. Pour l'ajouter à un build **par défaut** ou <span class="ul-build-tag ul-build-c">c</span>, téléchargez le pack Extra depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

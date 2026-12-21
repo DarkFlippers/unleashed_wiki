@@ -17,6 +17,8 @@ original: ["https://github.com/aaronjamt/saflip", "https://github.com/xMasterX/a
 
 Outil hôtelier SaFlip pour Flipper Zero.
 
+![Capture d'écran de SaFlip sur Flipper Zero](/pack/screens/saflip.png)
+
 | | |
 |---|---|
 | **Pack** | Pack Extra |
@@ -29,13 +31,19 @@ Outil hôtelier SaFlip pour Flipper Zero.
 
 ## Utilisation
 
-- Ouvrez `Apps → NFC → Access → SaFlip` et choisissez `Read Card` pour lire une carte-clé, `Create` pour en créer une ou `Saved` pour ouvrir un fichier `.nfc`.
-- Utilisez `Edit`, `Change UID` ou `Info` pour inspecter et modifier les champs, puis sélectionnez `Emulate` ou `Write`.
-- Enregistrez les résultats dans `/ext/nfc` avec `Save` ou `Save as NFC`.
+<p class="ul-pack-manual-src">Instructions résumées depuis la <a href="https://github.com/aaronjamt/saflip" target="_blank" rel="noopener">documentation officielle du dépôt</a>.</p>
+
+- Ouvrez `Apps → NFC → Access → SaFlip` pour travailler avec des badges et serrures Saflok MIFARE Classic (MFC) (`Read Card`, `Create` ou fichiers `.nfc` sous `Saved`).
+- Inspectez ou modifiez les données Basic Access, clés variables, UID (`Edit`, `Change UID`, `Info`) ou lisez en temps réel les journaux de serrure/carte.
+- Utilisez `Emulate`, `Write`, `Save` ou `Save as NFC` (vers `/ext/nfc`) ; notez que `Write` formate automatiquement selon la carte présentée (en ignorant le type choisi dans `Edit`/`Create`) et que `Optional Function` des clés variables n'est pas testée.
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed e. Pour l'ajouter à un build par défaut ou c, téléchargez le pack Extra depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed <span class="ul-build-tag ul-build-e">e</span>. Pour l'ajouter à un build **par défaut** ou <span class="ul-build-tag ul-build-c">c</span>, téléchargez le pack Extra depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

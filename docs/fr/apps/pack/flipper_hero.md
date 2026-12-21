@@ -17,6 +17,8 @@ original: ["https://github.com/mentoster/Flipper-hero", "https://github.com/xMas
 
 Jeu d'arcade de rythme et de réflexes : appuyez en rythme sur les flèches directionnelles correspondantes lorsqu'elles défilent.
 
+![Capture d'écran de Flipper Hero sur Flipper Zero](/pack/screens/flipper_hero.png)
+
 | | |
 |---|---|
 | **Pack** | Pack Extra |
@@ -29,13 +31,19 @@ Jeu d'arcade de rythme et de réflexes : appuyez en rythme sur les flèches dire
 
 ## Utilisation
 
-- Ouvrez `Apps → Games → Arcade → Flipper Hero` (vous pouvez placer des pistes `.fmf` personnalisées dans `/ext/apps_data/flipper_hero`).
-- Appuyez en rythme sur les flèches du D-pad correspondantes lorsqu'elles défilent ; appuyez sur `Back` pour quitter.
-- Les scores et la configuration sont sauvegardés dans `/ext/apps/Games/game_flipper_hero.save` et `game_flipper_hero_config.save`.
+<p class="ul-pack-manual-src">Instructions résumées depuis la <a href="https://github.com/mentoster/Flipper-hero" target="_blank" rel="noopener">documentation officielle du dépôt</a>.</p>
+
+- Ouvrez `Apps → Games → Arcade → Flipper Hero` pour jouer à un jeu de saisie rapide de codes fléchés façon Stratagem Hero (les pistes `.fmf` personnalisées se chargent depuis `/ext/apps_data/flipper_hero`).
+- Saisissez rapidement les séquences fléchées affichées au D-pad pour accumuler des points ; appuyez sur `Back` pour ouvrir le menu pause et réglages.
+- Activez `New Strgms:` dans les réglages pour inclure les stratagèmes de warbond et de mission, puis appuyez sur `OK` pour sauvegarder ; les données sont stockées dans `/ext/apps/Games/game_flipper_hero.save` et `game_flipper_hero_config.save`.
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed e. Pour l'ajouter à un build par défaut ou c, téléchargez le pack Extra depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed <span class="ul-build-tag ul-build-e">e</span>. Pour l'ajouter à un build **par défaut** ou <span class="ul-build-tag ul-build-c">c</span>, téléchargez le pack Extra depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

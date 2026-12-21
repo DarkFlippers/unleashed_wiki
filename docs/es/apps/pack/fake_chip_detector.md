@@ -17,6 +17,8 @@ original: ["https://github.com/hleserg/flipper-fake-chip-detector", "https://git
 
 Comprueba si un sensor I2C es realmente el chip que te vendieron antes de soldarlo.
 
+![Captura de pantalla de Fake Chip Detector en Flipper Zero](/pack/screens/fake_chip_detector.png)
+
 | | |
 |---|---|
 | **Paquete** | Paquete Extra |
@@ -29,9 +31,12 @@ Comprueba si un sensor I2C es realmente el chip que te vendieron antes de soldar
 
 ## Cómo usarla
 
-- Conecta tu sensor I2C (masa primero, solo 3.3V): pin 8 → GND, pin 9 → 3V3, pin 15 → SDA, pin 16 → SCL.
-- Abre `Apps → GPIO → Programmers → Fake Chip Detector` y selecciona `Scan I2C bus` o `Scan 1-Wire` (consulta `How to wire` como guía).
-- Usa `Live tests`, `UART self-test` y `Settings` para configurar la velocidad de sondeo, notificaciones y el registro automático.
+<p class="ul-pack-manual-src">Instrucciones resumidas de la <a href="https://github.com/hleserg/flipper-fake-chip-detector" target="_blank" rel="noopener">documentación original</a>.</p>
+
+- Conecta tu sensor I2C (solo `3.3V`, tierra primero): pin 8 → `GND`, pin 9 → `3V3`, pin 15 → `SDA`, pin 16 → `SCL`; `How to wire` muestra líneas de conexión en vivo y detecta pull-ups `SDA` mal cableados en otros pines.
+- Abre `Apps → GPIO → Programmers → Fake Chip Detector` y ejecuta `Scan I2C bus` o `Scan 1-Wire` para identificar 82 componentes compatibles por ID de registro y función en texto claro (p. ej., BMP280 frente a BME280, MPU6500 frente a MPU9250).
+- Ejecuta `Live tests` (incluidas pruebas personalizadas desde la SD) para comprobar que el sensor funciona realmente y generar un informe de verificación en pantalla.
+- Usa `UART self-test` y `Settings` para configurar velocidad de sondeo, notificaciones y guardado automático de registros.
 
 ## Notas del paquete
 
@@ -39,7 +44,11 @@ Lee el registro de ID de fábrica de un sensor I2C para determinar si realmente 
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación e de Unleashed. Para añadirla a una compilación estándar o c, descarga el paquete Extra desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación <span class="ul-build-tag ul-build-e">e</span> de Unleashed. Para añadirla a una compilación **estándar** o <span class="ul-build-tag ul-build-c">c</span>, descarga el paquete Extra desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

@@ -17,6 +17,8 @@ original: ["https://github.com/zinongli/KeyCopier", "https://github.com/xMasterX
 
 Вимірювання, запис і візуалізація глибин нарізки механічних штифтових ключів для поширених профілів замків.
 
+![Скриншот Key Copier на Flipper Zero](/pack/screens/key_copier.png)
+
 | | |
 |---|---|
 | **Пакет** | Extra Pack |
@@ -28,12 +30,19 @@ original: ["https://github.com/zinongli/KeyCopier", "https://github.com/xMasterX
 
 ## Як користуватися
 
-- Відкрийте `Apps → Tools → Key Copier`, за потреби перегляньте `Help` або `Video Instruction` і виберіть профіль замка в `Select Key Format`.
-- Виберіть `Measure`, щоб виміряти й візуалізувати глибини нарізки штифтового ключа, а потім використовуйте `Save` або `Load` для збереження й відкриття профілів.
+<p class="ul-pack-manual-src">Коротку інструкцію складено за <a href="https://github.com/zinongli/KeyCopier" target="_blank" rel="noopener">оригінальною документацією</a>.</p>
+
+- Відкрийте `Apps → Tools → Key Copier`, за потреби перегляньте `Help` або `Video Instruction` і виберіть одно- чи двосторонній (включно з автомобільним) профіль ключа у `Select Key Format`.
+- Виберіть `Measure`, покладіть фізичний ключ прямо на екран Flipper по контуру (заплющіть одне око, щоб зменшити паралакс) і підженіть глибину кожного піна.
+- Використовуйте `Save` і `Load` для збереження та повторного відкриття виміряних профілів нарізки.
 
 ## Як отримати
 
-Попередньо встановлено у збірці Unleashed e. Щоб додати до стандартної збірки або збірки c, завантажте пакет Extra із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у збірці Unleashed <span class="ul-build-tag ul-build-e">e</span>. Щоб додати до **стандартної** збірки або збірки <span class="ul-build-tag ul-build-c">c</span>, завантажте пакет Extra із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

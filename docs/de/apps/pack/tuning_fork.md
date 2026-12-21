@@ -31,9 +31,12 @@ Erzeugt präzise Referenz-Stimmtöne über den Lautsprecher des Flipper Zero zum
 
 ## Verwendung
 
-- Öffne `Apps → Media → Instruments → Tuning Fork`, um Referenz-Stimmtöne über den Lautsprecher abzuspielen.
-- Wähle Stimmgabelfrequenzen (`440Hz`, `432Hz`), wissenschaftliche Stimmung (`256Hz`/`512Hz`/`1024Hz`) oder Gitarren- und Bass-Presets.
-- Starte oder stoppe einen Ton mit `OK` und kehre mit `Back` zurück.
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/besya/flipperzero-tuning-fork" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Öffne `Apps → Media → Instruments → Tuning Fork`, um Referenztöne über den Flipper-Lautsprecher auszugeben.
+- Wähle Presets für 6/7-saitige Gitarre (Standard, Drop D/C/A, DADGAD), 4/5-saitigen Bass, Ukulele, Banjo oder 3/4-saitige Cigar Box.
+- Enthält außerdem Stimmgabeln (`440Hz`, `436Hz`, `435Hz`, `423.5Hz`, `256Hz`) und Wissenschaftliche Stimmung (`C0` 16Hz bis `C11` 32768Hz).
+- Drücke `OK`, um einen Ton zu starten oder zu stoppen, und `Back` zum Zurückkehren.
 
 ## Pack-Hinweise
 
@@ -41,7 +44,11 @@ Fixes von WillyJL.
 
 ## Bezug & Installation
 
-Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder <span class="ul-build-tag ul-build-c">c</span>-Build hinzuzufügen, das Extra-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

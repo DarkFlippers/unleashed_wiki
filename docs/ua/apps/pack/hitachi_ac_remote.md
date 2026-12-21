@@ -17,6 +17,8 @@ original: ["https://github.com/dogtopus/flipperzero-hitachi-ac-remote", "https:/
 
 Пульт дистанційного керування для кондиціонерів Hitachi.
 
+![Скриншот Hitachi на Flipper Zero](/pack/screens/hitachi_ac_remote.png)
+
 | | |
 |---|---|
 | **Пакет** | Extra Pack |
@@ -29,13 +31,19 @@ original: ["https://github.com/dogtopus/flipperzero-hitachi-ac-remote", "https:/
 
 ## Як користуватися
 
-- Відкрийте `Apps → Infrared → ACs → Hitachi` і спрямуйте ІЧ-світлодіод Flipper на кондиціонер Hitachi.
-- Надсилайте команди хрестовиною й `OK` або налаштуйте `Side`, `Timer step`, `Allow auto` і `Reset settings`.
-- Налаштування зберігаються у `/ext/apps_data/hitachi_ac_remote/settings.txt`.
+<p class="ul-pack-manual-src">Коротку інструкцію складено за <a href="https://github.com/dogtopus/flipperzero-hitachi-ac-remote" target="_blank" rel="noopener">оригінальною документацією</a>.</p>
+
+- Відкрийте `Apps → Infrared → ACs → Hitachi` і спрямуйте ІЧ-світлодіод Flipper на кондиціонер Hitachi із протоколом серії `PC-LHxx` (серія `PC-LH3` та варіанти `PC-LH6Q`).
+- Використовуйте хрестовину й `OK` для надсилання команд або налаштуйте `Side`, `Timer step`, `Allow auto` і `Reset settings`.
+- Параметри автоматично зберігаються у `/ext/apps_data/hitachi_ac_remote/settings.txt`.
 
 ## Як отримати
 
-Попередньо встановлено у збірці Unleashed e. Щоб додати до стандартної збірки або збірки c, завантажте пакет Extra із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у збірці Unleashed <span class="ul-build-tag ul-build-e">e</span>. Щоб додати до **стандартної** збірки або збірки <span class="ul-build-tag ul-build-c">c</span>, завантажте пакет Extra із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

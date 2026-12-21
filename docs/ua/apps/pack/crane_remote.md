@@ -17,6 +17,8 @@ original: ["https://github.com/nmatt0/telecrane-contol", "https://github.com/xMa
 
 Надсилає сформовані фрейми на пульти кранів типу Telecrane із модуляцією 2FSK (848,93 / 850,92 МГц).
 
+![Скриншот Telecrane Control на Flipper Zero](/pack/screens/crane_remote.png)
+
 | | |
 |---|---|
 | **Пакет** | Extra Pack |
@@ -27,12 +29,20 @@ original: ["https://github.com/nmatt0/telecrane-contol", "https://github.com/xMa
 
 ## Як користуватися
 
-- Відкрийте `Apps → Sub-GHz → Telecrane Control` і виберіть `Sniff RC` для перехоплення пульта або `New RC from Serial` для ручного створення.
-- Виберіть збережений профіль у `My RCs`, щоб надсилати 2FSK-кадри (848.93/850.92 MHz); профілі зберігаються в `/ext/apps_data/crane_remote` (`5V GPIO (pin 1)` підтримується).
+<p class="ul-pack-manual-src">Коротку інструкцію складено за <a href="https://github.com/nmatt0/telecrane-contol" target="_blank" rel="noopener">оригінальною документацією</a>.</p>
+
+- Відкрийте `Apps → Sub-GHz → Telecrane Control` і виберіть `Sniff RC` (стрибає по каналах для перехоплення серійного номера активного пульта), `New RC from Serial` або `My RCs`.
+- Формат серійного номера: `C` + hex-півбайт каналу (`C0`–`CF`) + 6 десяткових цифр для 3 байтів ID (наприклад, `C8123456` = ch8); канали `ch8` (`848.934 MHz`) і `ch9` (`850.918 MHz`) перевірені в ефірі (крок `1.9843 MHz`).
+- У `My RCs` утримуйте `OK` на команді (`start`, `stop`, `up`, `down`, `north`, `south`, `east`, `west`, `aux 1-4`) для передачі 2FSK під час утримання; відпускання надсилає короткий хвіст простою (окрім `STOP`).
+- Збережені пульти зберігаються в `/ext/apps_data/crane_remote` разом із трасами сесій `debug.log`; підтримується `5V GPIO` (пін 1) для зовнішніх RF-модулів.
 
 ## Як отримати
 
-Попередньо встановлено у збірці Unleashed e. Щоб додати до стандартної збірки або збірки c, завантажте пакет Extra із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у збірці Unleashed <span class="ul-build-tag ul-build-e">e</span>. Щоб додати до **стандартної** збірки або збірки <span class="ul-build-tag ul-build-c">c</span>, завантажте пакет Extra із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

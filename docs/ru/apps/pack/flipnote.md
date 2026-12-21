@@ -30,9 +30,12 @@ original: ["https://github.com/morty517/flipnote", "https://github.com/xMasterX/
 
 ## Как пользоваться
 
-- Откройте `Apps → Tools → Editors → FlipNote` и используйте `Open`, `Save` или `Save As` для работы с текстовыми файлами на SD-карте.
-- Редактируйте текст с помощью расширенной клавиатуры символов, прокручивайте по горизонтали кнопками `Left`/`Right` и настраивайте масштаб (`0.25×`–`2.00×`) или нумерацию строк.
-- Используйте `Find`, `Find & Replace`, `Copy`/`Paste line`, `Delete row` и `Goto Row` для удобной навигации и правки больших файлов.
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/morty517/flipnote" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
+- Откройте `Apps → Tools → Editors → FlipNote`; редактор читает большие файлы с SD-карты через виртуальный буфер (~80 строк) с опциональной нумерацией строк и 8 уровнями масштаба (`0.25×`–`2.00×`).
+- Редактор: `Up`/`Down` — перемещение по строкам, `Left`/`Right` — горизонтальная прокрутка, короткое `OK` добавляет пустую строку, длинное `OK` редактирует (символы `: " / \ | ? *`), короткое `Back` открывает меню, длинное `Back` выходит.
+- Меню: `Left`/`Right` переключает вкладки `F` (Файл), `E` (Правка) и `V` (Вид), `Up`/`Down` выбирает пункт, `OK` запускает, `Back` закрывает.
+- Используйте `Save As` с полным путём (например, `/ext/notes/todo.txt`) или именем файла, а вкладку `E` — для `Find` (`Up`/`Down` переходит по совпадениям, `Back` выходит), `Find+Replace`, `Copy Line`, `Paste Line`, `Delete row` и `Goto Row`.
 
 ## Заметки пака
 
@@ -40,7 +43,11 @@ original: ["https://github.com/morty517/flipnote", "https://github.com/xMasterX/
 
 ## Как установить
 
-Предустановлено в стандартной сборке Unleashed и сборке e. Для отдельной установки скачайте Base-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в **стандартной** сборке Unleashed и сборке <span class="ul-build-tag ul-build-e">e</span>. Для отдельной установки скачайте Base-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

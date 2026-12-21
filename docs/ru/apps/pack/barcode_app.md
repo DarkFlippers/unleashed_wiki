@@ -30,9 +30,12 @@ original: ["https://github.com/Kingal1337/flipper-barcode-generator", "https://g
 
 ## Как пользоваться
 
-- Откройте `Apps → Tools → Barcode App` и выберите `Create Barcode`, чтобы сгенерировать UPC-A, EAN-8/13, Code 39/128/128C, Codabar или QR-коды.
-- Используйте `Load Barcode` или `Edit Barcode`, чтобы открывать и изменять сохранённые `.txt`-файлы штрихкодов в `/ext/apps_data/barcodes`.
-- Если штрихкод не проходит проверку ввода, откройте `Error Codes Info`.
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/Kingal1337/flipper-barcode-generator" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
+- Откройте `Apps → Tools → Barcode App` и выберите `Create Barcode` (`Left`/`Right` выбирает формат), `Load Barcode` или `Edit Barcode` (прокрутите форму редактирования вниз для удаления).
+- Поддерживает `UPC-A` (11/12 цифр), `EAN-8` (7/8), `EAN-13` (12/13), `Code 39`, `Codabar`, `Code 128` (Set B), `Code 128C` и `QR Code` версии 1 (до 41 цифры, 25 буквенно-цифровых или 17 ASCII-символов).
+- Клавиатура ввода ограничивает символы допустимыми для формата; UPC/EAN автоматически вычисляют контрольную цифру при вводе короткой длины, Code 128C дополняет нечётное количество, пробелы и дефисы игнорируются.
+- Сохранённые записи `.txt` хранятся в `/ext/apps_data/barcodes`; при ошибке валидации сверьтесь с `Error Codes Info`.
 
 ## Подробное руководство
 
@@ -40,7 +43,11 @@ original: ["https://github.com/Kingal1337/flipper-barcode-generator", "https://g
 
 ## Как установить
 
-Предустановлено в стандартной сборке Unleashed и сборке e. Для отдельной установки скачайте Base-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в **стандартной** сборке Unleashed и сборке <span class="ul-build-tag ul-build-e">e</span>. Для отдельной установки скачайте Base-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

@@ -17,6 +17,8 @@ original: ["https://github.com/gazirov/battery_reader", "https://github.com/xMas
 
 Сервисный инструмент и считыватель SBS-аккумуляторов на контроллерах TI BQ30/BQ40.
 
+![Скриншот I2C BMS Reader на Flipper Zero](/pack/screens/battery_reader.png)
+
 | | |
 |---|---|
 | **Пак** | Extra-пак |
@@ -28,8 +30,12 @@ original: ["https://github.com/gazirov/battery_reader", "https://github.com/xMas
 
 ## Как пользоваться
 
-- Подключите интерфейс SMBus/I2C умного аккумулятора TI BQ30/BQ40 к Flipper: `C0` (контакт 16, SCL), `C1` (контакт 15, SDA) и GND.
-- Откройте `Apps → GPIO → I2C BMS Reader` для чтения метрик батареи SBS и выполнения сервисных операций.
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/gazirov/battery_reader" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
+- Подключите шину SMBus/I2C умного аккумулятора (только логика 3.3V) к контактам Flipper `C0` (контакт 16, `SCL`), `C1` (контакт 15, `SDA`) и `GND`; питайте батарею от собственной сборки, но никогда от GPIO Flipper.
+- Откройте `Apps → GPIO → I2C BMS Reader`, чтобы просканировать шину, считать метрики SBS (напряжение, ток, заряд, ёмкость, циклы, напряжение по ячейкам) и экспортировать отчёты с датой на SD-карту.
+- Автоматически определяет профили DJI `BQ40z307`/`BQ9003` и `BQ30z55`/`BQ30z554` с пресетами DJI/TI `Unseal` и `Full Access`, сбросом `Clear PF` с подтверждением удержанием и `Seal / Reset Access`.
+- Безопасность: устраните физические неисправности перед сбросом PF, всегда запечатывайте контроллер обратно после обслуживания и не работайте с повреждёнными батареями; запись в BQ30 блокируется, если любая ячейка `< 3600 mV`, `> 4400 mV` или разброс `> 200 mV`.
 
 ## Заметки пака
 
@@ -37,7 +43,11 @@ original: ["https://github.com/gazirov/battery_reader", "https://github.com/xMas
 
 ## Как установить
 
-Предустановлено в сборке Unleashed e. Чтобы добавить в стандартную сборку или сборку c, скачайте Extra-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в сборке Unleashed <span class="ul-build-tag ul-build-e">e</span>. Чтобы добавить в **стандартную** сборку или сборку <span class="ul-build-tag ul-build-c">c</span>, скачайте Extra-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

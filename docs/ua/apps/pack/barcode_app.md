@@ -30,9 +30,12 @@ original: ["https://github.com/Kingal1337/flipper-barcode-generator", "https://g
 
 ## Як користуватися
 
-- Відкрийте `Apps → Tools → Barcode App` і виберіть `Create Barcode`, щоб згенерувати UPC-A, EAN-8/13, Code 39/128/128C, Codabar або QR-коди.
-- Використовуйте `Load Barcode` або `Edit Barcode`, щоб відкривати й оновлювати збережені `.txt`-файли штрих-кодів у `/ext/apps_data/barcodes`.
-- Перегляньте `Error Codes Info`, якщо штрих-код не проходить перевірку введених даних.
+<p class="ul-pack-manual-src">Коротку інструкцію складено за <a href="https://github.com/Kingal1337/flipper-barcode-generator" target="_blank" rel="noopener">оригінальною документацією</a>.</p>
+
+- Відкрийте `Apps → Tools → Barcode App` і виберіть `Create Barcode` (`Left`/`Right` перемикає формат), `Load Barcode` або `Edit Barcode` (прокрутіть форму редагування донизу, щоб видалити).
+- Підтримуються `UPC-A` (11/12 цифр), `EAN-8` (7/8), `EAN-13` (12/13), `Code 39`, `Codabar`, `Code 128` (Set B), `Code 128C` та `QR Code` версії 1 (до 41 цифри, 25 алфавітно-цифрових або 17 ASCII-символів).
+- Клавіатури введення обмежують символи допустимими для формату; UPC/EAN автоматично обчислюють контрольну цифру для короткої довжини, Code 128C доповнює непарну кількість цифр, а пробіли й дефіси ігноруються.
+- Збережені записи `.txt` містяться в `/ext/apps_data/barcodes`; у разі помилки валідації перегляньте `Error Codes Info`.
 
 ## Детальний посібник
 
@@ -40,7 +43,11 @@ original: ["https://github.com/Kingal1337/flipper-barcode-generator", "https://g
 
 ## Як отримати
 
-Попередньо встановлено у стандартній збірці Unleashed та збірці e. Для окремого встановлення завантажте пакет Base із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у **стандартній** збірці Unleashed та збірці <span class="ul-build-tag ul-build-e">e</span>. Для окремого встановлення завантажте пакет Base із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

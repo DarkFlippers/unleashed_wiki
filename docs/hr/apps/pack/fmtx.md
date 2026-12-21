@@ -17,6 +17,8 @@ original: ["https://github.com/yo3gnd/fmtx", "https://github.com/xMasterX/all-th
 
 Eksperimentalni prijenos MP3 zvuka putem CC1101 FM modulacije.
 
+![Snimka zaslona aplikacije FM TX na Flipper Zero](/pack/screens/fmtx.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Extra |
@@ -28,12 +30,19 @@ Eksperimentalni prijenos MP3 zvuka putem CC1101 FM modulacije.
 
 ## Kako koristiti
 
-- Kopirajte `.mp3` audio datoteke na SD karticu, zatim otvorite `Apps → Sub-GHz → FM TX`.
-- Odaberite zapis putem `Choose file`, podesite `Transmit frequency` u `Settings` i odaberite `Start` za emitiranje putem CC1101 FM-a.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/yo3gnd/fmtx" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Otvorite `Apps → Sub-GHz → FM TX`, odaberite `.mp3` putem `Choose file` ili spojite USB za strujanje `48 kHz` mono USB zvuka s računala.
+- Postavite `Transmit frequency` u `Settings` i odaberite `Start` za odašiljanje putem ugrađenog CC1101 ili vanjskog odašiljača.
+- Ugodite ručni radio ili voki-toki na istu frekvenciju za slušanje (demonstracijska FSK/PDM FM modulacija).
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

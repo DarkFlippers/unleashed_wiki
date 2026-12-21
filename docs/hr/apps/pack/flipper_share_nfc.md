@@ -30,13 +30,19 @@ Izravan prijenos datoteka između Flipper uređaja putem NFC-a.
 
 ## Kako koristiti
 
-- Na Flipperu koji prima otvorite `Apps → NFC → Flipper Share NFC` i odaberite `Receive via NFC`.
-- Na Flipperu koji šalje odaberite `Send via NFC`, izaberite datoteku i pritisnite `OK`.
-- Držite NFC antene obaju Flippera (gornji/stražnji rub) jednu uz drugu dok ne završi MD5 provjera; datoteke se spremaju u `/ext/inbox/`.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/lomalkin/flipper-zero-apps/blob/-/flipper_share_nfc" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Na Flipperu koji prima otvorite `Apps → NFC → Flipper Share NFC` i odaberite `Receive via NFC`; na pošiljatelju odaberite `Send via NFC`, izaberite datoteku i pritisnite `OK`.
+- Držite NFC antene (gornji/stražnji rub) oba Flippera u dodiru; prijenos radi brzinom ~7 KB/s putem ISO14443-3A (najbrži prijenos u Flipper Shareu).
+- Prekinuti prijenosi automatski se nastavljaju čim se antene ponovno dotaknu; MD5-provjerene datoteke spremaju se u `/ext/inbox/`.
 
 ## Kako preuzeti
 
-Predinstalirano u zadanoj Unleashed inačici i e inačici. Za zasebnu instalaciju preuzmite paket Base iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u **zadanoj** Unleashed inačici i <span class="ul-build-tag ul-build-e">e</span> inačici. Za zasebnu instalaciju preuzmite paket Base iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

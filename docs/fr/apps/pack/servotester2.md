@@ -17,6 +17,8 @@ original: ["https://github.com/mhasbini/ServoTesterApp/tree/master", "https://gi
 
 Utilise la broche A7 pour la sortie PWM de servomoteur.
 
+![Capture d'écran de Servo Tester 2 sur Flipper Zero](/pack/screens/servotester2.png)
+
 | | |
 |---|---|
 | **Pack** | Pack Extra |
@@ -29,12 +31,20 @@ Utilise la broche A7 pour la sortie PWM de servomoteur.
 
 ## Utilisation
 
-- Connectez le fil de signal PWM du servo à la broche `A7` du Flipper (avec une alimentation adaptée pour le servo et une masse GND commune).
-- Ouvrez `Apps → GPIO → Testers → Servo Tester 2` et utilisez les commandes à l'écran pour déplacer et tester le servo.
+<p class="ul-pack-manual-src">Instructions résumées depuis la <a href="https://github.com/mhasbini/ServoTesterApp/tree/master" target="_blank" rel="noopener">documentation officielle du dépôt</a>.</p>
+
+- Câblez la broche signal PWM du servomoteur sur `A7` du Flipper et reliez l'alimentation du servo avec un `GND` commun au Flipper.
+- Ouvrez `Apps → GPIO → Testers → Servo Tester 2` et appuyez sur `Up`/`Down` pour basculer entre les modes `Manual`, `Center` et `Sweep`.
+- En mode `Manual` (0°–180°), appuyez sur `Left` pour augmenter l'angle de 10° et sur `Right` pour le réduire de 10°.
+- `Center` place le servomoteur à 90° ; `Sweep` alterne entre 0° et 180° toutes les secondes.
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed e. Pour l'ajouter à un build par défaut ou c, téléchargez le pack Extra depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed <span class="ul-build-tag ul-build-e">e</span>. Pour l'ajouter à un build **par défaut** ou <span class="ul-build-tag ul-build-c">c</span>, téléchargez le pack Extra depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

@@ -17,6 +17,8 @@ original: ["https://github.com/gazirov/battery_reader", "https://github.com/xMas
 
 Lettore di batterie SBS e strumento di servizio per controller TI BQ30/BQ40.
 
+![Screenshot di I2C BMS Reader su Flipper Zero](/pack/screens/battery_reader.png)
+
 | | |
 |---|---|
 | **Pacchetto** | Pacchetto Extra |
@@ -28,8 +30,12 @@ Lettore di batterie SBS e strumento di servizio per controller TI BQ30/BQ40.
 
 ## Come usarla
 
-- Collega l'interfaccia SMBus/I2C di una batteria smart TI BQ30/BQ40 ai pin `C0` (pin 16, SCL), `C1` (pin 15, SDA) e GND di Flipper.
-- Apri `Apps → GPIO → I2C BMS Reader` per leggere le metriche SBS della batteria ed eseguire operazioni di servizio.
+<p class="ul-pack-manual-src">Note d'uso riassunte dalla <a href="https://github.com/gazirov/battery_reader" target="_blank" rel="noopener">documentazione originale</a>.</p>
+
+- Collega un'interfaccia SMBus/I2C di smart battery (solo logica 3.3V) ai pin di Flipper `C0` (pin 16, `SCL`), `C1` (pin 15, `SDA`) e `GND`; alimenta la batteria dal proprio pacco, mai dai GPIO di Flipper.
+- Apri `Apps → GPIO → I2C BMS Reader` per scansionare il bus, leggere le metriche SBS (tensione, corrente, carica, capacità, cicli, tensioni per cella) ed esportare report datati sulla scheda SD.
+- Rileva automaticamente i profili DJI `BQ40z307`/`BQ9003` e `BQ30z55`/`BQ30z554` con preset DJI/TI `Unseal` e `Full Access`, `Clear PF` con conferma a pressione prolungata e `Seal / Reset Access`.
+- Sicurezza: ripara i guasti fisici prima di azzerare il PF, richiudi sempre dopo la manutenzione ed evita pacchi danneggiati; le scritture BQ30 sono bloccate se una cella è `< 3600 mV`, `> 4400 mV` o con scarto `> 200 mV`.
 
 ## Note del pacchetto
 
@@ -37,7 +43,11 @@ Lettore/strumento di servizio per batterie SBS con controller TI BQ30/BQ40 (via 
 
 ## Come ottenerla
 
-Preinstallata nella build e di Unleashed. Per aggiungerla a una build predefinita o c, scarica il pacchetto Extra dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build <span class="ul-build-tag ul-build-e">e</span> di Unleashed. Per aggiungerla a una build **predefinita** o <span class="ul-build-tag ul-build-c">c</span>, scarica il pacchetto Extra dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

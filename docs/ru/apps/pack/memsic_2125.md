@@ -17,6 +17,8 @@ original: ["https://github.com/bolknote/Flipper-Zero-Hangman-Game", "https://git
 
 Чтение значений наклона и ускорения по двум осям с термического акселерометра Memsic Mx2125, подключённого к GPIO.
 
+![Скриншот [Mx2125] Accelerometer на Flipper Zero](/pack/screens/memsic_2125.png)
+
 | | |
 |---|---|
 | **Пак** | Extra-пак |
@@ -33,7 +35,11 @@ original: ["https://github.com/bolknote/Flipper-Zero-Hangman-Game", "https://git
 
 ## Как установить
 
-Предустановлено в сборке Unleashed e. Чтобы добавить в стандартную сборку или сборку c, скачайте Extra-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в сборке Unleashed <span class="ul-build-tag ul-build-e">e</span>. Чтобы добавить в **стандартную** сборку или сборку <span class="ul-build-tag ul-build-c">c</span>, скачайте Extra-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

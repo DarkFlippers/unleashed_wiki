@@ -17,6 +17,8 @@ original: ["https://github.com/i12bp8/TagTinker", "https://github.com/xMasterX/a
 
 Outil pédagogique d'étude d'étiquettes électroniques de gondole (ESL) pour matériel personnel.
 
+![Capture d'écran de TagTinker sur Flipper Zero](/pack/screens/tagtinker.png)
+
 | | |
 |---|---|
 | **Pack** | Pack Extra |
@@ -28,14 +30,21 @@ Outil pédagogique d'étude d'étiquettes électroniques de gondole (ESL) pour m
 
 ## Utilisation
 
-- Ouvrez `Apps → Infrared → TagTinker` pour expérimenter les commandes IR sur du matériel ESL vous appartenant.
-- Choisissez `Change Page` ou `Diagnostic Page`, définissez `Page`, `Duration`/`Forever` et `Repeats`, puis sélectionnez `>> Transmit <<`.
-- Configurez `Width`, `Height` et `Color` avec `>> Save <<` ; les fichiers de l'application sont stockés dans `/ext/apps_data/tagtinker`.
-- En option, connectez un module compagnon UART sur `TX` (broche 13) / `RX` (broche 14).
+<p class="ul-pack-manual-src">Instructions résumées depuis la <a href="https://github.com/i12bp8/TagTinker" target="_blank" rel="noopener">documentation officielle du dépôt</a>.</p>
+
+- Ouvrez `Apps → Infrared → TagTinker` pour envoyer des commandes IR (`Change Page`, `Diagnostic Page`) ou des images `.bmp` tramées (via le préparateur d'images web) vers des étiquettes électroniques IR vous appartenant.
+- Réglez `Page`, `Duration`/`Forever` et `Repeats`, puis choisissez `>> Transmit <<` ; configurez `Width`, `Height` et `Color` (`>> Save <<`, stocké dans `/ext/apps_data/tagtinker`).
+- Seules les étiquettes IR correspondant aux chiffres 13–16 du code-barres à 17 caractères fonctionnent (les étiquettes RF 2,4 GHz comme VUSION/Hanshow ne sont pas prises en charge ; `+ Scan NFC` ne distingue pas IR et RF).
+- Avertissement : beaucoup d'étiquettes IR stockent firmware et adresse en RAM volatile — retirer ou vider la pile peut effacer l'étiquette définitivement.
+- Branchez en option un compagnon UART sur `TX` (`pin 13`) / `RX` (`pin 14`).
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed e. Pour l'ajouter à un build par défaut ou c, téléchargez le pack Extra depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed <span class="ul-build-tag ul-build-e">e</span>. Pour l'ajouter à un build **par défaut** ou <span class="ul-build-tag ul-build-c">c</span>, téléchargez le pack Extra depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

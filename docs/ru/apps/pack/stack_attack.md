@@ -17,6 +17,8 @@ original: ["https://github.com/Negenii/flipper-stack-attack", "https://github.co
 
 Толкайте ящики, заполняйте ряды и не дайте себя раздавить. Ремейк легендарной мобильной игры Siemens.
 
+![Скриншот Stack Attack на Flipper Zero](/pack/screens/stack_attack.png)
+
 | | |
 |---|---|
 | **Пак** | Extra-пак |
@@ -29,13 +31,20 @@ original: ["https://github.com/Negenii/flipper-stack-attack", "https://github.co
 
 ## Как пользоваться
 
-- Откройте `Apps → Games → Arcade → Stack Attack`, чтобы сыграть в классическую игру с ящиками в стиле Siemens.
-- Двигайтесь, прыгайте и толкайте ящики крестовиной и `OK`, чтобы убирать полные ряды и не оказаться раздавленным.
-- Рекорды сохраняются в `/ext/apps_data/stack_attack/hiscore.bin`.
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/Negenii/flipper-stack-attack" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
+- Откройте `Apps → Games → Arcade → Stack Attack` и выберите `Original` (15 FPS, 1 кран) или `Fast` (20 FPS, 2 крана; собранные ряды добавляют краны до 5).
+- Нажимайте `Left`/`Right` для ходьбы и толкания ящиков и `Up` или `OK` для прыжка, собирая полные ряды и уклоняясь от падающих грузов.
+- Нажмите `Back` для паузы (`Continue`, `Options` для звука/светодиода/вибрации, `Menu`) или удерживайте `Back` для выхода.
+- Настройки и рекорды сохраняются в `/ext/apps_data/stack_attack/` (`hiscore.bin`).
 
 ## Как установить
 
-Предустановлено в сборке Unleashed e. Чтобы добавить в стандартную сборку или сборку c, скачайте Extra-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в сборке Unleashed <span class="ul-build-tag ul-build-e">e</span>. Чтобы добавить в **стандартную** сборку или сборку <span class="ul-build-tag ul-build-c">c</span>, скачайте Extra-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

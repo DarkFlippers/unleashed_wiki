@@ -17,6 +17,8 @@ original: ["https://github.com/serjantlk/MQ-3-Alcometer", "https://github.com/xM
 
 Alcoholímetro con sensor MQ-3, calibración dinámica a cero y escala de nivel de intoxicación.
 
+![Captura de pantalla de MQ-3 Alcometer en Flipper Zero](/pack/screens/alcohol_sensor.png)
+
 | | |
 |---|---|
 | **Paquete** | Paquete Extra |
@@ -29,9 +31,13 @@ Alcoholímetro con sensor MQ-3, calibración dinámica a cero y escala de nivel 
 
 ## Cómo usarla
 
-- Conecta un módulo sensor de alcohol MQ-3 externo a 5V (pin 1), GND y GPIO (`A7` pin 2 / `C3` pin 7) del Flipper.
-- Abre `Apps → GPIO → Sensors → MQ-3 Alcometer`, deja que se estabilice la calibración dinámica a cero y realiza pruebas de aliento frente a la escala.
-- Las lecturas se registran en `/ext/apps_data/alcohol_sensor/measuring.log`.
+<p class="ul-pack-manual-src">Instrucciones resumidas de la <a href="https://github.com/serjantlk/MQ-3-Alcometer" target="_blank" rel="noopener">documentación original</a>.</p>
+
+- Conecta un módulo MQ-3: `VCC` → pin 1 (`5V`), `GND` → pin 8 (`GND`), `HEATER` → `A7` (pin 2), `AOUT` → `C3` (pin 7, ADC; usa un divisor de tensión para que `AOUT` nunca supere `2.048V`).
+- Abre `Apps → GPIO → Sensors → MQ-3 Alcometer`, pulsa `OK` para el calentamiento de 30 segundos con calibración a cero automática, pulsa `OK` de nuevo y sopla durante los 10 segundos de medición.
+- El resultado muestra la concentración pico, escala de intoxicación de 5 niveles (`Sober` a `Critical`) y tiempo estimado de sobriedad; el calentador se apaga automáticamente tras 60 s inactivo.
+- Controles: `OK` inicia una nueva prueba, `Back` vuelve/sale, `Left` abre el historial de mediciones (`Up`/`Down` desplazan, `OK` borra con confirmación).
+- Las mediciones se añaden a `/ext/apps_data/alcohol_sensor/measuring.log` con formato `DD.MM.YY HH:MM - X.XXX mg/l`.
 
 ## Notas del paquete
 
@@ -39,7 +45,11 @@ Alcoholímetro compatible con un módulo externo sensor de alcohol MQ-3.
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación e de Unleashed. Para añadirla a una compilación estándar o c, descarga el paquete Extra desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación <span class="ul-build-tag ul-build-e">e</span> de Unleashed. Para añadirla a una compilación **estándar** o <span class="ul-build-tag ul-build-c">c</span>, descarga el paquete Extra desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

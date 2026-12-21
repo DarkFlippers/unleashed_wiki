@@ -17,6 +17,8 @@ original: ["https://github.com/xMasterX/all-the-plugins/tree/dev/base_pack/air_m
 
 Usa Flipper Zero con la IMU del Video Game Module como un ratón aéreo inalámbrico por USB o Bluetooth.
 
+![Captura de pantalla de [VGM] Air Mouse en Flipper Zero](/pack/screens/vgm_air_mouse.png)
+
 | | |
 |---|---|
 | **Paquete** | Paquete Base |
@@ -34,7 +36,11 @@ Usa Flipper Zero con la IMU del Video Game Module como un ratón aéreo inalámb
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación estándar de Unleashed y en la compilación e. Para instalarla por separado, descarga el paquete Base desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación **estándar** de Unleashed y en la compilación <span class="ul-build-tag ul-build-e">e</span>. Para instalarla por separado, descarga el paquete Base desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

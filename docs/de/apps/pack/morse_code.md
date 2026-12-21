@@ -30,12 +30,19 @@ Einfacher Morsecode-Parser.
 
 ## Verwendung
 
-- Öffne `Apps → Media → Morse Code`, um den On-Device-Morse-Parser zu starten.
-- Gib Punkte und Striche über die Flipper-Tasten ein, um Morsefolgen direkt auf dem Display in Text zu dekodieren; drücke `Back` zum Beenden.
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/wh00hw/MorseCodeFAP" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Öffne `Apps → Media → Morse Code`, um den geräteinternen Morse-Parser und Ton-Geber zu starten.
+- Drücke `OK` für ein Dit, halte `OK` für ein Dah, stelle mit `Left`/`Right` die Dit-Länge in Millisekunden ein und regle mit `Up`/`Down` die Lautstärke.
+- Dekodierter Text erscheint auf dem Display; drücke `Back` zum Beenden.
 
 ## Bezug & Installation
 
-Im Standard-Build und im e-Build von Unleashed vorinstalliert. Zur separaten Installation das Base-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im **Standard**-Build und im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Zur separaten Installation das Base-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

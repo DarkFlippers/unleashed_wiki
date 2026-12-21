@@ -17,6 +17,8 @@ original: ["https://github.com/sokogen/flipperzero-htw-ac-remote", "https://gith
 
 Telecomando IR per condizionatori HTW.
 
+![Screenshot di HTW su Flipper Zero](/pack/screens/htw_ac_remote.png)
+
 | | |
 |---|---|
 | **Pacchetto** | Pacchetto Extra |
@@ -29,13 +31,20 @@ Telecomando IR per condizionatori HTW.
 
 ## Come usarla
 
-- Apri `Apps → Infrared → ACs → HTW` e punta il LED IR di Flipper verso un climatizzatore HTW.
-- Usa il D-pad e `OK` per regolare le impostazioni e trasmettere i comandi IR.
-- Lo stato del telecomando viene salvato automaticamente in `/ext/apps_data/htw_ac_remote/state.txt`.
+<p class="ul-pack-manual-src">Note d'uso riassunte dalla <a href="https://github.com/sokogen/flipperzero-htw-ac-remote" target="_blank" rel="noopener">documentazione originale</a>.</p>
+
+- Apri `Apps → Infrared → ACs → HTW` (layout verticale) e punta il LED IR di Flipper verso un condizionatore HTW.
+- Scorri le righe con `Up`/`Down`, i pulsanti sulla riga con `Left`/`Right`, `OK` per attivare/selezionare e `Back` per tornare indietro o uscire.
+- Regola `Mode` (`Off`/`Cool`/`Auto`/`Dry`/`Heat`/`Fan`), `Fan` (`Auto`/`Low`/`Med`/`High`), temperatura (`17–30°C` con `-`/`+`) e opzioni (`Swing`, `Turbo`, `Fresh`, `LED`, `Clean`).
+- Usa `Timer` (`Left`/`Right` da `0.5h` a `24h`, `OK` per inviare) per accensione/spegnimento automatico e attiva `Save state` in `Setup` per salvare in `/ext/apps_data/htw_ac_remote/state.txt`.
 
 ## Come ottenerla
 
-Preinstallata nella build e di Unleashed. Per aggiungerla a una build predefinita o c, scarica il pacchetto Extra dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build <span class="ul-build-tag ul-build-e">e</span> di Unleashed. Per aggiungerla a una build **predefinita** o <span class="ul-build-tag ul-build-c">c</span>, scarica il pacchetto Extra dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

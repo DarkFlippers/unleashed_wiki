@@ -17,6 +17,8 @@ original: ["https://github.com/Z4urce/flipper-camera", "https://github.com/xMast
 
 Livebild und Fotoaufnahme mit dem ESP32-CAM-Modul.
 
+![Camera-Screenshot auf dem Flipper Zero](/pack/screens/camera.png)
+
 | | |
 |---|---|
 | **Pack** | Extra-Pack |
@@ -28,13 +30,19 @@ Livebild und Fotoaufnahme mit dem ESP32-CAM-Modul.
 
 ## Verwendung
 
-- Verbinde ein ESP32-CAM-Modul mit Flipper-UART (`TX` 13 / `RX` 14).
-- Öffne `Apps → GPIO → ESP32 → Camera`, um das Live-Bild anzuzeigen und Fotos aufzunehmen.
-- Aufgenommene `.bmp`-Bilder werden in `/ext/DCIM` gespeichert.
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/Z4urce/flipper-camera" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Verbinde ein `ESP32-CAM`-Modul mit Flipper-UART (`TX` 13 / `RX` 14) und öffne `Apps → GPIO → ESP32 → Camera` für eine Live-Vorschau.
+- Steuerung: `Up`/`Down` regeln den Kontrast, `Left` invertiert Farben, `Right` schaltet Dithering um, `OK` nimmt ein Foto auf und `Back` schließt die App.
+- Aufgenommene `.bmp`-Fotos werden in `/ext/DCIM` gespeichert.
 
 ## Bezug & Installation
 
-Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder <span class="ul-build-tag ul-build-c">c</span>-Build hinzuzufügen, das Extra-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

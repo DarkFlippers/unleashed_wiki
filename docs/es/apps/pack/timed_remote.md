@@ -17,6 +17,8 @@ original: ["https://github.com/anders-dc/timed-remote", "https://github.com/xMas
 
 Envía comandos IR tras un tiempo programado.
 
+![Captura de pantalla de Timed Remote en Flipper Zero](/pack/screens/timed_remote.png)
+
 | | |
 |---|---|
 | **Paquete** | Paquete Extra |
@@ -28,13 +30,19 @@ Envía comandos IR tras un tiempo programado.
 
 ## Cómo usarla
 
-- Abre `Apps → Infrared → Timed Remote` y elige un archivo `.ir` y un comando desde `/ext/infrared`.
-- Configura `Mode`, la duración del temporizador y `Repeat`, y selecciona `>> Start Timer <<`.
-- Mantén el Flipper apuntando al dispositivo objetivo hasta que la cuenta atrás dispare la transmisión.
+<p class="ul-pack-manual-src">Instrucciones resumidas de la <a href="https://github.com/anders-dc/timed-remote" target="_blank" rel="noopener">documentación original</a>.</p>
+
+- Abre `Apps → Infrared → Timed Remote` y elige un archivo `.ir` guardado y una señal desde `/ext/infrared/`.
+- Elige `Countdown` (retardo `HH:MM:SS`) o `Scheduled` (hora concreta del día) y configura `Repeat` (`Off`, `Unlimited` o `1`–`99` en modo cuenta atrás).
+- Selecciona `>> Start Timer <<` y mantén el LED IR apuntando al objetivo; pulsa `Back` en cualquier momento para cancelar.
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación e de Unleashed. Para añadirla a una compilación estándar o c, descarga el paquete Extra desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación <span class="ul-build-tag ul-build-e">e</span> de Unleashed. Para añadirla a una compilación **estándar** o <span class="ul-build-tag ul-build-c">c</span>, descarga el paquete Extra desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

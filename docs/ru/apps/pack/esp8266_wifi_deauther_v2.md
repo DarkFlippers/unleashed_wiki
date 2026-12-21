@@ -17,6 +17,8 @@ original: ["https://github.com/Timmotools/flipperzero_esp8266_deautherv2", "http
 
 Работает с ESP8266 Deauther v2 от @SpacehuhnTech (GitHub).
 
+![Скриншот Deauther v2 на Flipper Zero](/pack/screens/esp8266_wifi_deauther_v2.png)
+
 | | |
 |---|---|
 | **Пак** | Extra-пак |
@@ -29,12 +31,19 @@ original: ["https://github.com/Timmotools/flipperzero_esp8266_deautherv2", "http
 
 ## Как пользоваться
 
-- Подключите ESP8266 с прошивкой SpacehuhnTech Deauther v2 к UART Flipper (`TX` 13 / `RX` 14) и 5V (контакт 1).
-- Откройте `Apps → GPIO → ESP8266 → Deauther v2`, чтобы сканировать цели Wi-Fi и управлять функциями деаутентификации с Flipper.
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/Timmotools/flipperzero_esp8266_deautherv2" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
+- Подключите NodeMCU/ESP8266 со стандартной прошивкой SpacehuhnTech ESP8266 Deauther v2: `G` → `GND`, `VIN` → `5V` (контакт 1), `RX` → `U_TX` (контакт 13), `TX` → `U_RX` (контакт 14).
+- Откройте `Apps → GPIO → ESP8266 → Deauther v2`, чтобы сканировать Wi-Fi цели и запускать команды деаутентификатора прямо с Flipper.
+- Кастомная прошивка ESP не требуется — штатные бинарники SpacehuhnTech v2 работают из коробки.
 
 ## Как установить
 
-Предустановлено в сборке Unleashed e. Чтобы добавить в стандартную сборку или сборку c, скачайте Extra-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в сборке Unleashed <span class="ul-build-tag ul-build-e">e</span>. Чтобы добавить в **стандартную** сборку или сборку <span class="ul-build-tag ul-build-c">c</span>, скачайте Extra-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

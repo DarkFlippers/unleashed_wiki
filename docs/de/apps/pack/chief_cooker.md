@@ -27,12 +27,20 @@ Sub-GHz-Werkzeug für kompatible drahtlose Sous-vide- und Küchen-Funkfernbedien
 
 ## Verwendung
 
-- Öffne `Apps → Sub-GHz → Chief Cooker`, um mit kompatiblen drahtlosen Sous-vide- und Küchen-RF-Fernbedienungen zu kommunizieren.
-- Stationsdaten und Einstellungen liegen in `/ext/apps_data/chief_cooker/stations` und `config.fff`; `5V GPIO (pin 1)` wird für externe RF-Module unterstützt.
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/denr01/FZ-ChiefCooker" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Öffne `Apps → Sub-GHz → Chief Cooker`, um Restaurant-Pager-Signale (z. B. Retekess T111, iBells ZJ-68) zu empfangen, zu dekodieren, zu bearbeiten und zu senden.
+- Aufgezeichnete Signale dekodieren Stationsnummer, Pagernummer und Aktion (`Ring`/`Mute` usw.); wechsle die Kodierung live, falls die automatische Erkennung fehlschlägt.
+- Bearbeite Pagernummer oder Aktion, um einen einzelnen oder alle Pager gleichzeitig auszulösen, und speichere benannte Stationen in Food-Court-Kategorien.
+- Stationen und Einstellungen liegen in `/ext/apps_data/chief_cooker/stations` und `config.fff`; unterstützt ein externes `CC1101`-Modul (`5V GPIO` Pin 1) für größere Reichweite.
 
 ## Bezug & Installation
 
-Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder <span class="ul-build-tag ul-build-c">c</span>-Build hinzuzufügen, das Extra-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

@@ -17,6 +17,8 @@ original: ["https://github.com/jean-edouard/drifter", "https://github.com/xMaste
 
 Steer a boat along a winding river course while avoiding obstacles in this arcade game.
 
+![Drifter screenshot on Flipper Zero](/pack/screens/drifter.png)
+
 | | |
 |---|---|
 | **Pack** | Extra Pack |
@@ -29,13 +31,19 @@ Steer a boat along a winding river course while avoiding obstacles in this arcad
 
 ## How to use
 
-- Open `Apps → Games → Arcade → Drifter`.
-- Use the D-pad to steer your boat down the winding river and avoid obstacles; press `Back` to exit.
-- High scores are saved to `/ext/apps_data/drifter/highscore`.
+<p class="ul-pack-manual-src">Usage notes distilled from the <a href="https://github.com/jean-edouard/drifter" target="_blank" rel="noopener">upstream documentation</a>.</p>
+
+- Open `Apps → Games → Arcade → Drifter` to steer your boat down the winding river.
+- Controls: hold `Left`/`Right` to drift (longer presses apply stronger drift), press `OK` after a crash to start a new game, and `Back` to exit.
+- Your score multiplier increases continuously while no key is pressed; high scores save to `/ext/apps_data/drifter/highscore`.
 
 ## How to get it
 
-Preinstalled in the Unleashed e build. To add it to a default or c build, download the Extra pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the Unleashed <span class="ul-build-tag ul-build-e">e</span> build. To add it to a **default** or <span class="ul-build-tag ul-build-c">c</span> build, download the Extra pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

@@ -17,6 +17,8 @@ original: ["https://github.com/schaene/Flipper-DVD-Bounce", "https://github.com/
 
 Klasični čuvar zaslona s odbijajućim DVD logotipom za zaslon Flipper Zero.
 
+![Snimka zaslona aplikacije DVD Bouncer na Flipper Zero](/pack/screens/dvd_bounce.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Extra |
@@ -33,7 +35,11 @@ Klasični čuvar zaslona s odbijajućim DVD logotipom za zaslon Flipper Zero.
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

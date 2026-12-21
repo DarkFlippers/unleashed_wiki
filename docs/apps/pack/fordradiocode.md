@@ -17,6 +17,8 @@ original: ["https://github.com/DavidB445/fz_fordradiocodes", "https://github.com
 
 Ford Radio 'M' & 'V' Unlock Code Generator!
 
+![Ford Radio Codes screenshot on Flipper Zero](/pack/screens/fordradiocode.png)
+
 | | |
 |---|---|
 | **Pack** | Extra Pack |
@@ -29,8 +31,11 @@ Ford Radio 'M' & 'V' Unlock Code Generator!
 
 ## How to use
 
-- Copy `radiocodes.bin` from the original repository to `apps_data/fordradiocodes/radiocodes.bin` (or `/ext/apps_data/fordradiocode` if required).
-- Open `Apps → Tools → Calculators → Ford Radio Codes` and enter your Ford radio's `M` or `V` serial number to generate its unlock code.
+<p class="ul-pack-manual-src">Usage notes distilled from the <a href="https://github.com/DavidB445/fz_fordradiocodes" target="_blank" rel="noopener">upstream documentation</a>.</p>
+
+- Launch `Apps → Tools → Calculators → Ford Radio Codes` once to create `/ext/apps_data/fordradiocode/`, then copy `radiocodes.bin` from the repo into that folder.
+- Use `Up` and `Down` to enter your Ford radio's `M` or `V` series serial number.
+- Read the generated 4-digit unlock code directly on screen.
 
 ## Pack notes
 
@@ -38,7 +43,11 @@ Requires apps_data/fordradiocodes/radiocodes.bin (can be found in original repo)
 
 ## How to get it
 
-Preinstalled in the Unleashed e build. To add it to a default or c build, download the Extra pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the Unleashed <span class="ul-build-tag ul-build-e">e</span> build. To add it to a **default** or <span class="ul-build-tag ul-build-c">c</span> build, download the Extra pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

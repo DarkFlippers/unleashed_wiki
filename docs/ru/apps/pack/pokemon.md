@@ -17,6 +17,8 @@ original: ["https://github.com/kbembedded/Flipper-Zero-Game-Boy-Pokemon-Trading"
 
 Обмен покемонами между Flipper Zero и Game Boy; поддерживаются неяпонские игры 1-го и 2-го поколений.
 
+![Скриншот Pokemon Trade Tool на Flipper Zero](/pack/screens/pokemon.png)
+
 | | |
 |---|---|
 | **Пак** | Extra-пак |
@@ -28,9 +30,12 @@ original: ["https://github.com/kbembedded/Flipper-Zero-Game-Boy-Pokemon-Trading"
 
 ## Как пользоваться
 
-- Подключите кабель связи Game Boy к настраиваемым контактам GPIO Flipper и назначьте `SI`/`SO` в разделе `Select EXT Pinout`.
-- Откройте `Apps → GPIO → Pokemon Trade Tool`, выберите `Gen I (R/B/Y non-JPN)` или `Gen II (G/S/C non-JPN)` и задайте `Select Types`, `Select Moves` и пол.
-- Выберите `Trade PKMN` для обмена с Game Boy или `Reset Connection`, если соединение нужно перезапустить.
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/kbembedded/Flipper-Zero-Game-Boy-Pokemon-Trading" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
+- Подключите кабель Game Boy Color Link (или модуль GB Link) к GPIO Flipper и назначьте `SI`/`SO` в `Select EXT Pinout`.
+- Откройте `Apps → GPIO → Pokemon Trade Tool` и выберите `Gen I (R/B/Y non-JPN)` или `Gen II (G/S/C non-JPN)` — НЕ обменивайтесь с японскими картриджами, это может повредить или стереть сохранения.
+- Настройте покемона, кличку, уровень, атаки, EV/IV, имя/ID тренера, типы Gen I или предмет, шайни, пол, покерус и форму Аноуна для Gen II.
+- Запустите `Trade PKMN` (переданные покемоны остаются в памяти Flipper, их можно отредактировать и отправить обратно) или используйте `Reset Connection` для сброса соединения.
 
 ## Заметки пака
 
@@ -38,7 +43,11 @@ original: ["https://github.com/kbembedded/Flipper-Zero-Game-Boy-Pokemon-Trading"
 
 ## Как установить
 
-Предустановлено в сборке Unleashed e. Чтобы добавить в стандартную сборку или сборку c, скачайте Extra-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в сборке Unleashed <span class="ul-build-tag ul-build-e">e</span>. Чтобы добавить в **стандартную** сборку или сборку <span class="ul-build-tag ul-build-c">c</span>, скачайте Extra-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

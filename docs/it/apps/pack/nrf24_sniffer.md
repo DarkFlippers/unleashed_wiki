@@ -17,6 +17,8 @@ original: ["https://github.com/mothball187/flipperzero-nrf24/tree/main/mousejack
 
 App che cattura indirizzi da usare con NRF24 Mouse Jacker per eseguire attacchi MouseJack.
 
+![Screenshot di [NRF24] Sniffer su Flipper Zero](/pack/screens/nrf24_sniffer.png)
+
 | | |
 |---|---|
 | **Pacchetto** | Pacchetto Base |
@@ -39,7 +41,11 @@ App che cattura indirizzi da usare con NRF24 Mouse Jacker per eseguire attacchi 
 
 ## Come ottenerla
 
-Preinstallata nella build predefinita di Unleashed e nella build e. Per installarla separatamente, scarica il pacchetto Base dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build **predefinita** di Unleashed e nella build <span class="ul-build-tag ul-build-e">e</span>. Per installarla separatamente, scarica il pacchetto Base dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

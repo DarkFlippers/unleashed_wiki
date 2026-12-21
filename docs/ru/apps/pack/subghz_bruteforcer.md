@@ -30,9 +30,12 @@ Sub-GHz-брутфорсер из прошивки Unleashed.
 
 ## Как пользоваться
 
-- Откройте `Apps → Sub-GHz → Sub-GHz Bruteforcer`, выберите протокол кнопками `Up`/`Down` и настройте число повторов кнопками `Left`/`Right`.
-- Нажмите `OK`, чтобы запустить перебор по выбранному протоколу, или настройте `TimeDelay`, `Repeats`, `Te`, `PT2262Code` и `Show Extra`.
-- Сохраняйте подошедшие коды в файлы `.sub` в `/ext/subghz`; нажмите `Back`, чтобы закрыть приложение.
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/derskythe/flipperzero-subbrute" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
+- Откройте `Apps → Sub-GHz → Sub-GHz Bruteforcer`, выберите протокол и частоту кнопками `Up`/`Down` (по умолчанию CAME 12-bit 433 МГц) и нажмите `OK` для старта.
+- Регулируйте число повторов посылки кнопками `Left`/`Right` (по умолчанию 3 на код; большее число помогает с капризными приёмниками, но замедляет перебор).
+- Поддерживает CAME, NICE, Ansonic, Holtek HT12X, Chamberlain, Linear и UNILARM (комбинации DIP), а также параметры `TimeDelay`, `Repeats`, `Te`, `PT2262Code` и `Show Extra`.
+- Сохраняйте сработавшие коды как файлы `.sub` в `/ext/subghz`; нажмите `Back` для выхода.
 
 ## Заметки пака
 
@@ -44,7 +47,11 @@ Sub-GHz-брутфорсер из прошивки Unleashed.
 
 ## Как установить
 
-Предустановлено в стандартной сборке Unleashed и сборке e. Для отдельной установки скачайте Base-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в **стандартной** сборке Unleashed и сборке <span class="ul-build-tag ul-build-e">e</span>. Для отдельной установки скачайте Base-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

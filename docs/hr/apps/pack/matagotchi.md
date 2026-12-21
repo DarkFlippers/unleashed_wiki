@@ -17,6 +17,8 @@ original: ["https://github.com/MrModd/Matagotchi", "https://github.com/xMasterX/
 
 Igra nalik Tamagotchiju.
 
+![Snimka zaslona aplikacije Matagotchi na Flipper Zero](/pack/screens/matagotchi.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Extra |
@@ -29,12 +31,19 @@ Igra nalik Tamagotchiju.
 
 ## Kako koristiti
 
-- Otvorite `Apps → Games → Simulation → Matagotchi` i koristite D-pad i `OK` za brigu o svom virtualnom ljubimcu.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/MrModd/Matagotchi" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Otvorite `Apps → Games → Simulation → Matagotchi` i koristite D-pad i `OK` za odgoj virtualne mačke od jajeta do odrasle dobi kroz povremeni XP napredak.
+- Vrijeme nastavlja teći dok je aplikacija zatvorena (stanje se automatski sprema pri izlazu); hranite je slatkišima kako biste spriječili glad i gubitak zdravlja te liječite bolest tabletama.
 - Uključite ili isključite `Sound` i `Vibration` u izborniku ili odaberite `Reset game` za ponovni početak.
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

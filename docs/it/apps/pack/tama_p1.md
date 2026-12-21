@@ -17,6 +17,8 @@ original: ["https://github.com/GMMan/flipperzero-tamagotch-p1", "https://github.
 
 Richiede la ROM rinominata `rom.bin` nella cartella `tama_p1` sulla scheda SD per funzionare. Modificato da DroomOne per salvare lo stato di gioco; modalità muto e impostazioni di Round-Pi.
 
+![Screenshot di TAMA P1 su Flipper Zero](/pack/screens/tama_p1.png)
+
 | | |
 |---|---|
 | **Pacchetto** | Pacchetto Extra |
@@ -28,13 +30,19 @@ Richiede la ROM rinominata `rom.bin` nella cartella `tama_p1` sulla scheda SD pe
 
 ## Come usarla
 
-- Copia una ROM P1 compatibile in `/ext/tama_p1/rom.bin` sulla scheda SD prima di avviare l'app.
-- Apri `Apps → Games → Simulation → TAMA P1` e usa il D-pad e `OK` per prenderti cura del tuo animaletto.
-- Regola la modalità muto e le impostazioni nell'app; lo stato viene salvato in `/ext/tama_p1/save.bin`.
+<p class="ul-pack-manual-src">Note d'uso riassunte dalla <a href="https://github.com/GMMan/flipperzero-tamagotch-p1" target="_blank" rel="noopener">documentazione originale</a>.</p>
+
+- Copia una ROM Tamagotchi P1 compatibile in `/ext/tama_p1/rom.bin` sulla scheda SD prima di avviare.
+- Apri `Apps → Games → Simulation → TAMA P1` e controlla il cucciolo con `Left` (A), `OK` (B) e `Right` (C).
+- Tieni premuto `Back` per uscire; regola audio/muto e impostazioni nell'app (lo stato viene salvato in `/ext/tama_p1/save.bin`).
 
 ## Come ottenerla
 
-Preinstallata nella build e di Unleashed. Per aggiungerla a una build predefinita o c, scarica il pacchetto Extra dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build <span class="ul-build-tag ul-build-e">e</span> di Unleashed. Per aggiungerla a una build **predefinita** o <span class="ul-build-tag ul-build-c">c</span>, scarica il pacchetto Extra dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

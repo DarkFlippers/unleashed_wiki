@@ -31,13 +31,19 @@ ARM-SWD-Probe (Single Wire Debug).
 
 ## Verwendung
 
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/g3gg0/flipper-swd_probe" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
 - Verbinde Flipper `GND` mit der Zielplatine und schließe zwei Prüfspitzen an zwei beliebige Flipper-GPIO-Pins an.
-- Öffne `Apps → GPIO → Programmers → SWD Probe` und taste Testpads ab, bis der Flipper bei einer gültigen SWD-Antwort piept.
-- Lies die erkannte SWD-Pinbelegung und das Chip-ID-Register direkt auf dem Display ab.
+- Öffne `Apps → GPIO → Programmers → SWD Probe` und taste Zielpads ab, bis der Flipper piept und die erkannte SWD-Pinbelegung samt Chip-ID-Register anzeigt.
+- Lege zur Automatisierung `.swd`-Skripte in `/sd/swd/` mit Befehlen wie `apscan`, `apselect`, `mem_dump`, `mem_write`, `swd_clock_delay` und `block_size` (`4`–`4096`) ab.
 
 ## Bezug & Installation
 
-Im Standard-Build und im e-Build von Unleashed vorinstalliert. Zur separaten Installation das Base-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im **Standard**-Build und im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Zur separaten Installation das Base-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

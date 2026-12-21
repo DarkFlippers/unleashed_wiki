@@ -17,6 +17,8 @@ original: ["https://github.com/coded-with-claws/flipperzero-tools/tree/main/appl
 
 Bluetooth-пульт Keynote для Kodi (оригінальний застосунок + функція: довге натискання OK перемикає між Space і Return, що зручно для навігації в меню Kodi).
 
+![Скриншот BT Remote for Kodi на Flipper Zero](/pack/screens/btremote_kodi.png)
+
 | | |
 |---|---|
 | **Пакет** | Extra Pack |
@@ -32,7 +34,11 @@ Bluetooth-пульт Keynote для Kodi (оригінальний застос�
 
 ## Як отримати
 
-Попередньо встановлено у збірці Unleashed e. Щоб додати до стандартної збірки або збірки c, завантажте пакет Extra із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у збірці Unleashed <span class="ul-build-tag ul-build-e">e</span>. Щоб додати до **стандартної** збірки або збірки <span class="ul-build-tag ul-build-c">c</span>, завантажте пакет Extra із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

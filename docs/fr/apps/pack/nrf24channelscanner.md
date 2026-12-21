@@ -17,6 +17,8 @@ original: ["https://github.com/htotoo/NRF24ChannelScanner", "https://github.com/
 
 Balaye la bande 2,4 GHz pour visualiser l'occupation des canaux.
 
+![Capture d'écran de Channel Scanner sur Flipper Zero](/pack/screens/nrf24channelscanner.png)
+
 | | |
 |---|---|
 | **Pack** | Pack Extra |
@@ -28,12 +30,20 @@ Balaye la bande 2,4 GHz pour visualiser l'occupation des canaux.
 
 ## Utilisation
 
-- Connectez un module nRF24L01+ au SPI du Flipper (`A7` MOSI, `A6` MISO, `B3` SCK, `A4` CS), à `B2` (broche 6) et au 5V (broche 1) si nécessaire.
-- Ouvrez `Apps → GPIO → NRF24 → Channel Scanner` pour visualiser en direct l'occupation des canaux 2,4 GHz sur le spectre.
+<p class="ul-pack-manual-src">Instructions résumées depuis la <a href="https://github.com/htotoo/NRF24ChannelScanner" target="_blank" rel="noopener">documentation officielle du dépôt</a>.</p>
+
+- Câblez un module nRF24L01+ : `2/A7`→MOSI, `3/A6`→MISO, `4/A4`→CSN, `5/B3`→SCK, `6/B2`→CE, `8/GND`→GND, `9/3V3`→VCC (IRQ non connecté ; ajoutez un condensateur 3,3–10 µF entre VCC et GND si instable).
+- Ouvrez `Apps → GPIO → NRF24 → Channel Scanner`, appuyez brièvement sur `OK` pour démarrer/arrêter un balayage, ou maintenez `OK` pour un scan continu jusqu'à arrêt manuel.
+- À l'arrêt, appuyez sur `Left`/`Right` pour inspecter les fréquences de canal (appui court ±1, appui long ±10) ; utilisez `Up`/`Down` pour ajuster le temps d'écoute par canal (recommandé : `150 us`).
+- Maintenez `Back` pour quitter.
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed e. Pour l'ajouter à un build par défaut ou c, téléchargez le pack Extra depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed <span class="ul-build-tag ul-build-e">e</span>. Pour l'ajouter à un build **par défaut** ou <span class="ul-build-tag ul-build-c">c</span>, téléchargez le pack Extra depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

@@ -17,6 +17,8 @@ original: ["https://github.com/DarkFlippers/unleashed-firmware/pull/62", "https:
 
 Работает со списком Sub-GHz-файлов из .txt-файла, содержащего пути к целевым файлам.
 
+![Скриншот Sub-GHz Playlist на Flipper Zero](/pack/screens/subghz_playlist.png)
+
 | | |
 |---|---|
 | **Пак** | Base-пак |
@@ -37,7 +39,11 @@ original: ["https://github.com/DarkFlippers/unleashed-firmware/pull/62", "https:
 
 ## Как установить
 
-Предустановлено в стандартной сборке Unleashed и сборке e. Для отдельной установки скачайте Base-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в **стандартной** сборке Unleashed и сборке <span class="ul-build-tag ul-build-e">e</span>. Для отдельной установки скачайте Base-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

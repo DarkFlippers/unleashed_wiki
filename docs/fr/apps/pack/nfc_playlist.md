@@ -17,6 +17,8 @@ original: ["https://github.com/acegoal07/FlipperZero_NFC_Playlist/tree/main", "h
 
 Outil pour enchaîner l'émulation d'une liste de cartes NFC.
 
+![Capture d'écran de NFC Playlist sur Flipper Zero](/pack/screens/nfc_playlist.png)
+
 | | |
 |---|---|
 | **Pack** | Pack Extra |
@@ -28,13 +30,20 @@ Outil pour enchaîner l'émulation d'une liste de cartes NFC.
 
 ## Utilisation
 
-- Ouvrez `Apps → NFC → NFC Playlist`, choisissez `Create Playlist` ou `Edit playlist` et ajoutez des dumps `.nfc` de `/ext/nfc/` dans une liste `.txt`.
-- Utilisez `Move Item` et `Remove Line` pour organiser les entrées, puis sélectionnez `Select playlist` pour faire défiler chaque carte automatiquement.
-- Réglez `Emulate time`, `Delay time` et `LED Indicator` dans `Settings` ; les listes de lecture sont enregistrées dans `/ext/apps_data/nfc_playlist/playlists`.
+<p class="ul-pack-manual-src">Instructions résumées depuis la <a href="https://github.com/acegoal07/FlipperZero_NFC_Playlist/tree/main" target="_blank" rel="noopener">documentation officielle du dépôt</a>.</p>
+
+- Ouvrez `Apps → NFC → NFC Playlist` et utilisez `Create Playlist`, `Edit playlist`, `Rename` ou `Delete` (`Add`/`Remove`/`Move` éléments) pour gérer vos listes.
+- Les playlists `.txt` listent un chemin `.nfc` par ligne (ex. `/ext/nfc/link.nfc`) dans `/ext/apps_data/nfc_playlist/playlists` (ou un autre dossier SD).
+- Choisissez `Select playlist` pour parcourir et émuler automatiquement chaque carte `.nfc` à la suite.
+- Configurez `Emulate time`, `Delay time`, `LED indicator`, `Skip errors`, `Loop`, `Time controls` et `User controls` (avance/retour manuel) dans `Settings`, puis lancez `Save settings`.
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed e. Pour l'ajouter à un build par défaut ou c, téléchargez le pack Extra depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed <span class="ul-build-tag ul-build-e">e</span>. Pour l'ajouter à un build **par défaut** ou <span class="ul-build-tag ul-build-c">c</span>, téléchargez le pack Extra depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

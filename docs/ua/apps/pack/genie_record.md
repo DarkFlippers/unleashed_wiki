@@ -17,6 +17,8 @@ original: ["https://github.com/jamisonderek/flipper-zero-tutorials", "https://gi
 
 Витягує коди з пульта гаражних воріт Genie у файл .GNE, а також відтворює .GNE-файл для відкривання воріт Genie.
 
+![Скриншот Genie Door Recorder на Flipper Zero](/pack/screens/genie_record.png)
+
 | | |
 |---|---|
 | **Пакет** | Extra Pack |
@@ -33,7 +35,11 @@ original: ["https://github.com/jamisonderek/flipper-zero-tutorials", "https://gi
 
 ## Як отримати
 
-Попередньо встановлено у збірці Unleashed e. Щоб додати до стандартної збірки або збірки c, завантажте пакет Extra із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у збірці Unleashed <span class="ul-build-tag ul-build-e">e</span>. Щоб додати до **стандартної** збірки або збірки <span class="ul-build-tag ul-build-c">c</span>, завантажте пакет Extra із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

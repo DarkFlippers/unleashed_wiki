@@ -17,6 +17,8 @@ original: ["https://github.com/vazgen3201/flipper-subghz-editor", "https://githu
 
 Éditeur Sub-GHz : modifie les préréglages de fréquence, les fréquences personnalisées et les codes de clé dans les fichiers Sub-GHz enregistrés.
 
+![Capture d'écran de Sub-GHz Editor sur Flipper Zero](/pack/screens/subghz_editor.png)
+
 | | |
 |---|---|
 | **Pack** | Pack Extra |
@@ -29,9 +31,12 @@ original: ["https://github.com/vazgen3201/flipper-subghz-editor", "https://githu
 
 ## Utilisation
 
-- Ouvrez `Apps → Sub-GHz → Files → Sub-GHz Editor` et choisissez `Open .sub File` pour charger une capture enregistrée dans `/ext/subghz`.
-- Vérifiez `Proto:` et modifiez `Freq:` (préréglage ou fréquence personnalisée) ou le code hexadécimal `Key:`.
-- Choisissez `Save (Overwrite)` pour modifier le fichier `.sub` sur place ou `Save As Copy` pour conserver l'original intact.
+<p class="ul-pack-manual-src">Instructions résumées depuis la <a href="https://github.com/vazgen3201/flipper-subghz-editor" target="_blank" rel="noopener">documentation officielle du dépôt</a>.</p>
+
+- Ouvrez `Apps → Sub-GHz → Files → Sub-GHz Editor` et choisissez `Open .sub File` dans `/ext/subghz` (ou ouvrez un `.sub` directement depuis le gestionnaire de fichiers).
+- Inspectez `Proto:`, parcourez les préréglages de fréquence standard (`315`–`915 MHz`) ou saisissez une valeur personnalisée en Hz/MHz validée pour les bandes CC1101 (`300–348`, `387–464`, `779–928 MHz`).
+- Éditez la charge utile hexadécimale `Key:` sur l'appareil avec validation hex en direct.
+- Sélectionnez `Save (Overwrite)` pour modifier le fichier sur place ou `Save As Copy` pour écrire une copie `_edit.sub` séparée.
 
 ## Notes du pack
 
@@ -39,7 +44,11 @@ Modifie le préréglage de fréquence, la fréquence personnalisée et le code h
 
 ## Comment l'obtenir
 
-Préinstallée dans le build Unleashed e. Pour l'ajouter à un build par défaut ou c, téléchargez le pack Extra depuis les releases de xMasterX/all-the-plugins et copiez l'application sur votre carte SD.
+<div class="ul-pack-install-box">
+
+Préinstallée dans le build Unleashed <span class="ul-build-tag ul-build-e">e</span>. Pour l'ajouter à un build **par défaut** ou <span class="ul-build-tag ul-build-c">c</span>, téléchargez le pack Extra depuis les releases de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) et copiez l'application sur votre carte SD.
+
+</div>
 
 ## Liens
 

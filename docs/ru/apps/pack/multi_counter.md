@@ -17,6 +17,8 @@ original: ["https://github.com/JadePossible/Flipper-Multi-Counter", "https://git
 
 Приложение с 4 независимыми счётчиками для настольных игр.
 
+![Скриншот Multi Counter на Flipper Zero](/pack/screens/multi_counter.png)
+
 | | |
 |---|---|
 | **Пак** | Extra-пак |
@@ -29,12 +31,19 @@ original: ["https://github.com/JadePossible/Flipper-Multi-Counter", "https://git
 
 ## Как пользоваться
 
-- Откройте `Apps → Tools → Timers → Multi Counter`, чтобы вести до 4 независимых счётчиков для настольных игр.
-- Переключайтесь между 4 слотами и увеличивайте или уменьшайте каждый счётчик прямо на экране.
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/JadePossible/Flipper-Multi-Counter" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
+- Откройте `Apps → Tools → Timers → Multi Counter`, чтобы вести счёт до 4 игроков одновременно на экране.
+- Переключайтесь между 4 слотами кнопками `Left`/`Right` и прибавляйте или вычитайте 1 кнопками `Up`/`Down`.
+- Нажмите `OK`, чтобы включить или выключить звуковой отклик, и `Back` для выхода.
 
 ## Как установить
 
-Предустановлено в сборке Unleashed e. Чтобы добавить в стандартную сборку или сборку c, скачайте Extra-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в сборке Unleashed <span class="ul-build-tag ul-build-e">e</span>. Чтобы добавить в **стандартную** сборку или сборку <span class="ul-build-tag ul-build-c">c</span>, скачайте Extra-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

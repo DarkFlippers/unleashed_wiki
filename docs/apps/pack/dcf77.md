@@ -17,6 +17,8 @@ original: ["https://github.com/arha/flipper-dcf77", "https://github.com/xMasterX
 
 Radio clock emulator lab with DCF77, MSF, WWVB, JJY and others, plus many debugging features.
 
+![DCF77 Transmitter screenshot on Flipper Zero](/pack/screens/dcf77.png)
+
 | | |
 |---|---|
 | **Pack** | Extra Pack |
@@ -29,13 +31,20 @@ Radio clock emulator lab with DCF77, MSF, WWVB, JJY and others, plus many debugg
 
 ## How to use
 
-- Open `Apps → Tools → Clocks → DCF77 Transmitter`, choose a time signal (`DCF77`, `WWVB`, `MSF`, `JJY`, `BPC`, `BSF`, or `HBG`) in `Signal & LF`, and hit `Start`.
-- Use `Advanced` to configure `Time warp` (pause, reverse, or scale time speed), `Tx Ratio`, or custom LF frequency (`20–200 kHz`).
-- Enable `SubGHz` or `Debug` outputs (configurable GPIO baseband/RF, LED, buzzer); settings save under `/ext/apps_data/dcf77`.
+<p class="ul-pack-manual-src">Usage notes distilled from the <a href="https://github.com/arha/flipper-dcf77" target="_blank" rel="noopener">upstream documentation</a>.</p>
+
+- Open `Apps → Tools → Clocks → DCF77 Transmitter`, pick a protocol (`DCF77`, `WWVB`, `MSF`, `JJY`, `BPC`, `BSF`, or `HBG`) under `Signal & LF`, and select `Start`.
+- Use `Advanced` for `Time warp` (pause, reverse, or scale minutes per real second), `Tx Ratio` (`x/y` frames to simulate poor reception), or custom LF frequency (`20–200 kHz`).
+- Internal LF range at `77.5 kHz` is very weak; try `125 kHz` (Flipper resonant frequency) close to the clock, or attach a tuned ferrite rod/transistor driver to the GPIO RF output.
+- Enable `SubGHz` (audible on a handheld radio) or `Debug` outputs (configurable GPIO baseband/RF, LED, buzzer); settings save in `/ext/apps_data/dcf77`.
 
 ## How to get it
 
-Preinstalled in the Unleashed e build. To add it to a default or c build, download the Extra pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the Unleashed <span class="ul-build-tag ul-build-e">e</span> build. To add it to a **default** or <span class="ul-build-tag ul-build-c">c</span> build, download the Extra pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

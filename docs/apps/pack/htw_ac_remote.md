@@ -17,6 +17,8 @@ original: ["https://github.com/sokogen/flipperzero-htw-ac-remote", "https://gith
 
 IR remote control for HTW air conditioner.
 
+![HTW screenshot on Flipper Zero](/pack/screens/htw_ac_remote.png)
+
 | | |
 |---|---|
 | **Pack** | Extra Pack |
@@ -29,13 +31,20 @@ IR remote control for HTW air conditioner.
 
 ## How to use
 
-- Open `Apps → Infrared → ACs → HTW` and aim the Flipper IR LED at an HTW air conditioner.
-- Use the D-pad and `OK` to adjust settings and transmit IR commands.
-- Remote state is saved automatically to `/ext/apps_data/htw_ac_remote/state.txt`.
+<p class="ul-pack-manual-src">Usage notes distilled from the <a href="https://github.com/sokogen/flipperzero-htw-ac-remote" target="_blank" rel="noopener">upstream documentation</a>.</p>
+
+- Open `Apps → Infrared → ACs → HTW` (vertical layout) and aim the Flipper IR LED at an HTW air conditioner.
+- Navigate rows with `Up`/`Down`, buttons in a row with `Left`/`Right`, `OK` to activate/select, and `Back` to return or exit.
+- Adjust `Mode` (`Off`/`Cool`/`Auto`/`Dry`/`Heat`/`Fan`), `Fan` (`Auto`/`Low`/`Med`/`High`), temperature (`17–30°C` via `-`/`+`), and toggles (`Swing`, `Turbo`, `Fresh`, `LED`, `Clean`).
+- Use `Timer` (`Left`/`Right` for `0.5h`–`24h`, `OK` to send) for auto ON/OFF, and enable `Save state` in `Setup` to persist to `/ext/apps_data/htw_ac_remote/state.txt`.
 
 ## How to get it
 
-Preinstalled in the Unleashed e build. To add it to a default or c build, download the Extra pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the Unleashed <span class="ul-build-tag ul-build-e">e</span> build. To add it to a **default** or <span class="ul-build-tag ul-build-c">c</span> build, download the Extra pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

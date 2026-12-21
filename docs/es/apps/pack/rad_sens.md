@@ -17,6 +17,8 @@ original: ["https://github.com/sionyx/flipper_radsens", "https://github.com/xMas
 
 Funciona con el módulo externo RadSens.
 
+![Captura de pantalla de Radiation Sensor en Flipper Zero](/pack/screens/rad_sens.png)
+
 | | |
 |---|---|
 | **Paquete** | Paquete Extra |
@@ -29,8 +31,11 @@ Funciona con el módulo externo RadSens.
 
 ## Cómo usarla
 
-- Conecta un módulo sensor de radiación RadSens externo a los pines I2C del Flipper (`C0` SCL / `C1` SDA).
-- Abre `Apps → GPIO → Sensors → Radiation Sensor` para supervisar niveles de radiación en directo.
+<p class="ul-pack-manual-src">Instrucciones resumidas de la <a href="https://github.com/sionyx/flipper_radsens" target="_blank" rel="noopener">documentación original</a>.</p>
+
+- Conecta un módulo dosímetro de tubo Geiger RadSens a los pines I2C del Flipper (`C0` SCL / `C1` SDA) y abre `Apps → GPIO → Sensors → Radiation Sensor`.
+- Pulsa `Up` para alternar un pulso de vibración en cada partícula detectada, `Right` para cambiar al modo gráfico y `Left` para volver al modo de medición.
+- RadSens sigue contando partículas mientras tenga alimentación y la app conserva los conteos acumulados entre sesiones.
 
 ## Notas del paquete
 
@@ -38,7 +43,11 @@ funciona con el módulo RadSens.
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación e de Unleashed. Para añadirla a una compilación estándar o c, descarga el paquete Extra desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación <span class="ul-build-tag ul-build-e">e</span> de Unleashed. Para añadirla a una compilación **estándar** o <span class="ul-build-tag ul-build-c">c</span>, descarga el paquete Extra desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

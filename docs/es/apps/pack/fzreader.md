@@ -17,6 +17,8 @@ original: ["https://github.com/Leptopt1los/fzreader", "https://github.com/xMaste
 
 Lector de libros electrónicos para archivos EPUB.
 
+![Captura de pantalla de FZReader en Flipper Zero](/pack/screens/fzreader.png)
+
 | | |
 |---|---|
 | **Paquete** | Paquete Extra |
@@ -28,8 +30,12 @@ Lector de libros electrónicos para archivos EPUB.
 
 ## Cómo usarla
 
-- Coloca libros `.epub` en tu tarjeta SD, abre `Apps → Tools → FZReader` y selecciona un libro (compatible con alfabetos latino y cirílico).
-- Ajusta el tamaño de fuente o salta por capítulo/página al leer; tu posición se guarda automáticamente en `/ext/apps_data/fzreader/state.txt`.
+<p class="ul-pack-manual-src">Instrucciones resumidas de la <a href="https://github.com/Leptopt1los/fzreader" target="_blank" rel="noopener">documentación original</a>.</p>
+
+- Coloca libros `.epub` sin cifrar en tu tarjeta SD, abre `Apps → Tools → FZReader` y elige un libro (admite alfabetos latino y cirílico; sin ZIP64, imágenes ni tablas).
+- Controles de lectura: `Left`/`Right` pasan páginas, mantener `Up`/`Down` cambia el tamaño de fuente, `OK` abre información del libro y salto de página, `Back` elige otro libro y mantener `Back` guarda posición y sale.
+- En la pantalla de información/salto, toca `Left`/`Right` para avanzar 1 página o mantén para acelerar (`1`→`2`→`4`→...→`64` páginas), pulsa `OK` para saltar, `Back` para cancelar o mantén `Back` para guardar y salir.
+- La posición de lectura y tamaño de fuente se guardan en `/ext/apps_data/fzreader/state.txt` y reabren el último libro automáticamente si su ruta y tamaño siguen coincidiendo.
 
 ## Notas del paquete
 
@@ -37,7 +43,11 @@ Lector de libros EPUB: alfabetos cirílico y latino, tamaño de fuente ajustable
 
 ## Cómo conseguirla
 
-Preinstalada en la compilación e de Unleashed. Para añadirla a una compilación estándar o c, descarga el paquete Extra desde los lanzamientos de xMasterX/all-the-plugins y copia la aplicación a tu tarjeta SD.
+<div class="ul-pack-install-box">
+
+Preinstalada en la compilación <span class="ul-build-tag ul-build-e">e</span> de Unleashed. Para añadirla a una compilación **estándar** o <span class="ul-build-tag ul-build-c">c</span>, descarga el paquete Extra desde los lanzamientos de [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) y copia la aplicación a tu tarjeta SD.
+
+</div>
 
 ## Enlaces
 

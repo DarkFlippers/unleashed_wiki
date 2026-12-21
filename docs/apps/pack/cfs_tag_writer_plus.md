@@ -17,6 +17,8 @@ original: ["https://github.com/BaniMun/cfs-tag-writer", "https://github.com/xMas
 
 Read, write & clone CFS filament spool NFC tags.
 
+![CFS Tag Writer+ screenshot on Flipper Zero](/pack/screens/cfs_tag_writer_plus.png)
+
 | | |
 |---|---|
 | **Pack** | Extra Pack |
@@ -28,9 +30,12 @@ Read, write & clone CFS filament spool NFC tags.
 
 ## How to use
 
-- Open `Apps → NFC → CFS Tag Writer+` and hold a CFS filament spool NFC tag to the Flipper back.
-- Use `Reading tags`, `Writing tags` (brand/material/color/weight), `Clone & Edit`, `Dual tag (x2)`, or `Erasing`.
-- Manage saved `.nfc` tags and spool templates under `Saved Tags` and `Template` in `/ext/apps_data/cfs_tag_writer_plus`.
+<p class="ul-pack-manual-src">Usage notes distilled from the <a href="https://github.com/BaniMun/cfs-tag-writer" target="_blank" rel="noopener">upstream documentation</a>.</p>
+
+- Open `Apps → NFC → CFS Tag Writer+` and hold a Creality CFS spool tag—or any writable generic `MIFARE Classic 1K` tag—to the Flipper back.
+- Use `Reading tags` to inspect brand, material, color, weight, length, serial, UID, and the `Raw / Details` 48-byte ASCII+hex payload.
+- Use `Writing tags` (`brand → material → color → weight`, with 240 named color shades), `Clone & Edit`, `Dual tag (x2)` (with swap prompt for both spool tags), or `Erasing`.
+- Manage saved standard `.nfc` tags and templates under `Saved Tags` and `Template` in `/ext/apps_data/cfs_tag_writer_plus`.
 
 ## Pack notes
 
@@ -38,7 +43,11 @@ Read, write, clone and erase CFS filament spool NFC tags - brand/material/colour
 
 ## How to get it
 
-Preinstalled in the Unleashed e build. To add it to a default or c build, download the Extra pack from xMasterX/all-the-plugins releases and copy the app to your SD card.
+<div class="ul-pack-install-box">
+
+Preinstalled in the Unleashed <span class="ul-build-tag ul-build-e">e</span> build. To add it to a **default** or <span class="ul-build-tag ul-build-c">c</span> build, download the Extra pack from [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) and copy the app to your SD card.
+
+</div>
 
 ## Links
 

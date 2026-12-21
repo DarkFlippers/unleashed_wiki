@@ -31,8 +31,11 @@ Funziona con un tubo Geiger J305 su scheda esterna.
 
 ## Come usarla
 
-- Collega una scheda contatore Geiger J305 esterna a `5V` (pin 1), `GND` e all'ingresso impulsi `A7` (pin 2).
-- Apri `Apps → GPIO → Sensors → [J305] Geiger Counter` per visualizzare i conteggi live; i log con timestamp vengono salvati come `/ext/geiger-*.csv`.
+<p class="ul-pack-manual-src">Note d'uso riassunte dalla <a href="https://github.com/nmrr/flipperzero-geigercounter" target="_blank" rel="noopener">documentazione originale</a>.</p>
+
+- Collega una scheda contatore Geiger J305 esterna a `5V` (pin 1), `GND` e ingresso impulsi `A7` (pin 2); ponticella `A4` con `A7` per testare l'app senza scheda Geiger.
+- Apri `Apps → GPIO → Sensors → [J305] Geiger Counter` per vedere conteggi live, grafici auto-scalati e vari livelli di zoom; i log con timestamp vengono salvati come `/ext/geiger-*.csv`.
+- Il tubo J305 rileva solo raggi beta e gamma (non alfa); le letture `Sv`/`Rad` usano un fattore di conversione gamma `0.0081` e sono approssimative.
 
 ## Note del pacchetto
 
@@ -40,7 +43,11 @@ funziona con modulo esterno!
 
 ## Come ottenerla
 
-Preinstallata nella build e di Unleashed. Per aggiungerla a una build predefinita o c, scarica il pacchetto Extra dalle release di xMasterX/all-the-plugins e copia l'app sulla scheda SD.
+<div class="ul-pack-install-box">
+
+Preinstallata nella build <span class="ul-build-tag ul-build-e">e</span> di Unleashed. Per aggiungerla a una build **predefinita** o <span class="ul-build-tag ul-build-c">c</span>, scarica il pacchetto Extra dalle release di [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) e copia l'app sulla scheda SD.
+
+</div>
 
 ## Link
 

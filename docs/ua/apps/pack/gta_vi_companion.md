@@ -17,6 +17,8 @@ original: ["https://github.com/RogueMaster/GTA_VI_Companion", "https://github.co
 
 Посібники, секрети, транспорт і списки колекцій для GTA VI.
 
+![Скриншот GTA VI Companion на Flipper Zero](/pack/screens/gta_vi_companion.png)
+
 | | |
 |---|---|
 | **Пакет** | Extra Pack |
@@ -28,8 +30,11 @@ original: ["https://github.com/RogueMaster/GTA_VI_Companion", "https://github.co
 
 ## Як користуватися
 
-- Відкрийте `Apps → Games → GTA VI Companion`, щоб переглядати гайди, чит-коди для PS5/Xbox, коди сейфів/дверей, секретні місії та заставки.
-- Позначайте знайдений транспорт і колекційні предмети (зберігається в `/ext/apps_data/gta_vi_cheats`) або діліться записами через NFC URL-мітки.
+<p class="ul-pack-manual-src">Коротку інструкцію складено за <a href="https://github.com/RogueMaster/GTA_VI_Companion" target="_blank" rel="noopener">оригінальною документацією</a>.</p>
+
+- Відкрийте `Apps → Games → GTA VI Companion`, щоб користуватися офлайн-довідником і трекером прогресу Story Mode (не підключається до гри й не змінює збереження).
+- Переглядайте 16 меню з іконками на 2 сторінках: Glitches, PS5/Xbox Cheats, Collections, 74 коди сейфів/дверей, 38 секретних місій, Wish List, Drop-Offs, Vehicles, Garages, Houses/Cribs, Dispatch, Mock Loaders, Quick Guide.
+- Відмічайте знайдені колекційні предмети й транспорт (зберігається в `/ext/apps_data/gta_vi_cheats`) або діліться записами через NFC URL-мітки.
 
 ## Примітки пакету
 
@@ -37,7 +42,11 @@ original: ["https://github.com/RogueMaster/GTA_VI_Companion", "https://github.co
 
 ## Як отримати
 
-Попередньо встановлено у збірці Unleashed e. Щоб додати до стандартної збірки або збірки c, завантажте пакет Extra із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у збірці Unleashed <span class="ul-build-tag ul-build-e">e</span>. Щоб додати до **стандартної** збірки або збірки <span class="ul-build-tag ul-build-c">c</span>, завантажте пакет Extra із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

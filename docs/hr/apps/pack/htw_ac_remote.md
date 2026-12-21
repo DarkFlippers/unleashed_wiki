@@ -17,6 +17,8 @@ original: ["https://github.com/sokogen/flipperzero-htw-ac-remote", "https://gith
 
 Infracrveni daljinski upravljač za klima-uređaje HTW.
 
+![Snimka zaslona aplikacije HTW na Flipper Zero](/pack/screens/htw_ac_remote.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Extra |
@@ -29,13 +31,20 @@ Infracrveni daljinski upravljač za klima-uređaje HTW.
 
 ## Kako koristiti
 
-- Otvorite `Apps → Infrared → ACs → HTW` i usmjerite IR LED Flippera prema klima-uređaju HTW.
-- Koristite D-pad i `OK` za podešavanje postavki i slanje IR naredbi.
-- Stanje daljinskog upravljača automatski se sprema u `/ext/apps_data/htw_ac_remote/state.txt`.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/sokogen/flipperzero-htw-ac-remote" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Otvorite `Apps → Infrared → ACs → HTW` (okomiti raspored) i usmjerite IR LED Flippera prema HTW klima-uređaju.
+- Pomičite se po redovima tipkama `Up`/`Down`, po tipkama u redu tipkama `Left`/`Right`, pritisnite `OK` za aktivaciju/odabir i `Back` za povratak ili izlaz.
+- Podesite `Mode` (`Off`/`Cool`/`Auto`/`Dry`/`Heat`/`Fan`), `Fan` (`Auto`/`Low`/`Med`/`High`), temperaturu (`17–30°C` putem `-`/`+`) i prekidače (`Swing`, `Turbo`, `Fresh`, `LED`, `Clean`).
+- Koristite `Timer` (`Left`/`Right` za `0.5h`–`24h`, `OK` za slanje) za automatsko uključenje/isključenje te uključite `Save state` u `Setup` za spremanje stanja u `/ext/apps_data/htw_ac_remote/state.txt`.
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

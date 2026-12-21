@@ -17,6 +17,8 @@ original: ["https://github.com/Tyl3rA/FlipCrypt", "https://github.com/xMasterX/a
 
 Шифрование, расшифровка и хеширование текста с помощью множества классических и современных криптографических инструментов.
 
+![Скриншот FlipCrypt на Flipper Zero](/pack/screens/flip_crypt.png)
+
 | | |
 |---|---|
 | **Пак** | Extra-пак |
@@ -29,12 +31,20 @@ original: ["https://github.com/Tyl3rA/FlipCrypt", "https://github.com/xMasterX/a
 
 ## Как пользоваться
 
-- Откройте `Apps → Tools → Crypto → FlipCrypt` и выберите `Ciphers`, `Hashes`, `Other` или `Decode Text`.
-- Введите текст для обработки, загляните в `Learn` за описанием алгоритмов и открывайте сохранённые записи в `/ext/apps_data/flip_crypt/saved`.
+<p class="ul-pack-manual-src">Краткая инструкция составлена по <a href="https://github.com/Tyl3rA/FlipCrypt" target="_blank" rel="noopener">оригинальной документации</a>.</p>
+
+- Откройте `Apps → Tools → Crypto → FlipCrypt` и выберите `Ciphers`, `Hashes`, `Other`, `Decode Text` или `Learn`.
+- Включает 20 шифров (AES-128, 3DES, Blowfish, Виженер, Цезарь, ROT-13 и др.), 10 хешей (SHA-1/224/256/384/512, BLAKE-2s, MurmurHash3) и кодировки Base16/32/58/64.
+- На экране результата можно сохранить `.txt` в `/ext/apps_data/flip_crypt/saved/`, эмулировать по NFC (`NTAG215`) или вывести QR-код (доступность зависит от длины вывода и свободной ОЗУ).
+- Отключите `qFlipper` перед генерацией QR-кодов, чтобы избежать вылетов из-за нехватки памяти, и не используйте приложение для критически важного шифрования.
 
 ## Как установить
 
-Предустановлено в сборке Unleashed e. Чтобы добавить в стандартную сборку или сборку c, скачайте Extra-пак из релизов xMasterX/all-the-plugins и скопируйте приложение на SD-карту.
+<div class="ul-pack-install-box">
+
+Предустановлено в сборке Unleashed <span class="ul-build-tag ul-build-e">e</span>. Чтобы добавить в **стандартную** сборку или сборку <span class="ul-build-tag ul-build-c">c</span>, скачайте Extra-пак из релизов [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) и скопируйте приложение на SD-карту.
+
+</div>
 
 ## Ссылки
 

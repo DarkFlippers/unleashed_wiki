@@ -17,6 +17,8 @@ original: ["https://github.com/bettse/passy", "https://github.com/xMasterX/all-t
 
 Čitanje elektroničkih putovnica i eMRTD putnih isprava putem NFC-a uz BAC autentifikaciju.
 
+![Snimka zaslona aplikacije Passport Reader na Flipper Zero](/pack/screens/passy.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Extra |
@@ -28,12 +30,19 @@ original: ["https://github.com/bettse/passy", "https://github.com/xMasterX/all-t
 
 ## Kako koristiti
 
-- Otvorite `Apps → NFC → Passport Reader` i unesite potrebne BAC podatke za autentifikaciju svoje putne isprave.
-- Prislonite stražnju stranu Flippera Zero ravno na elektroničku putovnicu ili eMRTD čip za autentifikaciju i čitanje putem NFC-a.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/bettse/passy" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Otvorite `Apps → NFC → Passport Reader` i unesite MRZ BAC podatke putovnice: broj putovnice, datum rođenja i datum isteka.
+- Položite stražnju stranu Flippera Zero ravno na NFC čip ePutovnice / eMRTD dokumenta za autentifikaciju i čitanje podataka.
+- Uključite Flipper način `Debug` za otključavanje skrivenog izbornika `Advanced` radi pregleda dodatnih podatkovnih skupina (DG).
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

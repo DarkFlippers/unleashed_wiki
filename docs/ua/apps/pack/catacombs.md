@@ -17,6 +17,8 @@ original: ["https://github.com/apfxtech/FlipperCatacombs", "https://github.com/x
 
 3D dungeon crawler від першої особи, портований з Arduboy: досліджуйте катакомби та боріться з монстрами.
 
+![Скриншот Catacombs Of The Damned! на Flipper Zero](/pack/screens/catacombs.png)
+
 | | |
 |---|---|
 | **Пакет** | Extra Pack |
@@ -29,12 +31,20 @@ original: ["https://github.com/apfxtech/FlipperCatacombs", "https://github.com/x
 
 ## Як користуватися
 
-- Відкрийте `Apps → Games → Arcade → Catacombs Of The Damned!`.
-- Досліджуйте 3D-підземелля хрестовиною, натискайте `OK` для бою з монстрами та `Back` для виходу; прогрес зберігається у `/ext/apps_data/catacombs/eeprom.bin`.
+<p class="ul-pack-manual-src">Коротку інструкцію складено за <a href="https://github.com/apfxtech/FlipperCatacombs" target="_blank" rel="noopener">оригінальною документацією</a>.</p>
+
+- Відкрийте `Apps → Games → Arcade → Catacombs Of The Damned!` і використовуйте системне меню для титульного екрана, рекорду та перемикання звуку/підсвічування.
+- Спустіться на 10 процедурно згенерованих 3D-поверхів підземелля (до 24 монстрів і 8 скарбів — зілля, золото, скрині, корони, сувої — на поверх), щоб дістатися виходу на 10-му поверсі.
+- Контролюйте `100` здоров'я та `100` мани: вогняні кулі коштують `20` мани (`10` шкоди), мана повільно відновлюється й поповнюється під час спуску, а здоров'я переноситься між поверхами.
+- Рухайтеся хрестовиною, натискайте `OK` для пострілу вогняною кулею/взаємодії та `Back` для меню/виходу; прогрес зберігається в `/ext/apps_data/catacombs/eeprom.bin`.
 
 ## Як отримати
 
-Попередньо встановлено у збірці Unleashed e. Щоб додати до стандартної збірки або збірки c, завантажте пакет Extra із релізів xMasterX/all-the-plugins і скопіюйте застосунок на SD-карту.
+<div class="ul-pack-install-box">
+
+Попередньо встановлено у збірці Unleashed <span class="ul-build-tag ul-build-e">e</span>. Щоб додати до **стандартної** збірки або збірки <span class="ul-build-tag ul-build-c">c</span>, завантажте пакет Extra із релізів [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) і скопіюйте застосунок на SD-карту.
+
+</div>
 
 ## Посилання
 

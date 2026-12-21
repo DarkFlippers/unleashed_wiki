@@ -17,6 +17,8 @@ original: ["https://github.com/disaxq/Nickname-Generator", "https://github.com/x
 
 Generirajte nasumične nadimke i korisnička imena izravno na Flipper Zero.
 
+![Snimka zaslona aplikacije NickName Generator na Flipper Zero](/pack/screens/nickname_generator.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Extra |
@@ -27,12 +29,19 @@ Generirajte nasumične nadimke i korisnička imena izravno na Flipper Zero.
 
 ## Kako koristiti
 
-- Otvorite `Apps → Tools → NickName Generator` za generiranje nasumičnih nadimaka i korisničkih imena izravno na uređaju.
-- Generirajte nove prijedloge prema potrebi i pritisnite `Back` kada završite.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/disaxq/Nickname-Generator" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Otvorite `Apps → Tools → NickName Generator` za generiranje nasumičnih nadimaka na uređaju.
+- Pritisnite `Left` ili `Right` za promjenu teme/kategorije imena te pritisnite `OK` za generiranje novog nadimka.
+- Dugo pritisnite za izlaz kada završite.
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 

@@ -17,6 +17,8 @@ original: ["https://github.com/leedave/flipper-zero-meal-pager", "https://github
 
 Löst Restaurant-Pager per Brute-Force aus – nützlich, um zu testen, ob die Geräte noch funktionieren.
 
+![Restaurant Pager Trigger-Screenshot auf dem Flipper Zero](/pack/screens/meal_pager.png)
+
 | | |
 |---|---|
 | **Pack** | Extra-Pack |
@@ -28,13 +30,19 @@ Löst Restaurant-Pager per Brute-Force aus – nützlich, um zu testen, ob die G
 
 ## Verwendung
 
-- Öffne `Apps → Sub-GHz → Restaurant Pager Trigger` und konfiguriere `Pager Type:`, `Signal Repeat`, `Set First/Last Station` und `Set First/Last Pager` unter `Settings`.
-- Wähle `Send Data`, um Testauslöser über den gewählten Bereich zu senden (`5V GPIO (pin 1)` wird für externe RF-Boards unterstützt).
-- App-Daten und `.sub`-Dateien werden unter `/ext/apps_data/meal_pager` und `/ext/subghz` gespeichert.
+<p class="ul-pack-manual-src">Bedienungshinweise zusammengefasst aus der <a href="https://github.com/leedave/flipper-zero-meal-pager" target="_blank" rel="noopener">Originaldokumentation</a>.</p>
+
+- Öffne `Apps → Sub-GHz → Restaurant Pager Trigger`; wähle unter `Settings` einen `Pager Type:`, `Signal Repeat` (`1`–`10`; `0` sendet nichts), `First/Last Station` (≤10 empfohlen) und `First/Last Pager` (typisch `0`–`31`).
+- Wähle `Send Data`, um Auslösesignale über den Bereich zu senden (`5V`-GPIO Pin 1 für externe RF-Boards unterstützt); gelb blinkende LED = Codes werden erzeugt, lila blinkende LED = Sendevorgang.
+- Halte Stations-/Pager-Bereiche klein, damit erzeugte Signale den RAM nicht erschöpfen; App-Daten und `.sub`-Dateien liegen in `/ext/apps_data/meal_pager` und `/ext/subghz`.
 
 ## Bezug & Installation
 
-Im e-Build von Unleashed vorinstalliert. Um sie zu einem Standard- oder c-Build hinzuzufügen, das Extra-Pack aus den Releases von xMasterX/all-the-plugins herunterladen und die App auf deine SD-Karte kopieren.
+<div class="ul-pack-install-box">
+
+Im <span class="ul-build-tag ul-build-e">e</span>-Build von Unleashed vorinstalliert. Um sie zu einem **Standard**- oder <span class="ul-build-tag ul-build-c">c</span>-Build hinzuzufügen, das Extra-Pack aus den Releases von [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) herunterladen und die App auf deine SD-Karte kopieren.
+
+</div>
 
 ## Links
 

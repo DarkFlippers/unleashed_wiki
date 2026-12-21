@@ -17,6 +17,8 @@ original: ["https://github.com/Timmotools/flipperzero_esp8266_deautherv2", "http
 
 Radi s firmverom ESP8266 Deauther v2 autora @SpacehuhnTech (GitHub).
 
+![Snimka zaslona aplikacije Deauther v2 na Flipper Zero](/pack/screens/esp8266_wifi_deauther_v2.png)
+
 | | |
 |---|---|
 | **Paket** | Paket Extra |
@@ -29,12 +31,19 @@ Radi s firmverom ESP8266 Deauther v2 autora @SpacehuhnTech (GitHub).
 
 ## Kako koristiti
 
-- Spojite ESP8266 s firmverom SpacehuhnTech Deauther v2 na Flipper UART (`TX` 13 / `RX` 14) i 5V (pin 1).
-- Otvorite `Apps → GPIO → ESP8266 → Deauther v2` za skeniranje Wi-Fi ciljeva i upravljanje deauther radnjama s Flippera.
+<p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/Timmotools/flipperzero_esp8266_deautherv2" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
+
+- Spojite NodeMCU/ESP8266 sa standardnim SpacehuhnTech ESP8266 Deauther v2 firmverom: `G` → `GND`, `VIN` → `5V` (pin 1), `RX` → `U_TX` (pin 13), `TX` → `U_RX` (pin 14).
+- Otvorite `Apps → GPIO → ESP8266 → Deauther v2` za skeniranje Wi-Fi ciljeva i pokretanje deauther naredbi izravno s Flippera.
+- Nije potrebna prilagođena inačica ESP firmvera — standardne SpacehuhnTech v2 binarne datoteke rade odmah.
 
 ## Kako preuzeti
 
-Predinstalirano u Unleashed e inačici. Za dodavanje u zadanu ili c inačicu preuzmite paket Extra iz izdanja xMasterX/all-the-plugins i kopirajte aplikaciju na svoju SD karticu.
+<div class="ul-pack-install-box">
+
+Predinstalirano u Unleashed <span class="ul-build-tag ul-build-e">e</span> inačici. Za dodavanje u **zadanu** ili <span class="ul-build-tag ul-build-c">c</span> inačicu preuzmite paket Extra iz izdanja [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/releases/latest) i kopirajte aplikaciju na svoju SD karticu.
+
+</div>
 
 ## Poveznice
 
