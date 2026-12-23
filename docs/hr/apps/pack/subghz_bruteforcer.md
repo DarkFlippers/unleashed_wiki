@@ -32,10 +32,11 @@ Sub-GHz BruteForcer iz Unleashed firmvera.
 
 <p class="ul-pack-manual-src">Upute za korištenje sažete iz <a href="https://github.com/derskythe/flipperzero-subbrute" target="_blank" rel="noopener">izvorne dokumentacije</a>.</p>
 
-- Otvorite `Apps → Sub-GHz → Sub-GHz Bruteforcer`, odaberite protokol/frekvenciju tipkama `Up`/`Down` (zadano CAME 12-bit 433 MHz) i pritisnite `OK` za početak.
-- Podesite broj ponavljanja signala tipkama `Left`/`Right` (zadano 3 po kodu; veći broj pomaže tvrdoglavim prijamnicima, ali usporava pretragu).
-- Podržava CAME, NICE, Ansonic, Holtek HT12X, Chamberlain, Linear i UNILARM (DIP kombinacije), uz `TimeDelay`, `Repeats`, `Te`, `PT2262Code` i `Show Extra`.
-- Spremite pogođene kodove kao `.sub` datoteke u `/ext/subghz`; pritisnite `Back` za izlaz.
+- Otvorite `Apps → Sub-GHz → Sub-GHz Bruteforcer`, odaberite protokol/frekvenciju tipkama `Up`/`Down` (zadano `CAME 12bit 433MHz`, ili `BF existing dump` na dnu za iteraciju 1–2 bajta vlastite `.sub` datoteke), podesite broj ponavljanja po protokolu tipkama `Left`/`Right` i pritisnite `OK`.
+- Na zaslonu napada (dok je pauziran): `OK` pokreće/zaustavlja, `Left`/`Right` pomiče za `-1`/`+1` (držite za `-50`/`+50`), `Down` ponovno šalje trenutačni kôd, kratak pritisak na `Up` (`Save`) sprema `.sub` datoteku u `/ext/subghz`, a **držanje `Up`** otvara izbornik **Extra Settings**.
+- U izborniku **Extra Settings** (držite `Up` dok je pauziran), mijenjajte vrijednosti tipkama `Left`/`Right` i pritisnite `OK` na `Show Extra` za prikaz svih opcija po protokolu (automatski se spremaju pri pritisku na `Back` u `/ext/apps_data/subghz_bruteforcer/bruteforcer.settings`):
+- `TimeDelay` (`0`–`255` ms, zadano `6`): stanka između odaslanih kodova (kraća je brža, dulja pomaže sporim prijamnicima); `Repeats` (`1`–`100`): broj slanja po kodu (sinkronizirano s `Left`/`Right` na glavnom popisu).
+- `Te` (`100`–`600` µs, prikazuje se na protokolima s `TE` poput Holtek HT12X, UNILARM, SMC5326, PT2260, PT2262 ili učitanih `.sub` datoteka s `TE`): zamjenjuje osnovni takt impulsa za odstupajuće oscilatore; `PT2262Code` (samo PT2262: `0001`, `0010`, `0100`, `1000`, `1100`, `0F00`, `00F0`, `F000`, `1001`): bira kôd tipke/otvaranja dodan nakon 8 DIP sklopki.
 
 ## Napomene paketa
 

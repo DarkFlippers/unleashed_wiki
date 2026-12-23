@@ -27,7 +27,9 @@ save and emulate them.
 
 2. Touch the key to the **flat part** of the iButton pad so that its centre touches the **left data pin** and its rim
    the **middle ground pin**. Hold it still.
-3. When the key is read, the Flipper beeps and shows the protocol (e.g. **Dallas DS1990**) and its ID.
+3. When the key is read, the Flipper beeps and shows the protocol (e.g. **Dallas DS1990**) and its ID. For Dallas keys
+   that do not answer the standard Search ROM (`0xF0`) command, Unleashed falls back to Read ROM (`0x33`) and accepts
+   the ID once two matching reads pass the CRC check.
 
    ![Read result: Dallas DS1990 with its eight-byte ID and family code, Retry and More at the bottom](/screens/ibutton/read_success.png)
 
@@ -97,5 +99,5 @@ ikey write Dallas <key_data>
 
 ## Related
 
-- [Writing](/ibutton/write) · [Add manually](/ibutton/add-manually) · [Protocols](/ibutton/protocols) ·
+- [Writing](/ibutton/write) · [Keys and blanks](/ibutton/blanks) · [Add manually](/ibutton/add-manually) · [Protocols](/ibutton/protocols) ·
   [File format](/ibutton/file-format)

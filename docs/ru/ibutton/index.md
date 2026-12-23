@@ -1,7 +1,7 @@
 ---
 title: iButton
-original: [https://docs.flipper.net/zero/ibutton, https://github.com/DarkFlippers/unleashed-firmware/blob/dev/ReadMe.md, https://github.com/DarkFlippers/unleashed-firmware/tree/dev/applications/main/ibutton, https://github.com/DarkFlippers/unleashed-firmware/tree/dev/lib/ibutton]
-sources: [unleashed-src, flipper-docs, unleashed-readme]
+original: [https://docs.flipper.net/zero/ibutton, https://github.com/DarkFlippers/unleashed-firmware/blob/dev/ReadMe.md, https://github.com/DarkFlippers/unleashed-firmware/blob/dev/documentation/iButtonBlanks.md, https://github.com/DarkFlippers/unleashed-firmware/tree/dev/applications/main/ibutton, https://github.com/DarkFlippers/unleashed-firmware/tree/dev/lib/ibutton]
+sources: [unleashed-src, unleashed-docs, flipper-docs, unleashed-readme]
 ---
 # iButton
 
@@ -24,25 +24,30 @@ iButton («touch memory», в народе — *таблетка*) — ключ 
 
 `Main Menu → iButton`:
 
-![Меню iButton: Read, Saved, Add Manually и Settings](/screens/ibutton/menu.png)
+![Меню iButton: Read, Saved, Add Manually, Extra Actions и Settings](/screens/ibutton/menu.png)
 
 | Пункт | Что делает | Страница |
 |---|---|---|
 | **Read** | Определить тип ключа и прочитать ID (и память у DS1992/1996/1971) | [Чтение](/ru/ibutton/read) |
 | **Saved** | Файлы в `/ext/ibutton/` — эмуляция, запись, правка, переименование, удаление | [Чтение](/ru/ibutton/read), [Запись](/ru/ibutton/write) |
 | **Add Manually** | Создать ключ по протоколу и hex-ID | [Добавление вручную](/ru/ibutton/add-manually) |
-| **Settings** | **Write Blanks** — на какие типы болванок разрешена запись | [Запись](/ru/ibutton/write) |
+| **Extra Actions** | **Erase TM01x** — разблокировать болванку TM01x/TM01A, заблокированную как Cyfral или Metakom | [Запись](/ru/ibutton/write), [Ключи и болванки](/ru/ibutton/blanks) |
+| **Settings** | **Write Blanks** — какие протоколы записи болванок могут использоваться | [Запись](/ru/ibutton/write), [Ключи и болванки](/ru/ibutton/blanks) |
 
 ::: tip Unleashed
-По сравнению с официальной документацией в Unleashed есть страница **Settings → Write Blanks** (RW1990.1, RW1990.2,
-TM2004, TM01x), при записи видно, какая болванка пробуется и на какую записалось, ключи **Cyfral и Metakom** пишутся на
-болванки **TM01x**, поддерживается **DS1420**. В ReadMe также указан плагин iButton Fuzzer.
+По сравнению с официальной документацией в Unleashed есть страница **Settings → Write Blanks** (`RW1990.1`, `RW1990.2`,
+`Arctic Bear`, `TM2004`, `RW057CM`, `TM01x`), при записи видно, какой протокол записи пробуется и какой сработал, ключи
+**Cyfral и Metakom** пишутся на болванки **RW057CM** и **TM01x**, заблокированные болванки **TM01x/TM01A**
+разблокируются через **Extra Actions → Erase TM01x**, поддерживается запись общих ключей Dallas на **TM01x**, поддержка
+**Arctic Bear** и **DS1420**, работа с медленными маломощными болванками **RW1990.1/TM08v2** и чтение ключей Dallas,
+не отвечающих на Search ROM. В ReadMe также указан плагин iButton Fuzzer.
 :::
 
 ## Страницы раздела
 
 - [Чтение ключей](/ru/ibutton/read) — чтение, сохранение, эмуляция, ошибки CRC.
-- [Запись на болванки](/ru/ibutton/write) — RW1990, TM2004, TM01x; Write ID и Full Write on Same Type.
+- [Запись на болванки](/ru/ibutton/write) — RW1990, Arctic Bear, TM2004, RW057CM, TM01x; Write ID, Full Write, Erase TM01x.
+- [Ключи и болванки](/ru/ibutton/blanks) — какой тип ключа на какую модель болванки можно записать, и стирание TM01A.
 - [Добавление вручную](/ru/ibutton/add-manually) — создание ключа по ID.
 - [Поддерживаемые протоколы](/ru/ibutton/protocols) — Dallas DS1990/1992/1996/1971/1420, generic 1-Wire, Cyfral,
   Metakom.

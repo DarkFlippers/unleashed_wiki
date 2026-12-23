@@ -288,10 +288,11 @@
     "Leggi i brevi impulsi dall'etichetta persistente del picco `Last:`; le impostazioni della vista si salvano automaticamente all'uscita."
   ],
   "subghz_bruteforcer": [
-    "Apri `Apps → Sub-GHz → Sub-GHz Bruteforcer`, scegli protocollo/frequenza con `Up`/`Down` (predefinito CAME 12-bit 433 MHz) e premi `OK` per iniziare.",
-    "Regola le ripetizioni di invio con `Left`/`Right` (predefinite 3 per codice; valori più alti aiutano sui ricevitori ostinati ma rallentano la scansione).",
-    "Supporta CAME, NICE, Ansonic, Holtek HT12X, Chamberlain, Linear e UNILARM (combinazioni DIP), oltre a `TimeDelay`, `Repeats`, `Te`, `PT2262Code` e `Show Extra`.",
-    "Salva i codici trovati come file `.sub` in `/ext/subghz`; premi `Back` per uscire."
+    "Apri `Apps → Sub-GHz → Sub-GHz Bruteforcer`, scegli protocollo/frequenza con `Up`/`Down` (predefinito `CAME 12bit 433MHz`, oppure `BF existing dump` in fondo per iterare 1–2 byte di un tuo file `.sub`), regola le ripetizioni per protocollo con `Left`/`Right` e premi `OK`.",
+    "Nella schermata di attacco (in pausa): `OK` avvia/ferma, `Left`/`Right` avanza di `-1`/`+1` (tieni premuto per `-50`/`+50`), `Down` ritrasmette il codice corrente, una pressione breve di `Up` (`Save`) salva un file `.sub` in `/ext/subghz` e **tenere premuto `Up`** apre il menu **Extra Settings**.",
+    "In **Extra Settings** (tieni premuto `Up` in pausa), modifica i valori con `Left`/`Right` e premi `OK` su `Show Extra` per mostrare tutte le opzioni per protocollo (salvate automaticamente con `Back` in `/ext/apps_data/subghz_bruteforcer/bruteforcer.settings`):",
+    "`TimeDelay` (`0`–`255` ms, predefinito `6`): pausa tra i codici trasmessi (più breve è più veloce, più lunga aiuta i ricevitori lenti); `Repeats` (`1`–`100`): trasmissioni per codice (sincronizzato con `Left`/`Right` nell'elenco principale).",
+    "`Te` (`100`–`600` µs, mostrato sui protocolli con `TE` come Holtek HT12X, UNILARM, SMC5326, PT2260, PT2262 o sui file `.sub` caricati con `TE`): sovrascrive la durata base dell'impulso per oscillatori con deriva; `PT2262Code` (solo PT2262: `0001`, `0010`, `0100`, `1000`, `1100`, `0F00`, `00F0`, `F000`, `1001`): seleziona il codice pulsante/apertura aggiunto dopo gli 8 dip switch."
   ],
   "subghz_playlist": [
     "Crea una playlist `.txt` in `/ext/subplaylist` elencando un percorso di file `.sub` per riga.",

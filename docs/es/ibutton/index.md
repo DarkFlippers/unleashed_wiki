@@ -1,7 +1,7 @@
 ---
 title: iButton
-original: [https://docs.flipper.net/zero/ibutton, https://github.com/DarkFlippers/unleashed-firmware/blob/dev/ReadMe.md, https://github.com/DarkFlippers/unleashed-firmware/tree/dev/applications/main/ibutton, https://github.com/DarkFlippers/unleashed-firmware/tree/dev/lib/ibutton]
-sources: [unleashed-src, flipper-docs, unleashed-readme]
+original: [https://docs.flipper.net/zero/ibutton, https://github.com/DarkFlippers/unleashed-firmware/blob/dev/ReadMe.md, https://github.com/DarkFlippers/unleashed-firmware/blob/dev/documentation/iButtonBlanks.md, https://github.com/DarkFlippers/unleashed-firmware/tree/dev/applications/main/ibutton, https://github.com/DarkFlippers/unleashed-firmware/tree/dev/lib/ibutton]
+sources: [unleashed-src, unleashed-docs, flipper-docs, unleashed-readme]
 ---
 # iButton
 
@@ -23,26 +23,30 @@ El módulo iButton es un contacto con tres pines pogo con resorte situado en la 
 
 `Main Menu → iButton`:
 
-![El menú iButton con Read, Saved, Add Manually y Settings](/screens/ibutton/menu.png)
+![El menú iButton con Read, Saved, Add Manually, Extra Actions y Settings](/screens/ibutton/menu.png)
 
 | Elemento | Qué hace | Página |
 |---|---|---|
 | **Read** | Detectar el tipo de llave y leer su ID (y la memoria en DS1992/1996/1971) | [Lectura](/es/ibutton/read) |
 | **Saved** | Explorar `/ext/ibutton/` — emular, escribir, editar, renombrar, borrar | [Lectura](/es/ibutton/read), [Escritura](/es/ibutton/write) |
 | **Add Manually** | Crear una llave a partir del protocolo + ID en hex | [Añadir manualmente](/es/ibutton/add-manually) |
-| **Settings** | **Write Blanks** — a qué tipos de llave virgen puede dirigirse una escritura | [Escritura](/es/ibutton/write) |
+| **Extra Actions** | **Erase TM01x** — desbloquear una llave virgen TM01x/TM01A bloqueada como Cyfral o Metakom | [Escritura](/es/ibutton/write), [Llaves y llaves vírgenes](/es/ibutton/blanks) |
+| **Settings** | **Write Blanks** — qué protocolos de escritura de llaves vírgenes puede usar una escritura | [Escritura](/es/ibutton/write), [Llaves y llaves vírgenes](/es/ibutton/blanks) |
 
 ::: tip Unleashed
-Frente a la documentación oficial, Unleashed añade una página **Settings → Write Blanks** (RW1990.1, RW1990.2,
-TM2004, TM01x), muestra qué llave virgen se está probando durante una escritura y cuál la ha aceptado, escribe llaves
-**Cyfral y Metakom** en llaves vírgenes **TM01x** y admite **DS1420**. El ReadMe menciona además un plugin iButton
-Fuzzer.
+Frente a la documentación oficial, Unleashed añade una página **Settings → Write Blanks** (`RW1990.1`, `RW1990.2`,
+`Arctic Bear`, `TM2004`, `RW057CM`, `TM01x`), muestra qué protocolo de escritura se está probando y cuál ha tenido
+éxito, escribe llaves **Cyfral y Metakom** en llaves vírgenes **RW057CM** y **TM01x**, desbloquea llaves vírgenes
+**TM01x/TM01A** bloqueadas mediante **Extra Actions → Erase TM01x**, escribe llaves Dallas genéricas en **TM01x**,
+admite **Arctic Bear** y **DS1420**, gestiona llaves vírgenes lentas de bajo consumo **RW1990.1/TM08v2** y lee llaves
+Dallas que no responden a Search ROM. El ReadMe menciona además un plugin iButton Fuzzer.
 :::
 
 ## Páginas de esta sección
 
 - [Leer llaves](/es/ibutton/read) — leer, guardar, emular, errores de CRC.
-- [Escribir en llaves vírgenes](/es/ibutton/write) — RW1990, TM2004, TM01x; Write ID frente a Full Write on Same Type.
+- [Escribir en llaves vírgenes](/es/ibutton/write) — RW1990, Arctic Bear, TM2004, RW057CM, TM01x; Write ID, Full Write, Erase TM01x.
+- [Llaves y llaves vírgenes](/es/ibutton/blanks) — qué tipo de llave se puede escribir en qué modelo de llave virgen y cómo borrar TM01A.
 - [Añadir manualmente](/es/ibutton/add-manually) — crear llaves a partir de un ID.
 - [Protocolos compatibles](/es/ibutton/protocols) — Dallas DS1990/1992/1996/1971/1420, 1-Wire genérico, Cyfral,
   Metakom.

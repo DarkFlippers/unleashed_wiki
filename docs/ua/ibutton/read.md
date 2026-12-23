@@ -28,6 +28,8 @@ Flipper Zero читає ключі Dallas 1-Wire (ID, а для ключів і�
 2. Прикладіть ключ до **плоскої частини** майданчика iButton так, щоб його центр торкався **лівого піна даних**, а
    обідок — **середнього піна землі**. Тримайте нерухомо.
 3. Коли ключ прочитано, Flipper подає звуковий сигнал і показує протокол (наприклад, **Dallas DS1990**) та його ID.
+   Для ключів Dallas, які не відповідають на стандартну команду Search ROM (`0xF0`), Unleashed переходить на Read ROM
+   (`0x33`) і приймає ID після двох однакових зчитувань із коректною CRC.
 
    ![Результат читання: Dallas DS1990 з восьмибайтовим ID і family code, знизу Retry і More](/screens/ibutton/read_success.png)
 
@@ -99,5 +101,5 @@ ikey write Dallas <key_data>
 
 ## Пов’язані сторінки
 
-- [Запис](/ua/ibutton/write) · [Додавання вручну](/ua/ibutton/add-manually) · [Протоколи](/ua/ibutton/protocols) ·
+- [Запис](/ua/ibutton/write) · [Ключі та заготовки](/ua/ibutton/blanks) · [Додавання вручну](/ua/ibutton/add-manually) · [Протоколи](/ua/ibutton/protocols) ·
   [Формат файлів](/ua/ibutton/file-format)

@@ -28,7 +28,8 @@ Cyfral e Metakom, e può poi salvarle ed emularle.
 2. Appoggia la chiave alla **parte piatta** della piazzola iButton in modo che il suo centro tocchi il **pin dati di
    sinistra** e la sua corona il **pin di massa centrale**. Tienila ferma.
 3. Quando la chiave è stata letta, il Flipper emette un bip e mostra il protocollo (per esempio **Dallas DS1990**) e
-   il suo ID.
+   il suo ID. Per le chiavi Dallas che non rispondono al comando standard Search ROM (`0xF0`), Unleashed passa al
+   comando Read ROM (`0x33`) e accetta l'ID quando due letture identiche superano il controllo CRC.
 
    ![Risultato della lettura: Dallas DS1990 con l'ID da otto byte e il family code, Retry e More in basso](/screens/ibutton/read_success.png)
 
@@ -102,5 +103,5 @@ ikey write Dallas <key_data>
 
 ## Pagine correlate
 
-- [Scrittura](/it/ibutton/write) · [Aggiunta manuale](/it/ibutton/add-manually) ·
+- [Scrittura](/it/ibutton/write) · [Chiavi e chiavi vergini](/it/ibutton/blanks) · [Aggiunta manuale](/it/ibutton/add-manually) ·
   [Protocolli](/it/ibutton/protocols) · [Formato dei file](/it/ibutton/file-format)

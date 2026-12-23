@@ -1,7 +1,7 @@
 ---
 title: iButton
-original: [https://docs.flipper.net/zero/ibutton, https://github.com/DarkFlippers/unleashed-firmware/blob/dev/ReadMe.md, https://github.com/DarkFlippers/unleashed-firmware/tree/dev/applications/main/ibutton, https://github.com/DarkFlippers/unleashed-firmware/tree/dev/lib/ibutton]
-sources: [unleashed-src, flipper-docs, unleashed-readme]
+original: [https://docs.flipper.net/zero/ibutton, https://github.com/DarkFlippers/unleashed-firmware/blob/dev/ReadMe.md, https://github.com/DarkFlippers/unleashed-firmware/blob/dev/documentation/iButtonBlanks.md, https://github.com/DarkFlippers/unleashed-firmware/tree/dev/applications/main/ibutton, https://github.com/DarkFlippers/unleashed-firmware/tree/dev/lib/ibutton]
+sources: [unleashed-src, unleashed-docs, flipper-docs, unleashed-readme]
 ---
 # iButton
 
@@ -26,26 +26,31 @@ Das iButton-Modul ist ein Kontaktfeld mit drei federgelagerten Pogo-Pins auf der
 
 `Main Menu → iButton`:
 
-![Das iButton-Menü mit Read, Saved, Add Manually und Settings](/screens/ibutton/menu.png)
+![Das iButton-Menü mit Read, Saved, Add Manually, Extra Actions und Settings](/screens/ibutton/menu.png)
 
 | Eintrag | Funktion | Seite |
 |---|---|---|
 | **Read** | Schlüsseltyp erkennen und ID lesen (bei DS1992/1996/1971 auch den Speicher) | [Lesen](/de/ibutton/read) |
 | **Saved** | `/ext/ibutton/` durchsehen — emulieren, schreiben, bearbeiten, umbenennen, löschen | [Lesen](/de/ibutton/read), [Schreiben](/de/ibutton/write) |
 | **Add Manually** | Schlüssel aus Protokoll + Hex-ID anlegen | [Manuell anlegen](/de/ibutton/add-manually) |
-| **Settings** | **Write Blanks** — welche Rohling-Typen beim Schreiben verwendet werden dürfen | [Schreiben](/de/ibutton/write) |
+| **Extra Actions** | **Erase TM01x** — einen als Cyfral oder Metakom gesperrten TM01x-/TM01A-Rohling entsperren | [Schreiben](/de/ibutton/write), [Schlüssel und Rohlinge](/de/ibutton/blanks) |
+| **Settings** | **Write Blanks** — welche Rohling-Schreibprotokolle beim Schreiben verwendet werden dürfen | [Schreiben](/de/ibutton/write), [Schlüssel und Rohlinge](/de/ibutton/blanks) |
 
 ::: tip Unleashed
-Gegenüber der offiziellen Dokumentation hat Unleashed eine Seite **Settings → Write Blanks** (RW1990.1, RW1990.2,
-TM2004, TM01x), zeigt beim Schreiben an, welcher Rohling gerade probiert wird und welcher den Schreibvorgang
-angenommen hat, schreibt **Cyfral- und Metakom**-Schlüssel auf **TM01x**-Rohlinge und unterstützt **DS1420**. Die
-ReadMe nennt außerdem ein iButton-Fuzzer-Plugin.
+Gegenüber der offiziellen Dokumentation hat Unleashed eine Seite **Settings → Write Blanks** (`RW1990.1`, `RW1990.2`,
+`Arctic Bear`, `TM2004`, `RW057CM`, `TM01x`), zeigt an, welches Schreibprotokoll gerade probiert wird und welches
+erfolgreich war, schreibt **Cyfral- und Metakom**-Schlüssel auf **RW057CM**- und **TM01x**-Rohlinge, entsperrt
+gesperrte **TM01x-/TM01A**-Rohlinge über **Extra Actions → Erase TM01x**, schreibt generische Dallas-Schlüssel auf
+**TM01x**, unterstützt **Arctic Bear** und **DS1420**, kommt mit langsamen stromsparenden **RW1990.1/TM08v2**-Rohlingen
+zurecht und liest Dallas-Schlüssel, die nicht auf Search ROM antworten. Die ReadMe nennt außerdem ein
+iButton-Fuzzer-Plugin.
 :::
 
 ## Seiten in diesem Abschnitt
 
 - [Schlüssel lesen](/de/ibutton/read) — lesen, speichern, emulieren, CRC-Fehler.
-- [Auf Rohlinge schreiben](/de/ibutton/write) — RW1990, TM2004, TM01x; Write ID gegenüber Full Write on Same Type.
+- [Auf Rohlinge schreiben](/de/ibutton/write) — RW1990, Arctic Bear, TM2004, RW057CM, TM01x; Write ID, Full Write, Erase TM01x.
+- [Schlüssel und Rohlinge](/de/ibutton/blanks) — welcher Schlüsseltyp auf welches Rohlingmodell passt und wie TM01A gelöscht wird.
 - [Manuell anlegen](/de/ibutton/add-manually) — Schlüssel aus einer ID erzeugen.
 - [Unterstützte Protokolle](/de/ibutton/protocols) — Dallas DS1990/1992/1996/1971/1420, generisches 1-Wire, Cyfral,
   Metakom.

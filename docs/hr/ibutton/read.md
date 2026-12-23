@@ -25,7 +25,7 @@ Flipper Zero čita ključeve Dallas 1-Wire (ID i, kod memorijskih ključeva, nji
    ![Zaslon čitanja s porukom "Connect key with pogo pins"](/screens/ibutton/read.png)
 
 2. Prislonite ključ na **ravni dio** iButton kontaktne pločice tako da njegovo središte dodiruje **lijevi podatkovni pin**, a rub **srednji pin mase**. Držite ga mirno.
-3. Kada se ključ očita, Flipper se oglasi zvučnim signalom i prikaže protokol (npr. **Dallas DS1990**) i njegov ID.
+3. Kada se ključ očita, Flipper se oglasi zvučnim signalom i prikaže protokol (npr. **Dallas DS1990**) i njegov ID. Za Dallas ključeve koji ne odgovaraju na standardnu naredbu Search ROM (`0xF0`), Unleashed prelazi na Read ROM (`0x33`) i prihvaća ID čim dva podudarna očitanja prođu CRC provjeru.
 
    ![Rezultat čitanja: Dallas DS1990 s osmobajtnim ID-om i family kodom, Retry i More na dnu](/screens/ibutton/read_success.png)
 
@@ -88,4 +88,4 @@ ikey write Dallas <key_data>
 
 ## Povezano
 
-- [Pisanje](/hr/ibutton/write) · [Ručno dodavanje](/hr/ibutton/add-manually) · [Protokoli](/hr/ibutton/protocols) · [Format datoteke](/hr/ibutton/file-format)
+- [Pisanje](/hr/ibutton/write) · [Ključevi i prazni ključevi](/hr/ibutton/blanks) · [Ručno dodavanje](/hr/ibutton/add-manually) · [Protokoli](/hr/ibutton/protocols) · [Format datoteke](/hr/ibutton/file-format)

@@ -22,7 +22,7 @@ SCREEN(ibutton_menu,
        .menu_path = "iButton",
        .scene = SCENES "ibutton_scene_start.c") {
     Submenu* submenu = submenu_alloc();
-    spec_submenu_items(submenu, "Read", "Saved", "Add Manually", "Settings", NULL);
+    spec_submenu_items(submenu, "Read", "Saved", "Add Manually", "Extra Actions", "Settings", NULL);
     screen_draw_view(canvas, submenu_get_view(submenu));
 }
 

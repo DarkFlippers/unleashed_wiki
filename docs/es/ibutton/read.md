@@ -27,7 +27,9 @@ después puede guardarlas y emularlas.
 
 2. Apoya la llave sobre la **parte plana** del contacto iButton de forma que su centro toque el **pin de datos
    izquierdo** y su borde el **pin central de masa**. Mantenla quieta.
-3. Cuando la llave se lee, el Flipper pita y muestra el protocolo (por ejemplo **Dallas DS1990**) y su ID.
+3. Cuando la llave se lee, el Flipper pita y muestra el protocolo (por ejemplo **Dallas DS1990**) y su ID. En el caso
+   de llaves Dallas que no responden al comando estándar Search ROM (`0xF0`), Unleashed recurre a Read ROM (`0x33`) y
+   acepta el ID cuando dos lecturas coincidentes pasan la comprobación de CRC.
 
    ![Resultado de la lectura: Dallas DS1990 con su ID de ocho bytes y el family code, con Retry y More abajo](/screens/ibutton/read_success.png)
 
@@ -101,5 +103,5 @@ ikey write Dallas <key_data>
 
 ## Páginas relacionadas
 
-- [Escritura](/es/ibutton/write) · [Añadir manualmente](/es/ibutton/add-manually) ·
+- [Escritura](/es/ibutton/write) · [Llaves y llaves vírgenes](/es/ibutton/blanks) · [Añadir manualmente](/es/ibutton/add-manually) ·
   [Protocolos](/es/ibutton/protocols) · [Formato de archivo](/es/ibutton/file-format)

@@ -1,7 +1,7 @@
 ---
 title: iButton
-original: [https://docs.flipper.net/zero/ibutton, https://github.com/DarkFlippers/unleashed-firmware/blob/dev/ReadMe.md, https://github.com/DarkFlippers/unleashed-firmware/tree/dev/applications/main/ibutton, https://github.com/DarkFlippers/unleashed-firmware/tree/dev/lib/ibutton]
-sources: [unleashed-src, flipper-docs, unleashed-readme]
+original: [https://docs.flipper.net/zero/ibutton, https://github.com/DarkFlippers/unleashed-firmware/blob/dev/ReadMe.md, https://github.com/DarkFlippers/unleashed-firmware/blob/dev/documentation/iButtonBlanks.md, https://github.com/DarkFlippers/unleashed-firmware/tree/dev/applications/main/ibutton, https://github.com/DarkFlippers/unleashed-firmware/tree/dev/lib/ibutton]
+sources: [unleashed-src, unleashed-docs, flipper-docs, unleashed-readme]
 ---
 # iButton
 
@@ -26,26 +26,30 @@ Il modulo iButton è una piazzola di contatto con tre pogo pin a molla montati s
 
 `Main Menu → iButton`:
 
-![Il menu iButton con Read, Saved, Add Manually e Settings](/screens/ibutton/menu.png)
+![Il menu iButton con Read, Saved, Add Manually, Extra Actions e Settings](/screens/ibutton/menu.png)
 
 | Voce | Funzione | Pagina |
 |---|---|---|
 | **Read** | Rileva il tipo di chiave e legge il suo ID (e la memoria per DS1992/1996/1971) | [Lettura](/it/ibutton/read) |
 | **Saved** | Sfoglia `/ext/ibutton/` — emulare, scrivere, modificare, rinominare, eliminare | [Lettura](/it/ibutton/read), [Scrittura](/it/ibutton/write) |
 | **Add Manually** | Crea una chiave da protocollo + ID esadecimale | [Aggiunta manuale](/it/ibutton/add-manually) |
-| **Settings** | **Write Blanks** — quali tipi di chiavi vergini può usare una scrittura | [Scrittura](/it/ibutton/write) |
+| **Extra Actions** | **Erase TM01x** — sblocca una vergine TM01x/TM01A bloccata come Cyfral o Metakom | [Scrittura](/it/ibutton/write), [Chiavi e chiavi vergini](/it/ibutton/blanks) |
+| **Settings** | **Write Blanks** — quali protocolli di scrittura su vergini può usare una scrittura | [Scrittura](/it/ibutton/write), [Chiavi e chiavi vergini](/it/ibutton/blanks) |
 
 ::: tip Unleashed
-Rispetto alla documentazione ufficiale, Unleashed aggiunge una pagina **Settings → Write Blanks** (RW1990.1,
-RW1990.2, TM2004, TM01x), mostra quale vergine viene tentata durante una scrittura e quale l'ha accettata, scrive
-chiavi **Cyfral e Metakom** su vergini **TM01x** e supporta il **DS1420**. Il ReadMe elenca anche un plugin iButton
-Fuzzer.
+Rispetto alla documentazione ufficiale, Unleashed aggiunge una pagina **Settings → Write Blanks** (`RW1990.1`,
+`RW1990.2`, `Arctic Bear`, `TM2004`, `RW057CM`, `TM01x`), mostra quale protocollo di scrittura viene tentato e quale è
+andato a buon fine, scrive chiavi **Cyfral e Metakom** su vergini **RW057CM** e **TM01x**, sblocca vergini
+**TM01x/TM01A** bloccate tramite **Extra Actions → Erase TM01x**, scrive chiavi Dallas generiche su **TM01x**, supporta
+**Arctic Bear** e **DS1420**, gestisce vergini lente a basso consumo **RW1990.1/TM08v2** e legge chiavi Dallas che non
+rispondono a Search ROM. Il ReadMe elenca anche un plugin iButton Fuzzer.
 :::
 
 ## Pagine di questa sezione
 
 - [Lettura delle chiavi](/it/ibutton/read) — leggere, salvare, emulare, errori di CRC.
-- [Scrittura su chiavi vergini](/it/ibutton/write) — RW1990, TM2004, TM01x; Write ID contro Full Write on Same Type.
+- [Scrittura su chiavi vergini](/it/ibutton/write) — RW1990, Arctic Bear, TM2004, RW057CM, TM01x; Write ID, Full Write, Erase TM01x.
+- [Chiavi e chiavi vergini](/it/ibutton/blanks) — quale tipo di chiave si può scrivere su quale modello di vergine e come cancellare TM01A.
 - [Aggiunta manuale](/it/ibutton/add-manually) — creare chiavi a partire da un ID.
 - [Protocolli supportati](/it/ibutton/protocols) — Dallas DS1990/1992/1996/1971/1420, 1-Wire generico, Cyfral,
   Metakom.

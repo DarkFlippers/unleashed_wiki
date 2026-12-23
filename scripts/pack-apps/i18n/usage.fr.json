@@ -288,10 +288,11 @@
     "Lisez les rafales brèves grâce à l'indicateur persistant de pic `Last:` ; vos paramètres d'affichage sont sauvegardés automatiquement à la sortie."
   ],
   "subghz_bruteforcer": [
-    "Ouvrez `Apps → Sub-GHz → Sub-GHz Bruteforcer`, choisissez un protocole/fréquence avec `Up`/`Down` (CAME 12 bits 433 MHz par défaut) et appuyez sur `OK` pour démarrer.",
-    "Réglez les répétitions d'essai avec `Left`/`Right` (3 par code par défaut ; augmenter aide face aux récepteurs exigeants mais ralentit le balayage).",
-    "Prend en charge CAME, NICE, Ansonic, Holtek HT12X, Chamberlain, Linear et UNILARM (combinaisons DIP), ainsi que `TimeDelay`, `Repeats`, `Te`, `PT2262Code` et `Show Extra`.",
-    "Enregistrez les codes trouvés en fichiers `.sub` dans `/ext/subghz` ; appuyez sur `Back` pour quitter."
+    "Ouvrez `Apps → Sub-GHz → Sub-GHz Bruteforcer`, choisissez un protocole/fréquence avec `Up`/`Down` (`CAME 12bit 433MHz` par défaut, ou `BF existing dump` tout en bas pour faire varier 1–2 octets de votre propre fichier `.sub`), réglez les répétitions par protocole avec `Left`/`Right` et appuyez sur `OK`.",
+    "Sur l'écran d'attaque (en pause) : `OK` démarre/arrête, `Left`/`Right` ajuste de `-1`/`+1` (maintenir pour `-50`/`+50`), `Down` réémet le code courant (`Resend`), un appui court sur `Up` (`Save`) enregistre un fichier `.sub` dans `/ext/subghz`, et **maintenir `Up`** ouvre le menu **Extra Settings**.",
+    "Dans **Extra Settings** (maintenir `Up` en pause), modifiez les valeurs avec `Left`/`Right` et appuyez sur `OK` sur `Show Extra` pour révéler toutes les options par protocole (sauvegardées automatiquement avec `Back` dans `/ext/apps_data/subghz_bruteforcer/bruteforcer.settings`) :",
+    "`TimeDelay` (`0`–`255` ms, défaut `6`) : pause entre deux codes émis (plus court est plus rapide, plus long aide les récepteurs lents) ; `Repeats` (`1`–`100`) : émissions par code (synchronisé avec `Left`/`Right` dans la liste principale).",
+    "`Te` (`100`–`600` µs, affiché sur les protocoles avec `TE` comme Holtek HT12X, UNILARM, SMC5326, PT2260, PT2262 ou les fichiers `.sub` chargés avec `TE`) : remplace la durée d'impulsion de base en cas de dérive d'oscillateur ; `PT2262Code` (PT2262 uniquement : `0001`, `0010`, `0100`, `1000`, `1100`, `0F00`, `00F0`, `F000`, `1001`) : choisit le code bouton/ouverture ajouté après les 8 interrupteurs DIP."
   ],
   "subghz_playlist": [
     "Créez une liste de lecture `.txt` dans `/ext/subplaylist` contenant un chemin de fichier `.sub` cible par ligne.",

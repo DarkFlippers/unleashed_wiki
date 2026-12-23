@@ -32,10 +32,11 @@ SubGhz BruteForcer from Unleashed Firmware.
 
 <p class="ul-pack-manual-src">Usage notes distilled from the <a href="https://github.com/derskythe/flipperzero-subbrute" target="_blank" rel="noopener">upstream documentation</a>.</p>
 
-- Open `Apps → Sub-GHz → Sub-GHz Bruteforcer`, pick a protocol/frequency with `Up`/`Down` (defaults to CAME 12-bit 433 MHz), and press `OK` to start.
-- Adjust probe repetitions with `Left`/`Right` (default 3 per code; higher counts help stubborn receivers but slow the sweep).
-- Supports CAME, NICE, Ansonic, Holtek HT12X, Chamberlain, Linear, and UNILARM (DIP combinations), plus `TimeDelay`, `Repeats`, `Te`, `PT2262Code`, and `Show Extra`.
-- Save matched codes as `.sub` files in `/ext/subghz`; press `Back` to exit.
+- Open `Apps → Sub-GHz → Sub-GHz Bruteforcer`, pick a protocol/frequency with `Up`/`Down` (defaults to `CAME 12bit 433MHz`, or `BF existing dump` at the bottom to iterate 1–2 bytes of your own `.sub` file), adjust per-protocol repeats with `Left`/`Right`, and press `OK`.
+- On the attack screen (while paused): `OK` starts/stops, `Left`/`Right` steps `-1`/`+1` (hold for `-50`/`+50`), `Down` resends the current code, short-press `Up` (`Save`) saves a `.sub` file to `/ext/subghz`, and **hold `Up`** opens the **Extra Settings** menu.
+- In **Extra Settings** (hold `Up` while paused), change values with `Left`/`Right` and press `OK` on `Show Extra` to reveal all per-protocol options (saved automatically on `Back` to `/ext/apps_data/subghz_bruteforcer/bruteforcer.settings`):
+- `TimeDelay` (`0`–`255` ms, default `6`): pause between transmitted codes (shorter is faster, longer helps slow receivers); `Repeats` (`1`–`100`): transmissions per code (synced with main-list `Left`/`Right`).
+- `Te` (`100`–`600` µs, shown on protocols with `TE` like Holtek HT12X, UNILARM, SMC5326, PT2260, PT2262, or loaded `.sub` files with `TE`): overrides base pulse timing for drifted oscillators; `PT2262Code` (PT2262 only: `0001`, `0010`, `0100`, `1000`, `1100`, `0F00`, `00F0`, `F000`, `1001`): selects the button/open code appended after the 8 DIP switches.
 
 ## Pack notes
 

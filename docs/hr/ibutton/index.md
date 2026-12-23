@@ -1,7 +1,7 @@
 ---
 title: iButton
-original: [https://docs.flipper.net/zero/ibutton, https://github.com/DarkFlippers/unleashed-firmware/blob/dev/ReadMe.md, https://github.com/DarkFlippers/unleashed-firmware/tree/dev/applications/main/ibutton, https://github.com/DarkFlippers/unleashed-firmware/tree/dev/lib/ibutton]
-sources: [unleashed-src, flipper-docs, unleashed-readme]
+original: [https://docs.flipper.net/zero/ibutton, https://github.com/DarkFlippers/unleashed-firmware/blob/dev/ReadMe.md, https://github.com/DarkFlippers/unleashed-firmware/blob/dev/documentation/iButtonBlanks.md, https://github.com/DarkFlippers/unleashed-firmware/tree/dev/applications/main/ibutton, https://github.com/DarkFlippers/unleashed-firmware/tree/dev/lib/ibutton]
+sources: [unleashed-src, unleashed-docs, flipper-docs, unleashed-readme]
 ---
 # iButton
 
@@ -22,25 +22,30 @@ iButton modul je kontaktna pločica s tri opružne pogo iglice na iButton tiskan
 
 `Main Menu → iButton`:
 
-![Izbornik iButton sa stavkama Read, Saved, Add Manually i Settings](/screens/ibutton/menu.png)
+![Izbornik iButton sa stavkama Read, Saved, Add Manually, Extra Actions i Settings](/screens/ibutton/menu.png)
 
 | Stavka | Što radi | Stranica |
 |---|---|---|
 | **Read** | Prepoznaje vrstu ključa i čita njegov ID (te memoriju za DS1992/1996/1971) | [Čitanje](/hr/ibutton/read) |
 | **Saved** | Pregledava `/ext/ibutton/` — emulira, piše, uređuje, preimenuje, briše | [Čitanje](/hr/ibutton/read), [Pisanje](/hr/ibutton/write) |
 | **Add Manually** | Stvara ključ iz protokola + heksadecimalnog ID-a | [Ručno dodavanje](/hr/ibutton/add-manually) |
-| **Settings** | **Write Blanks** — na koje vrste praznih ključeva pisanje smije ciljati | [Pisanje](/hr/ibutton/write) |
+| **Extra Actions** | **Erase TM01x** — otključava prazan ključ TM01x/TM01A zaključan kao Cyfral ili Metakom | [Pisanje](/hr/ibutton/write), [Ključevi i prazni ključevi](/hr/ibutton/blanks) |
+| **Settings** | **Write Blanks** — na koje protokole pisanja praznih ključeva pisanje smije ciljati | [Pisanje](/hr/ibutton/write), [Ključevi i prazni ključevi](/hr/ibutton/blanks) |
 
 ::: tip Unleashed
-U usporedbi sa službenom dokumentacijom, Unleashed ima stranicu **Settings → Write Blanks** (RW1990.1, RW1990.2, TM2004, TM01x),
-prikazuje koji se prazni ključ trenutačno isprobava tijekom pisanja i koji je prihvatio zapis, zapisuje ključeve **Cyfral i Metakom** na prazne ključeve **TM01x**
-te podržava **DS1420**. ReadMe također navodi dodatak iButton Fuzzer.
+U usporedbi sa službenom dokumentacijom, Unleashed ima stranicu **Settings → Write Blanks** (`RW1990.1`, `RW1990.2`,
+`Arctic Bear`, `TM2004`, `RW057CM`, `TM01x`), prikazuje koji se protokol pisanja isprobava i koji je uspio, zapisuje
+ključeve **Cyfral i Metakom** na prazne ključeve **RW057CM** i **TM01x**, otključava zaključane prazne ključeve
+**TM01x/TM01A** putem **Extra Actions → Erase TM01x**, zapisuje generičke Dallas ključeve na **TM01x**, podržava
+**Arctic Bear** i **DS1420**, obrađuje spore prazne ključeve niske potrošnje **RW1990.1/TM08v2** te čita Dallas ključeve
+koji ne odgovaraju na Search ROM. ReadMe također navodi dodatak iButton Fuzzer.
 :::
 
 ## Stranice u ovom odjeljku
 
 - [Čitanje ključeva](/hr/ibutton/read) — čitanje, spremanje, emulacija, CRC pogreške.
-- [Pisanje na prazne ključeve](/hr/ibutton/write) — RW1990, TM2004, TM01x; Write ID naspram Full Write on Same Type.
+- [Pisanje na prazne ključeve](/hr/ibutton/write) — RW1990, Arctic Bear, TM2004, RW057CM, TM01x; Write ID, Full Write, Erase TM01x.
+- [Ključevi i prazni ključevi](/hr/ibutton/blanks) — koja se vrsta ključa može zapisati na koji model praznog ključa te brisanje TM01A.
 - [Ručno dodavanje](/hr/ibutton/add-manually) — stvaranje ključeva iz ID-a.
 - [Podržani protokoli](/hr/ibutton/protocols) — Dallas DS1990/1992/1996/1971/1420, generički 1-Wire, Cyfral, Metakom.
 - [Fuzzer](/hr/ibutton/fuzzer) — što firmver donosi za aplikaciju iButton Fuzzer.

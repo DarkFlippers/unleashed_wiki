@@ -1,7 +1,7 @@
 ---
 title: iButton
-original: [https://docs.flipper.net/zero/ibutton, https://github.com/DarkFlippers/unleashed-firmware/blob/dev/ReadMe.md, https://github.com/DarkFlippers/unleashed-firmware/tree/dev/applications/main/ibutton, https://github.com/DarkFlippers/unleashed-firmware/tree/dev/lib/ibutton]
-sources: [unleashed-src, flipper-docs, unleashed-readme]
+original: [https://docs.flipper.net/zero/ibutton, https://github.com/DarkFlippers/unleashed-firmware/blob/dev/ReadMe.md, https://github.com/DarkFlippers/unleashed-firmware/blob/dev/documentation/iButtonBlanks.md, https://github.com/DarkFlippers/unleashed-firmware/tree/dev/applications/main/ibutton, https://github.com/DarkFlippers/unleashed-firmware/tree/dev/lib/ibutton]
+sources: [unleashed-src, unleashed-docs, flipper-docs, unleashed-readme]
 ---
 # iButton
 
@@ -25,25 +25,30 @@ iButton («touch memory», у країнах СНД такі ключі част
 
 `Main Menu → iButton`:
 
-![Меню iButton: Read, Saved, Add Manually і Settings](/screens/ibutton/menu.png)
+![Меню iButton: Read, Saved, Add Manually, Extra Actions і Settings](/screens/ibutton/menu.png)
 
 | Пункт | Що робить | Сторінка |
 |---|---|---|
 | **Read** | Визначає тип ключа та читає його ID (а для DS1992/1996/1971 — і пам’ять) | [Читання](/ua/ibutton/read) |
 | **Saved** | Перегляд `/ext/ibutton/` — емуляція, запис, редагування, перейменування, видалення | [Читання](/ua/ibutton/read), [Запис](/ua/ibutton/write) |
 | **Add Manually** | Створити ключ за протоколом і hex-ID | [Додавання вручну](/ua/ibutton/add-manually) |
-| **Settings** | **Write Blanks** — на які типи заготовок дозволено запис | [Запис](/ua/ibutton/write) |
+| **Extra Actions** | **Erase TM01x** — розблокувати заготовку TM01x/TM01A, заблоковану як Cyfral або Metakom | [Запис](/ua/ibutton/write), [Ключі та заготовки](/ua/ibutton/blanks) |
+| **Settings** | **Write Blanks** — які протоколи запису заготовок можна використовувати під час запису | [Запис](/ua/ibutton/write), [Ключі та заготовки](/ua/ibutton/blanks) |
 
 ::: tip Unleashed
-Порівняно з офіційною документацією в Unleashed є сторінка **Settings → Write Blanks** (RW1990.1, RW1990.2, TM2004,
-TM01x), під час запису видно, яка заготовка пробується і на яку записалося, ключі **Cyfral і Metakom** можна писати
-на заготовки **TM01x**, а також є підтримка **DS1420**. У ReadMe згадано й плагін iButton Fuzzer.
+Порівняно з офіційною документацією в Unleashed є сторінка **Settings → Write Blanks** (`RW1990.1`, `RW1990.2`,
+`Arctic Bear`, `TM2004`, `RW057CM`, `TM01x`), під час запису видно, який протокол запису пробується і який спрацював,
+ключі **Cyfral і Metakom** можна писати на заготовки **RW057CM** та **TM01x**, заблоковані заготовки **TM01x/TM01A**
+розблоковуються через **Extra Actions → Erase TM01x**, загальні ключі Dallas пишуться на **TM01x**, підтримуються
+**Arctic Bear** і **DS1420**, обробляються повільні малопотужні заготовки **RW1990.1/TM08v2**, а також читаються ключі
+Dallas, що не відповідають на Search ROM. У ReadMe згадано й плагін iButton Fuzzer.
 :::
 
 ## Сторінки розділу
 
 - [Читання ключів](/ua/ibutton/read) — читання, збереження, емуляція, помилки CRC.
-- [Запис на заготовки](/ua/ibutton/write) — RW1990, TM2004, TM01x; Write ID проти Full Write on Same Type.
+- [Запис на заготовки](/ua/ibutton/write) — RW1990, Arctic Bear, TM2004, RW057CM, TM01x; Write ID, Full Write, Erase TM01x.
+- [Ключі та заготовки](/ua/ibutton/blanks) — який тип ключа на яку модель заготовки можна записати, та стирання TM01A.
 - [Додавання вручну](/ua/ibutton/add-manually) — створення ключів за ID.
 - [Підтримувані протоколи](/ua/ibutton/protocols) — Dallas DS1990/1992/1996/1971/1420, універсальний 1-Wire, Cyfral,
   Metakom.

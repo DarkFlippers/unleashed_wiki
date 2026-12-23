@@ -27,7 +27,9 @@ Metakom-Schlüssel und kann sie anschließend speichern und emulieren.
 
 2. Halte den Schlüssel an den **flachen Teil** des iButton-Kontaktfelds, sodass seine Mitte den **linken Daten-Pin**
    und sein Rand den **mittleren Masse-Pin** berührt. Halte ihn still.
-3. Ist der Schlüssel gelesen, piept der Flipper und zeigt das Protokoll (z. B. **Dallas DS1990**) und die ID.
+3. Ist der Schlüssel gelesen, piept der Flipper und zeigt das Protokoll (z. B. **Dallas DS1990**) und die ID. Bei
+   Dallas-Schlüsseln, die nicht auf den Standardbefehl Search ROM (`0xF0`) antworten, greift Unleashed auf Read ROM
+   (`0x33`) zurück und akzeptiert die ID, sobald zwei übereinstimmende Lesevorgänge die CRC-Prüfung bestehen.
 
    ![Leseergebnis: Dallas DS1990 mit achtstelliger ID und Family Code, unten Retry und More](/screens/ibutton/read_success.png)
 
@@ -102,5 +104,5 @@ ikey write Dallas <key_data>
 
 ## Verwandte Seiten
 
-- [Schreiben](/de/ibutton/write) · [Manuell anlegen](/de/ibutton/add-manually) ·
+- [Schreiben](/de/ibutton/write) · [Schlüssel und Rohlinge](/de/ibutton/blanks) · [Manuell anlegen](/de/ibutton/add-manually) ·
   [Protokolle](/de/ibutton/protocols) · [Dateiformat](/de/ibutton/file-format)

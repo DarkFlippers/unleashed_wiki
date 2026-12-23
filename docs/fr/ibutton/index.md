@@ -1,7 +1,7 @@
 ---
 title: iButton
-original: [https://docs.flipper.net/zero/ibutton, https://github.com/DarkFlippers/unleashed-firmware/blob/dev/ReadMe.md, https://github.com/DarkFlippers/unleashed-firmware/tree/dev/applications/main/ibutton, https://github.com/DarkFlippers/unleashed-firmware/tree/dev/lib/ibutton]
-sources: [unleashed-src, flipper-docs, unleashed-readme]
+original: [https://docs.flipper.net/zero/ibutton, https://github.com/DarkFlippers/unleashed-firmware/blob/dev/ReadMe.md, https://github.com/DarkFlippers/unleashed-firmware/blob/dev/documentation/iButtonBlanks.md, https://github.com/DarkFlippers/unleashed-firmware/tree/dev/applications/main/ibutton, https://github.com/DarkFlippers/unleashed-firmware/tree/dev/lib/ibutton]
+sources: [unleashed-src, unleashed-docs, flipper-docs, unleashed-readme]
 ---
 # iButton
 
@@ -26,26 +26,31 @@ Le module iButton est une plage de contact à trois pogo pins à ressort, monté
 
 `Main Menu → iButton` :
 
-![Le menu iButton avec Read, Saved, Add Manually et Settings](/screens/ibutton/menu.png)
+![Le menu iButton avec Read, Saved, Add Manually, Extra Actions et Settings](/screens/ibutton/menu.png)
 
 | Élément | Rôle | Page |
 |---|---|---|
 | **Read** | Détecte le type de clé et lit son ID (et la mémoire pour DS1992/1996/1971) | [Lecture](/fr/ibutton/read) |
 | **Saved** | Parcourt `/ext/ibutton/` — émuler, écrire, modifier, renommer, supprimer | [Lecture](/fr/ibutton/read), [Écriture](/fr/ibutton/write) |
 | **Add Manually** | Crée une clé à partir du protocole + de l’ID en hexadécimal | [Ajout manuel](/fr/ibutton/add-manually) |
-| **Settings** | **Write Blanks** — les types de supports vierges autorisés à l’écriture | [Écriture](/fr/ibutton/write) |
+| **Extra Actions** | **Erase TM01x** — déverrouille un support vierge TM01x/TM01A verrouillé en Cyfral ou Metakom | [Écriture](/fr/ibutton/write), [Clés et supports vierges](/fr/ibutton/blanks) |
+| **Settings** | **Write Blanks** — quels protocoles d’écriture sur supports vierges une écriture peut cibler | [Écriture](/fr/ibutton/write), [Clés et supports vierges](/fr/ibutton/blanks) |
 
 ::: tip Unleashed
-Par rapport à la documentation officielle, Unleashed ajoute une page **Settings → Write Blanks** (RW1990.1, RW1990.2,
-TM2004, TM01x), affiche quel support vierge est tenté pendant une écriture et lequel l’a acceptée, écrit les clés
-**Cyfral et Metakom** sur des supports **TM01x** et prend en charge le **DS1420**. Le ReadMe mentionne également un
-plugin iButton Fuzzer.
+Par rapport à la documentation officielle, Unleashed propose une page **Settings → Write Blanks** (`RW1990.1`,
+`RW1990.2`, `Arctic Bear`, `TM2004`, `RW057CM`, `TM01x`), affiche quel protocole d’écriture est tenté et lequel a
+réussi, écrit les clés **Cyfral et Metakom** sur les supports vierges **RW057CM** et **TM01x**, déverrouille les
+supports **TM01x/TM01A** verrouillés via **Extra Actions → Erase TM01x**, écrit les clés Dallas génériques sur
+**TM01x**, prend en charge **Arctic Bear** et **DS1420**, gère les supports **RW1990.1/TM08v2** lents à faible
+alimentation et lit les clés Dallas qui ne répondent pas à Search ROM. Le ReadMe mentionne également un plugin
+iButton Fuzzer.
 :::
 
 ## Pages de cette section
 
 - [Lecture des clés](/fr/ibutton/read) — lire, enregistrer, émuler, erreurs de CRC.
-- [Écriture sur supports vierges](/fr/ibutton/write) — RW1990, TM2004, TM01x ; Write ID contre Full Write on Same Type.
+- [Écriture sur supports vierges](/fr/ibutton/write) — RW1990, Arctic Bear, TM2004, RW057CM, TM01x ; Write ID, Full Write, Erase TM01x.
+- [Clés et supports vierges](/fr/ibutton/blanks) — quel type de clé peut être écrit sur quel modèle de support vierge, et comment effacer un TM01A.
 - [Ajout manuel](/fr/ibutton/add-manually) — créer des clés à partir d’un ID.
 - [Protocoles pris en charge](/fr/ibutton/protocols) — Dallas DS1990/1992/1996/1971/1420, 1-Wire générique, Cyfral, Metakom.
 - [Fuzzer](/fr/ibutton/fuzzer) — ce que le firmware fournit pour l’application de fuzzing iButton.
