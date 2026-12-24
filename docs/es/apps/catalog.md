@@ -9,17 +9,17 @@ sources: [unleashed-readme, unleashed-src]
 Cada instalación de Unleashed combina hasta **tres capas** de aplicaciones:
 
 1. **Aplicaciones del sistema (integradas)** — forman parte del propio firmware y se instalan en **todas** las compilaciones.
-2. **Pack Base (81 aplicaciones)** — herramientas, sensores y juegos seleccionados de la comunidad, preinstalados en la compilación **estándar** y en la <span class="ul-build-tag ul-build-e">e</span>.
+2. **Pack Base (82 aplicaciones)** — herramientas, sensores y juegos seleccionados de la comunidad, preinstalados en la compilación **estándar** y en la <span class="ul-build-tag ul-build-e">e</span>.
 3. **Pack Extra (314 aplicaciones)** — la colección completa de la comunidad, preinstalada solo en la compilación <span class="ul-build-tag ul-build-e">e</span>.
 
 ## Variantes de compilación {#build-variants}
 
 Los archivos de lanzamiento se llaman `flipper-z-f7-update-(version)(e / c).tgz`. La letra final indica qué packs vienen preinstalados:
 
-| Compilación | Sufijo | Sistema | Pack Base (81) | Pack Extra (314) | Para quién |
+| Compilación | Sufijo | Sistema | Pack Base (82) | Pack Extra (314) | Para quién |
 |---|:---:|:---:|:---:|:---:|---|
 | **Estándar** | *(ninguno)* | Sí | Sí | No | Uso diario con las apps esenciales |
-| <span class="ul-build-tag ul-build-e">e</span> **Extra** | `e` | Sí | Sí | Sí | Todo preinstalado (395 apps de packs) |
+| <span class="ul-build-tag ul-build-e">e</span> **Extra** | `e` | Sí | Sí | Sí | Todo preinstalado (396 apps de packs) |
 | <span class="ul-build-tag ul-build-c">c</span> **Clean** | `c` | Sí | No | No | Instalación mínima si eliges tus propios `.fap` |
 
 La forma más sencilla de instalar o cambiar de variante es el [Web Installer](/es/mobile/web-tools) (véase [Instalar Unleashed](/es/start/install)).
@@ -32,8 +32,8 @@ Las aplicaciones del sistema **no** forman parte de los packs Base o Extra. Las 
 
 Ambos packs se mantienen en [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/tree/dev) y puedes explorarlos aquí mismo con capturas, cableados y guías de uso:
 
-- **[Explorar las 395 apps de los packs](/es/apps/pack/)** — filtra por pack, categoría o palabra clave
-- **[Pack Base (81 apps)](/es/apps/pack/?pack=base)** — incluido en las compilaciones **estándar** y <span class="ul-build-tag ul-build-e">e</span>
+- **[Explorar las 396 apps de los packs](/es/apps/pack/)** — filtra por pack, categoría o palabra clave
+- **[Pack Base (82 apps)](/es/apps/pack/?pack=base)** — incluido en las compilaciones **estándar** y <span class="ul-build-tag ul-build-e">e</span>
 - **[Pack Extra (314 apps)](/es/apps/pack/?pack=extra)** — incluido en la compilación <span class="ul-build-tag ul-build-e">e</span>
 
 ### Instalar o actualizar un pack manualmente
@@ -87,7 +87,7 @@ Unleashed mantiene compatibilidad con la API oficial, así que también puedes i
 
 ## Páginas relacionadas
 
-- [Directorio de packs de aplicaciones (395 apps)](/es/apps/pack/)
+- [Directorio de packs de aplicaciones (396 apps)](/es/apps/pack/)
 - [Aplicaciones en la tarjeta SD (.fap)](/es/apps/sd-card-apps)
 - [Solución de problemas con apps](/es/apps/troubleshoot)
 - [Instalar Unleashed](/es/start/install)

@@ -1635,6 +1635,10 @@
     "zero_buster": {
       "desc": "Werkzeug für USB-Tastatur- und serielle Kommunikation mit integrierten Skript-Vorlagen.",
       "notes": ""
+    },
+    "text_processor": {
+      "desc": "Dateien bis zu 2 GB direkt auf dem Flipper Zero als UTF-8-Text (Lateinisch und Kyrillisch) oder HEX erstellen, ansehen und bearbeiten – mit integrierter Bildschirmtastatur.",
+      "notes": ""
     }
   }
 }

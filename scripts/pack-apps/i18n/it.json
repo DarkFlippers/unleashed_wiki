@@ -1635,6 +1635,10 @@
     "zero_buster": {
       "desc": "Utilità tastiera USB e comunicazione seriale con preset di script integrati.",
       "notes": ""
+    },
+    "text_processor": {
+      "desc": "Crea, visualizza e modifica file fino a 2 GB direttamente su Flipper Zero come testo UTF-8 (latino e cirillico) o HEX, con tastiera su schermo integrata.",
+      "notes": ""
     }
   }
 }

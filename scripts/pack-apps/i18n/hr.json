@@ -1635,6 +1635,10 @@
     "zero_buster": {
       "desc": "Alat za USB tipkovnicu i serijsku komunikaciju s ugrađenim predlošcima skripti.",
       "notes": ""
+    },
+    "text_processor": {
+      "desc": "Stvarajte, pregledavajte i uređujte datoteke do 2 GB izravno na Flipper Zerou kao UTF-8 tekst (latinica i ćirilica) ili HEX, uz ugrađenu zaslonsku tipkovnicu.",
+      "notes": ""
     }
   }
 }

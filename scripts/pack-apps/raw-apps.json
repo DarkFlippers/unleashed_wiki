@@ -2166,6 +2166,36 @@
     "repoUrl": ""
   },
   {
+    "appid": "text_processor",
+    "name": "Text processor",
+    "pack": "base",
+    "sourceDir": "base_pack/text_processor",
+    "folder": "text_processor",
+    "category": "Tools",
+    "categorySlug": "tools",
+    "subcategory": "Editors",
+    "version": "2.5",
+    "fap_author": "@Fortunate",
+    "fap_weburl": "https://github.com/Rodov/FlipperZero-Text_Processor",
+    "fap_description": "View and edit text files, including HEX mode, without a computer or smartphone.",
+    "readme_snippet": "Create, view and edit files right on the Flipper Zero, as text or as HEX. Files are read in parts, so size is not limited by memory (up to 2 GB).",
+    "hasIcon": true,
+    "hasScreen": true,
+    "screenDims": [
+      512,
+      256
+    ],
+    "wikiPage": "",
+    "readme_name": "Text processor",
+    "readme_author": "Rodov",
+    "readme_repo": "https://github.com/Rodov/FlipperZero-Text_Processor",
+    "readme_remark": "View and edit text files, including HEX mode, without a computer or smartphone",
+    "catalogUrl": "",
+    "catalogBadge": "none",
+    "author": "@Fortunate",
+    "repoUrl": "https://github.com/Rodov/FlipperZero-Text_Processor"
+  },
+  {
     "appid": "text_viewer",
     "name": "Text Viewer",
     "pack": "base",

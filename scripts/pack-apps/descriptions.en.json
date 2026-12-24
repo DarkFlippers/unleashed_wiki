@@ -1578,5 +1578,9 @@
   "zero_buster": {
     "desc": "USB keyboard and serial communication utility with built-in script presets.",
     "notes": ""
+  },
+  "text_processor": {
+    "desc": "Create, view, and edit files up to 2 GB directly on Flipper Zero as UTF-8 text (Latin and Cyrillic) or HEX, with a built-in on-screen keyboard.",
+    "notes": ""
   }
 }

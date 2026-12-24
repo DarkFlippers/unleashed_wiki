@@ -9,17 +9,17 @@ sources: [unleashed-readme, unleashed-src]
 Svaka instalacija Unleasheda sastoji se od najviše **tri sloja** aplikacija:
 
 1. **Ugrađene sistemske aplikacije** — dio samog firmvera, instaliraju se u **svakoj** inačici.
-2. **Paket Base (81 aplikacija)** — odabrani alati, senzori i igre zajednice, predinstalirani u **zadanoj** i <span class="ul-build-tag ul-build-e">e</span> inačici.
+2. **Paket Base (82 aplikacije)** — odabrani alati, senzori i igre zajednice, predinstalirani u **zadanoj** i <span class="ul-build-tag ul-build-e">e</span> inačici.
 3. **Paket Extra (314 aplikacija)** — potpuna zbirka zajednice, predinstalirana samo u <span class="ul-build-tag ul-build-e">e</span> inačici.
 
 ## Varijante izdanja {#build-variants}
 
 Datoteke izdanja zovu se `flipper-z-f7-update-(version)(e / c).tgz`. Slovo na kraju određuje koji su paketi predinstalirani:
 
-| Inačica | Sufiks | Sistemske | Paket Base (81) | Paket Extra (314) | Za koga |
+| Inačica | Sufiks | Sistemske | Paket Base (82) | Paket Extra (314) | Za koga |
 |---|:---:|:---:|:---:|:---:|---|
 | **Zadana** | *(nema)* | Da | Da | Ne | Svakodnevna upotreba s osnovnim aplikacijama |
-| <span class="ul-build-tag ul-build-e">e</span> **Extra** | `e` | Da | Da | Da | Sve predinstalirano (395 aplikacija iz paketa) |
+| <span class="ul-build-tag ul-build-e">e</span> **Extra** | `e` | Da | Da | Da | Sve predinstalirano (396 aplikacija iz paketa) |
 | <span class="ul-build-tag ul-build-c">c</span> **Clean** | `c` | Da | Ne | Ne | Minimalna instalacija ako sami birate `.fap` datoteke |
 
 Najlakši način za instalaciju ili promjenu varijante je [Web Installer](/hr/mobile/web-tools) (pogledajte [Instalacija Unleasheda](/hr/start/install)).
@@ -32,8 +32,8 @@ Sistemske aplikacije **nisu** dio paketa Base ni Extra. Ažuriranje Unleasheda z
 
 Oba paketa održavaju se u [xMasterX/all-the-plugins](https://github.com/xMasterX/all-the-plugins/tree/dev) i možete ih pregledavati izravno ovdje na wikiju sa snimkama zaslona, shemama spajanja i uputama:
 
-- **[Pregledaj svih 395 aplikacija iz paketa](/hr/apps/pack/)** — filtriraj po paketu, kategoriji ili ključnoj riječi
-- **[Paket Base (81 aplikacija)](/hr/apps/pack/?pack=base)** — uključen u **zadanu** i <span class="ul-build-tag ul-build-e">e</span> inačicu
+- **[Pregledaj svih 396 aplikacija iz paketa](/hr/apps/pack/)** — filtriraj po paketu, kategoriji ili ključnoj riječi
+- **[Paket Base (82 aplikacije)](/hr/apps/pack/?pack=base)** — uključen u **zadanu** i <span class="ul-build-tag ul-build-e">e</span> inačicu
 - **[Paket Extra (314 aplikacija)](/hr/apps/pack/?pack=extra)** — uključen u <span class="ul-build-tag ul-build-e">e</span> inačicu
 
 ### Ručna instalacija ili ažuriranje paketa
@@ -87,7 +87,7 @@ Unleashed zadržava kompatibilnost sa službenim API-jem, pa aplikacije možete 
 
 ## Povezane stranice
 
-- [Direktorij paketa aplikacija (395 aplikacija)](/hr/apps/pack/)
+- [Direktorij paketa aplikacija (396 aplikacija)](/hr/apps/pack/)
 - [Aplikacije na SD kartici (.fap)](/hr/apps/sd-card-apps)
 - [Rješavanje problema s aplikacijama](/hr/apps/troubleshoot)
 - [Instalacija Unleasheda](/hr/start/install)

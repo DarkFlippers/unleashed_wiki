@@ -2000,5 +2000,12 @@
     "Spojite Flipper Zero putem USB-a i otvorite `Apps → USB → Zero Buster` za pokretanje ugrađenih HID tipkovničkih i serijskih predložaka.",
     "Spremite prilagođene skripte u `/ext/apps_data/zero_buster/payloads` ili uredite `custom_hid.txt`; snimljeni izlazi spremaju se u `loot/`.",
     "Datoteke rasporeda tipkovnice (`.kl`) učitavaju se iz `/ext/badusb/assets/layouts`."
+  ],
+  "text_processor": [
+    "Otvorite `Apps → Tools → Editors → Text processor`: na početnom zaslonu `Left` otvara pomoć, `OK` popis datoteka, a `Right` stvara novu datoteku (zadnja korištena mapa pamti se između pokretanja).",
+    "Nova datoteka: odaberite mapu (`Up`/`Down` odabir, `Right` ulaz, `Left` razina više), pritisnite `OK`, upišite naziv (`.txt` je već iza kursora; obrišite tipkom `DEL` za drugi nastavak) i pritisnite `OK` na tipkovnici.",
+    "Pregled i uređivanje: `Up`/`Down` po retku, `Left`/`Right` po stranici (držite za ubrzanje), `OK` ulazi u uređivanje/tipkanje, `Back` vraća natrag, dugi `OK` prebacuje Tekst i HEX, a dugi `Back` izlazi uz upit za spremanje.",
+    "Tipkanje: kratak `OK` za malo slovo, dugi `OK` za veliko; `DEL` briše iza kursora (držite za brisanje ispred); gornja desna tipka mijenja `ABC` (engleski), `123` (brojke/simboli) i `АБВ` (ruski). U HEX načinu `Up`/`Down` mijenja znamenku, `Left`/`Right` je odabire, a `++` na kraju dodaje bajt.",
+    "Ograničenja: čita datoteke do `2 GB` u dijelovima; do `8 KB` novog teksta između spremanja; ćirilica je podržana u UTF-8 sadržaju (ne u nazivima novih datoteka); promjena veličine zahtijeva slobodan prostor na SD kartici barem jednak veličini datoteke."
   ]
 }

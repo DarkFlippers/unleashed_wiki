@@ -1,11 +1,11 @@
 ---
 title: "Каталог паков приложений"
-description: "Просмотрите все 395 приложений сообщества из паков Unleashed Base (81) и Extra (314)."
+description: "Просмотрите все 396 приложений сообщества из паков Unleashed Base (82) и Extra (314)."
 aside: false
 lastUpdated: false
 ---
 # Каталог паков приложений
 
-Просмотрите все 395 приложений сообщества из паков Unleashed Base (81) и Extra (314).
+Просмотрите все 396 приложений сообщества из паков Unleashed Base (82) и Extra (314).
 
 <PackBrowser />

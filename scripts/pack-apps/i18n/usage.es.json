@@ -2000,5 +2000,12 @@
     "Conecta el Flipper Zero por USB y abre `Apps → USB → Zero Buster` para ejecutar preajustes integrados de teclado HID y puerto serie.",
     "Coloca scripts personalizados en `/ext/apps_data/zero_buster/payloads` o edita `custom_hid.txt`; las salidas capturadas se guardan en `loot/`.",
     "Los archivos de distribución de teclado (`.kl`) se cargan desde `/ext/badusb/assets/layouts`."
+  ],
+  "text_processor": [
+    "Abre `Apps → Tools → Editors → Text processor`: en la pantalla inicial, `Left` abre la ayuda, `OK` abre la lista de archivos y `Right` crea un archivo nuevo (el navegador recuerda la última carpeta entre usos).",
+    "Archivo nuevo: navega a una carpeta (`Up`/`Down` selecciona, `Right` entra, `Left` sube un nivel), pulsa `OK`, escribe el nombre (`.txt` viene puesto tras el cursor; pulsa `DEL` para cambiar la extensión) y pulsa `OK` en el teclado.",
+    "Ver y editar: `Up`/`Down` por líneas, `Left`/`Right` por páginas (mantén para acelerar), `OK` entra en edición/escritura, `Back` vuelve atrás, mantener `OK` alterna Texto y HEX y mantener `Back` sale preguntando si guardar.",
+    "Escritura: toque en `OK` para minúscula o mantener `OK` para mayúscula; `DEL` borra tras el cursor (mantén para borrar antes); la tecla superior derecha alterna `ABC` (inglés), `123` (dígitos/símbolos) y `АБВ` (ruso). En HEX, `Up`/`Down` cambia el dígito, `Left`/`Right` lo selecciona y `++` al final añade un byte.",
+    "Límites: lee archivos de hasta `2 GB` por bloques; hasta `8 KB` de texto nuevo entre guardados; el cirílico funciona en contenido UTF-8 (no en nombres de archivos nuevos); cambiar el tamaño requiere espacio libre en la SD igual o mayor al archivo."
   ]
 }

@@ -2000,5 +2000,12 @@
     "Collega Flipper Zero via USB e apri `Apps → USB → Zero Buster` per eseguire i preset integrati di tastiera HID e seriale.",
     "Posiziona script personalizzati in `/ext/apps_data/zero_buster/payloads` o modifica `custom_hid.txt`; gli output catturati vengono salvati in `loot/`.",
     "I file di layout tastiera (`.kl`) vengono caricati da `/ext/badusb/assets/layouts`."
+  ],
+  "text_processor": [
+    "Apri `Apps → Tools → Editors → Text processor`: nella schermata iniziale `Left` apre la guida, `OK` apre l'elenco file e `Right` crea un nuovo file (l'ultima cartella usata viene ricordata tra gli avvii).",
+    "Nuovo file: scegli una cartella (`Up`/`Down` seleziona, `Right` entra, `Left` sale di livello), premi `OK`, digita il nome (`.txt` è già dopo il cursore; premi `DEL` per cambiare estensione) e premi `OK` sulla tastiera.",
+    "Visualizza e modifica: `Up`/`Down` per riga, `Left`/`Right` per pagina (tieni premuto per velocizzare), `OK` passa a modifica/scrittura, `Back` torna indietro, `OK` lungo alterna Testo e HEX, `Back` lungo esce chiedendo se salvare.",
+    "Scrittura: `OK` breve per minuscole, `OK` lungo per maiuscole; `DEL` cancella dopo il cursore (tieni premuto per cancellare prima); il tasto in alto a destra cicla `ABC` (inglese), `123` (cifre/simboli) e `АБВ` (russo). In HEX `Up`/`Down` cambia cifra, `Left`/`Right` la seleziona e `++` a fine file aggiunge un byte.",
+    "Limiti: legge file fino a `2 GB` a blocchi; fino a `8 KB` di nuovo testo tra un salvataggio e l'altro; il cirillico è supportato nel contenuto UTF-8 (non nei nomi dei nuovi file); cambiare dimensione richiede spazio libero su SD almeno pari al file."
   ]
 }

@@ -2000,5 +2000,12 @@
     "Connectez le Flipper Zero en USB et ouvrez `Apps → USB → Zero Buster` pour exécuter les préréglages intégrés clavier HID et série.",
     "Placez des scripts personnalisés dans `/ext/apps_data/zero_buster/payloads` ou modifiez `custom_hid.txt` ; les sorties capturées sont enregistrées dans `loot/`.",
     "Les fichiers de disposition clavier (`.kl`) sont chargés depuis `/ext/badusb/assets/layouts`."
+  ],
+  "text_processor": [
+    "Ouvrez `Apps → Tools → Editors → Text processor` : sur l'écran d'accueil, `Left` affiche l'aide, `OK` ouvre la liste des fichiers et `Right` crée un nouveau fichier (le dernier dossier utilisé est mémorisé entre les lancements).",
+    "Nouveau fichier : choisissez un dossier (`Up`/`Down` sélection, `Right` entrer, `Left` remonter), appuyez sur `OK`, saisissez le nom (`.txt` est prérempli après le curseur ; utilisez `DEL` pour changer l'extension) puis validez `OK` sur le clavier.",
+    "Lecture et édition : `Up`/`Down` par ligne, `Left`/`Right` par page (maintenir pour accélérer), `OK` passe en édition/saisie, `Back` revient en arrière, appui long `OK` bascule Texte/HEX, appui long `Back` quitte en proposant d'enregistrer.",
+    "Saisie : appui court `OK` minuscule, appui long `OK` majuscule ; `DEL` supprime après le curseur (maintenir pour supprimer avant) ; la touche en haut à droite alterne `ABC` (anglais), `123` (chiffres/symboles) et `АБВ` (russe). En HEX, `Up`/`Down` modifie le chiffre, `Left`/`Right` le sélectionne et `++` en fin de fichier ajoute un octet.",
+    "Limites : lit les fichiers jusqu'à `2 Go` par blocs ; jusqu'à `8 Ko` de nouveau texte entre deux sauvegardes ; le cyrillique est pris en charge en UTF-8 dans le contenu (pas dans les noms de fichiers) ; changer la taille requiert au moins l'équivalent en espace libre sur la SD."
   ]
 }

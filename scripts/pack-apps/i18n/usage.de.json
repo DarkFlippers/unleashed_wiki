@@ -2000,5 +2000,12 @@
     "Verbinde den Flipper Zero per USB und öffne `Apps → USB → Zero Buster`, um integrierte HID-Tastatur- und serielle Presets auszuführen.",
     "Lege eigene Skripte in `/ext/apps_data/zero_buster/payloads` ab oder bearbeite `custom_hid.txt`; erfasste Ausgaben werden unter `loot/` gespeichert.",
     "Tastaturlayout-Dateien (`.kl`) werden aus `/ext/badusb/assets/layouts` geladen."
+  ],
+  "text_processor": [
+    "Öffne `Apps → Tools → Editors → Text processor`: Auf dem Startbildschirm öffnet `Left` die Hilfe, `OK` die Dateiliste und `Right` eine neue Datei (der zuletzt genutzte Ordner wird zwischen Starts gemerkt).",
+    "Neue Datei: Ordner wählen (`Up`/`Down` auswählen, `Right` öffnen, `Left` eine Ebene hoch), `OK` drücken, Namen eingeben (`.txt` steht bereits hinter dem Cursor; mit `DEL` ändern) und auf der Bildschirmtastatur `OK` drücken.",
+    "Ansicht & Bearbeiten: `Up`/`Down` zeilenweise, `Left`/`Right` seitenweise (gedrückt halten beschleunigt), `OK` wechselt in Bearbeiten/Tippen, `Back` geht zurück, langes `OK` wechselt zwischen Text und HEX, langes `Back` beendet mit Speicherabfrage.",
+    "Eingabe: kurzes `OK` für Klein-, langes `OK` für Großbuchstaben; `DEL` löscht nach dem Cursor (halten löscht davor); die Taste oben rechts wechselt `ABC` (Englisch), `123` (Ziffern/Symbole) und `АБВ` (Russisch). Im HEX-Modus ändert `Up`/`Down` die Ziffer, `Left`/`Right` wählt sie und `++` am Dateiende hängt ein Byte an.",
+    "Grenzen: liest Dateien bis `2 GB` in Blöcken; bis zu `8 KB` neuer Text zwischen Speicherungen; Kyrillisch funktioniert im UTF-8-Inhalt (nicht in neuen Dateinamen); Größenänderungen erfordern freien SD-Speicher mindestens in Dateigröße."
   ]
 }

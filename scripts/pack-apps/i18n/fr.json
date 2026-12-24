@@ -1635,6 +1635,10 @@
     "zero_buster": {
       "desc": "Utilitaire de clavier USB et de communication série avec préréglages de scripts intégrés.",
       "notes": ""
+    },
+    "text_processor": {
+      "desc": "Créez, consultez et modifiez des fichiers jusqu'à 2 Go directement sur Flipper Zero en texte UTF-8 (latin et cyrillique) ou en HEX, avec clavier à l'écran intégré.",
+      "notes": ""
     }
   }
 }

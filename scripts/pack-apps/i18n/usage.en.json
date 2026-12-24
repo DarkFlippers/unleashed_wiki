@@ -2000,5 +2000,12 @@
     "Connect the Flipper Zero over USB and open `Apps → USB → Zero Buster` to run built-in HID keyboard and serial presets.",
     "Place custom scripts in `/ext/apps_data/zero_buster/payloads` or edit `custom_hid.txt`; captured outputs save under `loot/`.",
     "Keyboard layout (`.kl`) files are loaded from `/ext/badusb/assets/layouts`."
+  ],
+  "text_processor": [
+    "Open `Apps → Tools → Editors → Text processor`: on the start screen, press `Left` for help, `OK` to open an existing file, or `Right` to create a new file (the file browser remembers your last folder across launches).",
+    "New file: browse to a folder (`Up`/`Down` select, `Right` enter, `Left` up one level), press `OK`, type the name (`.txt` is pre-filled after the cursor; press `DEL` to change the extension), and press `OK` on the keyboard.",
+    "View & Edit: `Up`/`Down` moves by line, `Left`/`Right` jumps pages (hold to speed up), `OK` enters Edit / typing, `Back` steps back, hold `OK` toggles Text and HEX modes, and hold `Back` exits with a save/discard prompt.",
+    "Typing: press `OK` for lowercase or hold `OK` for uppercase; `DEL` deletes after the cursor (hold to delete before); the top-right key cycles `ABC` (English), `123` (digits/symbols), and `АБВ` (Russian). In HEX, `Up`/`Down` changes a digit, `Left`/`Right` selects it, and `++` at EOF appends a byte.",
+    "Limits: reads files up to `2 GB` in chunks; up to `8 KB` of new text between saves; Cyrillic is supported in UTF-8 content (not in new filenames); resizing a file needs free SD space equal to at least the file size."
   ]
 }
