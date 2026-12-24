@@ -6,13 +6,13 @@ sources: [unleashed-src, unleashed-readme]
 ---
 # Remote Analyzer
 
-**Remote Analyzer** (by @xMasterX) decodes one remote at a time on the internal CC1101 and shows every field it can work out. Unlike `Sub-GHz → Read` it keeps **no history** — only the last signal is on screen — and it **never saves** a `.sub` file. It is a tool for answering "what is this remote?".
+**Remote Analyzer** (by @xMasterX) decodes one remote at a time on the internal CC1101 and shows every field it can work out. Unlike `Sub-GHz → Read` it keeps **no history** — only the last signal is on screen — though any signal from a firmware Sub-GHz protocol can be saved as a `.sub` file. It is a tool for answering "what is this remote?".
 
 ::: tip Unleashed
 Remote Analyzer is a built-in Unleashed system app. On top of every protocol the Sub-GHz app knows, it has its own decode-only protocols: **Crypt**, **Crypt Lite**, **Hormann BiSecur**, **KCE6xxx**, **Life Fido**, **Nero Intro II** and **PC4**.
 :::
 
-**When to use it:** you want to identify an unknown remote quickly, see whether it is fixed or rolling code, or check a remote the main app cannot decode. To capture and replay, use [Read](/subghz/read) or [Read RAW](/subghz/read-raw).
+**When to use it:** you want to identify an unknown remote quickly, see whether it is fixed or rolling code, save a single decoded key, or check a remote the main app cannot decode. For a capture history, replay or raw recordings, use [Read](/subghz/read) or [Read RAW](/subghz/read-raw).
 
 ## Main menu
 
@@ -33,7 +33,9 @@ Remote Analyzer is a built-in Unleashed system app. On top of every protocol the
    - the line under the protocol name and bit count says whether the Sub-GHz app knows this protocol too, or whether it is **analyzer only**;
    - `xN` at the top right counts how many times this code was received;
    - the bar under the line is signal strength.
-5. <kbd>↑</kbd> / <kbd>↓</kbd> scroll a reading that does not fit, <kbd>→</kbd> (`Reset`) clears it.
+5. <kbd>↑</kbd> / <kbd>↓</kbd> scroll a reading that does not fit, <kbd>OK</kbd> (`Save`) saves the decoded key as a `.sub` file, and <kbd>→</kbd> (`Reset`) clears it.
+
+**Saving a key:** when the signal belongs to a firmware Sub-GHz protocol that supports saving (not an analyzer-only protocol, and not a Nice O-Code frame without an installer code), the **Save** button appears at the bottom. Press <kbd>OK</kbd>, confirm or edit the auto-generated name (`<protocol>_<date>_<time>`), and the file is written to `/ext/subghz/remote_analyzer/<name>.sub` in the exact same format as `Sub-GHz → Read`.
 
 **The LED:** purple — listening; yellow — something is on the air that nothing decoded; green — a code came through.
 
@@ -71,8 +73,8 @@ Hold the remote's button near the Flipper, then **hold** <kbd>OK</kbd> to carry 
 
 - **Always `Waiting for a signal`** — wrong frequency; run the Frequency Analyzer or enable Hopping.
 - **Yellow LED but no decode** — enable `Mod. sweep` and hold the button, or record it with [Read RAW](/subghz/read-raw) and try `Decode RAW File`.
-- **Analyzer-only protocol** — the main Sub-GHz app cannot save or send it; Remote Analyzer only identifies it.
-- **Want to save the signal** — use [Read](/subghz/read); this app does not write files.
+- **Analyzer-only protocol** — the main Sub-GHz app cannot save or send it; Remote Analyzer only identifies it (the `Save` button is not shown).
+- **Where saved keys go** — signals saved with <kbd>OK</kbd> (`Save`) are stored in `/ext/subghz/remote_analyzer/` and can be opened in `Sub-GHz → Saved`.
 
 ## Related pages
 

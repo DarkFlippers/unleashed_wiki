@@ -59,6 +59,8 @@ SAK: 00
 
 UID ima 4 ili 7 bajtova, ATQA 2 bajta, SAK 1 bajt.
 
+Neobvezno polje `SAK CL1` (1 bajt, ne koristi se za 4-bajtne UID-ove) bilježi SAK koji je kartica poslala na 1. razini kaskade — npr. `SAK CL1: 24` za MIFARE DESFire, `SAK CL1: 04` za MIFARE DESFire Light i NTAG 424 DNA. Emulacija ga vraća na 1. razini kaskade. Mora imati postavljen bit `04` i nijedan drugi bit osim `04`, `20` i `40` (inače se zanemaruje). Kada je izostavljeno, datoteke MIFARE DESFire Light i NTAG 4xx zadano koriste `04`, a ostale datoteke izvode zadanu vrijednost iz UID-a, ATQA-a i SAK-a.
+
 ## ISO14443-3B
 
 ```text

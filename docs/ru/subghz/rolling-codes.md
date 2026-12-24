@@ -95,6 +95,8 @@ Unleashed умеет декодировать, сохранять **и отпр�
 | Hollarm | 3 | Beninca ARC | 2 |
 | Hay21 | 2 | FAAC SLH / Genius | 1 (программирование) |
 | Somfy Keytis | 1 (`Prog`) | PPA | 3 |
+| AERF | 4 | CAME TWEE | до 4 |
+| Nero Radio | 3 | | |
 
 ## Шаг счётчика
 

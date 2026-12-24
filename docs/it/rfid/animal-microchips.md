@@ -4,16 +4,17 @@ order: 50
 original: [https://docs.flipper.net/zero/rfid/animal-microchips, https://github.com/DarkFlippers/unleashed-firmware/tree/dev/applications/main/lfrfid, https://github.com/DarkFlippers/unleashed-firmware/tree/dev/lib/lfrfid/protocols]
 sources: [unleashed-src, flipper-docs]
 ---
-# Microchip per animali (FDX-B, FDX-A)
+# Microchip per animali (FDX-B, FDX-A, AVID)
 
 I microchip per animali domestici sono transponder RFID grandi come un granello di riso, impiantati sotto la pelle.
 Quando un lettore li alimenta trasmettono un ID che può essere cercato nelle banche dati per il ritrovamento degli
-animali. Flipper Zero legge i due tipi LF più diffusi:
+animali. Flipper Zero legge i tre tipi LF più diffusi:
 
 | Tipo | Nome nel Flipper | Descrizione |
 |---|---|---|
 | **FDX-B** | `FDX-B` (ISO) | ISO 11784/11785, ID a 15 cifre; il tipo più comune; alcuni chip riportano anche la temperatura corporea |
 | **FDX-A** | `FDX-A` (FECAVA) | Chip più vecchi a 10 cifre, non ISO |
+| **AVID** | `AVID` | Chip AVID cifrati a 9 cifre (125 kHz FSK); mostrati come `AVID*ddd*ddd*ddd` |
 
 La maggior parte dei chip per animali lavora a **134,2 kHz**, mentre l'antenna del Flipper è accordata su 125 kHz:
 la distanza di lettura è quindi ridotta, intorno a **1 cm**. I microchip nella gamma 110–140 kHz si possono leggere,
@@ -55,6 +56,8 @@ La documentazione ufficiale consiglia di usare *Read ASK*. Unleashed genera per 
 
 FDX-A mostra un `ID` di 10 cifre esadecimali e il campo `Parity`.
 
+AVID mostra l'ID a 9 cifre nel formato `AVID*ddd*ddd*ddd` (125 kHz — leggere con `Read` normale o `Extra Actions → Read ASK (Regular)`).
+
 ::: warning
 La temperatura rilevata dal chip non sostituisce un termometro vero e proprio.
 :::
@@ -77,7 +80,7 @@ Oppure rivolgiti al tuo veterinario o all'anagrafe animale locale.
 - Chip non supportato — chiedi a un veterinario di leggerlo.
 
 Le chiavi FDX-B possono anche essere [emulate o scritte](/it/rfid/write) (vergini T5577 ed EM4305, che esistono anche
-come tag in vetro), per esempio per provare una porta per animali.
+come tag in vetro; FDX-A e AVID si scrivono su T5577), per esempio per provare una porta per animali.
 
 ## Pagine correlate
 

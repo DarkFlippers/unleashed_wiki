@@ -98,6 +98,8 @@ frecce):
 | Hollarm | 3 | Beninca ARC | 2 |
 | Hay21 | 2 | FAAC SLH / Genius | 1 (programmazione) |
 | Somfy Keytis | 1 (`Prog`) | PPA | 3 |
+| AERF | 4 | CAME TWEE | fino a 4 |
+| Nero Radio | 3 | | |
 
 ## Incremento del contatore {#counter-increment}
 

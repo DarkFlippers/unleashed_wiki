@@ -70,7 +70,7 @@ Pritisnite <kbd>←</kbd> **Config** na zaslonu Read:
 | `Manual Freq` *(Debug)* | kotačić za unos (`MHz`, koraci od 1 kHz) | Prikazuje se samo kad je uključen **Debug**. Omogućuje izravan unos frekvencije koja nije na popisu (eksperimentalno) |
 | `Modulation` | `AM270`, `AM650`, `FM238`, `FM476`, `FM12K` + prilagođeni predlošci | Predložak demodulacije. `AM650` odgovara većini daljinskih upravljača |
 | `Hopping` / `Hopping RSSI` | `OFF`, `-90dBm` … `-40dBm` | Kruži kroz popis skakanja (315, 390, 430.5, 433.92, 434.42, 868.35 MHz). Vrijednost je razina RSSI-ja koja zaustavlja skakanje na frekvenciji |
-| `Bin RAW` | `OFF` / `ON` | Radi kao običan RAW, ali pokušava ukloniti nepotrebna kašnjenja i šum te izravno izdvojiti samo poslane bajtove (ne raščlanjuje ih niti ih dešifrira — uključuje zaglavlja, završne bajtove itd.). Može uhvatiti **bilo koji** signal, čak i šum, a ne samo statične daljinske upravljače. Korisno za spremanje čišće snimke nepodržanih **statičnih** daljinskih upravljača; držite tipku malo dulje kako bi se prikupilo dovoljno podataka. **Nemojte** koristiti BinRAW za snimke koje šaljete razvojnim programerima Unleasheda — umjesto toga upotrijebite [Read RAW](/hr/subghz/read-raw) |
+| `Bin RAW` | `OFF` / `ON` | Radi kao običan RAW, ali pokušava ukloniti nepotrebna kašnjenja i šum te izravno izdvojiti samo poslane bajtove (ne raščlanjuje ih niti ih dešifrira — uključuje zaglavlja, završne bajtove itd.). Može uhvatiti **bilo koji** signal, čak i šum, a ne samo statične daljinske upravljače. Korisno za spremanje čišće snimke nepodržanih **statičnih** daljinskih upravljača; držite tipku malo dulje kako bi se prikupilo dovoljno podataka. Isključivanjem se oslobađa njegov međuspremnik za snimanje od 8 KB (osim ako je uključeno `Delete old signals when memory is full`); kada je uključeno, Flipper zavibrira ako nema dovoljno RAM-a za snimanje. **Nemojte** koristiti BinRAW za snimke koje šaljete razvojnim programerima Unleasheda — umjesto toga upotrijebite [Read RAW](/hr/subghz/read-raw) |
 | `Ignore ReversRB2` | `OFF` / `ON` | Sakrij signale Revers RB-2(M) |
 | `Ignore Alarms` | `OFF` / `ON` | Sakrij protokole alarma za bicikle/motocikle (Hollarm, GangQi) |
 | `Ignore Sensors` | `OFF` / `ON` | Sakrij senzore i sličan promet: Magellan, Honeywell, Honeywell WDB i Legrand zvonca, Doorbell32, KeyFinder/KeyFinder2, Feron |
@@ -105,9 +105,9 @@ frekvenciju, modulaciju i `R: Int` / `R: Ext` (koji će radio slati).
 
 ::: tip Unleashed
 Za mnoge protokole tipke sa strelicama šalju **isti daljinski upravljač s drugim kodom tipke** — pa jedna spremljena datoteka djeluje kao
-cijeli daljinski upravljač. Podržano, među ostalima, za: KeeLoq, Alutech AT-4N, Nice Flor-S, Somfy Telis/Keytis, Security+ 2.0,
-CAME Atomo, FAAC SLH, BelKorn, Beninca ARC, Ditec GOL4, Jarolift, KingGates Stylo 4k, V2 Phoenix, PPA, Prastel, Roger,
-Nord ICE, Princeton, Proteco, Dooya, Hay21, GangQi, Hollarm. Dok se strelica drži pritisnutom, kôd tipke koji se šalje prikazan je na
+cijeli daljinski upravljač. Podržano, među ostalima, za: KeeLoq, AERF, Alutech AT-4N, Nice Flor-S, Somfy Telis/Keytis, Security+ 2.0,
+CAME Atomo, CAME TWEE, FAAC SLH, BelKorn, Beninca ARC, Ditec GOL4, Jarolift, KingGates Stylo 4k, V2 Phoenix, PPA, Prastel, Roger,
+Nord ICE, Nero Radio, Princeton, Proteco, Dooya, Hay21, GangQi, Hollarm. Dok se strelica drži pritisnutom, kôd tipke koji se šalje prikazan je na
 desnom rubu zaslona. Koja strelica znači koju tipku ovisi o protokolu — pogledajte
 [Promjenjivi kodovi](/hr/subghz/rolling-codes) i [Programiranje novog daljinskog upravljača](/hr/subghz/remote-prog).
 :::
@@ -124,8 +124,8 @@ desnom rubu zaslona. Koja strelica znači koju tipku ovisi o protokolu — pogle
 
 RAW datoteke umjesto toga se otvaraju na zaslonu Read RAW — pogledajte [Read RAW](/hr/subghz/read-raw#playback).
 
-Nazivi datoteka generiraju se automatski (datum-vrijeme), osim ako je uključena opcija `Protocol Names` u
-[Postavkama radija](/hr/subghz/settings) — tada se naziv protokola stavlja ispred vremenske oznake.
+Nazivi datoteka generiraju se automatski s nazivom protokola ispred vremenske oznake (`Protocol Names` zadano je `ON` u
+[Postavkama radija](/hr/subghz/settings); isključite ga na `OFF` za obične vremenske oznake).
 
 ## Statični naspram promjenjivih kodova
 

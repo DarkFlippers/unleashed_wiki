@@ -59,8 +59,9 @@ Nanoteq Pty Ltd. и продан Microchip Technology Inc. Шифрует **бл
 
 ::: tip Unleashed
 Unleashed реализует все стандартные режимы и множество фирменных (`lib/subghz/protocols/keeloq_common.h`):
-Simple, Normal, Secure, Magic XOR type 1, FAAC, Magic Serial типов 1–3, KingGates, Jarolift, Erreka, Pujol, AERF,
-JCM, JCM Gen2, Stagnoli и табличный Telcoma. Более 100 производителей — в [Поддерживаемых системах](/ru/subghz/supported-systems).
+Simple, Normal, Secure, Magic XOR type 1, FAAC, Magic Serial типов 1–3, KingGates, Jarolift, Erreka, Pujol,
+JCM, JCM Gen2, Stagnoli и табличный Telcoma (у AERF собственный отдельный 69-битный протокол KeeLoq HCS362).
+Более 100 производителей — в [Поддерживаемых системах](/ru/subghz/supported-systems).
 :::
 
 ## Мануфактурные ключи в Unleashed

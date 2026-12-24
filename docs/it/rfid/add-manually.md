@@ -73,6 +73,8 @@ Wiegand vengono calcolati automaticamente.
 | Guardall GProxII | GProxII | hex | 12 |
 | Noralsy | Noralsy | hex | 12 |
 | Motorola Indala224 | Indala224 | hex | 28 |
+| Farpointe PyramidExt | PyramidExt | hex | 13 |
+| AVID | AVID | hex | 8 |
 
 ## Intervalli dei campi per "Enter FC/ID"
 

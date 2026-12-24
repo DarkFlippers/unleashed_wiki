@@ -12,8 +12,8 @@ sources: [unleashed-docs, unleashed-readme, unleashed-src]
 переліки протоколів.
 
 ::: tip Unleashed
-Unleashed — форк, тому він декодує все те саме, що й офіційна прошивка: 38 із 64 декодерів протоколів, на яких
-побудовані ці таблиці, — з OFW, і більшість їх написав Skorp. Поверх них додано BelKorn, Beninca ARC, Ditec GOL4,
+Unleashed — форк, тому він декодує все те саме, що й офіційна прошивка: 38 із 67 декодерів протоколів, на яких
+побудовані ці таблиці, — з OFW, і більшість їх написав Skorp. Поверх них додано AERF, BelKorn, Beninca ARC, Ditec GOL4,
 Jarolift, Nice O-Code, Telcoma EDGE, Treadmill37, Freezer та інші, 100+ виробників KeeLoq і можливість
 **надсилати** протоколи з динамічним кодом, із [кастомними кнопками](/ua/subghz/rolling-codes#custom-buttons) і
 створенням через [Add Manually](/ua/subghz/add-manually).
@@ -33,6 +33,7 @@ Jarolift, Nice O-Code, Telcoma EDGE, Treadmill37, Freezer та інші, 100+ в
 
 | Система | Частота | Мод. | Біти / тип | Ім'я у файлі | Add Manually | Примітки |
 |---|---|---|---|---|---|---|
+| AERF | 433.92 | AM650 | 69, динамічний (KeeLoq HCS362) | `AERF` | `AERF` | Collbaix, Hy-dom, Medva, Motorgate, Otros, Otros2, Sabutom, Temp, VDS або власний байт інсталятора; кастомні кнопки |
 | Airforce | 433.92, 868 | AM650 | 18, статичний | | | |
 | Allstar Firefly 318ALD31K | 318 | AM650 | 18, статичний | `Allstar Firefly` | | |
 | Alutech AT-4N | 433.92 | AM650 | 72, динамічний | `Alutech AT-4N` | `Alutech AT4N`, `Alutech AT4L` | кастомні кнопки, [режими лічильника](/ua/subghz/counter-mode) |
@@ -44,7 +45,7 @@ Jarolift, Nice O-Code, Telcoma EDGE, Treadmill37, Freezer та інші, 100+ в
 | BFT Mitto | 433.92 | AM650 | 64, KeeLoq + seed | `KeeLoq` | `BFT Mitto` | новіші пульти виводять seed із серійника (декодуються в Read); старішим потрібен seed — режим програмування або [Seed Capturer](/ua/subghz/seed-capturer); кнопка `0xF` = режим програмування |
 | CAME | 433.92, 868 | AM650 | 12/24, статичний | `CAME` | `CAME 12bit`, `CAME 24bit` | |
 | CAME Atomo (TOPD4REN, TOP44RBN, TOP42R, TOP44R) | 433.92, 868 | AM650 | 62, динамічний | `CAME Atomo` | `CAME Atomo` | утримуйте Send ≥ 2 с |
-| CAME TWEE (+ TOP44FGN, «New Fixed Code») | 433.92 | AM650 | 54, псевдодинамічний | `CAME TWEE` | `CAME TWEE` | |
+| CAME TWEE (+ TOP44FGN, «New Fixed Code») | 433.92 | AM650, FM238 | 54, псевдодинамічний | `CAME TWEE` | `CAME TWEE`, `CAME TWIN FM` | кастомні кнопки |
 | Chamberlain Code | 315 | AM650 | 10, статичний | `Cham_Code` | | |
 | Clemsa | 433 | AM650 | 18, статичний | `Clemsa` | | |
 | Dickert MAHS | 433 | AM650 | 36, статичний | `Dickert_MAHS` | | |
@@ -67,7 +68,7 @@ Jarolift, Nice O-Code, Telcoma EDGE, Treadmill37, Freezer та інші, 100+ в
 | Marantec24 | 868 | AM650 | 24, статичний | `Marantec24` | `Marantec24` | |
 | Mastercode | 433 | AM650 | 36, статичний | `Mastercode` | | |
 | Megacode | 315 | AM650 | 24, статичний | `MegaCode` | | |
-| Nero Radio | 434.42 | AM650 | 56, статичний | `Nero Radio` | | лише статичний режим, динамічний не підтримується |
+| Nero Radio | 434.42 | AM650 | 56, статичний | `Nero Radio` | `Nero Radio` | лише статичний режим, динамічний не підтримується; кастомні кнопки |
 | Nero Sketch | 433 | AM650 | 40, статичний | `Nero Sketch` | | |
 | Nice Flo | 433.92 | AM650 | 12/24, статичний | `Nice FLO` | `Nice Flo 12bit`, `Nice Flo 24bit` | |
 | Nice FloR-S | 433.92 | AM650 | 52, динамічний | `Nice FloR-S` | `Nice FloR-S` | режими лічильника |
@@ -147,7 +148,6 @@ Jarolift, Nice O-Code, Telcoma EDGE, Treadmill37, Freezer та інші, 100+ в
 
 | Виробник | Частота / мод. | Навчання / примітки |
 |---|---|---|
-| AERF Collbaix, Hy dom, Medva, Motorgate, Otros, Sabutom, Temp, VDS | | особливе навчання, 10-бітний серійник у hop |
 | Allmatic | 868, AM650 | серійника в hop немає — magic XOR |
 | Aprimatic | 433.92, AM650 | 12-бітний серійник у hop + 2-бітна «парність» |
 | ATA PTX4 | | normal, 12 бітів |

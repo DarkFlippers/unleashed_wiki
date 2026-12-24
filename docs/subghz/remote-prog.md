@@ -24,7 +24,7 @@ Use this only on receivers you own or are allowed to manage.
 ::: tip Unleashed: two-step Add Manually
 In current Unleashed firmware the menu is two steps:
 1. Pick the **system** from the list, for example `BFT Mitto`, `KL: DoorHan` or `Somfy Telis`.
-2. Pick the **band** (frequency + modulation). The system's own bands are at the top, for example `433.92 AM650` or `868.35 AM650`. All the other bands are listed below them for installations that use an unusual one: `433.92 AM650`, `433.92 FM12K`, `433.42 AM650`, `434.42 FM476`, `434.42 FM12K`, `868.35 AM650`, `868.00 AM650`, `868.46 AM650`, `868.80 FM476`, `868.80 FM12K`, `300.00 AM650`, `310.00 AM650`, `315.00 AM650`, `390.00 AM650`, `430.50 AM650`.
+2. Pick the **band** (frequency + modulation). The system's own bands are at the top, for example `433.92 AM650` or `868.35 AM650`. All the other bands are listed below them for installations that use an unusual one: `433.92 AM650`, `433.92 FM238`, `433.92 FM12K`, `433.42 AM650`, `434.42 AM650`, `434.42 FM476`, `434.42 FM12K`, `868.35 AM650`, `868.00 AM650`, `868.46 AM650`, `868.80 FM476`, `868.80 FM12K`, `300.00 AM650`, `310.00 AM650`, `315.00 AM650`, `390.00 AM650`, `430.50 AM650`.
 
 Then you name the file and it is saved to `/ext/subghz/`. Older guides write things like "BFT Mitto 433MHz" as one menu item. Today that is `BFT Mitto` → `433.92 AM650`.
 :::
@@ -56,7 +56,7 @@ On many receivers, holding the programming button **too long** erases every remo
 A procedure ending in **Done!** has been confirmed working. **Done?** means it comes from the manufacturer's manual but nobody has reported back yet. It should work. If it does not, tell the Unleashed team in the GitHub issues.
 :::
 
-**Add Manually [Advanced]** is the menu entry right under `Add Manually`. Use it when you need to type values by hand instead of getting a random serial. After the system and band it asks, all in hex, for `Enter SERIAL in hex`, `Enter BUTTON in hex`, `Enter COUNTER in hex` and, on protocols that use one, `Enter SEED in hex`. Nice O-Code asks for `IC` (and `CERT`) instead. FAAC FIX, Monarch, Phantom/Hiland, DEA Mio and Stilmatic ask for `DISC.` (discriminator) instead of SEED.
+**Add Manually [Advanced]** is the menu entry right under `Add Manually`. Use it when you need to type values by hand instead of getting a random serial. After the system and band it asks, all in hex, for `Enter SERIAL in hex`, `Enter BUTTON in hex`, `Enter COUNTER in hex` and, on protocols that use one, `Enter SEED in hex`. Nice O-Code asks for `IC` (and `CERT`) instead. FAAC FIX, Monarch, Phantom/Hiland, DEA Mio and Stilmatic ask for `DISC.` (discriminator) instead of SEED. `AERF` with `Custom byte` asks for `ID byte`.
 
 ## Find your system
 
@@ -868,7 +868,7 @@ These are the keys on a remote as `Add Manually` creates it. If you change the b
 
 Any entry that is not in this table and has no section above is registered the plain way: **put the receiver into learning mode with its own button, then press `Send` on the Flipper within the time window your manufacturer gives.**
 
-That covers most KeeLoq systems (Comunello, Allmatic, Motorline, Centurion, Phantom/Hiland, KEY, Jolly Motors, IronLogic, DTM Neo, Gibidi, GSN, HomeGate, Elmes, Normstahl, JCM Tech, Pujol, ET Blue, ATA PTX4, Seav, Wisniowski, Fadini, Mc Garcia, Clemsa Mutancode, Doormatic, Elvox, Verex, CAME Space, Beninca KeeLoq, Superrollo, HCS101, Pecinin, Rosh, Rossi) and every static protocol, such as CAME, Nice Flo, Marantec, Princeton, Holtek HT6P20B, Prastel, Roger, Telcoma EDGE, Gate TX, BETT, Nord ICE, Revers RB2, Linear, Nero and [ZKTeco](/subghz/zkteco-cmp200).
+That covers AERF, most KeeLoq systems (Comunello, Allmatic, Motorline, Centurion, Phantom/Hiland, KEY, Jolly Motors, IronLogic, DTM Neo, Gibidi, GSN, HomeGate, Elmes, Normstahl, JCM Tech, Pujol, ET Blue, ATA PTX4, Seav, Wisniowski, Fadini, Mc Garcia, Clemsa Mutancode, Doormatic, Elvox, Verex, CAME Space, Beninca KeeLoq, Superrollo, HCS101, Pecinin, Rosh, Rossi) and every static protocol, such as CAME, CAME TWEE / TWIN FM, Nice Flo, Marantec, Princeton, Holtek HT6P20B, Prastel, Roger, Telcoma EDGE, Gate TX, BETT, Nord ICE, Revers RB2, Linear, Nero Radio and [ZKTeco](/subghz/zkteco-cmp200).
 
 ## When it does not work
 

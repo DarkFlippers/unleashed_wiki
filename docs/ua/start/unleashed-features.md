@@ -35,7 +35,7 @@ Unleashed побудований на офіційній прошивці (OFW) 
   KeeLoq): [Read](/ua/subghz/read).
 - **Назви протоколів в іменах файлів**: `Radio Settings → Protocol Names = ON` називає збережені файли за
   позначкою часу плюс протоколом.
-- **Кастомні кнопки** для KeeLoq, Alutech AT4N, Nice Flor S, Somfy Telis, Security+ 2.0, CAME Atomo, BelKorn, PPA та
+- **Кастомні кнопки** для KeeLoq, AERF, Alutech AT4N, Nice Flor S, Somfy Telis, Security+ 2.0, CAME Atomo, CAME TWEE, BelKorn, PPA, Nero Radio та
   інших. Стрілками джойстика можна надіслати код іншої кнопки:
   [Використання як пульта](/ua/subghz/remote).
 - **Розширений `Add manually`**: по одному запису на систему, вибір діапазону, розширений режим із TE, guard time
@@ -56,7 +56,7 @@ Unleashed побудований на офіційній прошивці (OFW) 
 |---|---|---|
 | Sub-GHz Remote | Прив'язує до 5 файлів `.sub` до кнопок, із вбудованим конфігуратором | [Remote](/ua/subghz/remote) |
 | Sub-GHz Bruteforcer | Перебір статичних кодів, власні файли, затримка й повтори | [Брутфорс Sub-GHz](/ua/subghz/bruteforce) |
-| Remote Analyzer | Декодування одного пульта за раз, із вбудованим аналізатором частот | [Remote Analyzer](/ua/subghz/remote-analyzer) |
+| Remote Analyzer | Декодування одного пульта за раз, із вбудованим аналізатором частот і збереженням `.sub` | [Remote Analyzer](/ua/subghz/remote-analyzer) |
 | Nice O-Code | Відновлення коду інсталятора пульта Nice O-Code | [Nice O-Code](/ua/subghz/nice-o-code) |
 | Security+ PIN | Пошук PIN-коду клавіатури за сигналом Security+ 2.0 | [Security+ PIN](/ua/subghz/secplus-pin) |
 | Seed Capturer | Збір пар Fix + Hop (FAAC SLH, Genius, Erreka, BFT Mitto) для відновлення seed | [Seed Capturer](/ua/subghz/seed-capturer) |

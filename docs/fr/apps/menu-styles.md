@@ -32,6 +32,7 @@ la liste par défaut.
 | Grid | icônes en grille | par @apfxtech |
 | Macintosh | bureau Mac OS classique | porté par @apfxtech, d'après Ardutosh de @jhhoward |
 | PS4 | style PlayStation 4 | porté depuis Momentum, par Willy-JL |
+| Snowfall | thème des fêtes avec neige qui tombe, guirlande scintillante, sapin, cadeaux et icônes d'applications | par @ANTONiO-eagle |
 | Vertical | liste verticale | porté depuis Momentum, par Willy-JL |
 | Wii | grille de chaînes Nintendo Wii | porté depuis Momentum, par Willy-JL |
 

@@ -62,8 +62,8 @@ Meinung die durchdachteste davon.
 ::: tip Unleashed
 Unleashed setzt alle Standardverfahren plus viele herstellereigene um (`lib/subghz/protocols/keeloq_common.h`):
 Simple, Normal, Secure, Magic XOR type 1, FAAC, Magic Serial types 1–3, KingGates, Jarolift, Erreka, Pujol,
-AERF, JCM, JCM Gen2, Stagnoli und das tabellenbasierte Telcoma-Verfahren. Über 100 Hersteller sind unter
-[Unterstützte Systeme](/de/subghz/supported-systems) aufgeführt.
+JCM, JCM Gen2, Stagnoli und das tabellenbasierte Telcoma-Verfahren (AERF nutzt ein eigenes 69-Bit-KeeLoq-HCS362-Protokoll).
+Über 100 Hersteller sind unter [Unterstützte Systeme](/de/subghz/supported-systems) aufgeführt.
 :::
 
 ## Herstellerschlüssel in Unleashed

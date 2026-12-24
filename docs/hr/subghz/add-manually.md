@@ -16,7 +16,7 @@ rezervni daljinski upravljač kupljen u trgovini.
 ::: tip Unleashed
 Tvornički firmver ima tek nekolicinu statičkih protokola u Add Manually. Unleashed navodi **više od 100 sustava**,
 uključujući sustave s plivajućim kodom (KeeLoq proizvođači, FAAC SLH, BFT Mitto, Nice FloR-S / O-Code, CAME Atomo, Somfy,
-Security+ 2.0, …), omogućuje odabir bilo kojeg od 15 frekvencijskih/modulacijskih pojaseva za svaki sustav te dodaje stavku **[Advanced]**.
+Security+ 2.0, …), omogućuje odabir bilo kojeg od 17 frekvencijskih/modulacijskih pojaseva za svaki sustav te dodaje stavku **[Advanced]**.
 :::
 
 ## Kada to koristiti
@@ -37,7 +37,7 @@ izvorni upravljač natječu se oko brojača.
 2. Pregledajte popis i odaberite sustav, npr. `BFT Mitto` ili `KL: DoorHan`. Stavke koje počinju s `KL:` su
    proizvođači sustava KeeLoq.
 
-   ![Add Manually: abecedni popis sustava s odabranim KL: Allmatic](/screens/subghz/add_manually.png)
+   ![Add Manually: abecedni popis sustava s odabranim AERF](/screens/subghz/add_manually.png)
 
 3. Otvara se **izbornik pojasa**, s nazivom sustava u zaglavlju. Pojasevi su označeni kao `frekvencija modulacija`, npr.
    `433.92 AM650`. Zadani pojas sustava je prvi, zatim ostali pojasevi koje taj sustav uobičajeno koristi, pa
@@ -60,13 +60,13 @@ Starije upute (uključujući starije verzije `SubGHzRemoteProg.md`) navode stavk
 `KL: DoorHan 315MHz`. Trenutačni firmver to dijeli u dva koraka: sustav (`BFT Mitto`) → pojas (`433.92 AM650`).
 :::
 
-### 15 pojaseva
+### 17 pojaseva
 
 Svi su ponuđeni za svaki sustav:
 
-`433.92 AM650`, `433.92 FM12K`, `433.42 AM650`, `434.42 FM476`, `434.42 FM12K`, `868.35 AM650`, `868.00 AM650`,
-`868.46 AM650`, `868.80 FM476`, `868.80 FM12K`, `300.00 AM650`, `310.00 AM650`, `315.00 AM650`, `390.00 AM650`,
-`430.50 AM650`.
+`433.92 AM650`, `433.92 FM238`, `433.92 FM12K`, `433.42 AM650`, `434.42 AM650`, `434.42 FM476`, `434.42 FM12K`,
+`868.35 AM650`, `868.00 AM650`, `868.46 AM650`, `868.80 FM476`, `868.80 FM12K`, `300.00 AM650`, `310.00 AM650`,
+`315.00 AM650`, `390.00 AM650`, `430.50 AM650`.
 
 ## Add Manually [Advanced]
 
@@ -76,6 +76,8 @@ dobiti ovisi o obitelji protokola:
 | Obitelj | Zasloni (redoslijedom) |
 |---|---|
 | Statički protokoli (Princeton, CAME, Nice Flo, …) | `Enter KEY in hex`; protokoli koji pohranjuju trajanje također pitaju `Enter TE in us` (i `Enter GT in TE`) |
+| `Nero Radio` | `SERIAL` → `BUTTON` |
+| `AERF` | `SERIAL` → `BUTTON` → `COUNTER` (i `ID byte` kada je odabran `Custom byte` — `Custom byte` traži `ID byte` i u običnom Add Manually) |
 | KeeLoq (`KL:` stavke, AN-Motors AT4) | `SERIAL` → `BUTTON` → `COUNTER` |
 | KeeLoq sa seedom (BFT Mitto, Erreka) | `SERIAL` → `BUTTON` → `COUNTER` → `SEED` |
 | `KL: FAAC FIX`, `KL: Monarch`, `KL:Phantom(Hiland)`, `KL: DEA Mio`, `KL: Stilmatic` | `SERIAL` → `BUTTON` → `COUNTER` → `DISC.` (hop diskriminator, sprema se u polje `Seed`) |
@@ -102,6 +104,7 @@ alternativni pojasevi sustava navedeni odmah nakon njega.
 
 | Stavka u izborniku | Zadano | Također | Vrsta |
 |---|---|---|---|
+| `AERF` | 433.92 AM650 | | Dinamički (KeeLoq HCS362; izbornik: Otros, Otros2, Collbaix, Hy-dom, Medva, Motorgate, Sabutom, Temp, VDS ili Custom byte) |
 | `KL: Allmatic` | 433.92 AM650 | 868.35 AM650 | KeeLoq (Beninca ključ) |
 | `Alutech AT4L` | 433.92 AM650 | | Dinamički (Alutech AT-4N, prefiks `0x1Dxxxxxx`) |
 | `Alutech AT4N` | 433.92 AM650 | | Dinamički (Alutech AT-4N) |
@@ -117,7 +120,8 @@ alternativni pojasevi sustava navedeni odmah nakon njega.
 | `CAME 24bit` | 433.92 AM650 | 868.35 AM650 | Statički |
 | `CAME Atomo` | 433.92 AM650 | 868.35 AM650 | Dinamički |
 | `KL: CAME Space` | 433.92 AM650 | | KeeLoq |
-| `CAME TWEE` | 433.92 AM650 | | Statički (pseudodinamički) |
+| `CAME TWEE` | 433.92 AM650 | 433.92 FM238 | Statički (pseudodinamički) |
+| `CAME TWIN FM` | **433.92 FM238** | 433.92 AM650 | Statički (pseudodinamički) |
 | `KL: Cardin S449` | **433.92 FM12K** | | KeeLoq |
 | `KL: Centurion` | 433.92 AM650 | | KeeLoq |
 | `KL: Clm.Mutancode` | 433.92 AM650 | | KeeLoq (Clemsa Mutancode) |
@@ -162,6 +166,7 @@ alternativni pojasevi sustava navedeni odmah nakon njega.
 | `KL: Mhouse` | 433.92 AM650 | | KeeLoq |
 | `KL: Monarch` | 433.92 AM650 | | KeeLoq + diskriminator |
 | `KL: Motorline` | 433.92 AM650 | | KeeLoq |
+| `Nero Radio` | **434.42 AM650** | | Statički (56 bitova) |
 | `Nice Flo 12bit` | 433.92 AM650 | | Statički |
 | `Nice Flo 24bit` | 433.92 AM650 | | Statički |
 | `Nice FloR-S` | 433.92 AM650 | | Dinamički |
@@ -198,6 +203,9 @@ alternativni pojasevi sustava navedeni odmah nakon njega.
 | `KL: Verex` | 433.92 AM650 | | KeeLoq |
 | `KL: Wisniowski` | 433.92 AM650 | | KeeLoq |
 | `ZKTeco` | **430.50 AM650** | | Statički (Princeton, vidi [ZKTeco CMP200](/hr/subghz/zkteco-cmp200)) |
+
+Za `AERF`, odabir stavke najprije otvara izbornik proizvođača / instalaterskog bajta (`Otros`, `Otros2`, `Collbaix`, `Hy-dom`,
+`Medva`, `Motorgate`, `Sabutom`, `Temp`, `VDS` ili `Custom byte`) prije izbornika pojasa.
 
 Za `KL: Sommer`, pojasevi FM476 generiraju daljinski upravljač s drugom varijantom modulacije tvrtke Sommer, tako da jedan redak izbornika
 pokriva obje vrste Sommer daljinskih upravljača.

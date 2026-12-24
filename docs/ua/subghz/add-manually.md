@@ -17,7 +17,7 @@ sources: [unleashed-src, unleashed-docs, unleashed-readme]
 ::: tip Unleashed
 У стоковій прошивці в Add Manually є лише кілька статичних протоколів. Unleashed показує **понад 100 систем**,
 включно з динамічними (виробники KeeLoq, FAAC SLH, BFT Mitto, Nice FloR-S / O-Code, CAME Atomo, Somfy,
-Security+ 2.0, …), дає вибрати для кожної з них будь-який із 15 діапазонів частота/модуляція й додає запис
+Security+ 2.0, …), дає вибрати для кожної з них будь-який із 17 діапазонів частота/модуляція й додає запис
 **[Advanced]**.
 :::
 
@@ -39,7 +39,7 @@ Security+ 2.0, …), дає вибрати для кожної з них буд�
 2. Прокрутіть перелік і виберіть систему — наприклад, `BFT Mitto` чи `KL: DoorHan`. Записи, що починаються з
    `KL:`, — це виробники KeeLoq.
 
-   ![Add Manually: алфавітний перелік систем із вибраним KL: Allmatic](/screens/subghz/add_manually.png)
+   ![Add Manually: алфавітний перелік систем із вибраним AERF](/screens/subghz/add_manually.png)
 
 3. Відкриється **вибір діапазону** з назвою системи в заголовку. Діапазони підписані як
    `частота модуляція` — наприклад, `433.92 AM650`. Першим іде власний типовий діапазон системи, далі інші
@@ -64,13 +64,13 @@ Security+ 2.0, …), дає вибрати для кожної з них буд�
 (`BFT Mitto`) → діапазон (`433.92 AM650`).
 :::
 
-### 15 діапазонів
+### 17 діапазонів
 
 Усі вони пропонуються для кожної системи:
 
-`433.92 AM650`, `433.92 FM12K`, `433.42 AM650`, `434.42 FM476`, `434.42 FM12K`, `868.35 AM650`, `868.00 AM650`,
-`868.46 AM650`, `868.80 FM476`, `868.80 FM12K`, `300.00 AM650`, `310.00 AM650`, `315.00 AM650`, `390.00 AM650`,
-`430.50 AM650`.
+`433.92 AM650`, `433.92 FM238`, `433.92 FM12K`, `433.42 AM650`, `434.42 AM650`, `434.42 FM476`, `434.42 FM12K`,
+`868.35 AM650`, `868.00 AM650`, `868.46 AM650`, `868.80 FM476`, `868.80 FM12K`, `300.00 AM650`, `310.00 AM650`,
+`315.00 AM650`, `390.00 AM650`, `430.50 AM650`.
 
 ## Add Manually [Advanced]
 
@@ -80,6 +80,8 @@ Security+ 2.0, …), дає вибрати для кожної з них буд�
 | Родина | Екрани (у порядку появи) |
 |---|---|
 | Статичні протоколи (Princeton, CAME, Nice Flo, …) | `Enter KEY in hex`; протоколи, які зберігають тривалість, запитують також `Enter TE in us` (і `Enter GT in TE`) |
+| `Nero Radio` | `SERIAL` → `BUTTON` |
+| `AERF` | `SERIAL` → `BUTTON` → `COUNTER` (і `ID byte`, коли вибрано `Custom byte` — `Custom byte` запитує `ID byte` також у звичайному Add Manually) |
 | KeeLoq (записи `KL:`, AN-Motors AT4) | `SERIAL` → `BUTTON` → `COUNTER` |
 | KeeLoq із seed (BFT Mitto, Erreka) | `SERIAL` → `BUTTON` → `COUNTER` → `SEED` |
 | `KL: FAAC FIX`, `KL: Monarch`, `KL:Phantom(Hiland)`, `KL: DEA Mio`, `KL: Stilmatic` | `SERIAL` → `BUTTON` → `COUNTER` → `DISC.` (дискримінатор hop, зберігається в полі `Seed`) |
@@ -106,6 +108,7 @@ Security+ 2.0, …), дає вибрати для кожної з них буд�
 
 | Запис меню | Типовий | Також | Тип |
 |---|---|---|---|
+| `AERF` | 433.92 AM650 | | динамічний (KeeLoq HCS362; вибір: Otros, Otros2, Collbaix, Hy-dom, Medva, Motorgate, Sabutom, Temp, VDS або Custom byte) |
 | `KL: Allmatic` | 433.92 AM650 | 868.35 AM650 | KeeLoq (ключ Beninca) |
 | `Alutech AT4L` | 433.92 AM650 | | динамічний (Alutech AT-4N, префікс `0x1Dxxxxxx`) |
 | `Alutech AT4N` | 433.92 AM650 | | динамічний (Alutech AT-4N) |
@@ -121,7 +124,8 @@ Security+ 2.0, …), дає вибрати для кожної з них буд�
 | `CAME 24bit` | 433.92 AM650 | 868.35 AM650 | статичний |
 | `CAME Atomo` | 433.92 AM650 | 868.35 AM650 | динамічний |
 | `KL: CAME Space` | 433.92 AM650 | | KeeLoq |
-| `CAME TWEE` | 433.92 AM650 | | статичний (псевдодинамічний) |
+| `CAME TWEE` | 433.92 AM650 | 433.92 FM238 | статичний (псевдодинамічний) |
+| `CAME TWIN FM` | **433.92 FM238** | 433.92 AM650 | статичний (псевдодинамічний) |
 | `KL: Cardin S449` | **433.92 FM12K** | | KeeLoq |
 | `KL: Centurion` | 433.92 AM650 | | KeeLoq |
 | `KL: Clm.Mutancode` | 433.92 AM650 | | KeeLoq (Clemsa Mutancode) |
@@ -166,6 +170,7 @@ Security+ 2.0, …), дає вибрати для кожної з них буд�
 | `KL: Mhouse` | 433.92 AM650 | | KeeLoq |
 | `KL: Monarch` | 433.92 AM650 | | KeeLoq + дискримінатор |
 | `KL: Motorline` | 433.92 AM650 | | KeeLoq |
+| `Nero Radio` | **434.42 AM650** | | статичний (56 бітів) |
 | `Nice Flo 12bit` | 433.92 AM650 | | статичний |
 | `Nice Flo 24bit` | 433.92 AM650 | | статичний |
 | `Nice FloR-S` | 433.92 AM650 | | динамічний |
@@ -202,6 +207,9 @@ Security+ 2.0, …), дає вибрати для кожної з них буд�
 | `KL: Verex` | 433.92 AM650 | | KeeLoq |
 | `KL: Wisniowski` | 433.92 AM650 | | KeeLoq |
 | `ZKTeco` | **430.50 AM650** | | статичний (Princeton, див. [ZKTeco CMP200](/ua/subghz/zkteco-cmp200)) |
+
+Для `AERF` вибір цього пункту спершу відкриває меню виробника/байта інсталятора (`Otros`, `Otros2`, `Collbaix`,
+`Hy-dom`, `Medva`, `Motorgate`, `Sabutom`, `Temp`, `VDS` або `Custom byte`), а вже потім — вибір діапазону.
 
 Для `KL: Sommer` діапазони FM476 створюють пульт із іншим варіантом модуляції Sommer, тому один рядок меню
 покриває обидва різновиди пультів Sommer.

@@ -72,7 +72,7 @@ Premi <kbd>←</kbd> **Config** nella schermata Read:
 | `Manual Freq` *(Debug)* | selettore numerico (`MHz`, passi da 1 kHz) | Mostrata solo con **Debug** attivo. Permette di inserire direttamente una frequenza non in elenco (sperimentale) |
 | `Modulation` | `AM270`, `AM650`, `FM238`, `FM476`, `FM12K` + preset personalizzati | Preset di demodulazione. `AM650` va bene per la maggior parte dei telecomandi |
 | `Hopping` / `Hopping RSSI` | `OFF`, `-90dBm` … `-40dBm` | Cicla sull'elenco dell'hopper (315, 390, 430.5, 433.92, 434.42, 868.35 MHz). Il valore è il livello RSSI che ferma l'hopping su una frequenza |
-| `Bin RAW` | `OFF` / `ON` | Funziona come il RAW normale, ma cerca di rimuovere ritardi inutili e rumore ed estrarre direttamente solo i byte trasmessi (non analizzati né decifrati — include header, byte finali, ecc.). Può captare **qualsiasi** segnale, perfino rumore, non solo telecomandi statici. Utile per salvare un'acquisizione più pulita di telecomandi **statici** non supportati; tieni premuto il tasto un po' più a lungo, così si accumulano dati sufficienti. **Non** usare BinRAW per acquisizioni da inviare agli sviluppatori di Unleashed — usa invece [Read RAW](/it/subghz/read-raw) |
+| `Bin RAW` | `OFF` / `ON` | Funziona come il RAW normale, ma cerca di rimuovere ritardi inutili e rumore ed estrarre direttamente solo i byte trasmessi (non analizzati né decifrati — include header, byte finali, ecc.). Può captare **qualsiasi** segnale, perfino rumore, non solo telecomandi statici. Utile per salvare un'acquisizione più pulita di telecomandi **statici** non supportati; tieni premuto il tasto un po' più a lungo, così si accumulano dati sufficienti. Disattivandolo si libera il relativo buffer di acquisizione da 8 KB (a meno che `Delete old signals when memory is full` non sia attivo); quando è attivo, il Flipper vibra se non c'è abbastanza RAM per acquisire. **Non** usare BinRAW per acquisizioni da inviare agli sviluppatori di Unleashed — usa invece [Read RAW](/it/subghz/read-raw) |
 | `Ignore ReversRB2` | `OFF` / `ON` | Nasconde i segnali Revers RB-2(M) |
 | `Ignore Alarms` | `OFF` / `ON` | Nasconde i protocolli degli antifurti per bici/moto (Hollarm, GangQi) |
 | `Ignore Sensors` | `OFF` / `ON` | Nasconde sensori e chiacchiericcio simile: Magellan, Honeywell, Honeywell WDB e campanelli Legrand, Doorbell32, KeyFinder/KeyFinder2, Feron |
@@ -107,9 +107,9 @@ della chiave, la frequenza, la modulazione e `R: Int` / `R: Ext` (quale radio tr
 
 ::: tip Unleashed
 Per molti protocolli i tasti freccia inviano lo **stesso telecomando con un altro codice tasto**, così un singolo file
-salvato si comporta come il telecomando completo. Supportati, tra gli altri: KeeLoq, Alutech AT-4N, Nice Flor-S,
-Somfy Telis/Keytis, Security+ 2.0, CAME Atomo, FAAC SLH, BelKorn, Beninca ARC, Ditec GOL4, Jarolift,
-KingGates Stylo 4k, V2 Phoenix, PPA, Prastel, Roger, Nord ICE, Princeton, Proteco, Dooya, Hay21, GangQi, Hollarm. Mentre una
+salvato si comporta come il telecomando completo. Supportati, tra gli altri: KeeLoq, AERF, Alutech AT-4N, Nice Flor-S,
+Somfy Telis/Keytis, Security+ 2.0, CAME Atomo, CAME TWEE, FAAC SLH, BelKorn, Beninca ARC, Ditec GOL4, Jarolift,
+KingGates Stylo 4k, V2 Phoenix, PPA, Prastel, Roger, Nord ICE, Nero Radio, Princeton, Proteco, Dooya, Hay21, GangQi, Hollarm. Mentre una
 freccia è premuta, il codice tasto inviato viene mostrato sul bordo destro dello schermo. Quale freccia corrisponda a
 quale tasto dipende dal protocollo — vedi [Codici rolling](/it/subghz/rolling-codes) e
 [Il Flipper come nuovo telecomando](/it/subghz/remote-prog).
@@ -127,8 +127,8 @@ quale tasto dipende dal protocollo — vedi [Codici rolling](/it/subghz/rolling-
 
 I file RAW si aprono invece nella schermata Read RAW — vedi [Read RAW](/it/subghz/read-raw#playback).
 
-I nomi dei file vengono generati automaticamente (data-ora), a meno che `Protocol Names` non sia attivo in
-[Radio Settings](/it/subghz/settings) — in quel caso il nome del protocollo viene messo davanti al timestamp.
+I nomi dei file vengono generati automaticamente con il nome del protocollo davanti al timestamp (`Protocol Names` è su
+`ON` per impostazione predefinita in [Radio Settings](/it/subghz/settings); impostalo su `OFF` per i soli timestamp).
 
 ## Codici statici e codici rolling
 

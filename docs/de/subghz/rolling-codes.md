@@ -97,6 +97,8 @@ können):
 | Hollarm | 3 | Beninca ARC | 2 |
 | Hay21 | 2 | FAAC SLH / Genius | 1 (Programmierung) |
 | Somfy Keytis | 1 (`Prog`) | PPA | 3 |
+| AERF | 4 | CAME TWEE | bis zu 4 |
+| Nero Radio | 3 | | |
 
 ## Zählerschrittweite {#counter-increment}
 

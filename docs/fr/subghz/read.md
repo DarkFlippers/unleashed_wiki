@@ -74,7 +74,7 @@ Appuyez sur <kbd>←</kbd> **Config** depuis l'écran Read :
 | `Manual Freq` *(Debug)* | saisie à la molette (`MHz`, pas de 1 kHz) | Affiché uniquement avec **Debug** activé. Permet de saisir directement une fréquence absente de la liste (expérimental) |
 | `Modulation` | `AM270`, `AM650`, `FM238`, `FM476`, `FM12K` + presets personnalisés | Preset de démodulation. `AM650` convient à la plupart des télécommandes |
 | `Hopping` / `Hopping RSSI` | `OFF`, `-90dBm` … `-40dBm` | Parcourt la liste de hopping (315, 390, 430.5, 433.92, 434.42, 868.35 MHz). La valeur est le niveau RSSI qui arrête le balayage sur une fréquence |
-| `Bin RAW` | `OFF` / `ON` | Fonctionne comme le RAW classique, mais tente de supprimer les délais inutiles et le bruit pour extraire uniquement les octets transmis directement (sans analyse ni déchiffrement — inclut en-têtes, octets de fin, etc.). Peut capter **n'importe quel** signal, même du bruit, pas uniquement les télécommandes statiques. Utile pour enregistrer une capture plus propre des télécommandes **statiques** non prises en charge ; maintenez le bouton un peu plus longtemps pour accumuler assez de données. **N'utilisez pas** BinRAW pour les captures envoyées aux développeurs d'Unleashed — utilisez plutôt [Read RAW](/fr/subghz/read-raw) |
+| `Bin RAW` | `OFF` / `ON` | Fonctionne comme le RAW classique, mais tente de supprimer les délais inutiles et le bruit pour extraire uniquement les octets transmis directement (sans analyse ni déchiffrement — inclut en-têtes, octets de fin, etc.). Peut capter **n'importe quel** signal, même du bruit, pas uniquement les télécommandes statiques. Utile pour enregistrer une capture plus propre des télécommandes **statiques** non prises en charge ; maintenez le bouton un peu plus longtemps pour accumuler assez de données. Le désactiver libère son tampon de capture de 8 Ko (sauf si `Delete old signals when memory is full` est activé) ; lorsqu'il est activé, le Flipper vibre s'il n'y a pas assez de RAM pour capturer. **N'utilisez pas** BinRAW pour les captures envoyées aux développeurs d'Unleashed — utilisez plutôt [Read RAW](/fr/subghz/read-raw) |
 | `Ignore ReversRB2` | `OFF` / `ON` | Masquer les signaux Revers RB-2(M) |
 | `Ignore Alarms` | `OFF` / `ON` | Masquer les protocoles d'alarmes de vélo et de moto (Hollarm, GangQi) |
 | `Ignore Sensors` | `OFF` / `ON` | Masquer les capteurs et le bavardage similaire : Magellan, Honeywell, sonnettes Honeywell WDB et Legrand, Doorbell32, KeyFinder/KeyFinder2, Feron |
@@ -110,8 +110,8 @@ données de la clé, la fréquence, la modulation et `R: Int` / `R: Ext` (quelle
 ::: tip Unleashed
 Pour de nombreux protocoles, les touches fléchées envoient **la même télécommande avec un autre code de bouton** :
 un seul fichier enregistré se comporte alors comme la télécommande complète. Sont pris en charge, entre autres :
-KeeLoq, Alutech AT-4N, Nice Flor-S, Somfy Telis/Keytis, Security+ 2.0, CAME Atomo, FAAC SLH, BelKorn, Beninca ARC,
-Ditec GOL4, Jarolift, KingGates Stylo 4k, V2 Phoenix, PPA, Prastel, Roger, Nord ICE, Princeton, Proteco, Dooya, Hay21,
+KeeLoq, AERF, Alutech AT-4N, Nice Flor-S, Somfy Telis/Keytis, Security+ 2.0, CAME Atomo, CAME TWEE, FAAC SLH, BelKorn, Beninca ARC,
+Ditec GOL4, Jarolift, KingGates Stylo 4k, V2 Phoenix, PPA, Prastel, Roger, Nord ICE, Nero Radio, Princeton, Proteco, Dooya, Hay21,
 GangQi, Hollarm. Pendant qu'une flèche est maintenue, le code de bouton envoyé s'affiche sur le bord droit de
 l'écran. La correspondance entre flèche et bouton dépend du protocole — voir
 [Codes tournants](/fr/subghz/rolling-codes) et
@@ -130,8 +130,9 @@ l'écran. La correspondance entre flèche et bouton dépend du protocole — voi
 
 Les fichiers RAW s'ouvrent dans l'écran Read RAW à la place — voir [Read RAW](/fr/subghz/read-raw#playback).
 
-Les noms de fichiers sont générés automatiquement (date et heure), sauf si `Protocol Names` est activé dans
-[Radio Settings](/fr/subghz/settings) — dans ce cas le nom du protocole est placé devant l'horodatage.
+Les noms de fichiers sont générés automatiquement avec le nom du protocole devant l'horodatage (`Protocol Names`
+est sur `ON` par défaut dans [Radio Settings](/fr/subghz/settings) ; passez-le sur `OFF` pour n'avoir que
+l'horodatage).
 
 ## Codes fixes et codes tournants
 

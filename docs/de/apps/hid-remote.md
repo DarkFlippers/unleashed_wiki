@@ -33,7 +33,8 @@ Der Unleashed-Build der App hat außerdem **Numpad**, **Apple Music macOS**, **M
 :::
 
 In fast jedem Modus gilt: **<kbd>Back</kbd> gedrückt halten, um zu beenden** und zur Modusliste zurückzukehren;
-beim Verlassen werden alle Tasten freigegeben.
+beim Verlassen werden alle Tasten freigegeben. Schlägt das Senden eines Reports über USB oder Bluetooth fehl,
+vibriert der Flipper einmal pro Fehlerreihe (bis wieder ein Report durchgeht oder du den Modus wechselst).
 
 ### Keynote und Keynote Vertical
 
@@ -137,9 +138,12 @@ als "abwesend" anzeigt.
 
 1. Wähle vor dem Start mit <kbd>←</kbd> / <kbd>→</kbd> das Intervall: 500, 2000, 5000, 10000, 30000 oder 60000 ms
    (Standard 5000 ms).
-2. Drücke <kbd>OK</kbd> für **Start**, erneut für **Stop**. Bis der Host verbunden ist, zeigt das Display
+2. Optional kannst du im gestoppten Zustand mit <kbd>↑</kbd> / <kbd>↓</kbd> einen **Auto-Stop-Timer** wählen:
+   `Off` (Standard), `15m`, `30m`, `1h`, `2h`, `4h`, `8h` oder `12h`. Während des Betriebs zählt das Display die
+   verbleibende Zeit herunter und stoppt automatisch, sobald sie abgelaufen ist.
+3. Drücke <kbd>OK</kbd> für **Start**, erneut für **Stop**. Bis der Host verbunden ist, zeigt das Display
    `Waiting for Connection...`.
-3. <kbd>Back</kbd> beendet.
+4. <kbd>Back</kbd> beendet.
 
 ### Mouse Jiggler Stealth
 

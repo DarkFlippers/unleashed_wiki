@@ -31,8 +31,8 @@ Unleashed построен на официальной прошивке (OFW) и
   Многосистемные протоколы показывают название распознанной системы (CAME, Nice FloR-S, FAAC SLH, KeeLoq): [Read](/ru/subghz/read).
 - **Имена протоколов в именах файлов**: `Radio Settings → Protocol Names = ON` — сохранённые файлы получают имя из
   метки времени и протокола.
-- **Кастомные кнопки** для KeeLoq, Alutech AT4N, Nice Flor S, Somfy Telis, Security+ 2.0, CAME Atomo, BelKorn, PPA и
-  других: стрелками джойстика можно отправить сигнал с другим кодом кнопки: [Флиппер как пульт](/ru/subghz/remote).
+- **Кастомные кнопки** для KeeLoq, AERF, Alutech AT4N, Nice Flor S, Somfy Telis, Security+ 2.0, CAME Atomo, CAME TWEE,
+  BelKorn, PPA, Nero Radio и других: стрелками джойстика можно отправить сигнал с другим кодом кнопки: [Флиппер как пульт](/ru/subghz/remote).
 - **Расширенный `Add manually`**: один пункт на систему, выбор диапазона, продвинутый режим с TE, guard time и другими
   полями. Можно создать пульты FAAC SLH, BFT Mitto, Somfy Telis, Nice Flor S, CAME Atomo, PPA и другие и привязать их к
   приёмнику: [Add manually](/ru/subghz/add-manually), [Привязка нового пульта](/ru/subghz/remote-prog).
@@ -49,7 +49,7 @@ Unleashed построен на официальной прошивке (OFW) и
 |---|---|---|
 | Sub-GHz Remote | До 5 файлов `.sub` на кнопки, встроенный конфигуратор | [Пульт](/ru/subghz/remote) |
 | Sub-GHz Bruteforcer | Перебор статических кодов, свои файлы, задержка и повторы | [Брутфорс](/ru/subghz/bruteforce) |
-| Remote Analyzer | Расшифровка одного пульта за раз, встроенный анализатор частоты | [Remote Analyzer](/ru/subghz/remote-analyzer) |
+| Remote Analyzer | Расшифровка одного пульта за раз, встроенный анализатор частоты и сохранение в `.sub` | [Remote Analyzer](/ru/subghz/remote-analyzer) |
 | Nice O-Code | Восстановление installer code пульта Nice O-Code | [Nice O-Code](/ru/subghz/nice-o-code) |
 | Security+ PIN | Поиск PIN клавиатуры по сигналу Security+ 2.0 | [Security+ PIN](/ru/subghz/secplus-pin) |
 | Seed Capturer | Сбор пар Fix + Hop (FAAC SLH, Genius, Erreka, BFT Mitto) для восстановления seed | [Seed Capturer](/ru/subghz/seed-capturer) |

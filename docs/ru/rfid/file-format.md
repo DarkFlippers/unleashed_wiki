@@ -31,7 +31,7 @@ Data: 01 23 45 67 89
 | `Data` | Данные ключа в hex; длина фиксирована для каждого протокола |
 
 Допустимые значения `Key type` в этой прошивке: `EM4100`, `EM4100/32`, `EM4100/16`, `Electra`, `H10301`, `Idteck`,
-`Indala26`, `Indala224`, `IoProxXSF`, `AWID`, `FDX-A`, `FDX-B`, `HIDProx`, `HIDExt`, `Pyramid`, `Viking`,
+`Indala26`, `Indala224`, `IoProxXSF`, `AWID`, `FDX-A`, `FDX-B`, `AVID`, `HIDProx`, `HIDExt`, `Pyramid`, `PyramidExt`, `Viking`,
 `Jablotron`, `Paradox`, `PAC/Stanley`, `Keri`, `Gallagher`, `Nexwatch`, `Radio Key`, `GProxII`, `Noralsy`.
 
 История версий: 1 — первая версия. Старые файлы с `Key type: I40134` (3 байта) при загрузке конвертируются в

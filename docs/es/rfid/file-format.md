@@ -31,7 +31,7 @@ El archivo almacena una llave del tipo indicado por `Key type`.
 | `Data` | Datos de la llave en hexadecimal; su longitud es fija para cada protocolo |
 
 Valores válidos de `Key type` en este firmware: `EM4100`, `EM4100/32`, `EM4100/16`, `Electra`, `H10301`, `Idteck`,
-`Indala26`, `Indala224`, `IoProxXSF`, `AWID`, `FDX-A`, `FDX-B`, `HIDProx`, `HIDExt`, `Pyramid`, `Viking`,
+`Indala26`, `Indala224`, `IoProxXSF`, `AWID`, `FDX-A`, `FDX-B`, `AVID`, `HIDProx`, `HIDExt`, `Pyramid`, `PyramidExt`, `Viking`,
 `Jablotron`, `Paradox`, `PAC/Stanley`, `Keri`, `Gallagher`, `Nexwatch`, `Radio Key`, `GProxII`, `Noralsy`.
 
 Historial de versiones: 1 — versión inicial. Los archivos antiguos con `Key type: I40134` (3 bytes) se convierten a

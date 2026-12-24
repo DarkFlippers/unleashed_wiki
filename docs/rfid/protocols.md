@@ -28,9 +28,11 @@ The table is built from `lib/lfrfid/protocols/` of the Unleashed firmware. All p
 | AWID | AWID | ASK | 9 | Format, FC, Card | ✓ | — | — | — |
 | FDX-A | FECAVA | ASK | 5 | ID, Parity | ✓ | — | — | — |
 | FDX-B | ISO | ASK | 11 | ID, country, temperature, animal flag… | ✓ | ✓ | — | — |
+| AVID | AVID | ASK | 8 | `AVID*ddd*ddd*ddd` | ✓ | — | — | — |
 | HIDProx | Generic | ASK | 6 | bit length; matching HID formats | ✓ | — | — | — |
 | HIDExt | Generic | ASK | 12 | — | ✓ | — | — | — |
 | Pyramid | Farpointe | ASK | 4 | Format, FC, Card | ✓ | — | — | — |
+| PyramidExt | Farpointe | ASK | 13 | Data (raw 13 bytes) | ✓ | — | — | — |
 | Viking | Viking | ASK | 4 | ID | ✓ | ✓ | — | — |
 | Jablotron | Jablotron | ASK | 5 | Card | ✓ | ✓ | — | — |
 | Paradox | Paradox | ASK | 6 | FC, Card, CRC check | ✓ | — | — | — |
@@ -59,6 +61,8 @@ Indala224 — they are valid `Key type` values here.
   info screen adds an `or C10106: credential card` line, and Add Manually offers it as an input format.
 - **HIDProx** — generic HID Prox container of 26–37 bits. The Flipper tries known layouts (H10304, H10302, S10401,
   H10306, Corp1000-35) and prints FC/card for each match.
+- **AVID** — encrypted AVID pet microchips (125 kHz FSK, read on the ASK pass; renders as `AVID*ddd*ddd*ddd`).
+- **PyramidExt** — stores the 13 data bytes of Farpointe Pyramid cards that are not 26-bit (26-bit cards still decode as `Pyramid`).
 - **Paradox** — the info screen shows the CRC and *CRC Mismatch, Invalid Card!* if it doesn't match.
 - **Indala26 legacy name** — very old files with `Key type: I40134` are converted to Indala26 on load.
 

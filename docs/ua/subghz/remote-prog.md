@@ -24,7 +24,7 @@ sources: [unleashed-docs, unleashed-src]
 ::: tip Unleashed: Add Manually у два кроки
 У поточній прошивці Unleashed меню складається з двох кроків:
 1. Виберіть **систему** зі списку, наприклад `BFT Mitto`, `KL: DoorHan` або `Somfy Telis`.
-2. Виберіть **діапазон** (частота + модуляція). Власні діапазони системи стоять на початку, наприклад `433.92 AM650` чи `868.35 AM650`. Усі інші діапазони перелічені нижче — для встановлень із нетиповою частотою: `433.92 AM650`, `433.92 FM12K`, `433.42 AM650`, `434.42 FM476`, `434.42 FM12K`, `868.35 AM650`, `868.00 AM650`, `868.46 AM650`, `868.80 FM476`, `868.80 FM12K`, `300.00 AM650`, `310.00 AM650`, `315.00 AM650`, `390.00 AM650`, `430.50 AM650`.
+2. Виберіть **діапазон** (частота + модуляція). Власні діапазони системи стоять на початку, наприклад `433.92 AM650` чи `868.35 AM650`. Усі інші діапазони перелічені нижче — для встановлень із нетиповою частотою: `433.92 AM650`, `433.92 FM238`, `433.92 FM12K`, `433.42 AM650`, `434.42 AM650`, `434.42 FM476`, `434.42 FM12K`, `868.35 AM650`, `868.00 AM650`, `868.46 AM650`, `868.80 FM476`, `868.80 FM12K`, `300.00 AM650`, `310.00 AM650`, `315.00 AM650`, `390.00 AM650`, `430.50 AM650`.
 
 Далі ви вводите назву файлу, і він зберігається до `/ext/subghz/`. У старих інструкціях пишуть на кшталт «BFT Mitto 433MHz» як один пункт меню. Сьогодні це `BFT Mitto` → `433.92 AM650`.
 :::
@@ -56,7 +56,7 @@ sources: [unleashed-docs, unleashed-src]
 Процедура, що завершується на **Done!**, підтверджена як робоча. **Done?** означає, що вона взята з інструкції виробника, але ніхто ще не повідомив про результат. Вона має працювати. Якщо ні — напишіть команді Unleashed у GitHub issues.
 :::
 
-**Add Manually [Advanced]** — це пункт меню просто під `Add Manually`. Користуйтеся ним, коли потрібно ввести значення вручну, а не отримати випадковий серійний номер. Після системи та діапазону він запитує, усе в hex: `Enter SERIAL in hex`, `Enter BUTTON in hex`, `Enter COUNTER in hex`, а на протоколах, які його використовують, — `Enter SEED in hex`. Nice O-Code натомість запитує `IC` (і `CERT`). FAAC FIX, Monarch, Phantom/Hiland, DEA Mio та Stilmatic замість SEED запитують `DISC.` (дискримінатор).
+**Add Manually [Advanced]** — це пункт меню просто під `Add Manually`. Користуйтеся ним, коли потрібно ввести значення вручну, а не отримати випадковий серійний номер. Після системи та діапазону він запитує, усе в hex: `Enter SERIAL in hex`, `Enter BUTTON in hex`, `Enter COUNTER in hex`, а на протоколах, які його використовують, — `Enter SEED in hex`. Nice O-Code натомість запитує `IC` (і `CERT`). FAAC FIX, Monarch, Phantom/Hiland, DEA Mio та Stilmatic замість SEED запитують `DISC.` (дискримінатор). `AERF` із `Custom byte` запитує `ID byte`.
 
 ## Знайдіть свою систему {#find-your-system}
 
@@ -868,7 +868,7 @@ Keytis використовує новіший радіопротокол `NS`. 
 
 Будь-який пункт, якого немає в цій таблиці і для якого немає розділу вище, реєструється звичайним способом: **переведіть приймач у режим навчання його власною кнопкою, а потім натисніть `Send` на Flipper у межах часового вікна, яке дає ваш виробник.**
 
-Це охоплює більшість систем KeeLoq (Comunello, Allmatic, Motorline, Centurion, Phantom/Hiland, KEY, Jolly Motors, IronLogic, DTM Neo, Gibidi, GSN, HomeGate, Elmes, Normstahl, JCM Tech, Pujol, ET Blue, ATA PTX4, Seav, Wisniowski, Fadini, Mc Garcia, Clemsa Mutancode, Doormatic, Elvox, Verex, CAME Space, Beninca KeeLoq, Superrollo, HCS101, Pecinin, Rosh, Rossi) і всі статичні протоколи, зокрема CAME, Nice Flo, Marantec, Princeton, Holtek HT6P20B, Prastel, Roger, Telcoma EDGE, Gate TX, BETT, Nord ICE, Revers RB2, Linear, Nero та [ZKTeco](/ua/subghz/zkteco-cmp200).
+Це охоплює AERF, більшість систем KeeLoq (Comunello, Allmatic, Motorline, Centurion, Phantom/Hiland, KEY, Jolly Motors, IronLogic, DTM Neo, Gibidi, GSN, HomeGate, Elmes, Normstahl, JCM Tech, Pujol, ET Blue, ATA PTX4, Seav, Wisniowski, Fadini, Mc Garcia, Clemsa Mutancode, Doormatic, Elvox, Verex, CAME Space, Beninca KeeLoq, Superrollo, HCS101, Pecinin, Rosh, Rossi) і всі статичні протоколи, зокрема CAME, CAME TWEE / TWIN FM, Nice Flo, Marantec, Princeton, Holtek HT6P20B, Prastel, Roger, Telcoma EDGE, Gate TX, BETT, Nord ICE, Revers RB2, Linear, Nero Radio та [ZKTeco](/ua/subghz/zkteco-cmp200).
 
 ## Якщо не працює {#troubleshooting}
 

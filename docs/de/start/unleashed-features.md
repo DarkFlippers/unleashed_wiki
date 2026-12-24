@@ -33,7 +33,7 @@ nach Bereichen gruppiert und mit Links zu den jeweiligen Detailseiten.
   Nice FloR-S, FAAC SLH, KeeLoq): [Read](/de/subghz/read).
 - **Protokollnamen in Dateinamen**: mit `Radio Settings → Protocol Names = ON` bekommen gespeicherte Dateien einen
   Zeitstempel plus das Protokoll im Namen.
-- **Eigene Tastencodes** für KeeLoq, Alutech AT4N, Nice Flor S, Somfy Telis, Security+ 2.0, CAME Atomo, BelKorn, PPA und
+- **Eigene Tastencodes** für KeeLoq, AERF, Alutech AT4N, Nice Flor S, Somfy Telis, Security+ 2.0, CAME Atomo, CAME TWEE, BelKorn, PPA, Nero Radio und
   weitere. Mit den Pfeiltasten des Steuerkreuzes sendest du den Code einer anderen Taste: [Als Fernbedienung nutzen](/de/subghz/remote).
 - **Erweitertes `Add manually`**: ein Eintrag je System, Bandauswahl, erweiterter Modus mit TE, Guard Time und
   weiteren Feldern. Damit legst du Handsender für FAAC SLH, BFT Mitto, Somfy Telis, Nice Flor S, CAME Atomo, PPA und andere
@@ -52,7 +52,7 @@ nach Bereichen gruppiert und mit Links zu den jeweiligen Detailseiten.
 |---|---|---|
 | Sub-GHz Remote | Bis zu 5 `.sub`-Dateien auf die Tasten legen, mit eingebautem Konfigurator | [Remote](/de/subghz/remote) |
 | Sub-GHz Bruteforcer | Brute Force auf statische Codes, eigene Dateien, Verzögerung und Wiederholungen | [Bruteforce](/de/subghz/bruteforce) |
-| Remote Analyzer | Einen Handsender nach dem anderen dekodieren, mit eingebautem Frequenzanalysator | [Remote Analyzer](/de/subghz/remote-analyzer) |
+| Remote Analyzer | Einen Handsender nach dem anderen dekodieren, mit eingebautem Frequenzanalysator und `.sub`-Speicherung | [Remote Analyzer](/de/subghz/remote-analyzer) |
 | Nice O-Code | Den Installer-Code eines Nice O-Code-Handsenders rekonstruieren | [Nice O-Code](/de/subghz/nice-o-code) |
 | Security+ PIN | Die Tastenfeld-PIN aus einem Security+ 2.0-Signal ermitteln | [Security+ PIN](/de/subghz/secplus-pin) |
 | Seed Capturer | Fix-/Hop-Paare sammeln (FAAC SLH, Genius, Erreka, BFT Mitto), um den Seed zu rekonstruieren | [Seed Capturer](/de/subghz/seed-capturer) |

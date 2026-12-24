@@ -39,7 +39,7 @@ Aplikacija 125 kHz RFID temelji se na službenom firmveru. Povrh toga, verzija U
 - [Zapisivanje na prazne medije](/hr/rfid/write) — koji prazni čipovi rade (T5577, EM4305, Hitag Micro, 8268), postavka Write Chips, zapisivanje s lozinkom, poruke o pogreškama.
 - [Ručno dodavanje](/hr/rfid/add-manually) — svi protokoli u Add Manually i formati unosa FC/ID.
 - [Podržani protokoli](/hr/rfid/protocols) — potpuna tablica protokola: modulacija, veličina podataka, dekodirana polja, podrška za zapisivanje.
-- [Životinjski mikročipovi](/hr/rfid/animal-microchips) — FDX-B / FDX-A čipovi za kućne ljubimce.
+- [Životinjski mikročipovi](/hr/rfid/animal-microchips) — FDX-B / FDX-A / AVID čipovi za kućne ljubimce.
 - [T5577 i Hitag Micro (autor @gromovyna)](/hr/rfid/t5577-hitag) — pozadina za H5.5 / 8265 / 8210, korisničko sučelje za zapisivanje, brisanje T5577.
 - [Aplikacija T5577](/hr/rfid/t5577-app) — čitanje na razini blokova, uređivanje, vraćanje, testiranje, brisanje, uklanjanje lozinke, prisluškivanje lozinke.
 - [RAW snimanje](/hr/rfid/raw) — snimanje sirovog ASK/PSK signala za istraživanje protokola.

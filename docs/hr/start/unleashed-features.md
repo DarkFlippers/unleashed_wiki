@@ -23,7 +23,7 @@ Unleashed se temelji na službenom firmveru (OFW) i ostaje **potpuno kompatibila
 - **Poboljšanja alata Frequency Analyzer**: osnovna funkcionalnost odgovara službenom firmveru, a Unleashed dodatno omogućuje da <kbd>OK</kbd> pošalje otkrivenu frekvenciju u Read te da dugo držanje <kbd>OK</kbd> odmah prijeđe na Read: [Frequency Analyzer](/hr/subghz/frequency-analyzer).
 - **Poboljšanja značajke Read**: prikazuje kada je svaki signal primljen. Držite <kbd>→</kbd> na popisu za brisanje signala. Višesustavni protokoli prikazuju dekodirani naziv sustava (CAME, Nice FloR-S, FAAC SLH, KeeLoq): [Read](/hr/subghz/read).
 - **Nazivi protokola u nazivima datoteka**: `Radio Settings → Protocol Names = ON` imenuje spremljene datoteke vremenskom oznakom i nazivom protokola.
-- **Prilagođeni gumbi** za KeeLoq, Alutech AT4N, Nice Flor S, Somfy Telis, Security+ 2.0, CAME Atomo, BelKorn, PPA i druge. Koristite tipke smjera na D-padu za slanje drugog koda gumba: [Korištenje kao daljinski upravljač](/hr/subghz/remote).
+- **Prilagođeni gumbi** za KeeLoq, AERF, Alutech AT4N, Nice Flor S, Somfy Telis, Security+ 2.0, CAME Atomo, CAME TWEE, BelKorn, PPA, Nero Radio i druge. Koristite tipke smjera na D-padu za slanje drugog koda gumba: [Korištenje kao daljinski upravljač](/hr/subghz/remote).
 - **Prošireni `Add manually`**: jedan unos po sustavu, odabir pojasa, napredni način s TE, zaštitnim vremenom (guard time) i drugim poljima. Izradite daljinske upravljače FAAC SLH, BFT Mitto, Somfy Telis, Nice Flor S, CAME Atomo, PPA i druge te ih uparite s prijamnikom: [Add manually](/hr/subghz/add-manually), [Programiranje novog daljinskog upravljača](/hr/subghz/remote-prog).
 - **Ručni unos frekvencije i Signal Settings**: kad je Debug uključen, `Read → Config → Manual Freq` izravno unosi bilo koju frekvenciju koja nije na popisu, a [Signal Settings](/hr/subghz/signal-settings) uređuje način brojača, brojač, gumb, frekvenciju i modulaciju spremljenog signala.
 - **Read RAW → More → Edit** otvara RAW datoteku izravno u alatu Sub-GHz RAW Edit: [RAW uređivač](/hr/subghz/raw-editor).
@@ -35,7 +35,7 @@ Unleashed se temelji na službenom firmveru (OFW) i ostaje **potpuno kompatibila
 |---|---|---|
 | Sub-GHz Remote | Povežite do 5 `.sub` datoteka na tipke, uz ugrađeni konfigurator | [Remote](/hr/subghz/remote) |
 | Sub-GHz Bruteforcer | Grubo pogađanje statičkog koda, prilagođene datoteke, odgoda i ponavljanja | [Bruteforce](/hr/subghz/bruteforce) |
-| Remote Analyzer | Dekodira jedan po jedan daljinski upravljač, s ugrađenim analizatorom frekvencije | [Remote Analyzer](/hr/subghz/remote-analyzer) |
+| Remote Analyzer | Dekodira jedan po jedan daljinski upravljač, s ugrađenim analizatorom frekvencije i spremanjem `.sub` datoteka | [Remote Analyzer](/hr/subghz/remote-analyzer) |
 | Nice O-Code | Otkriva instalaterski kôd daljinskog upravljača Nice O-Code | [Nice O-Code](/hr/subghz/nice-o-code) |
 | Security+ PIN | Pronalazi PIN tipkovnice signala Security+ 2.0 | [Security+ PIN](/hr/subghz/secplus-pin) |
 | Seed Capturer | Prikuplja parove Fix + Hop (FAAC SLH, Genius, Erreka, BFT Mitto) za oporavak Seeda | [Seed Capturer](/hr/subghz/seed-capturer) |

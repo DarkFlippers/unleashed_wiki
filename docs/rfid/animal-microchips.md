@@ -4,15 +4,16 @@ order: 50
 original: [https://docs.flipper.net/zero/rfid/animal-microchips, https://github.com/DarkFlippers/unleashed-firmware/tree/dev/applications/main/lfrfid, https://github.com/DarkFlippers/unleashed-firmware/tree/dev/lib/lfrfid/protocols]
 sources: [unleashed-src, flipper-docs]
 ---
-# Animal microchips (FDX-B, FDX-A)
+# Animal microchips (FDX-B, FDX-A, AVID)
 
 Pet microchips are rice-grain-sized RFID transponders implanted under the skin. When a reader powers them they send an
-ID that can be looked up in pet recovery databases. Flipper Zero reads the two common LF types:
+ID that can be looked up in pet recovery databases. Flipper Zero reads the three common LF types:
 
 | Type | Name in Flipper | Description |
 |---|---|---|
 | **FDX-B** | `FDX-B` (ISO) | ISO 11784/11785, 15-digit ID; the most common type; some chips also report body temperature |
 | **FDX-A** | `FDX-A` (FECAVA) | Older 10-digit, non-ISO chips |
+| **AVID** | `AVID` | AVID encrypted 9-digit chips (125 kHz FSK); renders as `AVID*ddd*ddd*ddd` |
 
 Most animal chips work at **134.2 kHz**, while the Flipper antenna is tuned to 125 kHz, so the reading distance is
 short — around **1 cm**. Microchips in the 110–140 kHz range can be read, but closer.
@@ -51,6 +52,8 @@ The official docs tell you to use *Read ASK*. Unleashed generates a real **134.2
 
 FDX-A shows a 10-hex-digit `ID` and `Parity`.
 
+AVID shows the 9-digit ID formatted as `AVID*ddd*ddd*ddd` (125 kHz — read with regular `Read` or `Extra Actions → Read ASK (Regular)`).
+
 ::: warning
 Chip temperature is not a replacement for a proper thermometer.
 :::
@@ -72,8 +75,8 @@ Or ask your local vet / pet registry.
 - The animal may have a 13.56 MHz chip — try [NFC](/nfc/read).
 - Unsupported chip — ask a vet to scan it.
 
-FDX-B keys can also be [emulated or written](/rfid/write) (T5577 and EM4305 blanks, which exist as glass tags too),
-e.g. to test a pet door.
+FDX-B keys can also be [emulated or written](/rfid/write) (T5577 and EM4305 blanks, which exist as glass tags too;
+FDX-A and AVID write to T5577), e.g. to test a pet door.
 
 ## Related
 

@@ -47,7 +47,7 @@ sources: [unleashed-src, flipper-docs, unleashed-readme, gromovyna]
   Chips, запись с паролем, сообщения об ошибках.
 - [Добавление вручную](/ru/rfid/add-manually) — все протоколы Add Manually и форматы ввода FC/ID.
 - [Поддерживаемые протоколы](/ru/rfid/protocols) — таблица: модуляция, размер данных, поля, поддержка записи.
-- [Чипы животных](/ru/rfid/animal-microchips) — FDX-B / FDX-A.
+- [Чипы животных](/ru/rfid/animal-microchips) — FDX-B / FDX-A / AVID.
 - [T5577 и Hitag Micro (от @gromovyna)](/ru/rfid/t5577-hitag) — история H5.5 / 8265 / 8210, UX записи, очистка T5577.
 - [Приложение T5577](/ru/rfid/t5577-app) — работа с блоками, тест, очистка, снятие и перехват пароля.
 - [RAW-запись](/ru/rfid/raw) — запись «сырого» ASK/PSK-сигнала для исследований.

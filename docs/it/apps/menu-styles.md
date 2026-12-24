@@ -32,6 +32,7 @@ predefinito.
 | Grid | icone disposte a griglia | di @apfxtech |
 | Macintosh | desktop classico di Mac OS | portato da @apfxtech, basato su Ardutosh di @jhhoward |
 | PS4 | stile PlayStation 4 | portato da Momentum, di Willy-JL |
+| Snowfall | tema festivo con neve che cade, ghirlanda scintillante, albero, regali e icone delle app | di @ANTONiO-eagle |
 | Vertical | elenco verticale | portato da Momentum, di Willy-JL |
 | Wii | griglia dei canali Nintendo Wii | portato da Momentum, di Willy-JL |
 

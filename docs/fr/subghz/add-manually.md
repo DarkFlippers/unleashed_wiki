@@ -18,7 +18,7 @@ la générer.
 ::: tip Unleashed
 Le firmware d'origine ne propose qu'une poignée de protocoles statiques dans Add Manually. Unleashed liste **plus de
 100 systèmes**, y compris des systèmes à code tournant (constructeurs KeeLoq, FAAC SLH, BFT Mitto, Nice FloR-S /
-O-Code, CAME Atomo, Somfy, Security+ 2.0, …), vous laisse choisir pour chacun n'importe laquelle des 15 bandes
+O-Code, CAME Atomo, Somfy, Security+ 2.0, …), vous laisse choisir pour chacun n'importe laquelle des 17 bandes
 fréquence/modulation, et ajoute l'entrée **[Advanced]**.
 :::
 
@@ -40,7 +40,7 @@ Pourquoi ne pas simplement cloner une télécommande à code tournant ? Voir
 2. Faites défiler la liste et choisissez le système, par exemple `BFT Mitto` ou `KL: DoorHan`. Les entrées commençant
    par `KL:` sont des constructeurs KeeLoq.
 
-   ![Add Manually : liste alphabétique des systèmes avec KL: Allmatic sélectionné](/screens/subghz/add_manually.png)
+   ![Add Manually : liste alphabétique des systèmes avec AERF sélectionné](/screens/subghz/add_manually.png)
 
 3. Un **sélecteur de bande** s'ouvre, avec le nom du système en en-tête. Les bandes sont étiquetées
    `fréquence modulation`, par exemple `433.92 AM650`. La bande par défaut du système vient en premier, puis les
@@ -66,13 +66,13 @@ Les guides plus anciens (y compris les anciennes versions de `SubGHzRemoteProg.m
 bande (`433.92 AM650`).
 :::
 
-### Les 15 bandes
+### Les 17 bandes
 
 Toutes sont proposées pour chaque système :
 
-`433.92 AM650`, `433.92 FM12K`, `433.42 AM650`, `434.42 FM476`, `434.42 FM12K`, `868.35 AM650`, `868.00 AM650`,
-`868.46 AM650`, `868.80 FM476`, `868.80 FM12K`, `300.00 AM650`, `310.00 AM650`, `315.00 AM650`, `390.00 AM650`,
-`430.50 AM650`.
+`433.92 AM650`, `433.92 FM238`, `433.92 FM12K`, `433.42 AM650`, `434.42 AM650`, `434.42 FM476`, `434.42 FM12K`,
+`868.35 AM650`, `868.00 AM650`, `868.46 AM650`, `868.80 FM476`, `868.80 FM12K`, `300.00 AM650`, `310.00 AM650`,
+`315.00 AM650`, `390.00 AM650`, `430.50 AM650`.
 
 ## Add Manually [Advanced]
 
@@ -82,6 +82,8 @@ Les écrans proposés dépendent de la famille de protocole :
 | Famille | Écrans (dans l'ordre) |
 |---|---|
 | Protocoles statiques (Princeton, CAME, Nice Flo, …) | `Enter KEY in hex` ; les protocoles qui stockent un timing demandent aussi `Enter TE in us` (et `Enter GT in TE`) |
+| `Nero Radio` | `SERIAL` → `BUTTON` |
+| `AERF` | `SERIAL` → `BUTTON` → `COUNTER` (et `ID byte` lorsque `Custom byte` est choisi — `Custom byte` demande aussi `ID byte` dans Add Manually simple) |
 | KeeLoq (entrées `KL:`, AN-Motors AT4) | `SERIAL` → `BUTTON` → `COUNTER` |
 | KeeLoq avec seed (BFT Mitto, Erreka) | `SERIAL` → `BUTTON` → `COUNTER` → `SEED` |
 | `KL: FAAC FIX`, `KL: Monarch`, `KL:Phantom(Hiland)`, `KL: DEA Mio`, `KL: Stilmatic` | `SERIAL` → `BUTTON` → `COUNTER` → `DISC.` (discriminateur du hop, stocké dans le champ `Seed`) |
@@ -109,6 +111,7 @@ Ordre et étiquettes exactement comme dans le menu du firmware. « Par défaut �
 
 | Entrée du menu | Par défaut | Aussi | Type |
 |---|---|---|---|
+| `AERF` | 433.92 AM650 | | Dynamique (KeeLoq HCS362 ; choix : Otros, Otros2, Collbaix, Hy-dom, Medva, Motorgate, Sabutom, Temp, VDS ou Custom byte) |
 | `KL: Allmatic` | 433.92 AM650 | 868.35 AM650 | KeeLoq (clé Beninca) |
 | `Alutech AT4L` | 433.92 AM650 | | Dynamique (Alutech AT-4N, préfixe `0x1Dxxxxxx`) |
 | `Alutech AT4N` | 433.92 AM650 | | Dynamique (Alutech AT-4N) |
@@ -124,7 +127,8 @@ Ordre et étiquettes exactement comme dans le menu du firmware. « Par défaut �
 | `CAME 24bit` | 433.92 AM650 | 868.35 AM650 | Statique |
 | `CAME Atomo` | 433.92 AM650 | 868.35 AM650 | Dynamique |
 | `KL: CAME Space` | 433.92 AM650 | | KeeLoq |
-| `CAME TWEE` | 433.92 AM650 | | Statique (pseudo-dynamique) |
+| `CAME TWEE` | 433.92 AM650 | 433.92 FM238 | Statique (pseudo-dynamique) |
+| `CAME TWIN FM` | **433.92 FM238** | 433.92 AM650 | Statique (pseudo-dynamique) |
 | `KL: Cardin S449` | **433.92 FM12K** | | KeeLoq |
 | `KL: Centurion` | 433.92 AM650 | | KeeLoq |
 | `KL: Clm.Mutancode` | 433.92 AM650 | | KeeLoq (Clemsa Mutancode) |
@@ -169,6 +173,7 @@ Ordre et étiquettes exactement comme dans le menu du firmware. « Par défaut �
 | `KL: Mhouse` | 433.92 AM650 | | KeeLoq |
 | `KL: Monarch` | 433.92 AM650 | | KeeLoq + discriminateur |
 | `KL: Motorline` | 433.92 AM650 | | KeeLoq |
+| `Nero Radio` | **434.42 AM650** | | Statique (56 bits) |
 | `Nice Flo 12bit` | 433.92 AM650 | | Statique |
 | `Nice Flo 24bit` | 433.92 AM650 | | Statique |
 | `Nice FloR-S` | 433.92 AM650 | | Dynamique |
@@ -205,6 +210,9 @@ Ordre et étiquettes exactement comme dans le menu du firmware. « Par défaut �
 | `KL: Verex` | 433.92 AM650 | | KeeLoq |
 | `KL: Wisniowski` | 433.92 AM650 | | KeeLoq |
 | `ZKTeco` | **430.50 AM650** | | Statique (Princeton, voir [ZKTeco CMP200](/fr/subghz/zkteco-cmp200)) |
+
+Pour `AERF`, choisir cette entrée ouvre d'abord un menu de constructeur / d'octet installateur (`Otros`, `Otros2`,
+`Collbaix`, `Hy-dom`, `Medva`, `Motorgate`, `Sabutom`, `Temp`, `VDS` ou `Custom byte`) avant le sélecteur de bande.
 
 Pour `KL: Sommer`, les bandes FM476 génèrent la télécommande avec l'autre variante de modulation de Sommer : une
 seule ligne de menu couvre donc les deux sortes de télécommandes Sommer.

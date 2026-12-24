@@ -382,6 +382,7 @@ Key types and data length (hex bytes):
 | Idteck | 8 | HIDExt | 12 | Radio Key | 6 |
 | Indala26 | 4 | Pyramid | 4 | GProxII | 12 |
 | Viking | 4 | Jablotron | 5 | Noralsy | 12 |
+| Indala224 | 28 | PyramidExt | 13 | AVID | 8 |
 
 ### storage
 
@@ -402,8 +403,8 @@ Paths start with `/int` (internal flash) or `/ext` (SD card).
 | `storage rename <old> <new>` | Rename / move |
 | `storage mkdir <path>` | Create a directory |
 | `storage md5 <file>` | MD5 hash |
-| `storage stat <path>` | File or directory info |
-| `storage timestamp <file>` | Last modification time |
+| `storage stat <path>` | File or directory info (size and modification time) |
+| `storage timestamp <path>` | Storage-wide last change timestamp (not per-file) |
 | `storage extract <archive.tar> <dir>` | Extract a `.tar` archive |
 
 ### subghz

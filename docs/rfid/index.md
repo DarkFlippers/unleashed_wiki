@@ -46,7 +46,7 @@ The 125 kHz RFID app is the official firmware's. On top of it, the Unleashed bui
   writing with a password, error messages.
 - [Adding manually](/rfid/add-manually) — every protocol of Add Manually and the FC/ID input formats.
 - [Supported protocols](/rfid/protocols) — full protocol table: modulation, data size, decoded fields, write support.
-- [Animal microchips](/rfid/animal-microchips) — FDX-B / FDX-A pet chips.
+- [Animal microchips](/rfid/animal-microchips) — FDX-B / FDX-A / AVID pet chips.
 - [T5577 and Hitag Micro (by @gromovyna)](/rfid/t5577-hitag) — the H5.5 / 8265 / 8210 story, write UX, T5577 wipe.
 - [T5577 app](/rfid/t5577-app) — block-level read, edit, restore, test, wipe, clear password, sniff password.
 - [RAW recording](/rfid/raw) — record raw ASK/PSK signal for protocol research.

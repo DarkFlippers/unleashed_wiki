@@ -26,9 +26,11 @@ Tablica je sastavljena iz mape `lib/lfrfid/protocols/` firmvera Unleashed. Svi p
 | AWID | AWID | ASK | 9 | Format, FC, Card | ✓ | — | — | — |
 | FDX-A | FECAVA | ASK | 5 | ID, Parity | ✓ | — | — | — |
 | FDX-B | ISO | ASK | 11 | ID, country, temperature, animal flag… | ✓ | ✓ | — | — |
+| AVID | AVID | ASK | 8 | `AVID*ddd*ddd*ddd` | ✓ | — | — | — |
 | HIDProx | Generički | ASK | 6 | duljina u bitovima; podudarajući HID formati | ✓ | — | — | — |
 | HIDExt | Generički | ASK | 12 | — | ✓ | — | — | — |
 | Pyramid | Farpointe | ASK | 4 | Format, FC, Card | ✓ | — | — | — |
+| PyramidExt | Farpointe | ASK | 13 | Data (sirovih 13 bajtova) | ✓ | — | — | — |
 | Viking | Viking | ASK | 4 | ID | ✓ | ✓ | — | — |
 | Jablotron | Jablotron | ASK | 5 | Card | ✓ | ✓ | — | — |
 | Paradox | Paradox | ASK | 6 | FC, Card, CRC provjera | ✓ | — | — | — |
@@ -51,6 +53,8 @@ U usporedbi s popisom u službenoj dokumentaciji, ovaj firmver dodaje **Indala22
 - **EM4100 / EM-Marin** — najčešći tip privjeska u ZND-u („ЕМ-Марин”). 40-bitni ID; FC je 3. bajt, broj kartice posljednja dva. DEZ 8 / DEZ 10 su dekadski oblici otisnuti na privjescima.
 - **Casi-Rusco C10106** — nije zaseban protokol; to je EM4100 okvir (obično RF/32). Kada podaci odgovaraju, zaslon s informacijama dodaje redak `or C10106: credential card`, a Add Manually nudi ga kao ulazni format.
 - **HIDProx** — generički HID Prox spremnik od 26–37 bitova. Flipper isprobava poznate rasporede (H10304, H10302, S10401, H10306, Corp1000-35) i ispisuje FC/card za svako podudaranje.
+- **AVID** — šifrirani AVID mikročipovi za kućne ljubimce (125 kHz FSK, čitaju se u ASK prolazu; prikazuju se kao `AVID*ddd*ddd*ddd`).
+- **PyramidExt** — pohranjuje 13 bajtova podataka kartica Farpointe Pyramid koje nisu 26-bitne (26-bitne kartice i dalje se dekodiraju kao `Pyramid`).
 - **Paradox** — zaslon s informacijama prikazuje CRC te *CRC Mismatch, Invalid Card!* ako se ne podudara.
 - **Zastarjeli naziv za Indala26** — vrlo stare datoteke s `Key type: I40134` pretvaraju se u Indala26 pri učitavanju.
 

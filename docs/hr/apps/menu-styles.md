@@ -31,6 +31,7 @@ Svaki izgled je mali dodatak koji dolazi uz firmver; tvornički firmver ima samo
 | Grid | ikone u mreži | autor @apfxtech |
 | Macintosh | klasična radna površina Mac OS-a | portao @apfxtech, temeljeno na Ardutoshu autora @jhhoward |
 | PS4 | stil PlayStation 4 | portano iz Momentuma, autor Willy-JL |
+| Snowfall | blagdanska tema s padajućim snijegom, treperavom girlandom, drvcem, darovima i ikonama aplikacija | autor @ANTONiO-eagle |
 | Vertical | okomiti popis | portano iz Momentuma, autor Willy-JL |
 | Wii | mreža kanala Nintendo Wii | portano iz Momentuma, autor Willy-JL |
 

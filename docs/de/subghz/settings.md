@@ -24,7 +24,7 @@ In der Stock-Firmware schaltet dieses Menü nur zwischen internem und externem M
 |---|---|---|
 | `Module` | `Internal`, `External` | Funkmodul für Empfang und Senden. `External` wird nur angeboten, wenn am GPIO ein externes CC1101 erkannt wird; antwortet es nicht, fällt der Flipper auf `Internal` zurück |
 | `TX Power` | `Preset`, `10dBm +`, `7dBm`, `5dBm`, `0dBm`, `-10dBm`, `-15dBm`, `-20dBm`, `-30dBm` | Sendeleistung. `Preset` = was das Modulations-Preset vorgibt (Standard). Niedrigere Werte sind praktisch für Tests auf kurze Distanz |
-| `Protocol Names` | `OFF` / `ON` | Mit `ON` enthalten automatisch erzeugte Dateinamen den Protokollnamen + Zeitstempel statt nur einen Zeitstempel bzw. Zufallsnamen |
+| `Protocol Names` | `ON` / `OFF` | Mit `ON` (Standard) enthalten automatisch erzeugte Dateinamen den Protokollnamen + Zeitstempel statt nur einen Zeitstempel bzw. Zufallsnamen |
 | `Counter Incr.` | `+1`, `+2`, `+3` (normal) | Um wie viel der rollierende Zähler bei dynamischen Protokollen pro Sendung erhöht wird. Standard `+1` |
 
 Zusätzliche Punkte im **Debug-Modus** (`Settings → System → Debug → ON`):

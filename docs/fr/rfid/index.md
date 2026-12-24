@@ -50,7 +50,7 @@ L’application 125 kHz RFID vient du firmware officiel. En plus, la version Unl
 - [Ajout manuel](/fr/rfid/add-manually) — tous les protocoles d’Add Manually et les formats de saisie FC/ID.
 - [Protocoles pris en charge](/fr/rfid/protocols) — tableau complet : modulation, taille des données, champs décodés,
   prise en charge de l’écriture.
-- [Puces d’identification animale](/fr/rfid/animal-microchips) — puces FDX-B / FDX-A pour animaux.
+- [Puces d’identification animale](/fr/rfid/animal-microchips) — puces FDX-B / FDX-A / AVID pour animaux.
 - [T5577 et Hitag Micro (par @gromovyna)](/fr/rfid/t5577-hitag) — l’histoire des H5.5 / 8265 / 8210, l’ergonomie de
   l’écriture, l’effacement du T5577.
 - [Application T5577](/fr/rfid/t5577-app) — lecture, édition, restauration, test, effacement bloc par bloc,

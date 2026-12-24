@@ -6,13 +6,13 @@ sources: [unleashed-src, unleashed-readme]
 ---
 # Remote Analyzer
 
-**Remote Analyzer** (von @xMasterX) dekodiert immer eine Fernbedienung auf dem internen CC1101 und zeigt jedes Feld, das er ermitteln kann. Anders als `Sub-GHz → Read` führt er **keine Historie** — nur das letzte Signal steht auf dem Bildschirm — und er **speichert nie** eine `.sub`-Datei. Er ist ein Werkzeug für die Frage „was ist das für eine Fernbedienung?".
+**Remote Analyzer** (von @xMasterX) dekodiert immer eine Fernbedienung auf dem internen CC1101 und zeigt jedes Feld, das er ermitteln kann. Anders als `Sub-GHz → Read` führt er **keine Historie** — nur das letzte Signal steht auf dem Bildschirm — allerdings lässt sich jedes Signal eines Sub-GHz-Protokolls der Firmware als `.sub`-Datei speichern. Er ist ein Werkzeug für die Frage „was ist das für eine Fernbedienung?".
 
 ::: tip Unleashed
 Remote Analyzer ist eine eingebaute Unleashed-Systemapp. Zusätzlich zu allen Protokollen, die die Sub-GHz-App kennt, hat er eigene, nur dekodierbare Protokolle: **Crypt**, **Crypt Lite**, **Hormann BiSecur**, **KCE6xxx**, **Life Fido**, **Nero Intro II** und **PC4**.
 :::
 
-**Wann du ihn brauchst:** du willst eine unbekannte Fernbedienung schnell identifizieren, sehen, ob sie einen festen oder rollierenden Code nutzt, oder eine Fernbedienung prüfen, die die Haupt-App nicht dekodieren kann. Zum Mitschneiden und Wiederabspielen nimm [Read](/de/subghz/read) oder [Read RAW](/de/subghz/read-raw).
+**Wann du ihn brauchst:** du willst eine unbekannte Fernbedienung schnell identifizieren, sehen, ob sie einen festen oder rollierenden Code nutzt, einen einzelnen dekodierten Schlüssel speichern oder eine Fernbedienung prüfen, die die Haupt-App nicht dekodieren kann. Für eine Empfangshistorie, zum Wiederabspielen oder für RAW-Aufnahmen nimm [Read](/de/subghz/read) oder [Read RAW](/de/subghz/read-raw).
 
 ## Hauptmenü
 
@@ -33,7 +33,9 @@ Remote Analyzer ist eine eingebaute Unleashed-Systemapp. Zusätzlich zu allen Pr
    - die Zeile unter dem Protokollnamen und der Bitzahl sagt, ob die Sub-GHz-App dieses Protokoll ebenfalls kennt oder ob es **nur im Analyzer** verfügbar ist;
    - `xN` oben rechts zählt, wie oft dieser Code empfangen wurde;
    - der Balken unter der Zeile ist die Signalstärke.
-5. <kbd>↑</kbd> / <kbd>↓</kbd> scrollen ein Ergebnis, das nicht ganz passt, <kbd>→</kbd> (`Reset`) löscht es.
+5. <kbd>↑</kbd> / <kbd>↓</kbd> scrollen ein Ergebnis, das nicht ganz passt, <kbd>OK</kbd> (`Save`) speichert den dekodierten Schlüssel als `.sub`-Datei, und <kbd>→</kbd> (`Reset`) löscht es.
+
+**Einen Schlüssel speichern:** gehört das Signal zu einem Sub-GHz-Protokoll der Firmware, das Speichern unterstützt (kein reines Analyzer-Protokoll und kein Nice-O-Code-Frame ohne Installationscode), erscheint unten die Schaltfläche **Save**. Drücke <kbd>OK</kbd>, bestätige oder bearbeite den automatisch erzeugten Namen (`<protocol>_<date>_<time>`), und die Datei wird im exakt gleichen Format wie bei `Sub-GHz → Read` unter `/ext/subghz/remote_analyzer/<name>.sub` gespeichert.
 
 **Die LED:** violett — hört zu; gelb — es liegt etwas auf dem Äther, das nichts dekodiert hat; grün — ein Code ist durchgekommen.
 
@@ -71,8 +73,8 @@ Halte die Taste der Fernbedienung nah am Flipper gedrückt, dann **halte** <kbd>
 
 - **Immer `Waiting for a signal`** — falsche Frequenz; nimm den Frequency Analyzer oder aktiviere Hopping.
 - **Gelbe LED, aber keine Dekodierung** — aktiviere `Mod. sweep` und halte die Taste, oder nimm es mit [Read RAW](/de/subghz/read-raw) auf und probiere `Decode RAW File`.
-- **Nur im Analyzer verfügbares Protokoll** — die Haupt-App Sub-GHz kann es nicht speichern oder senden; Remote Analyzer identifiziert es nur.
-- **Du willst das Signal speichern** — nimm [Read](/de/subghz/read); diese App schreibt keine Dateien.
+- **Nur im Analyzer verfügbares Protokoll** — die Haupt-App Sub-GHz kann es nicht speichern oder senden; Remote Analyzer identifiziert es nur (die Schaltfläche `Save` wird nicht angezeigt).
+- **Wo gespeicherte Schlüssel landen** — mit <kbd>OK</kbd> (`Save`) gespeicherte Signale liegen in `/ext/subghz/remote_analyzer/` und lassen sich über `Sub-GHz → Saved` öffnen.
 
 ## Verwandte Seiten
 

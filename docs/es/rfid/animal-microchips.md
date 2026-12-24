@@ -4,16 +4,17 @@ order: 50
 original: [https://docs.flipper.net/zero/rfid/animal-microchips, https://github.com/DarkFlippers/unleashed-firmware/tree/dev/applications/main/lfrfid, https://github.com/DarkFlippers/unleashed-firmware/tree/dev/lib/lfrfid/protocols]
 sources: [unleashed-src, flipper-docs]
 ---
-# Microchips de animales (FDX-B, FDX-A)
+# Microchips de animales (FDX-B, FDX-A, AVID)
 
 Los microchips de mascotas son transpondedores RFID del tamaño de un grano de arroz implantados bajo la piel. Cuando un
 lector los alimenta, envían un ID que se puede consultar en las bases de datos de recuperación de mascotas. Flipper
-Zero lee los dos tipos LF más habituales:
+Zero lee los tres tipos LF más habituales:
 
 | Tipo | Nombre en el Flipper | Descripción |
 |---|---|---|
 | **FDX-B** | `FDX-B` (ISO) | ISO 11784/11785, ID de 15 dígitos; el tipo más habitual; algunos chips informan también de la temperatura corporal |
 | **FDX-A** | `FDX-A` (FECAVA) | Chips antiguos de 10 dígitos, no ISO |
+| **AVID** | `AVID` | Chips AVID cifrados de 9 dígitos (125 kHz FSK); se muestran como `AVID*ddd*ddd*ddd` |
 
 La mayoría de los chips de animales funcionan a **134,2 kHz**, mientras que la antena del Flipper está sintonizada a
 125 kHz, por lo que la distancia de lectura es corta: alrededor de **1 cm**. Los microchips en el rango de
@@ -53,6 +54,8 @@ La documentación oficial te indica usar *Read ASK*. Unleashed genera un campo r
 
 FDX-A muestra un `ID` de 10 dígitos hexadecimales y `Parity`.
 
+AVID muestra el ID de 9 dígitos con formato `AVID*ddd*ddd*ddd` (125 kHz — leer con `Read` normal o `Extra Actions → Read ASK (Regular)`).
+
 ::: warning
 La temperatura del chip no sustituye a un termómetro adecuado.
 :::
@@ -75,7 +78,7 @@ O pregunta a tu veterinario o al registro de mascotas local.
 - Chip no compatible — pide a un veterinario que lo escanee.
 
 Las llaves FDX-B también se pueden [emular o escribir](/es/rfid/write) (chips vírgenes T5577 y EM4305, que existen
-también como tags de cristal), por ejemplo para probar una puerta para mascotas.
+también como tags de cristal; FDX-A y AVID se escriben en T5577), por ejemplo para probar una puerta para mascotas.
 
 ## Páginas relacionadas
 

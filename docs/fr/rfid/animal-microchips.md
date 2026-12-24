@@ -4,16 +4,17 @@ order: 50
 original: [https://docs.flipper.net/zero/rfid/animal-microchips, https://github.com/DarkFlippers/unleashed-firmware/tree/dev/applications/main/lfrfid, https://github.com/DarkFlippers/unleashed-firmware/tree/dev/lib/lfrfid/protocols]
 sources: [unleashed-src, flipper-docs]
 ---
-# Puces d’identification animale (FDX-B, FDX-A)
+# Puces d’identification animale (FDX-B, FDX-A, AVID)
 
 Les puces pour animaux de compagnie sont des transpondeurs RFID de la taille d’un grain de riz, implantés sous la peau.
 Alimentés par un lecteur, ils émettent un ID que l’on peut rechercher dans les bases de données d’identification. Le
-Flipper Zero lit les deux types LF courants :
+Flipper Zero lit les trois types LF courants :
 
 | Type | Nom dans le Flipper | Description |
 |---|---|---|
 | **FDX-B** | `FDX-B` (ISO) | ISO 11784/11785, ID à 15 chiffres ; le type le plus répandu ; certaines puces indiquent aussi la température corporelle |
 | **FDX-A** | `FDX-A` (FECAVA) | Puces plus anciennes à 10 chiffres, non ISO |
+| **AVID** | `AVID` | Puces AVID chiffrées à 9 chiffres (125 kHz FSK) ; affichées sous la forme `AVID*ddd*ddd*ddd` |
 
 La plupart des puces animales fonctionnent à **134,2 kHz**, alors que l’antenne du Flipper est accordée sur 125 kHz : la
 distance de lecture est donc courte — environ **1 cm**. Les puces de la plage 110–140 kHz peuvent être lues, mais de
@@ -54,6 +55,8 @@ puces :
 
 Le FDX-A affiche un `ID` de 10 chiffres hexadécimaux et un champ `Parity`.
 
+AVID affiche l’ID à 9 chiffres au format `AVID*ddd*ddd*ddd` (125 kHz — lecture via `Read` normal ou `Extra Actions → Read ASK (Regular)`).
+
 ::: warning
 La température mesurée par la puce ne remplace pas un vrai thermomètre.
 :::
@@ -76,7 +79,7 @@ Ou adressez-vous à votre vétérinaire / au fichier national d’identification
 - Puce non prise en charge — demandez à un vétérinaire de la lire.
 
 Les clés FDX-B peuvent également être [émulées ou écrites](/fr/rfid/write) (supports T5577 et EM4305, qui existent
-aussi en version tag de verre), par exemple pour tester une chatière électronique.
+aussi en version tag de verre ; FDX-A et AVID s’écrivent sur T5577), par exemple pour tester une chatière électronique.
 
 ## Voir aussi
 

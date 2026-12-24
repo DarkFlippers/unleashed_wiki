@@ -35,8 +35,9 @@ con i link alle pagine della wiki che trattano ogni funzione in dettaglio.
   FAAC SLH, KeeLoq): [Read](/it/subghz/read).
 - **Nomi dei protocolli nei nomi dei file**: con `Radio Settings → Protocol Names = ON` i file salvati prendono il
   nome da un timestamp più il protocollo.
-- **Pulsanti personalizzati** per KeeLoq, Alutech AT4N, Nice Flor S, Somfy Telis, Security+ 2.0, CAME Atomo, BelKorn, PPA
-  e altri. Usa i tasti freccia del pad direzionale per inviare il codice di un altro pulsante:
+- **Pulsanti personalizzati** per KeeLoq, AERF, Alutech AT4N, Nice Flor S, Somfy Telis, Security+ 2.0, CAME Atomo,
+  CAME TWEE, BelKorn, PPA, Nero Radio e altri. Usa i tasti freccia del pad direzionale per inviare il codice di un altro
+  pulsante:
   [Usare il Flipper come telecomando](/it/subghz/remote).
 - **`Add manually` esteso**: una voce per ogni sistema, selettore di banda, modalità avanzata con TE, guard time e
   altri campi. Crea telecomandi FAAC SLH, BFT Mitto, Somfy Telis, Nice Flor S, CAME Atomo, PPA e altri e accoppiali con un
@@ -57,7 +58,7 @@ con i link alle pagine della wiki che trattano ogni funzione in dettaglio.
 |---|---|---|
 | Sub-GHz Remote | Associa fino a 5 file `.sub` ai pulsanti, con configuratore integrato | [Telecomando](/it/subghz/remote) |
 | Sub-GHz Bruteforcer | Brute force su codici statici, file personalizzati, ritardo e ripetizioni | [Bruteforce](/it/subghz/bruteforce) |
-| Remote Analyzer | Decodifica un telecomando alla volta, con analizzatore di frequenze integrato | [Remote Analyzer](/it/subghz/remote-analyzer) |
+| Remote Analyzer | Decodifica un telecomando alla volta, con analizzatore di frequenze integrato e salvataggio in `.sub` | [Remote Analyzer](/it/subghz/remote-analyzer) |
 | Nice O-Code | Recupera il codice installatore di un telecomando Nice O-Code | [Nice O-Code](/it/subghz/nice-o-code) |
 | Security+ PIN | Trova il PIN della tastiera a partire da un segnale Security+ 2.0 | [Security+ PIN](/it/subghz/secplus-pin) |
 | Seed Capturer | Raccoglie coppie Fix + Hop (FAAC SLH, Genius, Erreka, BFT Mitto) per recuperare il seed | [Seed Capturer](/it/subghz/seed-capturer) |

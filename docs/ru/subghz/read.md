@@ -70,7 +70,7 @@ sources: [unleashed-src, unleashed-readme, unleashed-docs, flipper-docs]
 | `Manual Freq` *(Debug)* | ввод колесом (`МГц`, шаг 1 кГц) | Показывается только при включённом **Debug**. Позволяет вручную задать частоту не из списка (экспериментально) |
 | `Modulation` | `AM270`, `AM650`, `FM238`, `FM476`, `FM12K` + свои пресеты | Пресет демодуляции. Большинству пультов подходит `AM650` |
 | `Hopping` / `Hopping RSSI` | `OFF`, `-90dBm` … `-40dBm` | Перебор частот хоппинга (315, 390, 430.5, 433.92, 434.42, 868.35 МГц). Значение — уровень RSSI, при котором перебор останавливается на частоте |
-| `Bin RAW` | `OFF` / `ON` | Работает как обычный RAW, но старается отсечь лишние паузы и шум и напрямую извлечь только переданные байты (без разбора и расшифровки — включая заголовки, конечные байты и т. п.). Может ловить **любой** сигнал, даже шум, а не только статические пульты. Полезно для более чистой записи неподдерживаемых **статических** пультов; держите кнопку чуть дольше, чтобы накопилось достаточно данных. **Не** используйте BinRAW для записей, отправляемых разработчикам Unleashed — для этого нужен [Read RAW](/ru/subghz/read-raw) |
+| `Bin RAW` | `OFF` / `ON` | Работает как обычный RAW, но старается отсечь лишние паузы и шум и напрямую извлечь только переданные байты (без разбора и расшифровки — включая заголовки, конечные байты и т. п.). Может ловить **любой** сигнал, даже шум, а не только статические пульты. Полезно для более чистой записи неподдерживаемых **статических** пультов; держите кнопку чуть дольше, чтобы накопилось достаточно данных. Отключение освобождает его 8 КБ буфер захвата (если не включена опция `Delete old signals when memory is full`); когда опция включена, Флиппер вибрирует, если не хватает ОЗУ для захвата. **Не** используйте BinRAW для записей, отправляемых разработчикам Unleashed — для этого нужен [Read RAW](/ru/subghz/read-raw) |
 | `Ignore ReversRB2` | `OFF` / `ON` | Скрывать сигналы Реверс РБ-2(М) |
 | `Ignore Alarms` | `OFF` / `ON` | Скрывать вело/мотосигнализации (Hollarm, GangQi) |
 | `Ignore Sensors` | `OFF` / `ON` | Скрывать датчики и подобный «эфирный мусор»: Magellan, Honeywell, звонки Honeywell WDB и Legrand, Doorbell32, KeyFinder/KeyFinder2, Feron |
@@ -106,9 +106,9 @@ sources: [unleashed-src, unleashed-readme, unleashed-docs, flipper-docs]
 
 ::: tip Unleashed
 Для многих протоколов стрелки отправляют **тот же пульт с другим кодом кнопки** — один сохранённый файл работает как
-весь пульт. Поддерживаются, в частности: KeeLoq, Alutech AT-4N, Nice Flor-S, Somfy Telis/Keytis, Security+ 2.0,
-CAME Atomo, FAAC SLH, BelKorn, Beninca ARC, Ditec GOL4, Jarolift, KingGates Stylo 4k, V2 Phoenix, PPA, Prastel, Roger,
-Nord ICE, Princeton, Proteco, Dooya, Hay21, GangQi, Hollarm. Пока стрелка удерживается, справа на экране виден
+весь пульт. Поддерживаются, в частности: KeeLoq, AERF, Alutech AT-4N, Nice Flor-S, Somfy Telis/Keytis, Security+ 2.0,
+CAME Atomo, CAME TWEE, FAAC SLH, BelKorn, Beninca ARC, Ditec GOL4, Jarolift, KingGates Stylo 4k, V2 Phoenix, PPA, Prastel, Roger,
+Nord ICE, Nero Radio, Princeton, Proteco, Dooya, Hay21, GangQi, Hollarm. Пока стрелка удерживается, справа на экране виден
 отправляемый код кнопки. Какая стрелка какой кнопке соответствует — зависит от протокола, см.
 [Динамические коды](/ru/subghz/rolling-codes) и [Привязка нового пульта](/ru/subghz/remote-prog).
 :::
@@ -125,8 +125,8 @@ Nord ICE, Princeton, Proteco, Dooya, Hay21, GangQi, Hollarm. Пока стрел
 
 RAW-файлы открываются в экране Read RAW — см. [Read RAW](/ru/subghz/read-raw#playback).
 
-Имена файлов генерируются автоматически (дата-время). Если в [Radio Settings](/ru/subghz/settings) включено
-`Protocol Names`, перед меткой времени ставится имя протокола.
+Имена файлов генерируются автоматически с именем протокола перед меткой времени (`Protocol Names` включено (`ON`) по
+умолчанию в [Radio Settings](/ru/subghz/settings); переключите в `OFF` для обычных меток времени).
 
 ## Статический и динамический код
 

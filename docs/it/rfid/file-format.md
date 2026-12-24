@@ -31,7 +31,7 @@ Il file memorizza una chiave del tipo indicato da `Key type`.
 | `Data` | Dati della chiave in esadecimale; la lunghezza è fissa per ciascun protocollo |
 
 Valori di `Key type` validi in questo firmware: `EM4100`, `EM4100/32`, `EM4100/16`, `Electra`, `H10301`, `Idteck`,
-`Indala26`, `Indala224`, `IoProxXSF`, `AWID`, `FDX-A`, `FDX-B`, `HIDProx`, `HIDExt`, `Pyramid`, `Viking`,
+`Indala26`, `Indala224`, `IoProxXSF`, `AWID`, `FDX-A`, `FDX-B`, `AVID`, `HIDProx`, `HIDExt`, `Pyramid`, `PyramidExt`, `Viking`,
 `Jablotron`, `Paradox`, `PAC/Stanley`, `Keri`, `Gallagher`, `Nexwatch`, `Radio Key`, `GProxII`, `Noralsy`.
 
 Cronologia delle versioni: 1 — versione iniziale. I file legacy con `Key type: I40134` (3 byte) vengono convertiti in

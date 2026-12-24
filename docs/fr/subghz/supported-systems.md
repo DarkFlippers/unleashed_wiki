@@ -12,8 +12,8 @@ protocoles Unleashed. Des applications comme *Weather Station* ou
 [Remote Analyzer](/fr/subghz/remote-analyzer) possèdent leurs propres listes de protocoles supplémentaires.
 
 ::: tip Unleashed
-Unleashed est un fork : il décode donc tout ce que décode le firmware officiel. 38 des 64 décodeurs de protocoles
-derrière ces tableaux viennent d'OFW, la plupart signés Skorp. Par-dessus, Unleashed ajoute BelKorn, Beninca ARC,
+Unleashed est un fork : il décode donc tout ce que décode le firmware officiel. 38 des 67 décodeurs de protocoles
+derrière ces tableaux viennent d'OFW, la plupart signés Skorp. Par-dessus, Unleashed ajoute AERF, BelKorn, Beninca ARC,
 Ditec GOL4, Jarolift, Nice O-Code, Telcoma EDGE, Treadmill37, Freezer et d'autres, plus de 100 constructeurs
 KeeLoq, et la capacité d'**émettre** les protocoles à code tournant, avec des
 [boutons personnalisés](/fr/subghz/rolling-codes#custom-buttons) et la création via
@@ -36,6 +36,7 @@ KeeLoq, et la capacité d'**émettre** les protocoles à code tournant, avec des
 
 | Système | Fréquence | Mod. | Bits / type | Nom de fichier | Add Manually | Remarques |
 |---|---|---|---|---|---|---|
+| AERF | 433.92 | AM650 | 69, dynamique (KeeLoq HCS362) | `AERF` | `AERF` | Collbaix, Hy-dom, Medva, Motorgate, Otros, Otros2, Sabutom, Temp, VDS ou octet installateur personnalisé ; boutons personnalisés |
 | Airforce | 433.92, 868 | AM650 | 18, statique | | | |
 | Allstar Firefly 318ALD31K | 318 | AM650 | 18, statique | `Allstar Firefly` | | |
 | Alutech AT-4N | 433.92 | AM650 | 72, dynamique | `Alutech AT-4N` | `Alutech AT4N`, `Alutech AT4L` | boutons personnalisés, [modes de compteur](/fr/subghz/counter-mode) |
@@ -47,7 +48,7 @@ KeeLoq, et la capacité d'**émettre** les protocoles à code tournant, avec des
 | BFT Mitto | 433.92 | AM650 | 64, KeeLoq + seed | `KeeLoq` | `BFT Mitto` | les télécommandes récentes dérivent le seed du numéro de série (décodage dans Read) ; les plus anciennes ont besoin du seed — mode programmation ou [Seed Capturer](/fr/subghz/seed-capturer) ; bouton `0xF` = mode programmation |
 | CAME | 433.92, 868 | AM650 | 12/24, statique | `CAME` | `CAME 12bit`, `CAME 24bit` | |
 | CAME Atomo (TOPD4REN, TOP44RBN, TOP42R, TOP44R) | 433.92, 868 | AM650 | 62, dynamique | `CAME Atomo` | `CAME Atomo` | maintenez Send ≥ 2 s |
-| CAME TWEE (+ TOP44FGN, « New Fixed Code ») | 433.92 | AM650 | 54, pseudo-dynamique | `CAME TWEE` | `CAME TWEE` | |
+| CAME TWEE (+ TOP44FGN, « New Fixed Code ») | 433.92 | AM650, FM238 | 54, pseudo-dynamique | `CAME TWEE` | `CAME TWEE`, `CAME TWIN FM` | boutons personnalisés |
 | Chamberlain Code | 315 | AM650 | 10, statique | `Cham_Code` | | |
 | Clemsa | 433 | AM650 | 18, statique | `Clemsa` | | |
 | Dickert MAHS | 433 | AM650 | 36, statique | `Dickert_MAHS` | | |
@@ -70,7 +71,7 @@ KeeLoq, et la capacité d'**émettre** les protocoles à code tournant, avec des
 | Marantec24 | 868 | AM650 | 24, statique | `Marantec24` | `Marantec24` | |
 | Mastercode | 433 | AM650 | 36, statique | `Mastercode` | | |
 | Megacode | 315 | AM650 | 24, statique | `MegaCode` | | |
-| Nero Radio | 434.42 | AM650 | 56, statique | `Nero Radio` | | mode statique uniquement, le dynamique n'est pas pris en charge |
+| Nero Radio | 434.42 | AM650 | 56, statique | `Nero Radio` | `Nero Radio` | mode statique uniquement, le dynamique n'est pas pris en charge ; boutons personnalisés |
 | Nero Sketch | 433 | AM650 | 40, statique | `Nero Sketch` | | |
 | Nice Flo | 433.92 | AM650 | 12/24, statique | `Nice FLO` | `Nice Flo 12bit`, `Nice Flo 24bit` | |
 | Nice FloR-S | 433.92 | AM650 | 52, dynamique | `Nice FloR-S` | `Nice FloR-S` | modes de compteur |
@@ -151,7 +152,6 @@ plus sur KeeLoq : [KeeLoq](/fr/subghz/keeloq).
 
 | Constructeur | Fréq. / mod. | Apprentissage / remarques |
 |---|---|---|
-| AERF Collbaix, Hy dom, Medva, Motorgate, Otros, Sabutom, Temp, VDS | | apprentissage spécial, numéro de série de 10 bits dans le hop |
 | Allmatic | 868, AM650 | pas de numéro de série dans le hop — magic XOR |
 | Aprimatic | 433.92, AM650 | numéro de série de 12 bits dans le hop + 2 bits de « parité » |
 | ATA PTX4 | | normal, 12 bits |

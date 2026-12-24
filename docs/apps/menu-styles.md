@@ -31,6 +31,7 @@ Each look is a small plugin that ships with the firmware; the stock firmware has
 | Grid | icons in a grid | by @apfxtech |
 | Macintosh | classic Mac OS desktop | ported by @apfxtech, based on Ardutosh by @jhhoward |
 | PS4 | PlayStation 4 style | ported from Momentum, by Willy-JL |
+| Snowfall | holiday theme with falling snow, twinkling garland, tree, gifts and app icons | by @ANTONiO-eagle |
 | Vertical | vertical list | ported from Momentum, by Willy-JL |
 | Wii | Nintendo Wii channel grid | ported from Momentum, by Willy-JL |
 

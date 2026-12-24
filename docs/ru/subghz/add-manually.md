@@ -15,7 +15,7 @@ sources: [unleashed-src, unleashed-docs, unleashed-readme]
 ::: tip Unleashed
 В стоковой прошивке в Add Manually всего несколько статических протоколов. В Unleashed — **больше 100 систем**,
 в том числе с динамическим кодом (производители KeeLoq, FAAC SLH, BFT Mitto, Nice FloR-S / O-Code, CAME Atomo,
-Somfy, Security+ 2.0 и др.), для каждой можно выбрать любой из 15 диапазонов частота/модуляция, плюс есть
+Somfy, Security+ 2.0 и др.), для каждой можно выбрать любой из 17 диапазонов частота/модуляция, плюс есть
 пункт **[Advanced]**.
 :::
 
@@ -37,7 +37,7 @@ Somfy, Security+ 2.0 и др.), для каждой можно выбрать л
 2. Пролистайте список и выберите систему, например `BFT Mitto` или `KL: DoorHan`. Пункты с префиксом `KL:` —
    производители KeeLoq.
 
-   ![Add Manually: алфавитный список систем, выбран KL: Allmatic](/screens/subghz/add_manually.png)
+   ![Add Manually: алфавитный список систем, выбран AERF](/screens/subghz/add_manually.png)
 
 3. Откроется **выбор диапазона** с названием системы в заголовке. Диапазоны подписаны как `частота модуляция`,
    например `433.92 AM650`. Первым идёт диапазон системы по умолчанию, затем другие диапазоны, на которых эта
@@ -60,13 +60,13 @@ Somfy, Security+ 2.0 и др.), для каждой можно выбрать л
 `KL: DoorHan 315MHz`. В текущей прошивке это два шага: система (`BFT Mitto`) → диапазон (`433.92 AM650`).
 :::
 
-### 15 диапазонов
+### 17 диапазонов
 
 Для любой системы доступны все:
 
-`433.92 AM650`, `433.92 FM12K`, `433.42 AM650`, `434.42 FM476`, `434.42 FM12K`, `868.35 AM650`, `868.00 AM650`,
-`868.46 AM650`, `868.80 FM476`, `868.80 FM12K`, `300.00 AM650`, `310.00 AM650`, `315.00 AM650`, `390.00 AM650`,
-`430.50 AM650`.
+`433.92 AM650`, `433.92 FM238`, `433.92 FM12K`, `433.42 AM650`, `434.42 AM650`, `434.42 FM476`, `434.42 FM12K`,
+`868.35 AM650`, `868.00 AM650`, `868.46 AM650`, `868.80 FM476`, `868.80 FM12K`, `300.00 AM650`, `310.00 AM650`,
+`315.00 AM650`, `390.00 AM650`, `430.50 AM650`.
 
 ## Add Manually [Advanced]
 
@@ -76,6 +76,8 @@ Somfy, Security+ 2.0 и др.), для каждой можно выбрать л
 | Семейство | Экраны (по порядку) |
 |---|---|
 | Статические (Princeton, CAME, Nice Flo, …) | `Enter KEY in hex`; протоколы, хранящие тайминг, также спрашивают `Enter TE in us` (и `Enter GT in TE`) |
+| `Nero Radio` | `SERIAL` → `BUTTON` |
+| `AERF` | `SERIAL` → `BUTTON` → `COUNTER` (и `ID byte`, если выбран `Custom byte` — при выборе `Custom byte` поле `ID byte` спрашивается и в обычном Add Manually) |
 | KeeLoq (пункты `KL:`, AN-Motors AT4) | `SERIAL` → `BUTTON` → `COUNTER` |
 | KeeLoq с seed (BFT Mitto, Erreka) | `SERIAL` → `BUTTON` → `COUNTER` → `SEED` |
 | `KL: FAAC FIX`, `KL: Monarch`, `KL:Phantom(Hiland)`, `KL: DEA Mio`, `KL: Stilmatic` | `SERIAL` → `BUTTON` → `COUNTER` → `DISC.` (дискриминатор hop, хранится в поле `Seed`) |
@@ -102,6 +104,7 @@ Somfy, Security+ 2.0 и др.), для каждой можно выбрать л
 
 | Пункт меню | По умолчанию | Также | Тип |
 |---|---|---|---|
+| `AERF` | 433.92 AM650 | | Динамический (KeeLoq HCS362; выбор: Otros, Otros2, Collbaix, Hy-dom, Medva, Motorgate, Sabutom, Temp, VDS или Custom byte) |
 | `KL: Allmatic` | 433.92 AM650 | 868.35 AM650 | KeeLoq (ключ Beninca) |
 | `Alutech AT4L` | 433.92 AM650 | | Динамический (Alutech AT-4N, префикс `0x1Dxxxxxx`) |
 | `Alutech AT4N` | 433.92 AM650 | | Динамический (Alutech AT-4N) |
@@ -117,7 +120,8 @@ Somfy, Security+ 2.0 и др.), для каждой можно выбрать л
 | `CAME 24bit` | 433.92 AM650 | 868.35 AM650 | Статический |
 | `CAME Atomo` | 433.92 AM650 | 868.35 AM650 | Динамический |
 | `KL: CAME Space` | 433.92 AM650 | | KeeLoq |
-| `CAME TWEE` | 433.92 AM650 | | Статический (псевдодинамика) |
+| `CAME TWEE` | 433.92 AM650 | 433.92 FM238 | Статический (псевдодинамика) |
+| `CAME TWIN FM` | **433.92 FM238** | 433.92 AM650 | Статический (псевдодинамика) |
 | `KL: Cardin S449` | **433.92 FM12K** | | KeeLoq |
 | `KL: Centurion` | 433.92 AM650 | | KeeLoq |
 | `KL: Clm.Mutancode` | 433.92 AM650 | | KeeLoq (Clemsa Mutancode) |
@@ -162,6 +166,7 @@ Somfy, Security+ 2.0 и др.), для каждой можно выбрать л
 | `KL: Mhouse` | 433.92 AM650 | | KeeLoq |
 | `KL: Monarch` | 433.92 AM650 | | KeeLoq + дискриминатор |
 | `KL: Motorline` | 433.92 AM650 | | KeeLoq |
+| `Nero Radio` | **434.42 AM650** | | Статический (56 бит) |
 | `Nice Flo 12bit` | 433.92 AM650 | | Статический |
 | `Nice Flo 24bit` | 433.92 AM650 | | Статический |
 | `Nice FloR-S` | 433.92 AM650 | | Динамический |
@@ -198,6 +203,9 @@ Somfy, Security+ 2.0 и др.), для каждой можно выбрать л
 | `KL: Verex` | 433.92 AM650 | | KeeLoq |
 | `KL: Wisniowski` | 433.92 AM650 | | KeeLoq |
 | `ZKTeco` | **430.50 AM650** | | Статический (Princeton, см. [ZKTeco CMP200](/ru/subghz/zkteco-cmp200)) |
+
+Для `AERF` выбор этого пункта сначала открывает меню производителя/байта установщика (`Otros`, `Otros2`, `Collbaix`,
+`Hy-dom`, `Medva`, `Motorgate`, `Sabutom`, `Temp`, `VDS` или `Custom byte`) перед выбором диапазона.
 
 У `KL: Sommer` диапазоны FM476 создают пульт во втором варианте модуляции Sommer, так что один пункт меню
 покрывает оба типа пультов Sommer.

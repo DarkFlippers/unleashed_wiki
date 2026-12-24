@@ -4,16 +4,17 @@ order: 50
 original: [https://docs.flipper.net/zero/rfid/animal-microchips, https://github.com/DarkFlippers/unleashed-firmware/tree/dev/applications/main/lfrfid, https://github.com/DarkFlippers/unleashed-firmware/tree/dev/lib/lfrfid/protocols]
 sources: [unleashed-src, flipper-docs]
 ---
-# Tierchips (FDX-B, FDX-A)
+# Tierchips (FDX-B, FDX-A, AVID)
 
 Haustierchips sind reiskorngroße RFID-Transponder, die unter die Haut implantiert werden. Versorgt sie ein Lesegerät
-mit Energie, senden sie eine ID, die man in Haustierregistern nachschlagen kann. Flipper Zero liest die zwei
+mit Energie, senden sie eine ID, die man in Haustierregistern nachschlagen kann. Flipper Zero liest die drei
 verbreiteten LF-Typen:
 
 | Typ | Name im Flipper | Beschreibung |
 |---|---|---|
 | **FDX-B** | `FDX-B` (ISO) | ISO 11784/11785, 15-stellige ID; der häufigste Typ; manche Chips melden außerdem die Körpertemperatur |
 | **FDX-A** | `FDX-A` (FECAVA) | ältere, 10-stellige Chips außerhalb der ISO-Norm |
+| **AVID** | `AVID` | verschlüsselte 9-stellige AVID-Chips (125 kHz FSK); Anzeige als `AVID*ddd*ddd*ddd` |
 
 Die meisten Tierchips arbeiten bei **134,2 kHz**, während die Antenne des Flippers auf 125 kHz abgestimmt ist —
 deshalb ist die Lesereichweite kurz, etwa **1 cm**. Chips im Bereich 110–140 kHz lassen sich lesen, aber nur näher
@@ -54,6 +55,8 @@ Die offizielle Dokumentation empfiehlt *Read ASK*. Unleashed erzeugt für diese 
 
 Bei FDX-A werden eine 10-stellige Hex-`ID` und `Parity` angezeigt.
 
+Bei AVID wird die 9-stellige ID als `AVID*ddd*ddd*ddd` angezeigt (125 kHz — über normales `Read` oder `Extra Actions → Read ASK (Regular)` lesen).
+
 ::: warning
 Die Chiptemperatur ersetzt kein richtiges Thermometer.
 :::
@@ -76,7 +79,7 @@ Oder frage deine Tierarztpraxis bzw. das örtliche Register.
 - Nicht unterstützter Chip — lass ihn in der Tierarztpraxis auslesen.
 
 FDX-B-Schlüssel lassen sich auch [emulieren oder schreiben](/de/rfid/write) (T5577- und EM4305-Rohlinge, die es auch
-als Glasröhrchen gibt), etwa um eine Katzenklappe zu testen.
+als Glasröhrchen gibt; FDX-A und AVID auf T5577), etwa um eine Katzenklappe zu testen.
 
 ## Verwandte Seiten
 

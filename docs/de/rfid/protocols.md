@@ -28,9 +28,11 @@ können (siehe [Schreiben](/de/rfid/write)).
 | AWID | AWID | ASK | 9 | Format, FC, Card | ✓ | — | — | — |
 | FDX-A | FECAVA | ASK | 5 | ID, Parity | ✓ | — | — | — |
 | FDX-B | ISO | ASK | 11 | ID, Land, Temperatur, Tier-Flag… | ✓ | ✓ | — | — |
+| AVID | AVID | ASK | 8 | `AVID*ddd*ddd*ddd` | ✓ | — | — | — |
 | HIDProx | Generic | ASK | 6 | Bitlänge; passende HID-Formate | ✓ | — | — | — |
 | HIDExt | Generic | ASK | 12 | — | ✓ | — | — | — |
 | Pyramid | Farpointe | ASK | 4 | Format, FC, Card | ✓ | — | — | — |
+| PyramidExt | Farpointe | ASK | 13 | Data (rohe 13 Byte) | ✓ | — | — | — |
 | Viking | Viking | ASK | 4 | ID | ✓ | ✓ | — | — |
 | Jablotron | Jablotron | ASK | 5 | Card | ✓ | ✓ | — | — |
 | Paradox | Paradox | ASK | 6 | FC, Card, CRC-Prüfung | ✓ | — | — | — |
@@ -59,6 +61,8 @@ Electra, Nexwatch, Radio Key, Noralsy und Indala224 — hier sind das gültige `
   der Info-Bildschirm eine Zeile `or C10106: credential card`, und Add Manually bietet es als Eingabeformat an.
 - **HIDProx** — generischer HID-Prox-Container mit 26–37 Bit. Der Flipper probiert bekannte Layouts (H10304, H10302,
   S10401, H10306, Corp1000-35) und gibt für jede Übereinstimmung FC/Card aus.
+- **AVID** — verschlüsselte AVID-Haustierchips (125 kHz FSK, im ASK-Durchgang gelesen; Anzeige als `AVID*ddd*ddd*ddd`).
+- **PyramidExt** — speichert die 13 Datenbytes von Farpointe-Pyramid-Karten, die nicht 26 Bit haben (26-Bit-Karten werden weiterhin als `Pyramid` dekodiert).
 - **Paradox** — der Info-Bildschirm zeigt die CRC und bei Abweichung *CRC Mismatch, Invalid Card!*.
 - **Alter Name von Indala26** — sehr alte Dateien mit `Key type: I40134` werden beim Laden in Indala26 umgewandelt.
 

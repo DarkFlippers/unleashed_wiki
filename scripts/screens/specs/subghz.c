@@ -225,11 +225,11 @@ SCREEN(subghz_add_manually,
     Submenu* submenu = submenu_alloc();
     spec_submenu_items(
         submenu,
+        "AERF",
         "KL: Allmatic",
+        "Alutech AT4L",
         "Alutech AT4N",
         "AN-Motors AT4",
-        "KL: Aprimatic",
-        "KL: ATA PTX4",
         NULL);
     screen_draw_view(canvas, submenu_get_view(submenu));
 }
@@ -243,7 +243,7 @@ SCREEN(subghz_radio_settings,
     VariableItemList* l = variable_item_list_alloc();
     spec_var_item(l, "Module", 2, 0, "Internal");
     spec_var_item(l, "TX Power", 9, 0, "Preset");
-    spec_var_item(l, "Protocol Names", 2, 0, "OFF");
+    spec_var_item(l, "Protocol Names", 2, 1, "ON");
     spec_var_item(l, "Counter Incr.", 17, 0, "+1");
     screen_draw_view(canvas, variable_item_list_get_view(l));
 }

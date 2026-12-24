@@ -9,7 +9,7 @@ sources: [unleashed-docs, unleashed-readme, unleashed-src]
 Svi Sub-GHz protokoli koje aplikacija `Sub-GHz` u **Unleashedu** može dekodirati, spremiti i (uglavnom) poslati, sastavljeni iz registra protokola u `lib/subghz/protocols/` i dokumentacije protokola Unleasheda. Aplikacije kao što su *Weather Station* ili [Remote Analyzer](/hr/subghz/remote-analyzer) imaju vlastite dodatne popise protokola.
 
 ::: tip Unleashed
-Unleashed je fork, pa dekodira sve što i službeni firmver: 38 od 64 dekodera protokola iza ovih tablica potječe iz OFW-a, većinom kao rad Skorpa. Na to dodaje BelKorn, Beninca ARC, Ditec GOL4, Jarolift, Nice O-Code, Telcoma EDGE, Treadmill37, Freezer i druge, više od 100 proizvođača KeeLoqa te mogućnost **slanja** protokola s promjenjivim kodom, uz [prilagođene tipke](/hr/subghz/rolling-codes#custom-buttons) i izradu putem [Add Manually](/hr/subghz/add-manually).
+Unleashed je fork, pa dekodira sve što i službeni firmver: 38 od 67 dekodera protokola iza ovih tablica potječe iz OFW-a, većinom kao rad Skorpa. Na to dodaje AERF, BelKorn, Beninca ARC, Ditec GOL4, Jarolift, Nice O-Code, Telcoma EDGE, Treadmill37, Freezer i druge, više od 100 proizvođača KeeLoqa te mogućnost **slanja** protokola s promjenjivim kodom, uz [prilagođene tipke](/hr/subghz/rolling-codes#custom-buttons) i izradu putem [Add Manually](/hr/subghz/add-manually).
 :::
 
 ## Kako čitati tablice
@@ -24,6 +24,7 @@ Unleashed je fork, pa dekodira sve što i službeni firmver: 38 od 64 dekodera p
 
 | Sustav | Frekvencija | Mod. | Bitovi / vrsta | Naziv u datoteci | Add Manually | Napomene |
 |---|---|---|---|---|---|---|
+| AERF | 433.92 | AM650 | 69, dinamični (KeeLoq HCS362) | `AERF` | `AERF` | Collbaix, Hy-dom, Medva, Motorgate, Otros, Otros2, Sabutom, Temp, VDS ili prilagođeni instalaterski bajt; prilagođene tipke |
 | Airforce | 433.92, 868 | AM650 | 18, statični | | | |
 | Allstar Firefly 318ALD31K | 318 | AM650 | 18, statični | `Allstar Firefly` | | |
 | Alutech AT-4N | 433.92 | AM650 | 72, dinamični | `Alutech AT-4N` | `Alutech AT4N`, `Alutech AT4L` | prilagođene tipke, [načini brojača](/hr/subghz/counter-mode) |
@@ -35,7 +36,7 @@ Unleashed je fork, pa dekodira sve što i službeni firmver: 38 od 64 dekodera p
 | BFT Mitto | 433.92 | AM650 | 64, KeeLoq + seed | `KeeLoq` | `BFT Mitto` | noviji daljinski upravljači izvode seed iz serijskog broja (dekodira se u Read); starijima treba seed — način programiranja ili [Seed Capturer](/hr/subghz/seed-capturer); tipka `0xF` = način programiranja |
 | CAME | 433.92, 868 | AM650 | 12/24, statični | `CAME` | `CAME 12bit`, `CAME 24bit` | |
 | CAME Atomo (TOPD4REN, TOP44RBN, TOP42R, TOP44R) | 433.92, 868 | AM650 | 62, dinamični | `CAME Atomo` | `CAME Atomo` | držite Send ≥ 2 s |
-| CAME TWEE (+ TOP44FGN, "New Fixed Code") | 433.92 | AM650 | 54, pseudo-dinamični | `CAME TWEE` | `CAME TWEE` | |
+| CAME TWEE (+ TOP44FGN, "New Fixed Code") | 433.92 | AM650, FM238 | 54, pseudo-dinamični | `CAME TWEE` | `CAME TWEE`, `CAME TWIN FM` | prilagođene tipke |
 | Chamberlain Code | 315 | AM650 | 10, statični | `Cham_Code` | | |
 | Clemsa | 433 | AM650 | 18, statični | `Clemsa` | | |
 | Dickert MAHS | 433 | AM650 | 36, statični | `Dickert_MAHS` | | |
@@ -58,7 +59,7 @@ Unleashed je fork, pa dekodira sve što i službeni firmver: 38 od 64 dekodera p
 | Marantec24 | 868 | AM650 | 24, statični | `Marantec24` | `Marantec24` | |
 | Mastercode | 433 | AM650 | 36, statični | `Mastercode` | | |
 | Megacode | 315 | AM650 | 24, statični | `MegaCode` | | |
-| Nero Radio | 434.42 | AM650 | 56, statični | `Nero Radio` | | samo statični način, dinamični nije podržan |
+| Nero Radio | 434.42 | AM650 | 56, statični | `Nero Radio` | `Nero Radio` | samo statični način, dinamični nije podržan; prilagođene tipke |
 | Nero Sketch | 433 | AM650 | 40, statični | `Nero Sketch` | | |
 | Nice Flo | 433.92 | AM650 | 12/24, statični | `Nice FLO` | `Nice Flo 12bit`, `Nice Flo 24bit` | |
 | Nice FloR-S | 433.92 | AM650 | 52, dinamični | `Nice FloR-S` | `Nice FloR-S` | načini brojača |
@@ -131,7 +132,6 @@ Svi se dekodiraju kao `Protocol: KeeLoq` s poljem `Manufacture:`; prikazuje se k
 
 | Proizvođač | Frekv. / mod. | Učenje / napomene |
 |---|---|---|
-| AERF Collbaix, Hy dom, Medva, Motorgate, Otros, Sabutom, Temp, VDS | | posebno učenje, 10-bitni serijski broj u hopu |
 | Allmatic | 868, AM650 | bez serijskog broja u hopu — čarobni XOR |
 | Aprimatic | 433.92, AM650 | 12-bitni serijski broj u hopu + 2-bitni "paritet" |
 | ATA PTX4 | | normal, 12-bitni |

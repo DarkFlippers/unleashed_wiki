@@ -28,9 +28,11 @@ sources: [unleashed-src, flipper-docs]
 | AWID | AWID | ASK | 9 | Format, FC, Card | ✓ | — | — | — |
 | FDX-A | FECAVA | ASK | 5 | ID, Parity | ✓ | — | — | — |
 | FDX-B | ISO | ASK | 11 | ID, країна, температура, позначка тварини… | ✓ | ✓ | — | — |
+| AVID | AVID | ASK | 8 | `AVID*ddd*ddd*ddd` | ✓ | — | — | — |
 | HIDProx | Generic | ASK | 6 | довжина в бітах; відповідні формати HID | ✓ | — | — | — |
 | HIDExt | Generic | ASK | 12 | — | ✓ | — | — | — |
 | Pyramid | Farpointe | ASK | 4 | Format, FC, Card | ✓ | — | — | — |
+| PyramidExt | Farpointe | ASK | 13 | Data (сирі 13 байтів) | ✓ | — | — | — |
 | Viking | Viking | ASK | 4 | ID | ✓ | ✓ | — | — |
 | Jablotron | Jablotron | ASK | 5 | Card | ✓ | ✓ | — | — |
 | Paradox | Paradox | ASK | 6 | FC, Card, перевірка CRC | ✓ | — | — | — |
@@ -60,6 +62,9 @@ Noralsy та Indala224 — тут це дійсні значення `Key type`.
   введення.
 - **HIDProx** — узагальнений контейнер HID Prox на 26–37 бітів. Фліппер пробує відомі розкладки (H10304, H10302,
   S10401, H10306, Corp1000-35) і для кожного збігу виводить FC/номер карти.
+- **AVID** — шифровані чипи тварин AVID (125 кГц FSK, читаються на проході ASK; відображаються як `AVID*ddd*ddd*ddd`).
+- **PyramidExt** — зберігає 13 байтів даних карток Farpointe Pyramid, що не є 26-бітними (26-бітні картки й надалі
+  декодуються як `Pyramid`).
 - **Paradox** — на екрані інформації видно CRC, а якщо вона не збігається — *CRC Mismatch, Invalid Card!*.
 - **Стара назва Indala26** — дуже давні файли з `Key type: I40134` під час завантаження перетворюються на Indala26.
 

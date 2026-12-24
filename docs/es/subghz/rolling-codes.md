@@ -97,6 +97,8 @@ enviar las flechas):
 | Hollarm | 3 | Beninca ARC | 2 |
 | Hay21 | 2 | FAAC SLH / Genius | 1 (programación) |
 | Somfy Keytis | 1 (`Prog`) | PPA | 3 |
+| AERF | 4 | CAME TWEE | hasta 4 |
+| Nero Radio | 3 | | |
 
 ## Incremento del contador {#counter-increment}
 

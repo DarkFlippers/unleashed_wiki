@@ -31,7 +31,7 @@ Datoteka pohranjuje jedan ključ vrste navedene u polju `Key type`.
 | `Data` | Podaci ključa u heksadekadskom zapisu; duljina je fiksna po protokolu |
 
 Valjane vrijednosti za `Key type` u ovom firmveru: `EM4100`, `EM4100/32`, `EM4100/16`, `Electra`, `H10301`, `Idteck`,
-`Indala26`, `Indala224`, `IoProxXSF`, `AWID`, `FDX-A`, `FDX-B`, `HIDProx`, `HIDExt`, `Pyramid`, `Viking`,
+`Indala26`, `Indala224`, `IoProxXSF`, `AWID`, `FDX-A`, `FDX-B`, `AVID`, `HIDProx`, `HIDExt`, `Pyramid`, `PyramidExt`, `Viking`,
 `Jablotron`, `Paradox`, `PAC/Stanley`, `Keri`, `Gallagher`, `Nexwatch`, `Radio Key`, `GProxII`, `Noralsy`.
 
 Povijest verzija: 1 — početna verzija. Starije datoteke s `Key type: I40134` (3 bajta) pretvaraju se u `Indala26` pri

@@ -72,7 +72,7 @@ sources: [unleashed-src, unleashed-readme, unleashed-docs, flipper-docs]
 | `Manual Freq` *(Debug)* | введення коліщатком (`MHz`, крок 1 кГц) | Показується лише з увімкненим **Debug**. Дозволяє ввести частоту поза списком напряму (експериментально) |
 | `Modulation` | `AM270`, `AM650`, `FM238`, `FM476`, `FM12K` + користувацькі пресети | Пресет демодуляції. `AM650` підходить для більшості пультів |
 | `Hopping` / `Hopping RSSI` | `OFF`, `-90dBm` … `-40dBm` | Перебирає список хопінгу (315, 390, 430.5, 433.92, 434.42, 868.35 МГц). Значення — це рівень RSSI, за якого перебір зупиняється на частоті |
-| `Bin RAW` | `OFF` / `ON` | Працює як звичайний RAW, але намагається прибрати зайві паузи та шум і напряму витягти лише передані байти (без розбору й розшифрування — включно із заголовками, кінцевими байтами тощо). Може підхоплювати **будь-який** сигнал, навіть шум, а не лише статичні пульти. Корисно для збереження чистішого запису непідтримуваних **статичних** пультів; тримайте кнопку трохи довше, щоб накопичилося достатньо даних. **Не** використовуйте BinRAW для записів, які надсилаєте розробникам Unleashed — натомість використовуйте [Read RAW](/ua/subghz/read-raw) |
+| `Bin RAW` | `OFF` / `ON` | Працює як звичайний RAW, але намагається прибрати зайві паузи та шум і напряму витягти лише передані байти (без розбору й розшифрування — включно із заголовками, кінцевими байтами тощо). Може підхоплювати **будь-який** сигнал, навіть шум, а не лише статичні пульти. Корисно для збереження чистішого запису непідтримуваних **статичних** пультів; тримайте кнопку трохи довше, щоб накопичилося достатньо даних. Вимкнення цього параметра звільняє його 8 КБ буфер захоплення (якщо не ввімкнено `Delete old signals when memory is full`); коли він увімкнений, Flipper вібрує, якщо бракує оперативної пам'яті для захоплення. **Не** використовуйте BinRAW для записів, які надсилаєте розробникам Unleashed — натомість використовуйте [Read RAW](/ua/subghz/read-raw) |
 | `Ignore ReversRB2` | `OFF` / `ON` | Ховає сигнали Revers RB-2(M) |
 | `Ignore Alarms` | `OFF` / `ON` | Ховає протоколи вело- й мотосигналізацій (Hollarm, GangQi) |
 | `Ignore Sensors` | `OFF` / `ON` | Ховає датчики та подібний радіошум: Magellan, Honeywell, Honeywell WDB і дзвінки Legrand, Doorbell32, KeyFinder/KeyFinder2, Feron |
@@ -108,9 +108,9 @@ sources: [unleashed-src, unleashed-readme, unleashed-docs, flipper-docs]
 
 ::: tip Unleashed
 Для багатьох протоколів клавіші-стрілки надсилають **той самий пульт з іншим кодом кнопки** — тому один збережений
-файл працює як цілий пульт. Підтримуються, зокрема: KeeLoq, Alutech AT-4N, Nice Flor-S, Somfy Telis/Keytis,
-Security+ 2.0, CAME Atomo, FAAC SLH, BelKorn, Beninca ARC, Ditec GOL4, Jarolift, KingGates Stylo 4k, V2 Phoenix,
-PPA, Prastel, Roger, Nord ICE, Princeton, Proteco, Dooya, Hay21, GangQi, Hollarm. Поки стрілка натиснута, код кнопки,
+файл працює як цілий пульт. Підтримуються, зокрема: KeeLoq, AERF, Alutech AT-4N, Nice Flor-S, Somfy Telis/Keytis,
+Security+ 2.0, CAME Atomo, CAME TWEE, FAAC SLH, BelKorn, Beninca ARC, Ditec GOL4, Jarolift, KingGates Stylo 4k, V2 Phoenix,
+PPA, Prastel, Roger, Nord ICE, Nero Radio, Princeton, Proteco, Dooya, Hay21, GangQi, Hollarm. Поки стрілка натиснута, код кнопки,
 що надсилається, показується біля правого краю екрана. Яка стрілка якій кнопці відповідає, залежить від протоколу —
 див. [Динамічні коди](/ua/subghz/rolling-codes) і [Програмування нового пульта](/ua/subghz/remote-prog).
 :::
@@ -127,8 +127,8 @@ PPA, Prastel, Roger, Nord ICE, Princeton, Proteco, Dooya, Hay21, GangQi, Hollarm
 
 RAW-файли відкриваються натомість на екрані Read RAW — див. [Read RAW](/ua/subghz/read-raw#playback).
 
-Імена файлів генеруються автоматично (дата й час), якщо в [Radio Settings](/ua/subghz/settings) не ввімкнено
-`Protocol Names` — тоді перед позначкою часу додається назва протоколу.
+Імена файлів генеруються автоматично з назвою протоколу перед позначкою часу (`Protocol Names` типово має значення
+`ON` у [Radio Settings](/ua/subghz/settings); вимкніть його на `OFF`, щоб отримувати лише позначки часу).
 
 ## Статичні та динамічні коди
 

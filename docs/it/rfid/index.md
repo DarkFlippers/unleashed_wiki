@@ -50,7 +50,7 @@ L'app RFID 125 kHz è del firmware ufficiale. In più, la build Unleashed offre:
 - [Aggiunta manuale](/it/rfid/add-manually) — tutti i protocolli di Add Manually e i formati di inserimento FC/ID.
 - [Protocolli supportati](/it/rfid/protocols) — tabella completa dei protocolli: modulazione, dimensione dei dati,
   campi decodificati, supporto alla scrittura.
-- [Microchip per animali](/it/rfid/animal-microchips) — chip FDX-B / FDX-A per animali domestici.
+- [Microchip per animali](/it/rfid/animal-microchips) — chip FDX-B / FDX-A / AVID per animali domestici.
 - [T5577 e Hitag Micro (di @gromovyna)](/it/rfid/t5577-hitag) — la storia di H5.5 / 8265 / 8210, l'esperienza di
   scrittura, il wipe del T5577.
 - [App T5577](/it/rfid/t5577-app) — lettura, modifica, ripristino, test, wipe, cancellazione e sniffing della

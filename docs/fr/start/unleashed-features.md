@@ -34,7 +34,7 @@ avec des liens vers les pages du wiki qui détaillent chaque fonction.
   KeeLoq) : [Read](/fr/subghz/read).
 - **Noms de protocole dans les noms de fichiers** : `Radio Settings → Protocol Names = ON` nomme les fichiers
   enregistrés avec un horodatage suivi du protocole.
-- **Boutons personnalisés** pour KeeLoq, Alutech AT4N, Nice Flor S, Somfy Telis, Security+ 2.0, CAME Atomo, BelKorn, PPA et
+- **Boutons personnalisés** pour KeeLoq, AERF, Alutech AT4N, Nice Flor S, Somfy Telis, Security+ 2.0, CAME Atomo, CAME TWEE, BelKorn, PPA, Nero Radio et
   d'autres. Utilisez les flèches de la croix directionnelle pour envoyer le code d'un autre bouton :
   [Utilisation comme télécommande](/fr/subghz/remote).
 - **`Add manually` étendu** : une entrée par système, sélecteur de bande, mode avancé avec TE, temps de garde et
@@ -56,7 +56,7 @@ avec des liens vers les pages du wiki qui détaillent chaque fonction.
 |---|---|---|
 | Sub-GHz Remote | Associer jusqu'à 5 fichiers `.sub` aux boutons, avec un configurateur intégré | [Remote](/fr/subghz/remote) |
 | Sub-GHz Bruteforcer | Brute force de codes statiques, fichiers personnalisés, délai et répétitions | [Bruteforce](/fr/subghz/bruteforce) |
-| Remote Analyzer | Décoder une télécommande à la fois, avec analyseur de fréquences intégré | [Remote Analyzer](/fr/subghz/remote-analyzer) |
+| Remote Analyzer | Décoder une télécommande à la fois, avec analyseur de fréquences intégré et enregistrement `.sub` | [Remote Analyzer](/fr/subghz/remote-analyzer) |
 | Nice O-Code | Retrouver le code installateur d'une télécommande Nice O-Code | [Nice O-Code](/fr/subghz/nice-o-code) |
 | Security+ PIN | Trouver le code du clavier d'un signal Security+ 2.0 | [Security+ PIN](/fr/subghz/secplus-pin) |
 | Seed Capturer | Collecter des paires Fix + Hop (FAAC SLH, Genius, Erreka, BFT Mitto) pour retrouver la seed | [Seed Capturer](/fr/subghz/seed-capturer) |

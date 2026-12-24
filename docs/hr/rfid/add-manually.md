@@ -66,6 +66,8 @@ Unos **FC-a / broja kartice** umjesto heksadecimalnih podataka, dodatni **HID** 
 | Guardall GProxII | GProxII | hex | 12 |
 | Noralsy | Noralsy | hex | 12 |
 | Motorola Indala224 | Indala224 | hex | 28 |
+| Farpointe PyramidExt | PyramidExt | hex | 13 |
+| AVID | AVID | hex | 8 |
 
 ## Rasponi polja za "Enter FC/ID"
 

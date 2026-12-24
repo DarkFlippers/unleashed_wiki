@@ -60,6 +60,11 @@ SAK: 00
 
 UID is 4 or 7 bytes, ATQA 2 bytes, SAK 1 byte.
 
+Optional `SAK CL1` (1 byte, not for 4-byte UIDs) records the SAK the card sent at cascade level 1 — e.g. `SAK CL1: 24`
+for MIFARE DESFire, `SAK CL1: 04` for MIFARE DESFire Light and NTAG 424 DNA. Emulation sends it back at cascade level 1.
+It must have bit `04` set and no bits other than `04`, `20` and `40` (otherwise it is ignored). When omitted, MIFARE
+DESFire Light and NTAG 4xx files default to `04`, and other files derive a default from UID, ATQA and SAK.
+
 ## ISO14443-3B
 
 ```text

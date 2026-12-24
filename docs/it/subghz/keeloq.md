@@ -62,8 +62,9 @@ secondo li0ard.
 ::: tip Unleashed
 Unleashed implementa tutte le modalità standard più molte modalità dei costruttori
 (`lib/subghz/protocols/keeloq_common.h`): Simple, Normal, Secure, Magic XOR type 1, FAAC, Magic Serial types 1–3,
-KingGates, Jarolift, Erreka, Pujol, AERF, JCM, JCM Gen2, Stagnoli e l'apprendimento Telcoma basato su tabella. Più di
-100 produttori sono elencati in [Sistemi supportati](/it/subghz/supported-systems).
+KingGates, Jarolift, Erreka, Pujol, JCM, JCM Gen2, Stagnoli e l'apprendimento Telcoma basato su tabella (AERF usa il
+proprio protocollo dedicato KeeLoq HCS362 a 69 bit). Più di 100 produttori sono elencati in
+[Sistemi supportati](/it/subghz/supported-systems).
 :::
 
 ## Le chiavi dei produttori in Unleashed

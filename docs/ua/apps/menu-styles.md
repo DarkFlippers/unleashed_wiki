@@ -32,6 +32,7 @@ Unleashed дозволяє змінити вигляд **головного ме
 | Grid | піктограми сіткою | автор @apfxtech |
 | Macintosh | робочий стіл класичної Mac OS | портував @apfxtech, на основі Ardutosh від @jhhoward |
 | PS4 | у стилі PlayStation 4 | портовано з Momentum, автор Willy-JL |
+| Snowfall | святкова тема зі снігопадом, мерехтливою гірляндою, ялинкою, подарунками й піктограмами застосунків | автор @ANTONiO-eagle |
 | Vertical | вертикальний список | портовано з Momentum, автор Willy-JL |
 | Wii | сітка каналів Nintendo Wii | портовано з Momentum, автор Willy-JL |
 

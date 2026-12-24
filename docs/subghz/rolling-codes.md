@@ -90,6 +90,8 @@ Protocols with custom buttons in the current firmware (number = how many extra c
 | Hollarm | 3 | Beninca ARC | 2 |
 | Hay21 | 2 | FAAC SLH / Genius | 1 (programming) |
 | Somfy Keytis | 1 (`Prog`) | PPA | 3 |
+| AERF | 4 | CAME TWEE | up to 4 |
+| Nero Radio | 3 | | |
 
 ## Counter increment
 

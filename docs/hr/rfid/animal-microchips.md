@@ -4,15 +4,16 @@ order: 50
 original: [https://docs.flipper.net/zero/rfid/animal-microchips, https://github.com/DarkFlippers/unleashed-firmware/tree/dev/applications/main/lfrfid, https://github.com/DarkFlippers/unleashed-firmware/tree/dev/lib/lfrfid/protocols]
 sources: [unleashed-src, flipper-docs]
 ---
-# Mikročipovi za životinje (FDX-B, FDX-A)
+# Mikročipovi za životinje (FDX-B, FDX-A, AVID)
 
 Mikročipovi za kućne ljubimce su RFID transponderi veličine zrna riže ugrađeni pod kožu. Kada ih čitač napoji, šalju
-ID koji se može potražiti u bazama podataka za pronalazak kućnih ljubimaca. Flipper Zero čita dvije uobičajene LF vrste:
+ID koji se može potražiti u bazama podataka za pronalazak kućnih ljubimaca. Flipper Zero čita tri uobičajene LF vrste:
 
 | Vrsta | Naziv na Flipperu | Opis |
 |---|---|---|
 | **FDX-B** | `FDX-B` (ISO) | ISO 11784/11785, 15-znamenkasti ID; najčešća vrsta; neki čipovi javljaju i tjelesnu temperaturu |
 | **FDX-A** | `FDX-A` (FECAVA) | Stariji 10-znamenkasti čipovi koji nisu po ISO standardu |
+| **AVID** | `AVID` | Šifrirani 9-znamenkasti AVID čipovi (125 kHz FSK); prikazuju se kao `AVID*ddd*ddd*ddd` |
 
 Većina čipova za životinje radi na **134,2 kHz**, dok je antena Flippera ugođena na 125 kHz, pa je domet čitanja
 kratak — oko **1 cm**. Mikročipovi u rasponu 110–140 kHz mogu se pročitati, ali iz veće blizine.
@@ -51,6 +52,8 @@ Službena dokumentacija upućuje vas na korištenje opcije *Read ASK*. Unleashed
 
 FDX-A prikazuje 10-znamenkasti heksadecimalni `ID` i `Parity`.
 
+AVID prikazuje 9-znamenkasti ID u formatu `AVID*ddd*ddd*ddd` (125 kHz — čitajte pomoću običnog `Read` ili `Extra Actions → Read ASK (Regular)`).
+
 ::: warning
 Temperatura s čipa nije zamjena za pravi toplomjer.
 :::
@@ -72,7 +75,7 @@ Ili pitajte svog lokalnog veterinara / registar kućnih ljubimaca.
 - Životinja možda ima čip od 13,56 MHz — pokušajte [NFC](/hr/nfc/read).
 - Nepodržani čip — zamolite veterinara da ga očita.
 
-FDX-B ključevi također se mogu [emulirati ili zapisati](/hr/rfid/write) (na prazne oznake T5577 i EM4305, koje postoje i kao staklene ampule),
+FDX-B ključevi također se mogu [emulirati ili zapisati](/hr/rfid/write) (na prazne oznake T5577 i EM4305, koje postoje i kao staklene ampule; FDX-A i AVID zapisuju se na T5577),
 npr. za testiranje vratašca za kućne ljubimce.
 
 ## Povezano

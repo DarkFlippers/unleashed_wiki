@@ -6,13 +6,13 @@ sources: [unleashed-src, unleashed-readme]
 ---
 # Remote Analyzer
 
-**Remote Analyzer** (de @xMasterX) decodifica un mando a la vez con el CC1101 interno y muestra todos los campos que consigue deducir. A diferencia de `Sub-GHz → Read`, no guarda **ningún historial** —solo la última señal está en pantalla— y **nunca guarda** un fichero `.sub`. Es una herramienta para responder a la pregunta «¿qué es este mando?».
+**Remote Analyzer** (de @xMasterX) decodifica un mando a la vez con el CC1101 interno y muestra todos los campos que consigue deducir. A diferencia de `Sub-GHz → Read`, no guarda **ningún historial** —solo la última señal está en pantalla—, aunque cualquier señal de un protocolo Sub-GHz del firmware se puede guardar como fichero `.sub`. Es una herramienta para responder a la pregunta «¿qué es este mando?».
 
 ::: tip Unleashed
 Remote Analyzer es una aplicación de sistema integrada de Unleashed. Además de todos los protocolos que conoce la aplicación Sub-GHz, tiene sus propios protocolos solo de decodificación: **Crypt**, **Crypt Lite**, **Hormann BiSecur**, **KCE6xxx**, **Life Fido**, **Nero Intro II** y **PC4**.
 :::
 
-**Cuándo usarla:** quieres identificar rápidamente un mando desconocido, ver si es de código fijo o rodante, o examinar un mando que la aplicación principal no puede decodificar. Para capturar y reproducir, usa [Read](/es/subghz/read) o [Read RAW](/es/subghz/read-raw).
+**Cuándo usarla:** quieres identificar rápidamente un mando desconocido, ver si es de código fijo o rodante, guardar una sola clave decodificada o examinar un mando que la aplicación principal no puede decodificar. Para tener historial de capturas, reproducir o grabar señales en bruto, usa [Read](/es/subghz/read) o [Read RAW](/es/subghz/read-raw).
 
 ## Menú principal
 
@@ -33,7 +33,9 @@ Remote Analyzer es una aplicación de sistema integrada de Unleashed. Además de
    - la línea situada bajo el nombre del protocolo y el número de bits indica si la aplicación Sub-GHz conoce también este protocolo, o si es **analyzer only**;
    - `xN` arriba a la derecha cuenta cuántas veces se ha recibido este código;
    - la barra inferior es la intensidad de la señal.
-5. <kbd>↑</kbd> / <kbd>↓</kbd> desplazan una lectura que no cabe, y <kbd>→</kbd> (`Reset`) la borra.
+5. <kbd>↑</kbd> / <kbd>↓</kbd> desplazan una lectura que no cabe, <kbd>OK</kbd> (`Save`) guarda la clave decodificada como fichero `.sub` y <kbd>→</kbd> (`Reset`) la borra.
+
+**Guardar una clave:** cuando la señal pertenece a un protocolo Sub-GHz del firmware que admite guardado (no es un protocolo solo de analizador ni una trama Nice O-Code sin código de instalador), aparece el botón **Save** en la parte inferior. Pulsa <kbd>OK</kbd>, confirma o edita el nombre generado automáticamente (`<protocol>_<date>_<time>`), y el fichero se guarda en `/ext/subghz/remote_analyzer/<name>.sub` con exactamente el mismo formato que `Sub-GHz → Read`.
 
 **El LED:** morado, escuchando; amarillo, hay algo en el aire que nada ha decodificado; verde, se ha recibido un código.
 
@@ -71,8 +73,8 @@ Mantén pulsado el botón del mando cerca del Flipper y después **mantén** <kb
 
 - **Siempre `Waiting for a signal`**: frecuencia incorrecta; ejecuta el Frequency Analyzer o activa Hopping.
 - **LED amarillo pero sin decodificación**: activa `Mod. sweep` y mantén el botón pulsado, o grábalo con [Read RAW](/es/subghz/read-raw) y prueba `Decode RAW File`.
-- **Protocolo solo de analizador**: la aplicación Sub-GHz principal no puede guardarlo ni enviarlo; Remote Analyzer únicamente lo identifica.
-- **Quieres guardar la señal**: usa [Read](/es/subghz/read); esta aplicación no escribe ficheros.
+- **Protocolo solo de analizador**: la aplicación Sub-GHz principal no puede guardarlo ni enviarlo; Remote Analyzer únicamente lo identifica (no se muestra el botón `Save`).
+- **Dónde van las claves guardadas**: las señales guardadas con <kbd>OK</kbd> (`Save`) se almacenan en `/ext/subghz/remote_analyzer/` y se pueden abrir desde `Sub-GHz → Saved`.
 
 ## Páginas relacionadas
 

@@ -49,7 +49,7 @@ La app de RFID de 125 kHz es del firmware oficial. Además, la versión de Unlea
 - [Añadir manualmente](/es/rfid/add-manually) — todos los protocolos de Add Manually y los formatos de entrada FC/ID.
 - [Protocolos compatibles](/es/rfid/protocols) — tabla completa de protocolos: modulación, tamaño de los datos,
   campos decodificados y soporte de escritura.
-- [Microchips de animales](/es/rfid/animal-microchips) — chips de mascotas FDX-B / FDX-A.
+- [Microchips de animales](/es/rfid/animal-microchips) — chips de mascotas FDX-B / FDX-A / AVID.
 - [T5577 y Hitag Micro (por @gromovyna)](/es/rfid/t5577-hitag) — la historia de H5.5 / 8265 / 8210, la UX de
   escritura y el borrado del T5577.
 - [App T5577](/es/rfid/t5577-app) — lectura, edición, restauración, prueba, borrado completo, limpieza de contraseña y

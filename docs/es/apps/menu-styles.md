@@ -32,6 +32,7 @@ por defecto.
 | Grid | iconos en una cuadrícula | de @apfxtech |
 | Macintosh | escritorio clásico de Mac OS | adaptado por @apfxtech, basado en Ardutosh de @jhhoward |
 | PS4 | estilo PlayStation 4 | adaptado de Momentum, por Willy-JL |
+| Snowfall | tema festivo con nieve cayendo, guirnalda parpadeante, árbol, regalos e iconos de apps | de @ANTONiO-eagle |
 | Vertical | lista vertical | adaptado de Momentum, por Willy-JL |
 | Wii | cuadrícula de canales de Nintendo Wii | adaptado de Momentum, por Willy-JL |
 

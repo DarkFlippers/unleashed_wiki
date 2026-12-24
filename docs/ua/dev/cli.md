@@ -387,6 +387,7 @@ loader open subghz "/ext/subghz/Some File.sub"
 | Idteck | 8 | HIDExt | 12 | Radio Key | 6 |
 | Indala26 | 4 | Pyramid | 4 | GProxII | 12 |
 | Viking | 4 | Jablotron | 5 | Noralsy | 12 |
+| Indala224 | 28 | PyramidExt | 13 | AVID | 8 |
 
 ### storage
 
@@ -407,8 +408,8 @@ loader open subghz "/ext/subghz/Some File.sub"
 | `storage rename <old> <new>` | Перейменувати / перемістити |
 | `storage mkdir <path>` | Створити каталог |
 | `storage md5 <file>` | Хеш MD5 |
-| `storage stat <path>` | Інформація про файл або каталог |
-| `storage timestamp <file>` | Час останньої зміни |
+| `storage stat <path>` | Інформація про файл або каталог (розмір і час зміни) |
+| `storage timestamp <path>` | Мітка часу останньої зміни на всьому сховищі (не для окремого файлу) |
 | `storage extract <archive.tar> <dir>` | Розпакувати архів `.tar` |
 
 ### subghz

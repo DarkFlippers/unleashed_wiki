@@ -74,7 +74,7 @@ Drücke im Read-Bildschirm <kbd>←</kbd> **Config**:
 | `Manual Freq` *(Debug)* | Radeingabe (`MHz`, 1-kHz-Schritte) | Nur bei aktivem **Debug** sichtbar. Ermöglicht die direkte Eingabe einer nicht gelisteten Frequenz (experimentell) |
 | `Modulation` | `AM270`, `AM650`, `FM238`, `FM476`, `FM12K` + eigene Presets | Demodulations-Preset. `AM650` passt zu den meisten Fernbedienungen |
 | `Hopping` / `Hopping RSSI` | `OFF`, `-90dBm` … `-40dBm` | Durchläuft die Hopper-Liste (315, 390, 430.5, 433.92, 434.42, 868.35 MHz). Der Wert ist der RSSI-Pegel, bei dem das Hopping auf einer Frequenz stehen bleibt |
-| `Bin RAW` | `OFF` / `ON` | Funktioniert wie normales RAW, versucht aber unnötige Pausen und Rauschen zu entfernen und nur die tatsächlich gesendeten Bytes direkt zu extrahieren (nicht geparst oder entschlüsselt — inklusive Headern, End-Bytes usw.). Kann **jedes** Signal aufnehmen, sogar Rauschen, nicht nur statische Fernbedienungen. Praktisch, um eine sauberere Aufnahme nicht unterstützter **statischer** Fernbedienungen zu speichern; halte die Taste etwas länger, damit genug Daten zusammenkommen. Verwende BinRAW **nicht** für Aufnahmen an Unleashed-Entwickler — nutze dafür [Read RAW](/de/subghz/read-raw) |
+| `Bin RAW` | `OFF` / `ON` | Funktioniert wie normales RAW, versucht aber unnötige Pausen und Rauschen zu entfernen und nur die tatsächlich gesendeten Bytes direkt zu extrahieren (nicht geparst oder entschlüsselt — inklusive Headern, End-Bytes usw.). Kann **jedes** Signal aufnehmen, sogar Rauschen, nicht nur statische Fernbedienungen. Praktisch, um eine sauberere Aufnahme nicht unterstützter **statischer** Fernbedienungen zu speichern; halte die Taste etwas länger, damit genug Daten zusammenkommen. Durch das Ausschalten wird der 8-KB-Aufnahmepuffer freigegeben (außer `Delete old signals when memory is full` ist aktiv); im eingeschalteten Zustand vibriert der Flipper, wenn nicht genügend RAM für die Aufnahme frei ist. Verwende BinRAW **nicht** für Aufnahmen an Unleashed-Entwickler — nutze dafür [Read RAW](/de/subghz/read-raw) |
 | `Ignore ReversRB2` | `OFF` / `ON` | Signale von Revers RB-2(M) ausblenden |
 | `Ignore Alarms` | `OFF` / `ON` | Protokolle von Fahrrad- und Motorradalarmen ausblenden (Hollarm, GangQi) |
 | `Ignore Sensors` | `OFF` / `ON` | Sensoren und ähnliches Geplapper ausblenden: Magellan, Honeywell, Honeywell WDB und Legrand Türklingeln, Doorbell32, KeyFinder/KeyFinder2, Feron |
@@ -110,9 +110,9 @@ Schlüsseldaten, Frequenz, Modulation und `R: Int` / `R: Ext` (welches Funkmodul
 
 ::: tip Unleashed
 Bei vielen Protokollen senden die Pfeiltasten **dieselbe Fernbedienung mit einem anderen Tastencode** — so wirkt
-eine gespeicherte Datei wie die ganze Fernbedienung. Unterstützt werden unter anderem: KeeLoq, Alutech AT-4N,
-Nice Flor-S, Somfy Telis/Keytis, Security+ 2.0, CAME Atomo, FAAC SLH, BelKorn, Beninca ARC, Ditec GOL4, Jarolift,
-KingGates Stylo 4k, V2 Phoenix, PPA, Prastel, Roger, Nord ICE, Princeton, Proteco, Dooya, Hay21, GangQi, Hollarm.
+eine gespeicherte Datei wie die ganze Fernbedienung. Unterstützt werden unter anderem: KeeLoq, AERF, Alutech AT-4N,
+Nice Flor-S, Somfy Telis/Keytis, Security+ 2.0, CAME Atomo, CAME TWEE, FAAC SLH, BelKorn, Beninca ARC, Ditec GOL4, Jarolift,
+KingGates Stylo 4k, V2 Phoenix, PPA, Prastel, Roger, Nord ICE, Nero Radio, Princeton, Proteco, Dooya, Hay21, GangQi, Hollarm.
 Solange eine Pfeiltaste gehalten wird, steht der gesendete Tastencode am rechten Bildschirmrand. Welche Pfeiltaste
 welche Taste bedeutet, hängt vom Protokoll ab — siehe [Rolling Codes](/de/subghz/rolling-codes) und
 [Neue Fernbedienung anlernen](/de/subghz/remote-prog).
@@ -130,8 +130,8 @@ welche Taste bedeutet, hängt vom Protokoll ab — siehe [Rolling Codes](/de/sub
 
 RAW-Dateien öffnen sich stattdessen im Read-RAW-Bildschirm — siehe [Read RAW](/de/subghz/read-raw#playback).
 
-Dateinamen werden automatisch erzeugt (Datum-Uhrzeit), außer `Protocol Names` ist in den
-[Radio Settings](/de/subghz/settings) aktiv — dann steht der Protokollname vor dem Zeitstempel.
+Dateinamen werden automatisch mit dem Protokollnamen vor dem Zeitstempel erzeugt (`Protocol Names` ist in den
+[Radio Settings](/de/subghz/settings) standardmäßig auf `ON`; schalte es auf `OFF` für reine Zeitstempel).
 
 ## Statische gegen rollierende Codes
 

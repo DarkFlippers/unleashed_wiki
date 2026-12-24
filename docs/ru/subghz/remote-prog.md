@@ -24,7 +24,7 @@ sources: [unleashed-docs, unleashed-src]
 ::: tip Unleashed: Add Manually в два шага
 В текущей прошивке Unleashed выбор идёт в два шага:
 1. **Система** из списка, например `BFT Mitto`, `KL: DoorHan` или `Somfy Telis`.
-2. **Диапазон** (частота + модуляция). Родные диапазоны системы стоят сверху, например `433.92 AM650` или `868.35 AM650`. Ниже перечислены все остальные на случай нестандартной установки: `433.92 AM650`, `433.92 FM12K`, `433.42 AM650`, `434.42 FM476`, `434.42 FM12K`, `868.35 AM650`, `868.00 AM650`, `868.46 AM650`, `868.80 FM476`, `868.80 FM12K`, `300.00 AM650`, `310.00 AM650`, `315.00 AM650`, `390.00 AM650`, `430.50 AM650`.
+2. **Диапазон** (частота + модуляция). Родные диапазоны системы стоят сверху, например `433.92 AM650` или `868.35 AM650`. Ниже перечислены все остальные на случай нестандартной установки: `433.92 AM650`, `433.92 FM238`, `433.92 FM12K`, `433.42 AM650`, `434.42 AM650`, `434.42 FM476`, `434.42 FM12K`, `868.35 AM650`, `868.00 AM650`, `868.46 AM650`, `868.80 FM476`, `868.80 FM12K`, `300.00 AM650`, `310.00 AM650`, `315.00 AM650`, `390.00 AM650`, `430.50 AM650`.
 
 Затем вы вводите имя, и файл сохраняется в `/ext/subghz/`. В старых гайдах встречается один пункт вроде «BFT Mitto 433MHz». Сейчас это `BFT Mitto` → `433.92 AM650`.
 :::
@@ -56,7 +56,7 @@ sources: [unleashed-docs, unleashed-src]
 **Done!** означает, что процедура подтверждена на практике. **Done?** означает, что она взята из инструкции производителя, но отзывов пока не было. Скорее всего сработает, а если нет, сообщите команде Unleashed в issues на GitHub.
 :::
 
-**Add Manually [Advanced]** находится сразу под `Add Manually`. Он нужен, когда значения надо ввести вручную, а не получить случайный серийник. После системы и диапазона он по очереди спрашивает в hex: `Enter SERIAL in hex`, `Enter BUTTON in hex`, `Enter COUNTER in hex` и, если протокол его использует, `Enter SEED in hex`. Nice O-Code вместо этого спрашивает `IC` (и `CERT`), а FAAC FIX, Monarch, Phantom/Hiland, DEA Mio и Stilmatic спрашивают `DISC.` (дискриминатор) вместо SEED.
+**Add Manually [Advanced]** находится сразу под `Add Manually`. Он нужен, когда значения надо ввести вручную, а не получить случайный серийник. После системы и диапазона он по очереди спрашивает в hex: `Enter SERIAL in hex`, `Enter BUTTON in hex`, `Enter COUNTER in hex` и, если протокол его использует, `Enter SEED in hex`. Nice O-Code вместо этого спрашивает `IC` (и `CERT`), а FAAC FIX, Monarch, Phantom/Hiland, DEA Mio и Stilmatic спрашивают `DISC.` (дискриминатор) вместо SEED. Для `AERF` с `Custom byte` спрашивается `ID byte`.
 
 ## Найдите свою систему {#find-your-system}
 
@@ -868,7 +868,7 @@ Keytis использует новый радиопротокол `NS`. Стар
 
 Всё, чего нет в таблице и для чего нет раздела выше, привязывается обычным способом: **переведите приёмник в режим обучения его собственной кнопкой, затем нажмите `Send` на Флиппере в пределах окна, которое указывает производитель.**
 
-Это относится к большинству систем KeeLoq (Comunello, Allmatic, Motorline, Centurion, Phantom/Hiland, KEY, Jolly Motors, IronLogic, DTM Neo, Gibidi, GSN, HomeGate, Elmes, Normstahl, JCM Tech, Pujol, ET Blue, ATA PTX4, Seav, Wisniowski, Fadini, Mc Garcia, Clemsa Mutancode, Doormatic, Elvox, Verex, CAME Space, Beninca KeeLoq, Superrollo, HCS101, Pecinin, Rosh, Rossi) и ко всем статическим протоколам: CAME, Nice Flo, Marantec, Princeton, Holtek HT6P20B, Prastel, Roger, Telcoma EDGE, Gate TX, BETT, Nord ICE, Revers RB2, Linear, Nero и [ZKTeco](/ru/subghz/zkteco-cmp200).
+Это относится к AERF, большинству систем KeeLoq (Comunello, Allmatic, Motorline, Centurion, Phantom/Hiland, KEY, Jolly Motors, IronLogic, DTM Neo, Gibidi, GSN, HomeGate, Elmes, Normstahl, JCM Tech, Pujol, ET Blue, ATA PTX4, Seav, Wisniowski, Fadini, Mc Garcia, Clemsa Mutancode, Doormatic, Elvox, Verex, CAME Space, Beninca KeeLoq, Superrollo, HCS101, Pecinin, Rosh, Rossi) и ко всем статическим протоколам: CAME, CAME TWEE / TWIN FM, Nice Flo, Marantec, Princeton, Holtek HT6P20B, Prastel, Roger, Telcoma EDGE, Gate TX, BETT, Nord ICE, Revers RB2, Linear, Nero Radio и [ZKTeco](/ru/subghz/zkteco-cmp200).
 
 ## Если не работает {#troubleshooting}
 

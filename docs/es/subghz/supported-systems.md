@@ -12,10 +12,10 @@ protocolos de Unleashed. Aplicaciones como *Weather Station* o [Remote Analyzer]
 sus propias listas de protocolos adicionales.
 
 ::: tip Unleashed
-Unleashed es un fork, así que decodifica todo lo que decodifica el firmware oficial: 38 de los 64 decodificadores
-de protocolo que hay detrás de estas tablas son de OFW, y la mayoría los escribió Skorp. Sobre ellos añade BelKorn,
-Beninca ARC, Ditec GOL4, Jarolift, Nice O-Code, Telcoma EDGE, Treadmill37, Freezer y otros, más de 100 fabricantes
-KeeLoq y la capacidad de **enviar** protocolos de código rodante, con
+Unleashed es un fork, así que decodifica todo lo que decodifica el firmware oficial: 38 de los 67 decodificadores
+de protocolo que hay detrás de estas tablas son de OFW, y la mayoría los escribió Skorp. Sobre ellos añade AERF,
+BelKorn, Beninca ARC, Ditec GOL4, Jarolift, Nice O-Code, Telcoma EDGE, Treadmill37, Freezer y otros, más de 100
+fabricantes KeeLoq y la capacidad de **enviar** protocolos de código rodante, con
 [botones personalizados](/es/subghz/rolling-codes#custom-buttons) y creación mediante
 [Add Manually](/es/subghz/add-manually).
 :::
@@ -35,6 +35,7 @@ KeeLoq y la capacidad de **enviar** protocolos de código rodante, con
 
 | Sistema | Frecuencia | Mod. | Bits / tipo | Nombre en el fichero | Add Manually | Notas |
 |---|---|---|---|---|---|---|
+| AERF | 433.92 | AM650 | 69, dinámico (KeeLoq HCS362) | `AERF` | `AERF` | Collbaix, Hy-dom, Medva, Motorgate, Otros, Otros2, Sabutom, Temp, VDS o byte de instalador personalizado; botones personalizados |
 | Airforce | 433.92, 868 | AM650 | 18, estático | | | |
 | Allstar Firefly 318ALD31K | 318 | AM650 | 18, estático | `Allstar Firefly` | | |
 | Alutech AT-4N | 433.92 | AM650 | 72, dinámico | `Alutech AT-4N` | `Alutech AT4N`, `Alutech AT4L` | botones personalizados, [modos de contador](/es/subghz/counter-mode) |
@@ -46,7 +47,7 @@ KeeLoq y la capacidad de **enviar** protocolos de código rodante, con
 | BFT Mitto | 433.92 | AM650 | 64, KeeLoq + semilla | `KeeLoq` | `BFT Mitto` | los mandos más nuevos derivan la semilla del serial (se decodifican en Read); los más antiguos la necesitan: modo de programación o [Seed Capturer](/es/subghz/seed-capturer); botón `0xF` = modo de programación |
 | CAME | 433.92, 868 | AM650 | 12/24, estático | `CAME` | `CAME 12bit`, `CAME 24bit` | |
 | CAME Atomo (TOPD4REN, TOP44RBN, TOP42R, TOP44R) | 433.92, 868 | AM650 | 62, dinámico | `CAME Atomo` | `CAME Atomo` | mantén Send ≥ 2 s |
-| CAME TWEE (+ TOP44FGN, «New Fixed Code») | 433.92 | AM650 | 54, pseudodinámico | `CAME TWEE` | `CAME TWEE` | |
+| CAME TWEE (+ TOP44FGN, «New Fixed Code») | 433.92 | AM650, FM238 | 54, pseudodinámico | `CAME TWEE` | `CAME TWEE`, `CAME TWIN FM` | botones personalizados |
 | Chamberlain Code | 315 | AM650 | 10, estático | `Cham_Code` | | |
 | Clemsa | 433 | AM650 | 18, estático | `Clemsa` | | |
 | Dickert MAHS | 433 | AM650 | 36, estático | `Dickert_MAHS` | | |
@@ -69,7 +70,7 @@ KeeLoq y la capacidad de **enviar** protocolos de código rodante, con
 | Marantec24 | 868 | AM650 | 24, estático | `Marantec24` | `Marantec24` | |
 | Mastercode | 433 | AM650 | 36, estático | `Mastercode` | | |
 | Megacode | 315 | AM650 | 24, estático | `MegaCode` | | |
-| Nero Radio | 434.42 | AM650 | 56, estático | `Nero Radio` | | solo modo estático, el dinámico no es compatible |
+| Nero Radio | 434.42 | AM650 | 56, estático | `Nero Radio` | `Nero Radio` | solo modo estático, el dinámico no es compatible; botones personalizados |
 | Nero Sketch | 433 | AM650 | 40, estático | `Nero Sketch` | | |
 | Nice Flo | 433.92 | AM650 | 12/24, estático | `Nice FLO` | `Nice Flo 12bit`, `Nice Flo 24bit` | |
 | Nice FloR-S | 433.92 | AM650 | 52, dinámico | `Nice FloR-S` | `Nice FloR-S` | modos de contador |
@@ -150,7 +151,6 @@ contraria, el aprendizaje es «simple» con una parte de serial de 10 bits en el
 
 | Fabricante | Frec. / mod. | Aprendizaje / notas |
 |---|---|---|
-| AERF Collbaix, Hy dom, Medva, Motorgate, Otros, Sabutom, Temp, VDS | | aprendizaje especial, serial de 10 bits en el hop |
 | Allmatic | 868, AM650 | sin serial en el hop: magic XOR |
 | Aprimatic | 433.92, AM650 | serial de 12 bits en el hop + 2 bits de «paridad» |
 | ATA PTX4 | | normal, 12 bits |

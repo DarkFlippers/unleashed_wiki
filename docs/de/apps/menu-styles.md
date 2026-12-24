@@ -32,6 +32,7 @@ Original-Firmware hat nur die Standardliste.
 | Grid | Icons in einem Raster | von @apfxtech |
 | Macintosh | klassischer Mac-OS-Desktop | portiert von @apfxtech, basierend auf Ardutosh von @jhhoward |
 | PS4 | PlayStation-4-Stil | portiert von Momentum, von Willy-JL |
+| Snowfall | Feiertagsthema mit fallendem Schnee, blinkender Lichterkette, Baum, Geschenken und App-Icons | von @ANTONiO-eagle |
 | Vertical | vertikale Liste | portiert von Momentum, von Willy-JL |
 | Wii | Nintendo-Wii-Kanalraster | portiert von Momentum, von Willy-JL |
 

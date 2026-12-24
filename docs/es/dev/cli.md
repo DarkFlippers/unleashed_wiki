@@ -388,6 +388,7 @@ Tipos de llave y longitud de los datos (bytes hex):
 | Idteck | 8 | HIDExt | 12 | Radio Key | 6 |
 | Indala26 | 4 | Pyramid | 4 | GProxII | 12 |
 | Viking | 4 | Jablotron | 5 | Noralsy | 12 |
+| Indala224 | 28 | PyramidExt | 13 | AVID | 8 |
 
 ### storage
 
@@ -408,8 +409,8 @@ Las rutas empiezan por `/int` (flash interna) o `/ext` (tarjeta SD).
 | `storage rename <old> <new>` | Renombra o mueve |
 | `storage mkdir <path>` | Crea un directorio |
 | `storage md5 <file>` | Hash MD5 |
-| `storage stat <path>` | Información de un archivo o directorio |
-| `storage timestamp <file>` | Hora de la última modificación |
+| `storage stat <path>` | Información de un archivo o directorio (tamaño y fecha de modificación) |
+| `storage timestamp <path>` | Marca temporal del último cambio en todo el almacenamiento (no por archivo) |
 | `storage extract <archive.tar> <dir>` | Extrae un archivo `.tar` |
 
 ### subghz

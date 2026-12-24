@@ -32,7 +32,8 @@ Stealth**, **PushToTalk** y **Bluetooth Remote Name** para cambiar el nombre con
 :::
 
 En casi todos los modos, **mantén pulsado <kbd>Back</kbd> para salir** a la lista de modos; al salir se liberan todas
-las teclas.
+las teclas. Si USB o Bluetooth falla al enviar un informe, el Flipper vibra una vez por racha de fallos (hasta que un
+informe vuelva a pasar o cambies de modo).
 
 ### Keynote y Keynote Vertical
 
@@ -134,9 +135,12 @@ Mueve un poco el cursor a un intervalo fijo, para que el ordenador no se duerma 
 
 1. Antes de arrancarlo, elige el intervalo con <kbd>←</kbd> / <kbd>→</kbd>: 500, 2000, 5000, 10000, 30000 o 60000 ms
    (por defecto 5000 ms).
-2. Pulsa <kbd>OK</kbd> para **Start** y otra vez para **Stop**. Hasta que el host se conecta, la pantalla indica
+2. Opcionalmente, elige un **temporizador de parada automática** mientras está parado con <kbd>↑</kbd> / <kbd>↓</kbd>:
+   `Off` (por defecto), `15m`, `30m`, `1h`, `2h`, `4h`, `8h` o `12h`. Mientras está en marcha, la pantalla muestra la
+   cuenta atrás del tiempo restante y se detiene automáticamente al agotarse.
+3. Pulsa <kbd>OK</kbd> para **Start** y otra vez para **Stop**. Hasta que el host se conecta, la pantalla indica
    `Waiting for Connection...`.
-3. <kbd>Back</kbd> sale.
+4. <kbd>Back</kbd> sale.
 
 ### Mouse Jiggler Stealth
 

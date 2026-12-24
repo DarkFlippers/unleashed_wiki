@@ -49,7 +49,7 @@ sources: [unleashed-src, flipper-docs, unleashed-readme, gromovyna]
 - [Додавання вручну](/ua/rfid/add-manually) — усі протоколи Add Manually та формати введення FC/ID.
 - [Підтримувані протоколи](/ua/rfid/protocols) — повна таблиця протоколів: модуляція, обсяг даних, розпізнані поля,
   підтримка запису.
-- [Чипи для тварин](/ua/rfid/animal-microchips) — чипи FDX-B / FDX-A для домашніх улюбленців.
+- [Чипи для тварин](/ua/rfid/animal-microchips) — чипи FDX-B / FDX-A / AVID для домашніх улюбленців.
 - [T5577 і Hitag Micro (від @gromovyna)](/ua/rfid/t5577-hitag) — історія H5.5 / 8265 / 8210, UX запису, стирання
   T5577.
 - [Застосунок T5577](/ua/rfid/t5577-app) — читання, редагування, відновлення, тест, стирання блоків, скидання та

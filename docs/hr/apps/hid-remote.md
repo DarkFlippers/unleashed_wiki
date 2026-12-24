@@ -28,7 +28,7 @@ Bluetooth verzija također ima `Bluetooth Remote Name` i `Bluetooth Unpairing`.
 Službena dokumentacija opisuje Keynote, Keyboard, Media, Mouse, TikTok, Mouse Jiggler i Mouse Clicker. Unleashed izdanje aplikacije dodatno sadrži **Numpad**, **Apple Music macOS**, **Movie**, **Mouse Jiggler Stealth**, **PushToTalk** te **Bluetooth Remote Name** za promjenu naziva kojim se daljinski upravljač oglašava.
 :::
 
-U gotovo svakom načinu rada **držite <kbd>Back</kbd> za izlaz** natrag na popis načina rada; sve tipke se otpuštaju pri izlasku.
+U gotovo svakom načinu rada **držite <kbd>Back</kbd> za izlaz** natrag na popis načina rada; sve tipke se otpuštaju pri izlasku. Ako USB ili Bluetooth ne uspije poslati izvješće, Flipper zavibrira jednom po nizu neuspjeha (dok izvješće ponovno ne prođe ili ne promijenite način rada).
 
 ### Keynote i Keynote Vertical
 
@@ -125,8 +125,9 @@ Automatski klika zadanom brzinom.
 Malo pomiče pokazivač u fiksnom intervalu kako računalo ne bi otišlo u stanje mirovanja ili vas prikazalo kao „odsutne“.
 
 1. Prije pokretanja odaberite interval tipkama <kbd>←</kbd> / <kbd>→</kbd>: 500, 2000, 5000, 10000, 30000 ili 60000 ms (zadano 5000 ms).
-2. Pritisnite <kbd>OK</kbd> za **Start**, pa ponovno za **Stop**. Dok se računalo ne poveže, na zaslonu piše `Waiting for Connection...`.
-3. <kbd>Back</kbd> izlazi.
+2. Neobvezno, dok je zaustavljeno odaberite **tajmer automatskog zaustavljanja** tipkama <kbd>↑</kbd> / <kbd>↓</kbd>: `Off` (zadano), `15m`, `30m`, `1h`, `2h`, `4h`, `8h` ili `12h`. Tijekom rada zaslon odbrojava preostalo vrijeme i automatski se zaustavlja kad istekne.
+3. Pritisnite <kbd>OK</kbd> za **Start**, pa ponovno za **Stop**. Dok se računalo ne poveže, na zaslonu piše `Waiting for Connection...`.
+4. <kbd>Back</kbd> izlazi.
 
 ### Mouse Jiggler Stealth
 

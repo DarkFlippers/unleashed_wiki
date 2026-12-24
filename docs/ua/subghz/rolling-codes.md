@@ -95,6 +95,8 @@ BFT Mitto, `Prog` у Somfy) теж доступні цим способом — 
 | Hollarm | 3 | Beninca ARC | 2 |
 | Hay21 | 2 | FAAC SLH / Genius | 1 (програмування) |
 | Somfy Keytis | 1 (`Prog`) | PPA | 3 |
+| AERF | 4 | CAME TWEE | до 4 |
+| Nero Radio | 3 | | |
 
 ## Крок лічильника {#counter-increment}
 

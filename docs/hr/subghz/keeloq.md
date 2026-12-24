@@ -59,7 +59,8 @@ Proizvođači također izmišljaju vlastite načine, npr. **Magic XOR Type-1** (
 ::: tip Unleashed
 Unleashed implementira sve standardne načine i mnoge proizvođačke (`lib/subghz/protocols/keeloq_common.h`):
 Simple, Normal, Secure, Magic XOR type 1, FAAC, Magic Serial types 1–3, KingGates, Jarolift, Erreka, Pujol,
-AERF, JCM, JCM Gen2, Stagnoli te Telcoma učenje temeljeno na tablici. Više od 100 proizvođača navedeno je u
+JCM, JCM Gen2, Stagnoli te Telcoma učenje temeljeno na tablici (AERF koristi vlastiti zasebni 69-bitni protokol
+KeeLoq HCS362). Više od 100 proizvođača navedeno je u
 [Podržani sustavi](/hr/subghz/supported-systems).
 :::
 

@@ -12,8 +12,8 @@ Unleashed. Apps wie *Weather Station* oder [Remote Analyzer](/de/subghz/remote-a
 zusätzliche Protokolllisten.
 
 ::: tip Unleashed
-Unleashed ist ein Fork und dekodiert daher alles, was die offizielle Firmware dekodiert: 38 der 64 Protokoll-Dekoder
-hinter diesen Tabellen stammen aus OFW, die meisten davon von Skorp. Darauf aufbauend kommen BelKorn, Beninca ARC,
+Unleashed ist ein Fork und dekodiert daher alles, was die offizielle Firmware dekodiert: 38 der 67 Protokoll-Dekoder
+hinter diesen Tabellen stammen aus OFW, die meisten davon von Skorp. Darauf aufbauend kommen AERF, BelKorn, Beninca ARC,
 Ditec GOL4, Jarolift, Nice O-Code, Telcoma EDGE, Treadmill37, Freezer und weitere hinzu, über 100
 KeeLoq-Hersteller und die Fähigkeit, Rolling-Code-Protokolle zu **senden**, mit
 [eigenen Tasten](/de/subghz/rolling-codes#custom-buttons) und dem Anlegen über [Add Manually](/de/subghz/add-manually).
@@ -33,6 +33,7 @@ KeeLoq-Hersteller und die Fähigkeit, Rolling-Code-Protokolle zu **senden**, mit
 
 | System | Frequenz | Mod. | Bits / Typ | Dateiname | Add Manually | Hinweise |
 |---|---|---|---|---|---|---|
+| AERF | 433.92 | AM650 | 69, dynamisch (KeeLoq HCS362) | `AERF` | `AERF` | Collbaix, Hy-dom, Medva, Motorgate, Otros, Otros2, Sabutom, Temp, VDS oder eigenes Installateur-Byte; eigene Tasten |
 | Airforce | 433.92, 868 | AM650 | 18, statisch | | | |
 | Allstar Firefly 318ALD31K | 318 | AM650 | 18, statisch | `Allstar Firefly` | | |
 | Alutech AT-4N | 433.92 | AM650 | 72, dynamisch | `Alutech AT-4N` | `Alutech AT4N`, `Alutech AT4L` | eigene Tasten, [Zählermodi](/de/subghz/counter-mode) |
@@ -44,7 +45,7 @@ KeeLoq-Hersteller und die Fähigkeit, Rolling-Code-Protokolle zu **senden**, mit
 | BFT Mitto | 433.92 | AM650 | 64, KeeLoq + Seed | `KeeLoq` | `BFT Mitto` | neuere Fernbedienungen leiten den Seed aus der Seriennummer ab (werden in Read dekodiert); ältere brauchen den Seed — Programmiermodus oder [Seed Capturer](/de/subghz/seed-capturer); Taste `0xF` = Programmiermodus |
 | CAME | 433.92, 868 | AM650 | 12/24, statisch | `CAME` | `CAME 12bit`, `CAME 24bit` | |
 | CAME Atomo (TOPD4REN, TOP44RBN, TOP42R, TOP44R) | 433.92, 868 | AM650 | 62, dynamisch | `CAME Atomo` | `CAME Atomo` | Send ≥ 2 s halten |
-| CAME TWEE (+ TOP44FGN, „New Fixed Code") | 433.92 | AM650 | 54, pseudodynamisch | `CAME TWEE` | `CAME TWEE` | |
+| CAME TWEE (+ TOP44FGN, „New Fixed Code") | 433.92 | AM650, FM238 | 54, pseudodynamisch | `CAME TWEE` | `CAME TWEE`, `CAME TWIN FM` | eigene Tasten |
 | Chamberlain Code | 315 | AM650 | 10, statisch | `Cham_Code` | | |
 | Clemsa | 433 | AM650 | 18, statisch | `Clemsa` | | |
 | Dickert MAHS | 433 | AM650 | 36, statisch | `Dickert_MAHS` | | |
@@ -67,7 +68,7 @@ KeeLoq-Hersteller und die Fähigkeit, Rolling-Code-Protokolle zu **senden**, mit
 | Marantec24 | 868 | AM650 | 24, statisch | `Marantec24` | `Marantec24` | |
 | Mastercode | 433 | AM650 | 36, statisch | `Mastercode` | | |
 | Megacode | 315 | AM650 | 24, statisch | `MegaCode` | | |
-| Nero Radio | 434.42 | AM650 | 56, statisch | `Nero Radio` | | nur der statische Modus, dynamisch nicht unterstützt |
+| Nero Radio | 434.42 | AM650 | 56, statisch | `Nero Radio` | `Nero Radio` | nur der statische Modus, dynamisch nicht unterstützt; eigene Tasten |
 | Nero Sketch | 433 | AM650 | 40, statisch | `Nero Sketch` | | |
 | Nice Flo | 433.92 | AM650 | 12/24, statisch | `Nice FLO` | `Nice Flo 12bit`, `Nice Flo 24bit` | |
 | Nice FloR-S | 433.92 | AM650 | 52, dynamisch | `Nice FloR-S` | `Nice FloR-S` | Zählermodi |
@@ -148,7 +149,6 @@ steht, ist das Anlernverfahren „simple" mit einem 10-Bit-Seriennummernanteil i
 
 | Hersteller | Freq. / Mod. | Verfahren / Hinweise |
 |---|---|---|
-| AERF Collbaix, Hy dom, Medva, Motorgate, Otros, Sabutom, Temp, VDS | | spezielles Verfahren, 10-Bit-Seriennummer im Hop |
 | Allmatic | 868, AM650 | keine Seriennummer im Hop — Magic XOR |
 | Aprimatic | 433.92, AM650 | 12-Bit-Seriennummer im Hop + 2 Bit „Parität" |
 | ATA PTX4 | | normal, 12 Bit |

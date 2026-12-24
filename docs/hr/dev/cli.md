@@ -366,6 +366,7 @@ Vrste ključeva i duljina podataka (hex bajtovi):
 | Idteck | 8 | HIDExt | 12 | Radio Key | 6 |
 | Indala26 | 4 | Pyramid | 4 | GProxII | 12 |
 | Viking | 4 | Jablotron | 5 | Noralsy | 12 |
+| Indala224 | 28 | PyramidExt | 13 | AVID | 8 |
 
 ### storage {#storage}
 
@@ -386,8 +387,8 @@ Putanje započinju s `/int` (unutarnja flash memorija) ili `/ext` (SD kartica).
 | `storage rename <old> <new>` | Preimenuje / premješta |
 | `storage mkdir <path>` | Stvara mapu |
 | `storage md5 <file>` | MD5 sažetak |
-| `storage stat <path>` | Podatci o datoteci ili mapi |
-| `storage timestamp <file>` | Vrijeme posljednje izmjene |
+| `storage stat <path>` | Podatci o datoteci ili mapi (veličina i vrijeme izmjene) |
+| `storage timestamp <path>` | Vremenska oznaka posljednje promjene na cijeloj pohrani (ne po datoteci) |
 | `storage extract <archive.tar> <dir>` | Raspakirava `.tar` arhivu |
 
 ### subghz

@@ -29,7 +29,7 @@ stock firmware does still works. Below are the changes and additions compared to
   Multi-system protocols show the decoded system name (CAME, Nice FloR-S, FAAC SLH, KeeLoq): [Read](/subghz/read).
 - **Protocol names in file names**: `Radio Settings → Protocol Names = ON` names saved files with a timestamp plus the
   protocol.
-- **Custom buttons** for KeeLoq, Alutech AT4N, Nice Flor S, Somfy Telis, Security+ 2.0, CAME Atomo, BelKorn, PPA and others.
+- **Custom buttons** for KeeLoq, AERF, Alutech AT4N, Nice Flor S, Somfy Telis, Security+ 2.0, CAME Atomo, CAME TWEE, BelKorn, PPA, Nero Radio and others.
   Use the D-pad arrow buttons to send another button code: [Using as a remote](/subghz/remote).
 - **Extended `Add manually`**: one entry per system, band picker, advanced mode with TE, guard time and other fields.
   Create FAAC SLH, BFT Mitto, Somfy Telis, Nice Flor S, CAME Atomo, PPA and other remotes and pair them with a receiver:
@@ -47,7 +47,7 @@ stock firmware does still works. Below are the changes and additions compared to
 |---|---|---|
 | Sub-GHz Remote | Bind up to 5 `.sub` files to the buttons, with a built-in configurator | [Remote](/subghz/remote) |
 | Sub-GHz Bruteforcer | Static-code brute force, custom files, delay and repeats | [Bruteforce](/subghz/bruteforce) |
-| Remote Analyzer | Decode one remote at a time, with a built-in frequency analyzer | [Remote Analyzer](/subghz/remote-analyzer) |
+| Remote Analyzer | Decode one remote at a time, with a built-in frequency analyzer and `.sub` saving | [Remote Analyzer](/subghz/remote-analyzer) |
 | Nice O-Code | Recover the installer code of a Nice O-Code remote | [Nice O-Code](/subghz/nice-o-code) |
 | Security+ PIN | Find the keypad PIN of a Security+ 2.0 signal | [Security+ PIN](/subghz/secplus-pin) |
 | Seed Capturer | Collect Fix + Hop pairs (FAAC SLH, Genius, Erreka, BFT Mitto) for seed recovery | [Seed Capturer](/subghz/seed-capturer) |

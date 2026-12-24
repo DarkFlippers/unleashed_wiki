@@ -60,8 +60,8 @@ Pty Ltd. і проданий Microchip Technology Inc. Він шифрує **32-
 ::: tip Unleashed
 Unleashed реалізує всі стандартні режими плюс багато вендорських (`lib/subghz/protocols/keeloq_common.h`):
 Simple, Normal, Secure, Magic XOR type 1, FAAC, Magic Serial types 1–3, KingGates, Jarolift, Erreka, Pujol,
-AERF, JCM, JCM Gen2, Stagnoli і табличне навчання Telcoma. У
-[Підтримуваних системах](/ua/subghz/supported-systems) перелічено 100+ виробників.
+JCM, JCM Gen2, Stagnoli і табличне навчання Telcoma (AERF використовує власний окремий 69-бітний протокол
+KeeLoq HCS362). У [Підтримуваних системах](/ua/subghz/supported-systems) перелічено 100+ виробників.
 :::
 
 ## Ключі виробників в Unleashed

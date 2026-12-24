@@ -21,7 +21,7 @@ U tvorničkom firmveru ovaj izbornik samo prebacuje između unutarnjeg i vanjsko
 |---|---|---|
 | `Module` | `Internal`, `External` | Radio koji se koristi za primanje i odašiljanje. `External` se nudi samo kada je vanjski CC1101 otkriven na GPIO-u; ako ne odgovori, Flipper se vraća na `Internal` |
 | `TX Power` | `Preset`, `10dBm +`, `7dBm`, `5dBm`, `0dBm`, `-10dBm`, `-15dBm`, `-20dBm`, `-30dBm` | Snaga odašiljanja. `Preset` = vrijednost koju definira unaprijed zadana postavka modulacije (zadano). Niže vrijednosti korisne su za testiranja na kratkom dometu |
-| `Protocol Names` | `OFF` / `ON` | Kada je `ON`, automatski generirani nazivi datoteka sadrže naziv protokola + vremensku oznaku umjesto samo vremenske oznake/nasumičnog naziva |
+| `Protocol Names` | `ON` / `OFF` | Kada je `ON` (zadano), automatski generirani nazivi datoteka sadrže naziv protokola + vremensku oznaku umjesto samo vremenske oznake/nasumičnog naziva |
 | `Counter Incr.` | `+1`, `+2`, `+3` (uobičajeno) | Za koliko se povećava promjenjivi brojač po odašiljanju za dinamičke protokole. Zadano `+1` |
 
 Dodatne stavke u **načinu Debug** (`Settings → System → Debug → ON`):

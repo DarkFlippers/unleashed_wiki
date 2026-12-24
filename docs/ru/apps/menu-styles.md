@@ -32,6 +32,7 @@ sources: [unleashed-src]
 | Grid | иконки сеткой | автор @apfxtech |
 | Macintosh | рабочий стол классической Mac OS | портировал @apfxtech, на основе Ardutosh от @jhhoward |
 | PS4 | в стиле PlayStation 4 | портирован из Momentum, автор Willy-JL |
+| Snowfall | праздничная тема с падающим снегом, мерцающей гирляндой, ёлкой, подарками и иконками приложений | автор @ANTONiO-eagle |
 | Vertical | вертикальный список | портирован из Momentum, автор Willy-JL |
 | Wii | сетка каналов Nintendo Wii | портирован из Momentum, автор Willy-JL |
 

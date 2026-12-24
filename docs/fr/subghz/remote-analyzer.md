@@ -6,13 +6,13 @@ sources: [unleashed-src, unleashed-readme]
 ---
 # Remote Analyzer
 
-**Remote Analyzer** (par @xMasterX) décode une télécommande à la fois sur le CC1101 interne et affiche tous les champs qu'il parvient à déterminer. Contrairement à `Sub-GHz → Read`, il ne conserve **aucun historique** — seul le dernier signal est à l'écran — et il **n'enregistre jamais** de fichier `.sub`. C'est un outil pour répondre à la question « qu'est-ce que c'est que cette télécommande ? ».
+**Remote Analyzer** (par @xMasterX) décode une télécommande à la fois sur le CC1101 interne et affiche tous les champs qu'il parvient à déterminer. Contrairement à `Sub-GHz → Read`, il ne conserve **aucun historique** — seul le dernier signal est à l'écran — mais tout signal issu d'un protocole Sub-GHz du firmware peut être enregistré dans un fichier `.sub`. C'est un outil pour répondre à la question « qu'est-ce que c'est que cette télécommande ? ».
 
 ::: tip Unleashed
 Remote Analyzer est une application système intégrée d'Unleashed. En plus de tous les protocoles connus de l'application Sub-GHz, il possède ses propres protocoles décodés uniquement : **Crypt**, **Crypt Lite**, **Hormann BiSecur**, **KCE6xxx**, **Life Fido**, **Nero Intro II** et **PC4**.
 :::
 
-**Quand l'utiliser :** vous voulez identifier rapidement une télécommande inconnue, voir s'il s'agit d'un code fixe ou tournant, ou examiner une télécommande que l'application principale ne décode pas. Pour capturer et rejouer, utilisez [Read](/fr/subghz/read) ou [Read RAW](/fr/subghz/read-raw).
+**Quand l'utiliser :** vous voulez identifier rapidement une télécommande inconnue, voir s'il s'agit d'un code fixe ou tournant, enregistrer une clé décodée unique ou examiner une télécommande que l'application principale ne décode pas. Pour un historique de captures, le rejeu ou des enregistrements bruts, utilisez [Read](/fr/subghz/read) ou [Read RAW](/fr/subghz/read-raw).
 
 ## Menu principal
 
@@ -33,7 +33,9 @@ Remote Analyzer est une application système intégrée d'Unleashed. En plus de 
    - la ligne sous le nom du protocole et le nombre de bits indique si l'application Sub-GHz connaît aussi ce protocole, ou s'il est **analyzer only** (reconnu par l'analyseur seulement) ;
    - `xN` en haut à droite compte le nombre de fois où ce code a été reçu ;
    - la barre sous la ligne représente la puissance du signal.
-5. <kbd>↑</kbd> / <kbd>↓</kbd> font défiler une lecture qui ne tient pas à l'écran, <kbd>→</kbd> (`Reset`) l'effacent.
+5. <kbd>↑</kbd> / <kbd>↓</kbd> font défiler une lecture qui ne tient pas à l'écran, <kbd>OK</kbd> (`Save`) enregistre la clé décodée dans un fichier `.sub`, et <kbd>→</kbd> (`Reset`) l'efface.
+
+**Enregistrer une clé :** lorsque le signal appartient à un protocole Sub-GHz du firmware prenant en charge l'enregistrement (ni un protocole reconnu par l'analyseur seulement, ni une trame Nice O-Code sans code installateur), le bouton **Save** apparaît en bas. Appuyez sur <kbd>OK</kbd>, confirmez ou modifiez le nom généré automatiquement (`<protocol>_<date>_<time>`), et le fichier est écrit dans `/ext/subghz/remote_analyzer/<name>.sub` exactement au même format que `Sub-GHz → Read`.
 
 **La LED :** violet — en écoute ; jaune — quelque chose passe sur l'air mais rien ne l'a décodé ; vert — un code est passé.
 
@@ -71,8 +73,8 @@ Maintenez le bouton de la télécommande près du Flipper, puis **maintenez** <k
 
 - **Toujours `Waiting for a signal`** — mauvaise fréquence ; lancez le Frequency Analyzer ou activez le Hopping.
 - **LED jaune mais aucun décodage** — activez `Mod. sweep` et maintenez le bouton, ou enregistrez le signal avec [Read RAW](/fr/subghz/read-raw) et essayez `Decode RAW File`.
-- **Protocole reconnu par l'analyseur seulement** — l'application Sub-GHz principale ne peut ni l'enregistrer ni l'émettre ; Remote Analyzer se contente de l'identifier.
-- **Vous voulez enregistrer le signal** — utilisez [Read](/fr/subghz/read) ; cette application n'écrit pas de fichiers.
+- **Protocole reconnu par l'analyseur seulement** — l'application Sub-GHz principale ne peut ni l'enregistrer ni l'émettre ; Remote Analyzer se contente de l'identifier (le bouton `Save` n'est pas affiché).
+- **Où vont les clés enregistrées** — les signaux enregistrés avec <kbd>OK</kbd> (`Save`) sont stockés dans `/ext/subghz/remote_analyzer/` et peuvent être ouverts dans `Sub-GHz → Saved`.
 
 ## Pages liées
 

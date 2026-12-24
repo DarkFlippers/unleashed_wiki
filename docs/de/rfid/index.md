@@ -49,7 +49,7 @@ Die 125-kHz-RFID-App stammt aus der offiziellen Firmware. Darüber hinaus bietet
 - [Manuell anlegen](/de/rfid/add-manually) — alle Protokolle von Add Manually und die FC/ID-Eingabeformate.
 - [Unterstützte Protokolle](/de/rfid/protocols) — vollständige Protokolltabelle: Modulation, Datengröße, dekodierte
   Felder, Schreibunterstützung.
-- [Tierchips](/de/rfid/animal-microchips) — FDX-B-/FDX-A-Chips für Haustiere.
+- [Tierchips](/de/rfid/animal-microchips) — FDX-B-/FDX-A-/AVID-Chips für Haustiere.
 - [T5577 und Hitag Micro (von @gromovyna)](/de/rfid/t5577-hitag) — die Geschichte zu H5.5 / 8265 / 8210, die
   Schreib-UX, T5577-Wipe.
 - [T5577-App](/de/rfid/t5577-app) — Blöcke lesen, bearbeiten, wiederherstellen, testen, Wipe, Passwort löschen,

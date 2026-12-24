@@ -89,6 +89,8 @@ Protokoli s prilagođenim gumbima u trenutačnom firmveru (broj = koliko dodatni
 | Hollarm | 3 | Beninca ARC | 2 |
 | Hay21 | 2 | FAAC SLH / Genius | 1 (programiranje) |
 | Somfy Keytis | 1 (`Prog`) | PPA | 3 |
+| AERF | 4 | CAME TWEE | do 4 |
+| Nero Radio | 3 | | |
 
 ## Povećanje brojača {#counter-increment}
 

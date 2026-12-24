@@ -24,7 +24,7 @@ Koristite ovo samo na prijamnicima koje posjedujete ili kojima imate dopuštenje
 ::: tip Unleashed: Add Manually u dva koraka
 U trenutačnom firmveru Unleashed izbornik ima dva koraka:
 1. Odaberite **sustav** s popisa, primjerice `BFT Mitto`, `KL: DoorHan` ili `Somfy Telis`.
-2. Odaberite **pojas** (frekvencija + modulacija). Vlastiti pojasevi sustava nalaze se na vrhu, primjerice `433.92 AM650` ili `868.35 AM650`. Svi ostali pojasevi navedeni su ispod njih za instalacije koje koriste neuobičajen pojas: `433.92 AM650`, `433.92 FM12K`, `433.42 AM650`, `434.42 FM476`, `434.42 FM12K`, `868.35 AM650`, `868.00 AM650`, `868.46 AM650`, `868.80 FM476`, `868.80 FM12K`, `300.00 AM650`, `310.00 AM650`, `315.00 AM650`, `390.00 AM650`, `430.50 AM650`.
+2. Odaberite **pojas** (frekvencija + modulacija). Vlastiti pojasevi sustava nalaze se na vrhu, primjerice `433.92 AM650` ili `868.35 AM650`. Svi ostali pojasevi navedeni su ispod njih za instalacije koje koriste neuobičajen pojas: `433.92 AM650`, `433.92 FM238`, `433.92 FM12K`, `433.42 AM650`, `434.42 AM650`, `434.42 FM476`, `434.42 FM12K`, `868.35 AM650`, `868.00 AM650`, `868.46 AM650`, `868.80 FM476`, `868.80 FM12K`, `300.00 AM650`, `310.00 AM650`, `315.00 AM650`, `390.00 AM650`, `430.50 AM650`.
 
 Zatim imenujete datoteku i ona se sprema u `/ext/subghz/`. Stariji vodiči navode stavke poput "BFT Mitto 433MHz" kao jednu stavku izbornika. Danas je to `BFT Mitto` → `433.92 AM650`.
 :::
@@ -56,7 +56,7 @@ Na mnogim prijamnicima **predugo** držanje gumba za programiranje briše sve da
 Postupak koji završava s **Done!** potvrđeno radi. **Done?** znači da potječe iz priručnika proizvođača, ali još nitko nije javio povratnu informaciju. Trebao bi raditi. Ako ne radi, javite timu Unleashed putem GitHub Issues.
 :::
 
-**Add Manually [Advanced]** je stavka izbornika odmah ispod `Add Manually`. Koristite je kada trebate ručno upisati vrijednosti umjesto dobivanja nasumičnog serijskog broja. Nakon sustava i pojasa pita, sve u heksadekadskom zapisu, za `Enter SERIAL in hex`, `Enter BUTTON in hex`, `Enter COUNTER in hex` i, kod protokola koji ga koriste, `Enter SEED in hex`. Nice O-Code umjesto toga pita za `IC` (i `CERT`). FAAC FIX, Monarch, Phantom/Hiland, DEA Mio i Stilmatic umjesto SEED-a pitaju za `DISC.` (diskriminator).
+**Add Manually [Advanced]** je stavka izbornika odmah ispod `Add Manually`. Koristite je kada trebate ručno upisati vrijednosti umjesto dobivanja nasumičnog serijskog broja. Nakon sustava i pojasa pita, sve u heksadekadskom zapisu, za `Enter SERIAL in hex`, `Enter BUTTON in hex`, `Enter COUNTER in hex` i, kod protokola koji ga koriste, `Enter SEED in hex`. Nice O-Code umjesto toga pita za `IC` (i `CERT`). FAAC FIX, Monarch, Phantom/Hiland, DEA Mio i Stilmatic umjesto SEED-a pitaju za `DISC.` (diskriminator). `AERF` uz `Custom byte` traži `ID byte`.
 
 ## Pronađite svoj sustav
 
@@ -868,7 +868,7 @@ Ovo su tipke na daljinskom upravljaču kakav stvara `Add Manually`. Ako ručno p
 
 Svaka stavka koja nije u ovoj tablici i nema gornji odjeljak registrira se na uobičajen način: **prebacite prijamnik u način učenja njegovim vlastitim gumbom, zatim pritisnite `Send` na Flipperu unutar vremenskog prozora koji navodi vaš proizvođač.**
 
-To obuhvaća većinu KeeLoq sustava (Comunello, Allmatic, Motorline, Centurion, Phantom/Hiland, KEY, Jolly Motors, IronLogic, DTM Neo, Gibidi, GSN, HomeGate, Elmes, Normstahl, JCM Tech, Pujol, ET Blue, ATA PTX4, Seav, Wisniowski, Fadini, Mc Garcia, Clemsa Mutancode, Doormatic, Elvox, Verex, CAME Space, Beninca KeeLoq, Superrollo, HCS101, Pecinin, Rosh, Rossi) i svaki statički protokol, kao što su CAME, Nice Flo, Marantec, Princeton, Holtek HT6P20B, Prastel, Roger, Telcoma EDGE, Gate TX, BETT, Nord ICE, Revers RB2, Linear, Nero i [ZKTeco](/hr/subghz/zkteco-cmp200).
+To obuhvaća AERF, većinu KeeLoq sustava (Comunello, Allmatic, Motorline, Centurion, Phantom/Hiland, KEY, Jolly Motors, IronLogic, DTM Neo, Gibidi, GSN, HomeGate, Elmes, Normstahl, JCM Tech, Pujol, ET Blue, ATA PTX4, Seav, Wisniowski, Fadini, Mc Garcia, Clemsa Mutancode, Doormatic, Elvox, Verex, CAME Space, Beninca KeeLoq, Superrollo, HCS101, Pecinin, Rosh, Rossi) i svaki statički protokol, kao što su CAME, CAME TWEE / TWIN FM, Nice Flo, Marantec, Princeton, Holtek HT6P20B, Prastel, Roger, Telcoma EDGE, Gate TX, BETT, Nord ICE, Revers RB2, Linear, Nero Radio i [ZKTeco](/hr/subghz/zkteco-cmp200).
 
 ## Kada ne radi
 

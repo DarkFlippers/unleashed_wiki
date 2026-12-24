@@ -24,7 +24,7 @@ N'utilisez ceci que sur des récepteurs que vous possédez ou que vous êtes aut
 ::: tip Unleashed : Add Manually en deux étapes
 Dans le firmware Unleashed actuel, le menu se fait en deux étapes :
 1. Choisissez le **système** dans la liste, par exemple `BFT Mitto`, `KL: DoorHan` ou `Somfy Telis`.
-2. Choisissez la **bande** (fréquence + modulation). Les bandes propres au système sont en haut, par exemple `433.92 AM650` ou `868.35 AM650`. Toutes les autres bandes sont listées en dessous, pour les installations qui en utilisent une inhabituelle : `433.92 AM650`, `433.92 FM12K`, `433.42 AM650`, `434.42 FM476`, `434.42 FM12K`, `868.35 AM650`, `868.00 AM650`, `868.46 AM650`, `868.80 FM476`, `868.80 FM12K`, `300.00 AM650`, `310.00 AM650`, `315.00 AM650`, `390.00 AM650`, `430.50 AM650`.
+2. Choisissez la **bande** (fréquence + modulation). Les bandes propres au système sont en haut, par exemple `433.92 AM650` ou `868.35 AM650`. Toutes les autres bandes sont listées en dessous, pour les installations qui en utilisent une inhabituelle : `433.92 AM650`, `433.92 FM238`, `433.92 FM12K`, `433.42 AM650`, `434.42 AM650`, `434.42 FM476`, `434.42 FM12K`, `868.35 AM650`, `868.00 AM650`, `868.46 AM650`, `868.80 FM476`, `868.80 FM12K`, `300.00 AM650`, `310.00 AM650`, `315.00 AM650`, `390.00 AM650`, `430.50 AM650`.
 
 Vous nommez ensuite le fichier et il est enregistré dans `/ext/subghz/`. Les guides plus anciens écrivent des choses comme « BFT Mitto 433MHz » en une seule entrée de menu. Aujourd'hui, c'est `BFT Mitto` → `433.92 AM650`.
 :::
@@ -56,7 +56,7 @@ Sur de nombreux récepteurs, maintenir le bouton de programmation **trop longtem
 Une procédure se terminant par **Done!** a été confirmée comme fonctionnelle. **Done?** signifie qu'elle provient du manuel du fabricant mais que personne n'a encore confirmé. Elle devrait fonctionner. Si ce n'est pas le cas, signalez-le à l'équipe Unleashed dans les issues GitHub.
 :::
 
-**Add Manually [Advanced]** est l'entrée de menu juste en dessous de `Add Manually`. Utilisez-la lorsque vous devez saisir des valeurs à la main au lieu d'obtenir un numéro de série aléatoire. Après le système et la bande, elle demande, en hexadécimal, `Enter SERIAL in hex`, `Enter BUTTON in hex`, `Enter COUNTER in hex` et, sur les protocoles qui en utilisent un, `Enter SEED in hex`. Nice O-Code demande `IC` (et `CERT`) à la place. FAAC FIX, Monarch, Phantom/Hiland, DEA Mio et Stilmatic demandent `DISC.` (discriminateur) au lieu de SEED.
+**Add Manually [Advanced]** est l'entrée de menu juste en dessous de `Add Manually`. Utilisez-la lorsque vous devez saisir des valeurs à la main au lieu d'obtenir un numéro de série aléatoire. Après le système et la bande, elle demande, en hexadécimal, `Enter SERIAL in hex`, `Enter BUTTON in hex`, `Enter COUNTER in hex` et, sur les protocoles qui en utilisent un, `Enter SEED in hex`. Nice O-Code demande `IC` (et `CERT`) à la place. FAAC FIX, Monarch, Phantom/Hiland, DEA Mio et Stilmatic demandent `DISC.` (discriminateur) au lieu de SEED. `AERF` avec `Custom byte` demande `ID byte`.
 
 ## Trouvez votre système {#find-your-system}
 
@@ -868,7 +868,7 @@ Il s'agit des touches d'une télécommande telle que `Add Manually` la crée. Si
 
 Toute entrée qui n'est pas dans ce tableau et qui n'a pas de section ci-dessus s'enregistre de la façon ordinaire : **mettez le récepteur en mode apprentissage avec son propre bouton, puis appuyez sur `Send` sur le Flipper dans la fenêtre de temps indiquée par votre fabricant.**
 
-Cela couvre la plupart des systèmes KeeLoq (Comunello, Allmatic, Motorline, Centurion, Phantom/Hiland, KEY, Jolly Motors, IronLogic, DTM Neo, Gibidi, GSN, HomeGate, Elmes, Normstahl, JCM Tech, Pujol, ET Blue, ATA PTX4, Seav, Wisniowski, Fadini, Mc Garcia, Clemsa Mutancode, Doormatic, Elvox, Verex, CAME Space, Beninca KeeLoq, Superrollo, HCS101, Pecinin, Rosh, Rossi) et tous les protocoles statiques, comme CAME, Nice Flo, Marantec, Princeton, Holtek HT6P20B, Prastel, Roger, Telcoma EDGE, Gate TX, BETT, Nord ICE, Revers RB2, Linear, Nero et [ZKTeco](/fr/subghz/zkteco-cmp200).
+Cela couvre AERF, la plupart des systèmes KeeLoq (Comunello, Allmatic, Motorline, Centurion, Phantom/Hiland, KEY, Jolly Motors, IronLogic, DTM Neo, Gibidi, GSN, HomeGate, Elmes, Normstahl, JCM Tech, Pujol, ET Blue, ATA PTX4, Seav, Wisniowski, Fadini, Mc Garcia, Clemsa Mutancode, Doormatic, Elvox, Verex, CAME Space, Beninca KeeLoq, Superrollo, HCS101, Pecinin, Rosh, Rossi) et tous les protocoles statiques, comme CAME, CAME TWEE / TWIN FM, Nice Flo, Marantec, Princeton, Holtek HT6P20B, Prastel, Roger, Telcoma EDGE, Gate TX, BETT, Nord ICE, Revers RB2, Linear, Nero Radio et [ZKTeco](/fr/subghz/zkteco-cmp200).
 
 ## Quand ça ne fonctionne pas {#troubleshooting}
 

@@ -387,6 +387,7 @@ Tipi di chiave e lunghezza dei dati (byte esadecimali):
 | Idteck | 8 | HIDExt | 12 | Radio Key | 6 |
 | Indala26 | 4 | Pyramid | 4 | GProxII | 12 |
 | Viking | 4 | Jablotron | 5 | Noralsy | 12 |
+| Indala224 | 28 | PyramidExt | 13 | AVID | 8 |
 
 ### storage
 
@@ -407,8 +408,8 @@ I percorsi iniziano con `/int` (flash interna) o `/ext` (scheda SD).
 | `storage rename <old> <new>` | Rinomina / sposta |
 | `storage mkdir <path>` | Crea una directory |
 | `storage md5 <file>` | Hash MD5 |
-| `storage stat <path>` | Informazioni su un file o una directory |
-| `storage timestamp <file>` | Data dell'ultima modifica |
+| `storage stat <path>` | Informazioni su un file o una directory (dimensione e data di modifica) |
+| `storage timestamp <path>` | Timestamp dell'ultima modifica sull'intera memoria (non per singolo file) |
 | `storage extract <archive.tar> <dir>` | Estrae un archivio `.tar` |
 
 ### subghz

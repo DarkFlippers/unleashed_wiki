@@ -24,7 +24,7 @@ ajoute **TX Power**, **Protocol Names**, **Counter Incr.**, et en mode Debug **E
 |---|---|---|
 | `Module` | `Internal`, `External` | Radio utilisée en réception et en émission. `External` n'est proposé que si un CC1101 externe est détecté sur le GPIO ; s'il ne répond pas, le Flipper retombe sur `Internal` |
 | `TX Power` | `Preset`, `10dBm +`, `7dBm`, `5dBm`, `0dBm`, `-10dBm`, `-15dBm`, `-20dBm`, `-30dBm` | Puissance d'émission. `Preset` = ce que définit le preset de modulation (par défaut). Les valeurs basses sont pratiques pour des essais à courte portée |
-| `Protocol Names` | `OFF` / `ON` | Sur `ON`, les noms de fichiers générés automatiquement contiennent le nom du protocole + l'horodatage, au lieu d'un simple horodatage ou d'un nom aléatoire |
+| `Protocol Names` | `ON` / `OFF` | Sur `ON` (par défaut), les noms de fichiers générés automatiquement contiennent le nom du protocole + l'horodatage, au lieu d'un simple horodatage ou d'un nom aléatoire |
 | `Counter Incr.` | `+1`, `+2`, `+3` (normal) | De combien le compteur tournant est incrémenté à chaque émission pour les protocoles dynamiques. Par défaut `+1` |
 
 Entrées supplémentaires en **mode Debug** (`Settings → System → Debug → ON`) :

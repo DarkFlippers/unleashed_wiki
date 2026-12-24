@@ -31,7 +31,7 @@ Die Datei speichert einen Schlüssel des in `Key type` angegebenen Typs.
 | `Data` | Schlüsseldaten in Hex; die Länge ist pro Protokoll festgelegt |
 
 Gültige `Key type`-Werte in dieser Firmware: `EM4100`, `EM4100/32`, `EM4100/16`, `Electra`, `H10301`, `Idteck`,
-`Indala26`, `Indala224`, `IoProxXSF`, `AWID`, `FDX-A`, `FDX-B`, `HIDProx`, `HIDExt`, `Pyramid`, `Viking`,
+`Indala26`, `Indala224`, `IoProxXSF`, `AWID`, `FDX-A`, `FDX-B`, `AVID`, `HIDProx`, `HIDExt`, `Pyramid`, `PyramidExt`, `Viking`,
 `Jablotron`, `Paradox`, `PAC/Stanley`, `Keri`, `Gallagher`, `Nexwatch`, `Radio Key`, `GProxII`, `Noralsy`.
 
 Versionsgeschichte: 1 — erste Version. Alte Dateien mit `Key type: I40134` (3 Byte) werden beim Laden in `Indala26`

@@ -31,7 +31,9 @@ build of the app also has **Numpad**, **Apple Music macOS**, **Movie**, **Mouse 
 and **Bluetooth Remote Name** to change the name the remote advertises.
 :::
 
-In almost every mode, **hold <kbd>Back</kbd> to exit** back to the mode list; all keys are released on exit.
+In almost every mode, **hold <kbd>Back</kbd> to exit** back to the mode list; all keys are released on exit. If USB or
+Bluetooth fails to send a report, the Flipper vibrates once per failure streak (until a report gets through again or you
+switch modes).
 
 ### Keynote and Keynote Vertical
 
@@ -133,9 +135,12 @@ Moves the cursor a little at a fixed interval, so the computer does not go to sl
 
 1. Before starting, choose the interval with <kbd>←</kbd> / <kbd>→</kbd>: 500, 2000, 5000, 10000, 30000 or 60000 ms
    (default 5000 ms).
-2. Press <kbd>OK</kbd> to **Start**, again to **Stop**. Until the host connects the screen says
+2. Optionally, pick an **auto-stop timer** while stopped with <kbd>↑</kbd> / <kbd>↓</kbd>: `Off` (default), `15m`,
+   `30m`, `1h`, `2h`, `4h`, `8h` or `12h`. While running, the screen counts down the time left and stops automatically
+   when it runs out.
+3. Press <kbd>OK</kbd> to **Start**, again to **Stop**. Until the host connects the screen says
    `Waiting for Connection...`.
-3. <kbd>Back</kbd> quits.
+4. <kbd>Back</kbd> quits.
 
 ### Mouse Jiggler Stealth
 

@@ -34,7 +34,8 @@ Unleashed dell'app offre anche **Numpad**, **Apple Music macOS**, **Movie**, **M
 :::
 
 In quasi tutte le modalità, **tieni premuto <kbd>Back</kbd> per uscire** e tornare all'elenco delle modalità; tutti i
-tasti vengono rilasciati all'uscita.
+tasti vengono rilasciati all'uscita. Se USB o Bluetooth non riesce a inviare un report, il Flipper vibra una volta per
+ogni serie di errori (finché un report non passa di nuovo o non cambi modalità).
 
 ### Keynote e Keynote Vertical
 
@@ -137,9 +138,12 @@ Muove un poco il cursore a intervalli fissi, così il computer non va in sospens
 
 1. Prima di avviarlo, scegli l'intervallo con <kbd>←</kbd> / <kbd>→</kbd>: 500, 2000, 5000, 10000, 30000 o 60000 ms
    (predefinito 5000 ms).
-2. Premi <kbd>OK</kbd> per **Start**, di nuovo per **Stop**. Finché l'host non si collega, lo schermo indica
+2. Facoltativamente, scegli un **timer di arresto automatico** mentre è fermo con <kbd>↑</kbd> / <kbd>↓</kbd>: `Off`
+   (predefinito), `15m`, `30m`, `1h`, `2h`, `4h`, `8h` o `12h`. Mentre è in funzione, lo schermo mostra il conto alla
+   rovescia del tempo residuo e si ferma automaticamente allo scadere.
+3. Premi <kbd>OK</kbd> per **Start**, di nuovo per **Stop**. Finché l'host non si collega, lo schermo indica
    `Waiting for Connection...`.
-3. <kbd>Back</kbd> esce.
+4. <kbd>Back</kbd> esce.
 
 ### Mouse Jiggler Stealth
 

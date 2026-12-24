@@ -6,13 +6,13 @@ sources: [unleashed-src, unleashed-readme]
 ---
 # Remote Analyzer
 
-**Remote Analyzer** (di @xMasterX) decodifica un telecomando alla volta sul CC1101 interno e mostra tutti i campi che riesce a ricavare. A differenza di `Sub-GHz → Read` non conserva **nessuna cronologia** — a schermo c'è solo l'ultimo segnale — e **non salva mai** un file `.sub`. È uno strumento per rispondere alla domanda "che telecomando è questo?".
+**Remote Analyzer** (di @xMasterX) decodifica un telecomando alla volta sul CC1101 interno e mostra tutti i campi che riesce a ricavare. A differenza di `Sub-GHz → Read` non conserva **nessuna cronologia** — a schermo c'è solo l'ultimo segnale — ma qualsiasi segnale appartenente a un protocollo Sub-GHz del firmware può essere salvato come file `.sub`. È uno strumento per rispondere alla domanda "che telecomando è questo?".
 
 ::: tip Unleashed
 Remote Analyzer è un'app di sistema integrata di Unleashed. Oltre a tutti i protocolli che conosce l'app Sub-GHz, ha protocolli propri di sola decodifica: **Crypt**, **Crypt Lite**, **Hormann BiSecur**, **KCE6xxx**, **Life Fido**, **Nero Intro II** e **PC4**.
 :::
 
-**Quando usarlo:** vuoi identificare rapidamente un telecomando sconosciuto, vedere se è a codice fisso o rolling, o controllare un telecomando che l'app principale non riesce a decodificare. Per acquisire e riprodurre, usa [Read](/it/subghz/read) o [Read RAW](/it/subghz/read-raw).
+**Quando usarlo:** vuoi identificare rapidamente un telecomando sconosciuto, vedere se è a codice fisso o rolling, salvare una singola chiave decodificata o controllare un telecomando che l'app principale non riesce a decodificare. Per avere una cronologia delle acquisizioni, riprodurre segnali o registrare in RAW, usa [Read](/it/subghz/read) o [Read RAW](/it/subghz/read-raw).
 
 ## Menu principale
 
@@ -34,7 +34,14 @@ Remote Analyzer è un'app di sistema integrata di Unleashed. Oltre a tutti i pro
      oppure se è **solo per l'analizzatore**;
    - `xN` in alto a destra conta quante volte questo codice è stato ricevuto;
    - la barra sotto la riga è l'intensità del segnale.
-5. <kbd>↑</kbd> / <kbd>↓</kbd> scorrono una lettura che non ci sta a schermo, <kbd>→</kbd> (`Reset`) la cancella.
+5. <kbd>↑</kbd> / <kbd>↓</kbd> scorrono una lettura che non ci sta a schermo, <kbd>OK</kbd> (`Save`) salva la chiave
+   decodificata come file `.sub`, e <kbd>→</kbd> (`Reset`) la cancella.
+
+**Salvare una chiave:** quando il segnale appartiene a un protocollo Sub-GHz del firmware che supporta il salvataggio
+(non un protocollo solo per l'analizzatore e non un frame Nice O-Code senza codice installatore), in basso compare il
+pulsante **Save**. Premi <kbd>OK</kbd>, conferma o modifica il nome generato automaticamente
+(`<protocol>_<date>_<time>`), e il file viene scritto in `/ext/subghz/remote_analyzer/<name>.sub` esattamente nello
+stesso formato di `Sub-GHz → Read`.
 
 **Il LED:** viola — in ascolto; giallo — c'è qualcosa in onda che nulla ha decodificato; verde — è arrivato un codice.
 
@@ -74,8 +81,9 @@ Tieni premuto il tasto del telecomando vicino al Flipper, poi **tieni premuto** 
 - **LED giallo ma nessuna decodifica** — attiva `Mod. sweep` e tieni premuto il tasto, oppure registra il segnale con
   [Read RAW](/it/subghz/read-raw) e prova `Decode RAW File`.
 - **Protocollo solo per l'analizzatore** — l'app Sub-GHz principale non può salvarlo né inviarlo; Remote Analyzer lo
-  identifica soltanto.
-- **Vuoi salvare il segnale** — usa [Read](/it/subghz/read); questa app non scrive file.
+  identifica soltanto (il pulsante `Save` non viene mostrato).
+- **Dove finiscono le chiavi salvate** — i segnali salvati con <kbd>OK</kbd> (`Save`) vengono memorizzati in
+  `/ext/subghz/remote_analyzer/` e possono essere aperti da `Sub-GHz → Saved`.
 
 ## Pagine correlate
 

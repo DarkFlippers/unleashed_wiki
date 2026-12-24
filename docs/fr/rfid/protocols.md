@@ -28,9 +28,11 @@ peuvent les porter (voir [Écriture](/fr/rfid/write)).
 | AWID | AWID | ASK | 9 | Format, FC, Card | ✓ | — | — | — |
 | FDX-A | FECAVA | ASK | 5 | ID, Parity | ✓ | — | — | — |
 | FDX-B | ISO | ASK | 11 | ID, pays, température, indicateur animal… | ✓ | ✓ | — | — |
+| AVID | AVID | ASK | 8 | `AVID*ddd*ddd*ddd` | ✓ | — | — | — |
 | HIDProx | Generic | ASK | 6 | longueur en bits ; formats HID correspondants | ✓ | — | — | — |
 | HIDExt | Generic | ASK | 12 | — | ✓ | — | — | — |
 | Pyramid | Farpointe | ASK | 4 | Format, FC, Card | ✓ | — | — | — |
+| PyramidExt | Farpointe | ASK | 13 | Data (13 octets bruts) | ✓ | — | — | — |
 | Viking | Viking | ASK | 4 | ID | ✓ | ✓ | — | — |
 | Jablotron | Jablotron | ASK | 5 | Card | ✓ | ✓ | — | — |
 | Paradox | Paradox | ASK | 6 | FC, Card, contrôle CRC | ✓ | — | — | — |
@@ -61,6 +63,9 @@ Electra, Nexwatch, Radio Key, Noralsy et Indala224 — qui sont ici des valeurs 
   comme format de saisie.
 - **HIDProx** — conteneur HID Prox générique de 26 à 37 bits. Le Flipper essaie les agencements connus (H10304,
   H10302, S10401, H10306, Corp1000-35) et affiche le FC / numéro de carte pour chaque correspondance.
+- **AVID** — puces animales AVID chiffrées (125 kHz FSK, lues lors de la passe ASK ; affichées sous la forme `AVID*ddd*ddd*ddd`).
+- **PyramidExt** — stocke les 13 octets de données des cartes Farpointe Pyramid qui ne sont pas en 26 bits (les cartes
+  26 bits continuent de se décoder en `Pyramid`).
 - **Paradox** — l’écran d’information affiche le CRC, et *CRC Mismatch, Invalid Card!* s’il ne concorde pas.
 - **Ancien nom d’Indala26** — les très vieux fichiers portant `Key type: I40134` sont convertis en Indala26 au
   chargement.

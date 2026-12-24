@@ -59,7 +59,8 @@ Manufacturers also invent their own, e.g. **Magic XOR Type-1** (Beninca: serial 
 ::: tip Unleashed
 Unleashed implements all standard modes plus many vendor ones (`lib/subghz/protocols/keeloq_common.h`):
 Simple, Normal, Secure, Magic XOR type 1, FAAC, Magic Serial types 1–3, KingGates, Jarolift, Erreka, Pujol,
-AERF, JCM, JCM Gen2, Stagnoli and the table-driven Telcoma learning. 100+ manufacturers are listed in
+JCM, JCM Gen2, Stagnoli and the table-driven Telcoma learning (AERF uses its own dedicated 69-bit KeeLoq HCS362
+protocol). 100+ manufacturers are listed in
 [Supported systems](/subghz/supported-systems).
 :::
 

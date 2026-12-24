@@ -73,6 +73,8 @@ von Unleashed. Die Stock-Firmware nimmt nur Hex an. Prüfsummen und Wiegand-Pari
 | Guardall GProxII | GProxII | Hex | 12 |
 | Noralsy | Noralsy | Hex | 12 |
 | Motorola Indala224 | Indala224 | Hex | 28 |
+| Farpointe PyramidExt | PyramidExt | Hex | 13 |
+| AVID | AVID | Hex | 8 |
 
 ## Wertebereiche für „Enter FC/ID"
 

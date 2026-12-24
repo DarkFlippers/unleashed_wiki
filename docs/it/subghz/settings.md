@@ -24,7 +24,7 @@ Nel firmware di serie questo menu permette solo di passare dal modulo interno a 
 |---|---|---|
 | `Module` | `Internal`, `External` | Radio usata per ricezione e trasmissione. `External` è proposto solo quando viene rilevato un CC1101 esterno sul GPIO; se non risponde, il Flipper torna a `Internal` |
 | `TX Power` | `Preset`, `10dBm +`, `7dBm`, `5dBm`, `0dBm`, `-10dBm`, `-15dBm`, `-20dBm`, `-30dBm` | Potenza di trasmissione. `Preset` = quella definita dal preset di modulazione (predefinito). I valori più bassi sono comodi per prove a breve distanza |
-| `Protocol Names` | `OFF` / `ON` | Con `ON`, i nomi di file generati automaticamente contengono il nome del protocollo + timestamp invece del solo timestamp/nome casuale |
+| `Protocol Names` | `ON` / `OFF` | Con `ON` (predefinito), i nomi di file generati automaticamente contengono il nome del protocollo + timestamp invece del solo timestamp/nome casuale |
 | `Counter Incr.` | `+1`, `+2`, `+3` (normale) | Di quanto viene incrementato il contatore rolling a ogni trasmissione per i protocolli dinamici. Predefinito `+1` |
 
 Voci aggiuntive in **modalità Debug** (`Settings → System → Debug → ON`):

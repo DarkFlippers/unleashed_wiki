@@ -69,6 +69,8 @@ Stock firmware only accepts hex. Checksums and Wiegand parity are calculated for
 | Guardall GProxII | GProxII | hex | 12 |
 | Noralsy | Noralsy | hex | 12 |
 | Motorola Indala224 | Indala224 | hex | 28 |
+| Farpointe PyramidExt | PyramidExt | hex | 13 |
+| AVID | AVID | hex | 8 |
 
 ## Field ranges for "Enter FC/ID"
 
